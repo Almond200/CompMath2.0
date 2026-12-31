@@ -387343,5 +387343,1440 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2015-mathcounts-national-sprint-1": {
+    "practiceCard": "distance-midpoint",
+    "insight": "Take both differences in the same order of the points.",
+    "check": "From (−1, −5), 7 steps to the right with slope 2 climb 14, and −5 + 14 = 9.",
+    "diagnostic": {
+      "question": "Which step in subtracting negative coordinates needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "14 and 7.",
+          "card": "distance-midpoint"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "14/7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where does this line cross the y-axis?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-2": {
+    "practiceCard": "exponent-laws",
+    "insight": "A power of a product raises every factor, and dividing subtracts exponents.",
+    "check": "With a = b = 2 the factors are 32/64 = 1/2 and 4096/16 = 256, so the product is 128 = 2^7.",
+    "diagnostic": {
+      "question": "Which step in raising a product to a power needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers",
+          "task": "(ab²)² = a²b⁴ and (a²b)⁴ = a⁸b⁴."
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "b⁻¹ and a⁵b³.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "5 + 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the exponent of a in the end?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "With t = 3^n the equation becomes a quadratic one.",
+    "check": "1 + 27 + 729 = 757.",
+    "diagnostic": {
+      "question": "Which step in seeing 3^(2n) as a square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Substitute",
+          "task": "t² + t = 756.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "27 · 28 = 756."
+        },
+        "carelessness": {
+          "label": "Exponent",
+          "task": "3³ = 27."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which n gives the sum 91?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-4": {
+    "insight": "Only the units digit matters for the next units digit, so the digits repeat.",
+    "check": "3³ = 27 and 3⁷ = 2187 both end in 7.",
+    "diagnostic": {
+      "question": "Which step in finding the place in the cycle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cycle",
+          "task": "3, 9, 7, 1."
+        },
+        "recognition": {
+          "label": "Remainder",
+          "task": "2015 leaves 3 when divided by 4."
+        },
+        "carelessness": {
+          "label": "Third",
+          "task": "7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the units digit of the next power, with the exponent 2016?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-5": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "When all lengths triple, the area becomes nine times as large.",
+    "check": "The triangles are 5, 12, 13 and 15, 36, 39, with areas 30 and 270.",
+    "diagnostic": {
+      "question": "Which step in going from the area ratio to the length ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Areas",
+          "task": "Ratio 9."
+        },
+        "recognition": {
+          "label": "Lengths",
+          "task": "Ratio 3.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "3 · 13."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long are the legs of the larger triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-6": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "The triangle inequality tells which side comes twice.",
+    "check": "9, 40 and 41 are the sides of a right triangle: 81 + 1600 = 1681.",
+    "diagnostic": {
+      "question": "Which step in finding the third side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Third side",
+          "task": "41, not 18.",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "Height",
+          "task": "41² − 9² = 40².",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "9 · 40."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why can the sides not be 18, 18 and 41 feet?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-7": {
+    "insight": "Average speed is the whole distance divided by the whole time.",
+    "check": "Both parts take 40 minutes, so here the average is also the middle of 45 and 30.",
+    "diagnostic": {
+      "question": "Which step in finding the time of each part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Times",
+          "task": "2/3 hour each."
+        },
+        "recognition": {
+          "label": "Whole trip",
+          "task": "50 miles in 4/3 hours."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "37.5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far would he have come in the same time at 45 mi/h?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-8": {
+    "practiceCard": "defined-operation",
+    "insight": "The result grows with a, so the least a belongs to the least result, 1.",
+    "check": "13 # 3 = 12/3 = 4 and 4 # 3 = 3/3 = 1.",
+    "diagnostic": {
+      "question": "Which step in undoing the operation step by step needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Smallest result",
+          "task": "1.",
+          "card": "defined-operation"
+        },
+        "recognition": {
+          "label": "Back once",
+          "task": "4."
+        },
+        "carelessness": {
+          "label": "Back again",
+          "task": "3 · 4 + 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next larger a that fits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-9": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "In a cone the radius grows in proportion to the distance from the tip.",
+    "check": "The small cone has radius 8 and height 8, and 8 + 4 = 12.",
+    "diagnostic": {
+      "question": "Which step in comparing radius and height needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Growth",
+          "task": "4 inches of radius on 4 inches of height."
+        },
+        "recognition": {
+          "label": "From the tip",
+          "task": "Radius and height are proportional.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Height",
+          "task": "12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How high is the piece that was cut off?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-10": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The terms lie evenly around the median.",
+    "check": "30, 34, 38, 42, 46, 50, 54, 58: the middle of 42 and 46 is 44.",
+    "diagnostic": {
+      "question": "Which step in using the symmetry of the sequence needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Median",
+          "task": "Mean of the first and last term.",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "30 + a₈ = 88."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "58."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the common difference?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-11": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "A quarter turn of the side CA gives the direction of AE.",
+    "check": "AE = √32 = AC, and D = E + (4, −4) = (8, 4) is also at distance 4√5 from B.",
+    "diagnostic": {
+      "question": "Which step in finding the coordinates of E needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "B (0, 0), A (0, 4), C (4, 0)."
+        },
+        "concept": {
+          "label": "Quarter turn",
+          "task": "E = (4, 8)."
+        },
+        "carelessness": {
+          "label": "Distance",
+          "task": "√(16 + 64).",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is BD?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-12": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Sides on both axes mean a right angle at the origin.",
+    "check": "One step to the right, six steps down.",
+    "diagnostic": {
+      "question": "Which step in placing the triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angle",
+          "task": "At the origin."
+        },
+        "recognition": {
+          "label": "Height",
+          "task": "h/2 = 3.",
+          "card": "triangle-area-standard"
+        },
+        "carelessness": {
+          "label": "Slope",
+          "task": "(0 − 6)/(1 − 0)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the slope if the area is 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-13": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "The difference of the squares of the radii is the square of half a side.",
+    "check": "R = 4√3 and r = 2√3: 48 − 12 = 36.",
+    "diagnostic": {
+      "question": "Which step in finding a right triangle with both radii needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Center",
+          "task": "Both circles have the same center.",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Right triangle",
+          "task": "R² − r² = 6²."
+        },
+        "carelessness": {
+          "label": "Ring",
+          "task": "π(R² − r²)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the ring for side length 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-14": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Count the matching pairs color by color.",
+    "check": "With orders: (6 · 5 + 4 · 3 + 2 · 1)/(12 · 11) = 44/132 = 1/3.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs of each color needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All pairs",
+          "task": "66.",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Matching",
+          "task": "15 + 6 + 1."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "22/66."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that both socks are white?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-15": {
+    "practiceCard": "regular-octagon",
+    "insight": "A regular octagon is a square with four equal corners cut off.",
+    "check": "288 + 288√2 is about 695.3, a little less than the square of side 28.97, about 839.3, minus 144.",
+    "diagnostic": {
+      "question": "Which step in completing the octagon to a square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Side",
+          "task": "12."
+        },
+        "recognition": {
+          "label": "Corners",
+          "task": "Legs 6√2.",
+          "card": "regular-octagon"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "432 + 288√2 − 144."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far apart are two opposite sides?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-16": {
+    "practiceCard": "digit-manipulation",
+    "insight": "Reversing a 3-digit number changes it by 99 times the difference of its outer digits.",
+    "check": "863 − 368 = 495.",
+    "diagnostic": {
+      "question": "Which step in using the difference of the outer digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits",
+          "task": "3u − 1, 2u and u."
+        },
+        "recognition": {
+          "label": "Reverse",
+          "task": "99 · (2u − 1) = 495.",
+          "card": "digit-manipulation"
+        },
+        "carelessness": {
+          "label": "Number",
+          "task": "u = 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which 3-digit numbers fit only the first two conditions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-17": {
+    "practiceCard": "base-conversion",
+    "insight": "216 is a cube, so its square is a cube too.",
+    "check": "36³ = 46,656 = 216².",
+    "diagnostic": {
+      "question": "Which step in reading the binary number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 10",
+          "task": "216.",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Cube",
+          "task": "x = 6² = 36."
+        },
+        "carelessness": {
+          "label": "Base 3",
+          "task": "27 + 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 216 in base 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-18": {
+    "practiceCard": "sfft",
+    "insight": "Clear the fractions and complete the products to a factored form.",
+    "check": "4/3 · 9/8 = 3/2 and 5/4 · 6/5 = 3/2.",
+    "diagnostic": {
+      "question": "Which step in factoring the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "No fractions",
+          "task": "2(a + 1)(b + 1) = 3ab."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "(a − 2)(b − 2) = 6.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Values",
+          "task": "a = 3 or 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which a and b fit if the product is 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-19": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The lengths 8, 15 and 17 show two right angles at A.",
+    "check": "The base also consists of two triangles 9, 12, 15 with the area 54 each.",
+    "diagnostic": {
+      "question": "Which step in noticing the right angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angles",
+          "task": "8² + 15² = 17².",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Base",
+          "task": "9 · 12 = 108."
+        },
+        "carelessness": {
+          "label": "Volume",
+          "task": "108 · 8/3.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far is D from the midpoint of BC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-20": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Adding all steps turns the rule into a sum of consecutive numbers.",
+    "check": "The formula n² + n − 1 gives 1, 5, 11, 19 for n = 1 to 4, just as the rule does.",
+    "diagnostic": {
+      "question": "Which step in adding all the steps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "2 · 2, 2 · 3 and so on up to 2 · 100."
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "2 to 100 add up to 5049.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Total",
+          "task": "1 + 2 · 5049."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 50th term?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-21": {
+    "insight": "The sign of the output tells which rule was used.",
+    "check": "f(−2) = 2, f(2) = −4, f(−4) = 4.",
+    "diagnostic": {
+      "question": "Which step in undoing f from the outside needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Output 4",
+          "task": "Input −4."
+        },
+        "recognition": {
+          "label": "Output −4",
+          "task": "Input 2."
+        },
+        "carelessness": {
+          "label": "Output 2",
+          "task": "Input −2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(f(f(−1)))?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-22": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Exactly three right means that the other three are all wrong.",
+    "check": "Counting people in their own seats from 0 to 6: 265 + 264 + 135 + 40 + 15 + 0 + 1 = 720.",
+    "diagnostic": {
+      "question": "Which step in counting the wrong seatings of the other three needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right seats",
+          "task": "20 choices.",
+          "card": "permutations-combinations"
+        },
+        "concept": {
+          "label": "All wrong",
+          "task": "2 ways for three people.",
+          "card": "derangements"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "40/720."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that exactly four sit right?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-23": {
+    "practiceCard": "permutations-combinations",
+    "insight": "After choosing the side of each number, there is only one order.",
+    "check": "For the numbers 1, 2, 3 this gives 2² − 2 = 2: 1 3 2 and 2 3 1.",
+    "diagnostic": {
+      "question": "Which step in seeing that the sides decide everything needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Peak",
+          "task": "8."
+        },
+        "recognition": {
+          "label": "Sides",
+          "task": "2 choices for each of 7 numbers.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Not empty",
+          "task": "128 − 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such orders are there for the numbers 1 to 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-24": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "All three curves go through the origin, so each pair has only one more common point.",
+    "check": "A tangent of the first circle at the origin has the slope −3/4, one of the second 4/3; neither is −6.",
+    "diagnostic": {
+      "question": "Which step in finding a common point of all three needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common point",
+          "task": "The origin fits all three.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "One more point for each pair."
+        },
+        "carelessness": {
+          "label": "Different",
+          "task": "Three points in all."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which point satisfies all three equations?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-25": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "The two triangles beside the right angle are similar with the ratio 4 to 3.",
+    "check": "With s = 1 the sides are √17/4, 3√17/16 and 5√17/16, in the ratio 4 : 3 : 5.",
+    "diagnostic": {
+      "question": "Which step in seeing the similar triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Similar",
+          "task": "Ratio 3 to 4.",
+          "card": "similar-figures-ratios"
+        },
+        "recognition": {
+          "label": "Left side",
+          "task": "x + 3s/4 = s."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "s² + s²/16 = 16.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Into which two lengths does B divide the left side?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-26": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Only T can come twice, so two cases are enough.",
+    "check": "In a second way: 10 · 9 · 8 · 7 = 5040 with two different T's. With exactly one T (4 · 8 · 7 · 6 = 1344) and with both T's (336) every word is counted twice: 5040 − 1344 − 336 = 3360.",
+    "diagnostic": {
+      "question": "Which step in handling the repeated letter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letters",
+          "task": "Nine different, T twice."
+        },
+        "concept": {
+          "label": "Both T's",
+          "task": "6 · 56.",
+          "card": "multiset-permutations"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "3024 + 336."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of them begin with M?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-27": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "The circle sits in a 30° angle at the corner of the square.",
+    "check": "r is about 3.80 and t about 14.20: together 18.",
+    "diagnostic": {
+      "question": "Which step in working in the 30° angle at the corner needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "90° − 60° = 30°.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "Touching points",
+          "task": "t = r(2 + √3).",
+          "card": "tangent-facts"
+        },
+        "carelessness": {
+          "label": "Side",
+          "task": "t + r."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How high is the triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-28": {
+    "practiceCard": "am-gm",
+    "insight": "First and last term are cubes, which suggests the cube of a sum.",
+    "check": "At x = 1.2247: 14.70 + 44.09 + 44.09 + 14.70 = 117.58, and 48√6 = 117.58.",
+    "diagnostic": {
+      "question": "Which step in recognizing the cube needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cube",
+          "task": "(2x + 3/x)³."
+        },
+        "recognition": {
+          "label": "Smallest sum",
+          "task": "2√6.",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "Cube it",
+          "task": "48√6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x is the minimum reached?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-29": {
+    "practiceCard": "conditional-probability",
+    "insight": "A red first ball makes the box with more reds more likely.",
+    "check": "Ordered red pairs: 3 · 2 + 4 · 3 = 18. Red first balls with any second: 3 · 6 + 4 · 6 = 42.",
+    "diagnostic": {
+      "question": "Which step in finding the chance of each box after a red ball needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Which box",
+          "task": "3/7 and 4/7.",
+          "card": "conditional-probability"
+        },
+        "recognition": {
+          "label": "Second ball",
+          "task": "2/6 and 3/6."
+        },
+        "carelessness": {
+          "label": "Combine",
+          "task": "18/42."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability at the start that both balls are green?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-sprint-30": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Moving all walls in by 1 gives a similar cone, and the inscribed sphere shows the scale.",
+    "check": "The small cone has radius 3.5 and height 8.4: 3.5² · 8.4/(5² · 12) = 102.9/300 = 0.343.",
+    "diagnostic": {
+      "question": "Which step in finding the scale of the inner cone needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inner cone",
+          "task": "Similar to the whole one.",
+          "card": "similar-figures-ratios"
+        },
+        "recognition": {
+          "label": "Scale",
+          "task": "Radii 7/3 and 10/3 of the inscribed circles."
+        },
+        "carelessness": {
+          "label": "Volume",
+          "task": "0.7³."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the radius and the height of the inner cone?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-target-1": {
+    "practiceCard": "difference-of-squares",
+    "insight": "The common factor may be zero, and that gives a solution of its own.",
+    "check": "For x = −2015 both sides are 0.",
+    "diagnostic": {
+      "question": "Which step in keeping the solution with the factor zero needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "(2015 − x)(2015 + x).",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Two cases",
+          "task": "x = −2015 or x = 2010."
+        },
+        "carelessness": {
+          "label": "Negative",
+          "task": "−2015."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the positive solution?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-target-2": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Equal increases from the same can mean equal new volumes.",
+    "check": "7.5² · 2 = 112.5 and 25 · 4.5 = 112.5.",
+    "diagnostic": {
+      "question": "Which step in setting the two new volumes equal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "New volumes",
+          "task": "(5 + x)² · 2 and 25(2 + x).",
+          "card": "prism-pyramid-volumes"
+        },
+        "recognition": {
+          "label": "Simplify",
+          "task": "2x² = 5x."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "x = 5/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x for a can with radius 3 and height 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-target-3": {
+    "practiceCard": "base-conversion",
+    "insight": "For each number of digits the two ranges overlap from a power of 8 to a power of 5.",
+    "check": "24 is 44 in base 5 and 30 in base 8: two digits each.",
+    "diagnostic": {
+      "question": "Which step in finding the overlap of the ranges needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ranges",
+          "task": "From 8^(k − 1) to 5^k − 1.",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "4, 17, 61 and 113."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "195."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many numbers have three digits in base 5 and four digits in base 8?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-target-4": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Folding doesn't change the area, so find the trapezoid in the unfolded square.",
+    "check": "4.5, 6 and 7.5 are the sides of a right triangle, since 20.25 + 36 = 56.25.",
+    "diagnostic": {
+      "question": "Which step in unfolding the shaded part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Unfold",
+          "task": "A trapezoid of height 12."
+        },
+        "concept": {
+          "label": "Right side",
+          "task": "7.5, from a right triangle.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Left side",
+          "task": "1.5, from the slope of the crease."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "4.5 · 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the crease?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-target-5": {
+    "practiceCard": "averages-to-totals",
+    "insight": "The denominator 17 must divide the number of integers that are left.",
+    "check": "35 · 68 + 28 = 2408, and 28/68 = 7/17.",
+    "diagnostic": {
+      "question": "Which step in finding n from the mean needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Size",
+          "task": "n is about 70."
+        },
+        "recognition": {
+          "label": "Denominator",
+          "task": "n − 1 = 68.",
+          "card": "averages-to-totals"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "2415 − 2408."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What was the mean before the number was erased?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-target-6": {
+    "practiceCard": "work-rates",
+    "insight": "The same distance between buses is passed with two different relative speeds.",
+    "check": "The shares per minute: 1/12 + 1/4 = 1/3 = 2 · 1/6.",
+    "diagnostic": {
+      "question": "Which step in using the speed of the bus relative to Kyle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Relative speeds",
+          "task": "b − k and b + k."
+        },
+        "recognition": {
+          "label": "Same distance",
+          "task": "b = 2k.",
+          "card": "work-rates"
+        },
+        "carelessness": {
+          "label": "Interval",
+          "task": "d/b = 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many times as fast as Kyle are the buses?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-target-7": {
+    "practiceCard": "binomial-probability",
+    "insight": "The two probabilities differ only by 4 orders and one factor.",
+    "check": "4 · 0.8³ · 0.2 = 0.4096 = 0.8⁴.",
+    "diagnostic": {
+      "question": "Which step in counting the orders of the single tail needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three heads",
+          "task": "4p³(1 − p).",
+          "card": "binomial-probability"
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "4(1 − p) = p."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "p = 4/5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is p if in five tosses four heads and one tail are as likely as five heads?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-target-8": {
+    "practiceCard": "gcd-lcm-product",
+    "insight": "After dividing by the common factor, the two numbers have the product 10.",
+    "check": "40 and 100 fit: common factor 20, least common multiple 200.",
+    "diagnostic": {
+      "question": "Which step in dividing out the common factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide out g",
+          "task": "ab = 10.",
+          "card": "gcd-lcm-product"
+        },
+        "recognition": {
+          "label": "Limits",
+          "task": "g up to 10 or up to 20."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "20 + 40."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there if the least common multiple is six times the greatest common factor?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-team-1": {
+    "practiceCard": "difference-of-squares",
+    "insight": "One prime among the two numbers is enough to rule out an n.",
+    "check": "63 = 2⁶ − 1 = (2³ − 1)(2³ + 1) = 7 · 9.",
+    "diagnostic": {
+      "question": "Which step in testing the small values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Table",
+          "task": "2ⁿ − 1 and 2ⁿ + 1."
+        },
+        "recognition": {
+          "label": "Even n",
+          "task": "2ⁿ − 1 is a difference of squares.",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "First",
+          "task": "63 and 65."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next n that fits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-team-2": {
+    "insight": "The terms grow fast enough to write them all down.",
+    "check": "Each term is twice the last one, plus 1 or minus 1 in turn: 2 · 683 − 1 = 1365.",
+    "diagnostic": {
+      "question": "Which step in applying the rule carefully needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rule",
+          "task": "Last term plus twice the one before."
+        },
+        "recognition": {
+          "label": "List",
+          "task": "1, 1, 3, 5, 11, 21, 43, 85, 171, 341, 683."
+        },
+        "carelessness": {
+          "label": "First above 1000",
+          "task": "1365."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 13th term?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-team-3": {
+    "practiceCard": "plane-regions",
+    "insight": "Each new line adds one region more than the number of points it is cut in.",
+    "check": "1 + 7 lines + 16 simple points + 2 for the triple point = 26.",
+    "diagnostic": {
+      "question": "Which step in counting the points on each new line needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Start",
+          "task": "9 regions from the two pairs."
+        },
+        "concept": {
+          "label": "New lines",
+          "task": "One region per part.",
+          "card": "plane-regions"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "9 + 5 + 6 + 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many regions do seven lines make at most?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-team-4": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Two numbers can't add up to more than 2n − 1.",
+    "check": "120 − 13 − 15 = 92 and 120 + 12 + 13 = 145.",
+    "diagnostic": {
+      "question": "Which step in bounding the two numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Whole sum",
+          "task": "n(n + 1)/2.",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "Two numbers give at most 2n − 1."
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "n = 15."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which two numbers did Alec skip?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-team-5": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "The points closer to a vertex form a small kite at that vertex.",
+    "check": "The far corner of the kite is 2 from V, and still 2 from the center, so no other colored point is closer.",
+    "diagnostic": {
+      "question": "Which step in finding the region around one vertex needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Border",
+          "task": "Lines a quarter of the way along each edge."
+        },
+        "recognition": {
+          "label": "Kite",
+          "task": "Two right triangles, area √3."
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "6√3 of 24√3.",
+          "card": "regular-hexagon-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for a square board with vertices and midpoints marked?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-team-6": {
+    "practiceCard": "vietas-general",
+    "insight": "The middle solution is a third of the sum of all three.",
+    "check": "x³ − 3x² − 13x + 15 = (x − 1)(x + 3)(x − 5), and −3, 1, 5 are evenly spaced.",
+    "diagnostic": {
+      "question": "Which step in finding the middle solution needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "3.",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Middle",
+          "task": "1 is a solution."
+        },
+        "carelessness": {
+          "label": "Insert",
+          "task": "13 + k = 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the other two solutions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-team-7": {
+    "practiceCard": "hook-length-formula",
+    "insight": "The top of each tree is forced; only the split into left and right is free.",
+    "check": "The formula with the sizes of all subtrees gives the same: 15!/(15 · 7² · 3⁴) = 21,964,800.",
+    "diagnostic": {
+      "question": "Which step in building the big tree from smaller ones needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top",
+          "task": "The largest number of its tree."
+        },
+        "concept": {
+          "label": "Split",
+          "task": "20, then 3432 choices.",
+          "card": "hook-length-formula"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "3432 · 80²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many arrangements has a tree with 7 circles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-team-8": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Any of the three sides could be the longest, so test all three.",
+    "check": "The sides are 6.5, 6 and 2.5, and 6.25 + 36 = 42.25 = 6.5².",
+    "diagnostic": {
+      "question": "Which step in testing each side as the hypotenuse needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three cases",
+          "task": "One for each hypotenuse.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Fits",
+          "task": "32x² + 2x − 9 = 0."
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "(2x − 1)(16x + 9)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the three side lengths?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-team-9": {
+    "insight": "After a positive number only the same number or negative ones at least as far from 0 can follow.",
+    "check": "Examples: 1, 1, −1, −2, −2 and 0, 0, −1, −1, −2.",
+    "diagnostic": {
+      "question": "Which step in sorting by the first number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Values",
+          "task": "From −2 to 2."
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "Start not positive, 1 or 2."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "21 + 15 + 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many sequences are there if the squares may be at most 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mathcounts-national-team-10": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Sunny and cloudy behave alike, so they can be treated as one state: dry.",
+    "check": "The chance of rain after a dry day is 25%, whichever dry kind it was.",
+    "diagnostic": {
+      "question": "Which step in joining sunny and cloudy into one state needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One state",
+          "task": "Dry means sunny or cloudy.",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "Next day",
+          "task": "Dry again with 3/4."
+        },
+        "carelessness": {
+          "label": "Two days",
+          "task": "(3/4)²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability of three dry days after a dry Friday?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
