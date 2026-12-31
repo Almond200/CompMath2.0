@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Math Prize for Girls 2022 and 2023: our own solutions (Claude, 2026-12-31; asked for by the owner).** 40 Math Prize for Girls problems now have a solution in our own words, a Mark your mistake follow-up and a register entry. The questions stay on the linked papers. 10 of them have a figure of our own. No answer and no rating changed.
+
 **MATHCOUNTS: key ideas that say the idea (Claude, 2026-12-31; asked for by the owner).** The page of a solved problem shows a line "Key idea". In 148 MATHCOUNTS problems (2026, National 2025, 2024 and 2021) it was worded as a question, such as "Which side is the hypotenuse?". Now it states the idea.
 
 **MATHCOUNTS National 2012: our own solutions, and all 460 MATHCOUNTS problems done (Claude, 2026-12-31; asked for by the owner).** The 48 problems of the 2012 National competition (Sprint, Target and Team rounds) now have a solution in our own words, a follow-up for mistakes and a register entry. The questions stay on the linked papers. Eight problems have a figure of our own. With this, every MATHCOUNTS problem in the app has a solution on its page.
