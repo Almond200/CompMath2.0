@@ -404181,5 +404181,1391 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2022-ukmt-imc-1": {
+    "insight": "Divide the minutes by 60.",
+    "check": "Ten times 6 minutes are 60 minutes.",
+    "diagnostic": {
+      "question": "Which step in dividing by 60, not by 100 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Hour",
+          "task": "60 minutes."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "6/60 = 0.1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many hours are 15 minutes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-2": {
+    "insight": "Add the amounts first, then multiply once.",
+    "check": "250 + 125 + 125 = 500.",
+    "diagnostic": {
+      "question": "Which step in adding first needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One portion",
+          "task": "200 g."
+        },
+        "recognition": {
+          "label": "Enlarged",
+          "task": "500 g."
+        },
+        "carelessness": {
+          "label": "Kilograms",
+          "task": "0.5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much butter is needed for four portions?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-3": {
+    "insight": "Cancel the zeros that both numbers have.",
+    "check": "20,000 · 150 = 3,000,000.",
+    "diagnostic": {
+      "question": "Which step in canceling the zeros needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Division",
+          "task": "3,000,000 ÷ 20,000."
+        },
+        "carelessness": {
+          "label": "Cancel",
+          "task": "300 ÷ 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many nests are needed for 600,000 eggs?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-4": {
+    "insight": "Bring both lengths to meters.",
+    "check": "In a year of 365 days they dig 1825 m.",
+    "diagnostic": {
+      "question": "Which step in changing kilometers into meters needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Meters",
+          "task": "2000."
+        },
+        "carelessness": {
+          "label": "Days",
+          "task": "400, more than 365."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far do they get in 60 days?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-5": {
+    "insight": "Move both numbers by the same step.",
+    "check": "The other values are 2000, 19,980, 18 and 999.",
+    "diagnostic": {
+      "question": "Which step in comparing the steps of both numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Step",
+          "task": "−6 for both."
+        },
+        "carelessness": {
+          "label": "Same",
+          "task": "10,000 − 8002."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which difference of the form 10,010 − n has the same value?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-6": {
+    "insight": "Write both as fractions.",
+    "check": "5 · 3/4 = 15/4.",
+    "diagnostic": {
+      "question": "Which step in writing 20% as a fifth needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fractions",
+          "task": "1/5 and 15/4."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "3/4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 40% of 3 3/4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-7": {
+    "practiceCard": "working-backwards",
+    "insight": "Undo the steps in the opposite order.",
+    "check": "129 → 43 → 33 → 11 → 1.",
+    "diagnostic": {
+      "question": "Which step in starting with the output 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Output",
+          "task": "1."
+        },
+        "recognition": {
+          "label": "Backwards",
+          "task": "11, 33, 43.",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "Input",
+          "task": "129."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next larger input that works?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-8": {
+    "insight": "Work out the percent next to the number first.",
+    "check": "0.2 · 60 = 12 and 0.3 · 70 = 21.",
+    "diagnostic": {
+      "question": "Which step in working from the back needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "12."
+        },
+        "recognition": {
+          "label": "Second",
+          "task": "21."
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the two numbers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-9": {
+    "insight": "Of fractions with the same top, the one with the largest bottom is the smallest.",
+    "check": "With x = 4044: 2, about 0.5001, 2.0005, 0.5 and about 0.4999.",
+    "diagnostic": {
+      "question": "Which step in comparing the bottoms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Above 1",
+          "task": "A and C."
+        },
+        "recognition": {
+          "label": "Same top",
+          "task": "B, D, E."
+        },
+        "carelessness": {
+          "label": "Largest bottom",
+          "task": "x + 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which is the largest of the five?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-10": {
+    "insight": "Every touching place takes away its length twice.",
+    "check": "For two rectangles: 16 − 2 = 14.",
+    "diagnostic": {
+      "question": "Which step in counting the places where neighbors touch needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Alone",
+          "task": "100 · 8 = 800."
+        },
+        "recognition": {
+          "label": "Touching",
+          "task": "99 places of 1 cm."
+        },
+        "carelessness": {
+          "label": "Take away twice",
+          "task": "602."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter of a shape with 10 rectangles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-11": {
+    "insight": "A quarter that is larger than the whole needs a negative number.",
+    "check": "A quarter of −12 is −3, and −3 = −12 + 9.",
+    "diagnostic": {
+      "question": "Which step in allowing a negative number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "x/4 = x + 9."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "x = −12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which number has a half that is 5 more than the whole?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-12": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "From one triangle to the next the area doubles.",
+    "check": "The legs are 2, 2√2 and 4, so the areas are 2, 4 and 8.",
+    "diagnostic": {
+      "question": "Which step in seeing which side the next triangle shares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Smallest",
+          "task": "Area 2."
+        },
+        "recognition": {
+          "label": "Next",
+          "task": "Leg = hypotenuse before, area doubles.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "2 + 4 + 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the total area with a fourth triangle of this kind?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-13": {
+    "insight": "The middle integer makes both the sum and the product simple.",
+    "check": "−1, 0, 1 and 1, 2, 3 and −3, −2, −1.",
+    "diagnostic": {
+      "question": "Which step in not dividing by n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "3n = n³ − n."
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "n(n − 2)(n + 2) = 0."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which three consecutive odd integers is the sum equal to the product?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-14": {
+    "insight": "Only the equal number of the second row matters for the top.",
+    "check": "1 + 2 = 2 + 1 = 1 + 2 = 3, and 4 · 3 = 12.",
+    "diagnostic": {
+      "question": "Which step in going up from the second row needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Third row",
+          "task": "2s and 2s."
+        },
+        "recognition": {
+          "label": "Top",
+          "task": "4s."
+        },
+        "carelessness": {
+          "label": "Always",
+          "task": "A multiple of four."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What can you say about the first and the third number in the bottom row?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-15": {
+    "practiceCard": "distance-midpoint",
+    "insight": "The mirror line is the perpendicular bisector of the segment.",
+    "check": "(3, 1) fits: 4 − 3 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the midpoint and the slope needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Midpoint",
+          "task": "(3, 1).",
+          "card": "distance-midpoint"
+        },
+        "recognition": {
+          "label": "Slope",
+          "task": "−1."
+        },
+        "carelessness": {
+          "label": "Line",
+          "task": "y = 4 − x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where does the point (0, 0) go under this reflection?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-16": {
+    "practiceCard": "exponent-laws",
+    "insight": "Write the power with the base 2.",
+    "check": "Half of 4² = 16 is 8 = 2³, and 2 · 2 − 1 = 3.",
+    "diagnostic": {
+      "question": "Which step in changing to the base 2 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 2",
+          "task": "2 to the 4044.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "One factor 2 less."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is a quarter of 4 to the 2022?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-17": {
+    "practiceCard": "circle-basics",
+    "insight": "The curved parts of a tight band always add up to one whole circle.",
+    "check": "X: four centers in a row are 3 · 2 = 6 cm apart. Y: three centers on a side are 2 · 2 = 4 cm apart.",
+    "diagnostic": {
+      "question": "Which step in splitting the band into straight and curved parts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Curved",
+          "task": "One circle, 2π.",
+          "card": "circle-basics"
+        },
+        "recognition": {
+          "label": "Straight",
+          "task": "2 · 6 and 3 · 4."
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is a band around four circles in a square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-18": {
+    "practiceCard": "percent-change",
+    "insight": "The profit is a percent of the cost.",
+    "check": "40% of 40 is 16, and 40 + 16 = 56.",
+    "diagnostic": {
+      "question": "Which step in writing the profit as c% of c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "c + c²/100 = 56.",
+          "card": "percent-change"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "(c − 40)(c + 140) = 0."
+        },
+        "carelessness": {
+          "label": "Cost",
+          "task": "40."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the cost if it was sold for 75 pounds in the same way?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-19": {
+    "practiceCard": "circle-basics",
+    "insight": "The sector has the same part of the area as of the circumference.",
+    "check": "Half of radius times arc: 6 · 10/2 = 30.",
+    "diagnostic": {
+      "question": "Which step in comparing with the whole circle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Part",
+          "task": "10/(12π).",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "36π times this part."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the arc length if the area is 24?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-20": {
+    "practiceCard": "mean-median-mode",
+    "insight": "The two largest numbers are both the mode.",
+    "check": "With m = 13: 0, 12, 13, 15, 15 has the mean 11.",
+    "diagnostic": {
+      "question": "Which step in finding the two largest numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Largest two",
+          "task": "Both m + 2.",
+          "card": "mean-median-mode"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "a + b = 2m − 14."
+        },
+        "carelessness": {
+          "label": "Extreme",
+          "task": "b = m − 1, a = m − 13."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible range?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-21": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The radius to an end of the small diameter makes a right isosceles triangle.",
+    "check": "r = √2 is about 1.41, less than 2.",
+    "diagnostic": {
+      "question": "Which step in finding the radius of the small semicircle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right triangle",
+          "task": "Legs r and r, hypotenuse 2.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "r² = 2."
+        },
+        "carelessness": {
+          "label": "Fraction",
+          "task": "1 − 2/4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio of the two arcs?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-22": {
+    "insight": "The largest and the smallest rectangle together show the full width and the full height.",
+    "check": "The area is 100 less a square: 100 − 4 = 96.",
+    "diagnostic": {
+      "question": "Which step in adding the two perimeters needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite corners",
+          "task": "Width + height = 20."
+        },
+        "recognition": {
+          "label": "Areas",
+          "task": "100 less a square."
+        },
+        "carelessness": {
+          "label": "Choice",
+          "task": "96 = 8 · 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which other areas are possible with integer pieces?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-23": {
+    "practiceCard": "special-right-triangles",
+    "insight": "The two squares together are higher than the hexagon by the height of the overlap.",
+    "check": "4 − 3.46 = 0.54, and the area is about 1.07.",
+    "diagnostic": {
+      "question": "Which step in finding the height of the hexagon needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Hexagon",
+          "task": "Height 2√3.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "Overlap",
+          "task": "Height 4 − 2√3."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Times the width 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the hexagon outside both squares?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-24": {
+    "insight": "Write all prices with the cheapest one.",
+    "check": "With d = 2: 4 + 4 + 8 + 2 = 18.",
+    "diagnostic": {
+      "question": "Which step in choosing the damson pie as the unit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Facts",
+          "task": "c = 2a, b = 2d."
+        },
+        "recognition": {
+          "label": "Third fact",
+          "task": "a = 2d."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "9d, so 18."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much would two of each kind and one more cherry pie cost at these prices?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-imc-25": {
+    "practiceCard": "sfft",
+    "insight": "Adding a number turns the equation into a product.",
+    "check": "3 by 10: 5 · 12 = 60 = 2 · 30. 4 by 6: 6 · 8 = 48 = 2 · 24.",
+    "diagnostic": {
+      "question": "Which step in turning the equation into a product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "(x + 2)(y + 2) = 2xy."
+        },
+        "recognition": {
+          "label": "Product",
+          "task": "(x − 2)(y − 2) = 8.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Values",
+          "task": "3, 4, 6, 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many values are there if the border has half the area of the patio?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-1": {
+    "insight": "Subtract the two later numbers first.",
+    "check": "2021 + 2425 = 4446 = 2 · 2223.",
+    "diagnostic": {
+      "question": "Which step in choosing a good order needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "202."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "2223."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 2021 + 2223 − 2425?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-2": {
+    "insight": "Take the sentence apart from the end, one day at a time.",
+    "check": "Saturday + 2 days = Monday.",
+    "diagnostic": {
+      "question": "Which step in counting the days in the first half needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First half",
+          "task": "Monday."
+        },
+        "recognition": {
+          "label": "Two days earlier",
+          "task": "Saturday, the day before the birthday."
+        },
+        "carelessness": {
+          "label": "Birthday",
+          "task": "Sunday."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which day is it if the birthday was a Tuesday?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-3": {
+    "insight": "Work out each bracket first, from the inside.",
+    "check": "2 + 2 + 2 + 2 − 2 − 2 = 4.",
+    "diagnostic": {
+      "question": "Which step in subtracting negative numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First bracket",
+          "task": "−4."
+        },
+        "recognition": {
+          "label": "Second bracket",
+          "task": "2."
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "2 + 4 − 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is −2 − (2 − (−2 − 2))?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-4": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "The wanted angle is the last one of a polygon with seven corners.",
+    "check": "180 + 136 + 540 + 44 = 900.",
+    "diagnostic": {
+      "question": "Which step in finding a polygon with the wanted angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Polygon",
+          "task": "Seven corners, 900° in all.",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "At V and X",
+          "task": "270° each."
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "44°."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How does the angle change if both given angles grow by 5°?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-5": {
+    "insight": "Choose the parts so that all three shares are whole.",
+    "check": "20 + 30 + 40 = 90.",
+    "diagnostic": {
+      "question": "Which step in choosing 4 parts for June needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parts",
+          "task": "2, 3 and 4."
+        },
+        "recognition": {
+          "label": "One part",
+          "task": "10."
+        },
+        "carelessness": {
+          "label": "June",
+          "task": "40."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many more sweets does June have than April?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-6": {
+    "insight": "Go through the integers and cross out the factors.",
+    "check": "The factors up to 16 are 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 16.",
+    "diagnostic": {
+      "question": "Which step in factoring 240 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "2⁴ · 3 · 5."
+        },
+        "concept": {
+          "label": "List",
+          "task": "7, 9, 11, 13, 14, 17."
+        },
+        "carelessness": {
+          "label": "Sixth",
+          "task": "17."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the seventh number of the list?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-7": {
+    "insight": "Work out both brackets as fractions.",
+    "check": "3.75 ÷ 1.5 = 2.5.",
+    "diagnostic": {
+      "question": "Which step in dividing by a fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Brackets",
+          "task": "15/4 and 3/2."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "5/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is (9 − 1/9) ÷ (3 − 1/3)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-8": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Find how far M is to the right of O and how far above it.",
+    "check": "9, 12, 15 is three times 3, 4, 5.",
+    "diagnostic": {
+      "question": "Which step in finding the level and the upright distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Level",
+          "task": "7 + 5 = 12."
+        },
+        "recognition": {
+          "label": "Upright",
+          "task": "14 − 5 = 9."
+        },
+        "carelessness": {
+          "label": "Distance",
+          "task": "15.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the distance between the centers of the two rectangles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-9": {
+    "insight": "One counterexample shows that \"always\" is false.",
+    "check": "A product of two primes always has these primes as factors, so it is never prime.",
+    "diagnostic": {
+      "question": "Which step in testing the word \"always\" needs practice?",
+      "choices": {
+        "starting": {
+          "label": "False",
+          "task": "The first."
+        },
+        "recognition": {
+          "label": "True",
+          "task": "The other three."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is the sum of two squares always a square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-10": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Both numbers are 2 away from 55.",
+    "check": "43 · 47 = 45² − 4 = 2021 works in the same way.",
+    "diagnostic": {
+      "question": "Which step in writing the product around 55 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Middle",
+          "task": "55.",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Square less 4",
+          "task": "3021."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 63 · 67?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-11": {
+    "insight": "Every height changes its sign.",
+    "check": "(0, 3) goes to (0, −3), and (1, 5) to (1, −5). Both fit.",
+    "diagnostic": {
+      "question": "Which step in seeing which coordinate changes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reflection",
+          "task": "y becomes −y."
+        },
+        "carelessness": {
+          "label": "Equation",
+          "task": "y = −2x − 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the new line if the reflection is in the y-axis?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-12": {
+    "insight": "Join each pair of percents to one factor.",
+    "check": "With x = 3 and y = 10: 0.6 on both sides.",
+    "diagnostic": {
+      "question": "Which step in multiplying the percents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factors",
+          "task": "0.2 and 0.06."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "y = 10x/3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What percent of y is x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-13": {
+    "insight": "A factor 3 in each number gives a factor 9.",
+    "check": "15 leaves 6 when divided by 9, and 6 · 6 = 36 is a multiple of 9.",
+    "diagnostic": {
+      "question": "Which step in looking at the digit sums needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digit sums",
+          "task": "15 and 15."
+        },
+        "recognition": {
+          "label": "Factors",
+          "task": "3 and 3."
+        },
+        "carelessness": {
+          "label": "Remainder",
+          "task": "0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder of 1234 · 4321 divided by 9?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-14": {
+    "insight": "Take the border and the middle apart.",
+    "check": "64% for the border and 36% for the middle are 100%.",
+    "diagnostic": {
+      "question": "Which step in finding the size of each kind of square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Border",
+          "task": "8 squares of 4%."
+        },
+        "recognition": {
+          "label": "Middle",
+          "task": "18% and 9%."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "59%."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What percent of the middle part is shaded?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-15": {
+    "insight": "Write both times with the distance.",
+    "check": "12 miles take 18 minutes at 40 mph and 16 minutes at 45 mph.",
+    "diagnostic": {
+      "question": "Which step in changing two minutes into hours needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Times",
+          "task": "d/40 and d/45."
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "d/360."
+        },
+        "carelessness": {
+          "label": "Distance",
+          "task": "360/30."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the average speed of the whole trip there and back?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-16": {
+    "practiceCard": "circle-basics",
+    "insight": "Four semicircles are two circles, and the radius is π here.",
+    "check": "About 39.5 + 62.0 = 101.5, and 2 · 9.87 · 5.14 = 101.5.",
+    "diagnostic": {
+      "question": "Which step in using the radius π needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "4π²."
+        },
+        "recognition": {
+          "label": "Circles",
+          "task": "2 · π · π² = 2π³.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Factor",
+          "task": "2π²(π + 2)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter of the shape?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-17": {
+    "practiceCard": "special-right-triangles",
+    "insight": "T and U lie on the middle line of the rectangle.",
+    "check": "All of the rectangle: 2(4 − √3) + 2 · √3 = 8 = 2 · 4.",
+    "diagnostic": {
+      "question": "Which step in finding the length TU needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangles",
+          "task": "Height √3.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "TU",
+          "task": "4 − 2√3."
+        },
+        "carelessness": {
+          "label": "Trapezium",
+          "task": "(4 + TU)/2 · 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which length of QR would T and U be the same point?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-18": {
+    "practiceCard": "repeating-decimals",
+    "insight": "Write a few more places of each decimal, then compare the distances to 1.",
+    "check": "0.039039 is less than 0.040040.",
+    "diagnostic": {
+      "question": "Which step in writing out the repeating digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Write out",
+          "task": "Four or more places.",
+          "card": "repeating-decimals"
+        },
+        "carelessness": {
+          "label": "Smallest distance",
+          "task": "0.0390 for C."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of the five is the farthest from 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-19": {
+    "insight": "The area of the figure is both rectangles less the overlap.",
+    "check": "With p = 5 and q = 2: 10 + 10 − 4 = 16, and 4 is a quarter.",
+    "diagnostic": {
+      "question": "Which step in counting the overlap only once needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Figure",
+          "task": "2pq − q²."
+        },
+        "recognition": {
+          "label": "Quarter",
+          "task": "4q² = 2pq − q²."
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "5q = 2p."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if the overlap is one fifth of the figure?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-20": {
+    "practiceCard": "line-forms",
+    "insight": "Put the common point into both equations.",
+    "check": "y = −x + 4 and −y = 2x − 7 both hold for (3, 1).",
+    "diagnostic": {
+      "question": "Which step in putting the point into the first line needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First line",
+          "task": "p = −1.",
+          "card": "line-forms"
+        },
+        "recognition": {
+          "label": "Second line",
+          "task": "−1 = 3q − 7."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "q = 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "At which point does the second line cross the x-axis?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-21": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "The areas give the sides, and one side of a large triangle is made of three small sides.",
+    "check": "The other sides: 3 + 4 + 1 = 8 and 4 + 3 + 1 = 8.",
+    "diagnostic": {
+      "question": "Which step in turning areas into sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "1, 3, 4.",
+          "card": "similar-figures-ratios"
+        },
+        "recognition": {
+          "label": "Large triangle",
+          "task": "Side 8, area 64."
+        },
+        "carelessness": {
+          "label": "Hexagon",
+          "task": "64 − 26."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the whole star?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-22": {
+    "insight": "One fraction in each bracket shows what cancels.",
+    "check": "For x = 2: 3/2 · 1/3 · 3 = 3/2.",
+    "diagnostic": {
+      "question": "Which step in joining each bracket to one fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Brackets",
+          "task": "Three fractions."
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "The last two give 1."
+        },
+        "carelessness": {
+          "label": "Left",
+          "task": "(x + 1)/x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which x is the expression not defined?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-23": {
+    "practiceCard": "circle-basics",
+    "insight": "The semicircle and the quarter circle have the same area and share a piece.",
+    "check": "The shared piece is π − 2, and π − (π − 2) = 2.",
+    "diagnostic": {
+      "question": "Which step in comparing the semicircle with the quarter circle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Semicircle on PR",
+          "task": "Area π.",
+          "card": "circle-basics"
+        },
+        "recognition": {
+          "label": "Quarter circle",
+          "task": "Area π."
+        },
+        "carelessness": {
+          "label": "Take away the shared piece",
+          "task": "The triangle, 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the shaded area if the radius is 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-24": {
+    "practiceCard": "averages-to-totals",
+    "insight": "The equation shows that q is a multiple of 3.",
+    "check": "30 numbers with the sum 21 + 75 + 63 = 159, and 159/30 = 5.3.",
+    "diagnostic": {
+      "question": "Which step in turning the mean into an equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "17q = 108 + 3p.",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "Divisibility",
+          "task": "q is a multiple of 3 and at least 7."
+        },
+        "carelessness": {
+          "label": "Least",
+          "task": "9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the next possible value of q?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-imc-25": {
+    "insight": "On a moving escalator the speeds add up.",
+    "check": "1/60 + 1/60 = 1/30 and 1/20 + 1/60 = 1/15.",
+    "diagnostic": {
+      "question": "Which step in adding speeds, not times needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Escalator",
+          "task": "1/15 − 1/20 = 1/60."
+        },
+        "recognition": {
+          "label": "Walking",
+          "task": "1/30 − 1/60 = 1/60."
+        },
+        "carelessness": {
+          "label": "Time",
+          "task": "60 seconds."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long does it take to stand still on the moving escalator?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

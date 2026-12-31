@@ -240176,5 +240176,905 @@
       "elo": 1930,
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
+  },
+  "2022-ukmt-imc-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 10 · 6 = 60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand in two ways: 500 g.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 20 · 150 = 3000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-4": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 400 · 5 = 2000.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 590,
+      "elo": 590,
+      "reason": "Keep 590: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-5": {
+    "subject": "algebra",
+    "verification": "A computer worked out all six: only C gives 1998.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 640,
+      "elo": 640,
+      "reason": "Keep 640: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-6": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 0.2 · 3.75 = 0.75.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-7": {
+    "subject": "algebra",
+    "verification": "A computer tried all inputs: 129 is the first.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-8": {
+    "subject": "algebra",
+    "verification": "Checked by hand in two ways: 12 and 21.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-9": {
+    "subject": "algebra",
+    "verification": "Checked by hand with x = 4044.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-10": {
+    "subject": "geometry",
+    "verification": "Checked by hand for two rectangles: standing and lying give 14.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper prints the pattern"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-11": {
+    "subject": "algebra",
+    "verification": "Checked by hand: −3 − (−12) = 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-12": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 2 · 2/2, 8/2 and 16/2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-13": {
+    "subject": "algebra",
+    "verification": "A computer tested all n from −60 to 59: −2, 0 and 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-14": {
+    "subject": "algebra",
+    "verification": "Checked by hand with two examples.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-15": {
+    "subject": "geometry",
+    "verification": "Checked by hand: (4, 0) is 3.16 away from both points.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: two points and their midpoint are easy to sketch"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-16": {
+    "subject": "algebra",
+    "verification": "Checked by hand with the exponent 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-17": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 12 and 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-18": {
+    "subject": "algebra",
+    "verification": "A computer tried all whole prices: only 40.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-19": {
+    "subject": "geometry",
+    "verification": "Checked by hand in two ways: 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-20": {
+    "subject": "algebra",
+    "verification": "A computer tried all lists of integers from 0 to 23: the ranges go up to 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-21": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 2 + 2 = 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-22": {
+    "subject": "geometry",
+    "verification": "A computer tried all integer pieces: of the five choices only 96 appears.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper prints one"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-23": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 2 − 0.54 + 2 = 3.46.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-24": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 8 + 4 = 4 + 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2022-ukmt-imc-25": {
+    "subject": "number theory",
+    "verification": "A computer tried all sizes up to 199: only these four.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-1": {
+    "subject": "algebra",
+    "verification": "Checked by hand in two ways: 2223.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 520,
+      "elo": 520,
+      "reason": "Keep 520: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-2": {
+    "subject": "algebra",
+    "verification": "Checked by hand: the sentence was read again with Sunday.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-3": {
+    "subject": "algebra",
+    "verification": "Checked by hand in two ways: 4.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 560,
+      "elo": 560,
+      "reason": "Keep 560: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-4": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the seven angles add up to 900°.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-5": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 30 is 3/4 of 40, and 20 is 2/3 of 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-6": {
+    "subject": "number theory",
+    "verification": "A computer divided: the first six are 7, 9, 11, 13, 14, 17.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-7": {
+    "subject": "algebra",
+    "verification": "Checked by hand with decimals: 2.5.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 620,
+      "elo": 620,
+      "reason": "Keep 620: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-8": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 144 + 81 = 225.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-9": {
+    "subject": "number theory",
+    "verification": "Checked by hand with a short proof for each true statement.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-10": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 53 · 50 + 53 · 7 = 2650 + 371 = 3021.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-11": {
+    "subject": "geometry",
+    "verification": "Checked by hand with two points.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: only the sign of y changes"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-12": {
+    "subject": "algebra",
+    "verification": "Checked by hand with 3 and 10.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-13": {
+    "subject": "number theory",
+    "verification": "A computer divided: the remainder is 0.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-14": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the shaded squares were counted in the diagram.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper prints one"
+    },
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Keep 1030: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-15": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 18 − 16 = 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-16": {
+    "subject": "geometry",
+    "verification": "Checked by hand with decimals.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-17": {
+    "subject": "geometry",
+    "verification": "Checked by hand: the four pieces add up to the rectangle.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-18": {
+    "subject": "number theory",
+    "verification": "Checked by hand: 1 − 0.960960 = 0.03904.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-19": {
+    "subject": "geometry",
+    "verification": "Checked by hand with 5 and 2.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: the paper prints one"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-20": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 1 = −3 + 4 and −1 = 6 − 7.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-21": {
+    "subject": "geometry",
+    "verification": "Checked by hand: all three sides of a large triangle are 8.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-22": {
+    "subject": "algebra",
+    "verification": "Checked by hand for x = 2 and x = 3.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Keep 1370: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-23": {
+    "subject": "geometry",
+    "verification": "Checked by hand: 8/4 = 2 for the square of the smaller radius.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-24": {
+    "subject": "number theory",
+    "verification": "A computer tried all values: the smallest is q = 9 with p = 15.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
+  },
+  "2021-ukmt-imc-25": {
+    "subject": "algebra",
+    "verification": "Checked by hand: 3/60 + 1/60 = 4/60.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Keep 1570: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+    }
   }
 }
