@@ -391569,5 +391569,1411 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2012-mathcounts-national-sprint-1": {
+    "insight": "Count the digits of the one-digit numbers separately.",
+    "check": "10 to 21 are 12 numbers, and 9 + 2 · 12 = 33.",
+    "diagnostic": {
+      "question": "Which step in finding the last of the two-digit numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One-digit numbers",
+          "task": "9 digits."
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "24 digits, 12 numbers."
+        },
+        "carelessness": {
+          "label": "Last",
+          "task": "10 + 11."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many digits are needed for all numbers from 1 to 50?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-2": {
+    "insight": "The angles are in the same proportion as the votes.",
+    "check": "121/660 = 11/60, and 11/60 of 360 is 66.",
+    "diagnostic": {
+      "question": "Which step in finding the part of the whole circle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Whole",
+          "task": "660 votes are 360°."
+        },
+        "carelessness": {
+          "label": "Gauss",
+          "task": "121 · 6/11."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle for Pascal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-3": {
+    "insight": "Find the integers just inside the two roots.",
+    "check": "2² = 4 is at least 3, and 9² = 81 is at most 99, while 10² = 100 is more.",
+    "diagnostic": {
+      "question": "Which step in placing the roots between integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bounds",
+          "task": "From 2 to 9."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "45 − 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for the bounds √10 and √50?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-4": {
+    "insight": "Two weights of 8 leave a rest that can't be made.",
+    "check": "The three sums are 20 each, and all ten items are used.",
+    "diagnostic": {
+      "question": "Which step in testing two 8s in one set needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two 8s",
+          "task": "4 pounds are missing."
+        },
+        "recognition": {
+          "label": "Not possible",
+          "task": "No weights add up to 4."
+        },
+        "carelessness": {
+          "label": "One each",
+          "task": "3 sets."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why must the 9 be together with the 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-5": {
+    "insight": "Small numbers in the front leave the most for the two large ones.",
+    "check": "1 + 2 + 3 + 36 + 38 = 80.",
+    "diagnostic": {
+      "question": "Which step in keeping the numbers different needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Smallest three",
+          "task": "1, 2, 3."
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "74 for two different numbers."
+        },
+        "carelessness": {
+          "label": "Split",
+          "task": "36 and 38."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible value of the largest number?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-6": {
+    "practiceCard": "expected-value",
+    "insight": "Work with the average profit from one customer.",
+    "check": "Over 3 hours: 12 customers, about 4 sales, 24 dollars, which is 8 dollars per hour.",
+    "diagnostic": {
+      "question": "Which step in finding the average profit per customer needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One customer",
+          "task": "2 dollars on average.",
+          "card": "expected-value"
+        },
+        "recognition": {
+          "label": "One hour",
+          "task": "4 customers."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "4 · 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What could he be paid if half of the customers bought a widget?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-7": {
+    "insight": "\"At least one\" is easiest as 1 minus \"none\".",
+    "check": "1/4 + 3/8 − 3/32 = 8/32 + 12/32 − 3/32 = 17/32.",
+    "diagnostic": {
+      "question": "Which step in changing odds to probabilities needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Probabilities",
+          "task": "1/4 and 3/8."
+        },
+        "concept": {
+          "label": "None",
+          "task": "3/4 · 5/8."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "1 − 15/32."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that both happen?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-8": {
+    "practiceCard": "percent-change",
+    "insight": "Growing by 200% means becoming three times as large.",
+    "check": "18,000 + 2 · 18,000 = 54,000.",
+    "diagnostic": {
+      "question": "Which step in turning the percent increase into a factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "100% + 200% = 3.",
+          "card": "percent-change"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "54,000/3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What will the population be after another increase of 50%?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-9": {
+    "insight": "Two equations can't give a, b and c, but they can give this sum.",
+    "check": "With c = 0: b = 8 − 30 = −22 and a = 74, and 74 − 22 + 0 = 52.",
+    "diagnostic": {
+      "question": "Which step in combining the equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Combine",
+          "task": "2 times the first minus the second."
+        },
+        "recognition": {
+          "label": "Coefficients",
+          "task": "1, 1, 1."
+        },
+        "carelessness": {
+          "label": "Value",
+          "task": "60 − 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value of b + 2c?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-10": {
+    "insight": "Every blue marble needs a blue neighbor, so blue comes in blocks of two or more.",
+    "check": "The case that is easy to miss is blue, blue, green, blue, blue.",
+    "diagnostic": {
+      "question": "Which step in listing the blocks of blue marbles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blocks",
+          "task": "At least two blue marbles each."
+        },
+        "recognition": {
+          "label": "Cases",
+          "task": "4, 3, 3 and 1."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "11."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for a row of four marbles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-11": {
+    "insight": "Only the last digit of n decides whether the tens digit of its square is odd.",
+    "check": "16, 36, 196 and 256 have the tens digits 1, 3, 9 and 5.",
+    "diagnostic": {
+      "question": "Which step in finding which last digits work needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Split",
+          "task": "n = 10a + b."
+        },
+        "recognition": {
+          "label": "Last digit",
+          "task": "4 or 6."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "4, 6, 14, 16."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many such integers are there from 1 to 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-12": {
+    "practiceCard": "line-forms",
+    "insight": "The common y-intercept gives a second point of the line.",
+    "check": "From (−11, −4), 11 steps to the right climb 2, to (0, −2).",
+    "diagnostic": {
+      "question": "Which step in using the y-intercept as a point needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Second point",
+          "task": "(0, −2).",
+          "card": "line-forms"
+        },
+        "recognition": {
+          "label": "Slope",
+          "task": "2/11."
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "2/11 · (−2)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where does L cross the x-axis?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-13": {
+    "practiceCard": "trig-area",
+    "insight": "The areas are proportional to the squares of the sides, and these add up by the Pythagorean theorem.",
+    "check": "R is about 5.20 and S about 9.24: 14.43/25 = 0.577.",
+    "diagnostic": {
+      "question": "Which step in finding the area over a base with the angle 120° needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area rule",
+          "task": "b²/(4√3) for the angle 120°.",
+          "card": "trig-area"
+        },
+        "recognition": {
+          "label": "Small triangles",
+          "task": "100/(4√3).",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "25/√3 to 25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the value be if all three vertex angles were 90°?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-14": {
+    "practiceCard": "tangent-facts",
+    "insight": "The segment EF is the midline, so the bases themselves are not needed.",
+    "check": "The two bases add up to 18, and 18 · 6/2 = 54.",
+    "diagnostic": {
+      "question": "Which step in recognizing the midline needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Height",
+          "task": "The diameter, 6.",
+          "card": "tangent-facts"
+        },
+        "recognition": {
+          "label": "Midline",
+          "task": "EF = 9."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "9 · 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the lengths of the two bases?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-15": {
+    "practiceCard": "sfft",
+    "insight": "The numerator of the sum is the sum of the products of two numbers.",
+    "check": "1/3 + 1/4 + 1/5 = 47/60, and 3 · 4 · 5 = 60.",
+    "diagnostic": {
+      "question": "Which step in writing the sum over the common denominator needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Common denominator",
+          "task": "The product of all three."
+        },
+        "recognition": {
+          "label": "Numerator",
+          "task": "3m² − 1 = 47.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "m = 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For which three integers is the numerator 74?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-16": {
+    "practiceCard": "geometric-series",
+    "insight": "Three terms in a row are linked by the square of the middle one.",
+    "check": "9 · 9 = 3 · 27.",
+    "diagnostic": {
+      "question": "Which step in setting up the equation for p needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Middle term",
+          "task": "(6 + p)² = 3(30 − p).",
+          "card": "geometric-series"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "p = 3, not −18."
+        },
+        "carelessness": {
+          "label": "Go on",
+          "task": "Ratio 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would the first three terms be for p = −18?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-17": {
+    "insight": "List the combinations first and then count the orders of each.",
+    "check": "In a second way: sums of three positive numbers equal to 8 are 7 · 6/2 = 21, and none has a number above 6.",
+    "diagnostic": {
+      "question": "Which step in counting the orders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Combinations",
+          "task": "Five of them."
+        },
+        "recognition": {
+          "label": "Orders",
+          "task": "3 + 6 + 6 + 3 + 3."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "21/216."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the sum is 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-18": {
+    "insight": "A product of two equations contains one letter squared times the third product.",
+    "check": "x²y²z² = 3/2 · 2/3 · 6 = 6 = 1 · 2 · 3.",
+    "diagnostic": {
+      "question": "Which step in getting each square alone needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "xy · xz = x² · yz."
+        },
+        "recognition": {
+          "label": "Squares",
+          "task": "3/2, 2/3 and 6."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "49/6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value of (x + y + z)²?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-19": {
+    "practiceCard": "unfold-the-surface",
+    "insight": "On a flat unfolded surface the shortest path is a straight line.",
+    "check": "10√5 is about 22.4, less than 10 + 10√2, about 24.1, along an edge and a diagonal.",
+    "diagnostic": {
+      "question": "Which step in unfolding the room needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Unfold",
+          "task": "Two faces make 10 by 20.",
+          "card": "unfold-the-surface"
+        },
+        "recognition": {
+          "label": "Straight line",
+          "task": "√(100 + 400)."
+        },
+        "carelessness": {
+          "label": "Simplify",
+          "task": "10√5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long would the path be straight through the air?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-20": {
+    "practiceCard": "exponent-laws",
+    "insight": "The product of the two sides contains only xy and its reciprocal.",
+    "check": "x = 2.5 and y = 1: 2.5 + 1 = 3.5 and 1 + 0.4 = 1.4.",
+    "diagnostic": {
+      "question": "Which step in multiplying the two equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "xy + 2 + 1/(xy) = 4.9.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "t = 2.5 or 0.4."
+        },
+        "carelessness": {
+          "label": "Maximum",
+          "task": "2.5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which x and y give the other value, 0.4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-21": {
+    "practiceCard": "tangent-facts",
+    "insight": "The radius to the touching point makes a small triangle similar to half the cone.",
+    "check": "VB = 9.6 + 6 = 15.6, and 14.4² + 6² = 207.36 + 36 = 243.36 = 15.6².",
+    "diagnostic": {
+      "question": "Which step in finding the similar triangles in the cut needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tangents",
+          "task": "BT = BM = 6.",
+          "card": "tangent-facts"
+        },
+        "concept": {
+          "label": "Similar",
+          "task": "Ratio 2 to 3.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "5h/9 = 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the slanted side of the cone?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-22": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Chords that cross inside a circle make two pairs of similar triangles.",
+    "check": "8√19/3 is about 11.6; with the exact NK both ways give about 12.3.",
+    "diagnostic": {
+      "question": "Which step in finding similar triangles at P needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Diameter",
+          "task": "LN = 20, right angles at M and K."
+        },
+        "concept": {
+          "label": "Similar",
+          "task": "LM = 18 · 8/9 = 16.",
+          "card": "power-of-a-point"
+        },
+        "carelessness": {
+          "label": "Right triangle",
+          "task": "MN = 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is PM, by the products of the parts of the chords?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-23": {
+    "insight": "The smallest number with a given digit sum has 9s at the end and the rest in front.",
+    "check": "7 + 9 + 9 = 25.",
+    "diagnostic": {
+      "question": "Which step in building the smallest number with a digit sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pattern",
+          "task": "9s at the end."
+        },
+        "recognition": {
+          "label": "Digit sum 25",
+          "task": "7, 9, 9."
+        },
+        "carelessness": {
+          "label": "Term",
+          "task": "799."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the 26th term?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-24": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "The heights of two opposite triangles overlap, and the overlap is a diagonal of the inner square.",
+    "check": "2 − √3 is about 0.268.",
+    "diagnostic": {
+      "question": "Which step in finding the diagonal of the inner square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Heights",
+          "task": "√3/2 each.",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Overlap",
+          "task": "√3 − 1."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Half the square of the diagonal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of EFGH if the large square has side 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-25": {
+    "practiceCard": "handshakes-diagonals",
+    "insight": "Take out the games of the players who withdrew; the rest is a full round.",
+    "check": "21 · 20/2 = 210, and 210 + 10 = 220.",
+    "diagnostic": {
+      "question": "Which step in separating the two kinds of games needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Withdrawn",
+          "task": "10 games."
+        },
+        "recognition": {
+          "label": "Full round",
+          "task": "n(n − 1)/2 = 210.",
+          "card": "handshakes-diagonals"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "21 + 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many games would there have been if nobody had withdrawn?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-26": {
+    "practiceCard": "repeating-decimals",
+    "insight": "Shifting by a whole period works in every base; in base 3 two places are a factor of 9.",
+    "check": "1/3 + 2/9 = 0.556, and the next digits bring it to 0.617, close to 0.625.",
+    "diagnostic": {
+      "question": "Which step in shifting the point in base 3 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shift",
+          "task": "Times 9.",
+          "card": "repeating-decimals"
+        },
+        "recognition": {
+          "label": "Before the point",
+          "task": "12 in base 3 is 5.",
+          "card": "base-conversion"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "8x = 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What fraction is the same number with the digits 21 repeating?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-27": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The sum fixes 2a + 7d, and then a can only change in steps of 7.",
+    "check": "a = 6 and d = 70: 6 + 496 = 502 and 4 · 502 = 2008.",
+    "diagnostic": {
+      "question": "Which step in turning the sum into an equation for a and d needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "4(2a + 7d) = 2008.",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Even difference",
+          "task": "a = 251 − 7k."
+        },
+        "carelessness": {
+          "label": "Least",
+          "task": "Remainder 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest term of this series?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-28": {
+    "practiceCard": "number-of-divisors",
+    "insight": "The number of factors 2 in n decides how the even factors compare with the odd ones.",
+    "check": "102 has the odd factors 1, 3, 17, 51 and the even factors 2, 6, 34, 102.",
+    "diagnostic": {
+      "question": "Which step in pairing odd and even factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Exactly one factor 2.",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Numbers",
+          "task": "102, 106 and so on up to 998."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "896/4 + 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which numbers have twice as many even factors as odd ones?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-29": {
+    "practiceCard": "distance-midpoint",
+    "insight": "Read the expression as a squared distance.",
+    "check": "The nearest point is (−1.2, −1.6): 1.44 + 2.56 = 4, and (−4.2)² + (−5.6)² = 49.",
+    "diagnostic": {
+      "question": "Which step in seeing the distance from the origin needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Meaning",
+          "task": "Distance squared from (0, 0).",
+          "card": "distance-midpoint"
+        },
+        "recognition": {
+          "label": "Center",
+          "task": "5 from the origin."
+        },
+        "carelessness": {
+          "label": "Nearest",
+          "task": "7 − 5 = 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the maximum of the same expression?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-sprint-30": {
+    "practiceCard": "recursive-counting",
+    "insight": "Count all paths and take away those through the center.",
+    "check": "By the same idea in a flat 2 by 2 square: 6 paths, 4 of them through the center.",
+    "diagnostic": {
+      "question": "Which step in seeing which paths leave the surface needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All paths",
+          "task": "90.",
+          "card": "recursive-counting"
+        },
+        "concept": {
+          "label": "Through the center",
+          "task": "6 · 6 = 36."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "54."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of the paths go through the center?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-target-1": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The longer given side can be a leg or the hypotenuse.",
+    "check": "9 can't be the hypotenuse, because 12 is longer.",
+    "diagnostic": {
+      "question": "Which step in remembering the second case needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two cases",
+          "task": "12 is a leg or the hypotenuse.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Lengths",
+          "task": "15 and 3√7."
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "45√7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the two possible areas?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-target-2": {
+    "practiceCard": "complementary-counting",
+    "insight": "Sort the triangles by how many sides they share with the octagon.",
+    "check": "In a second way: one vertex, then gaps of at least 2 that add up to 8: 8 · 6/3 = 16.",
+    "diagnostic": {
+      "question": "Which step in counting the triangles with a side of the octagon needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "56."
+        },
+        "concept": {
+          "label": "Shared sides",
+          "task": "8 with two, 32 with one.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "16/56."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability for a hexagon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-target-3": {
+    "insight": "The middle number is both the mean and the difference of the outer ones.",
+    "check": "1, 2, 3: the sum is 6 and 3 · (3 − 1) = 6.",
+    "diagnostic": {
+      "question": "Which step in using that y is the mean needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "3y."
+        },
+        "recognition": {
+          "label": "Two ways for y",
+          "task": "z − x and (x + z)/2."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "z = 3x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio of y to z?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-target-4": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count all choices of three points and remove the ones on a line.",
+    "check": "Other slopes, like 1/2, need 5 columns for three points, so there are no more lines.",
+    "diagnostic": {
+      "question": "Which step in finding all lines with three points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "560.",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "On a line",
+          "task": "40 + 4."
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "516."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many triangles are there in a 3 by 3 grid?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-target-5": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "There are only two different lengths.",
+    "check": "3 + 6 = 9 diagonals.",
+    "diagnostic": {
+      "question": "Which step in finding the two lengths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Long",
+          "task": "3 of length 2."
+        },
+        "recognition": {
+          "label": "Short",
+          "task": "6 of length √3.",
+          "card": "regular-hexagon-area"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "8 · 27."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum of the lengths of all diagonals?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-target-6": {
+    "practiceCard": "picks-theorem-general",
+    "insight": "Pick's theorem links the interior points with the area and the border points.",
+    "check": "Area 644, border points 8 + 161 + 1 = 170: 644 − 85 + 1 = 560.",
+    "diagnostic": {
+      "question": "Which step in counting the points on the border needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Border",
+          "task": "8 + m + g points."
+        },
+        "concept": {
+          "label": "Pick",
+          "task": "7m = 1126 + g.",
+          "card": "picks-theorem-general"
+        },
+        "carelessness": {
+          "label": "Test g",
+          "task": "m = 161."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many lattice points lie on the border?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-target-7": {
+    "practiceCard": "chicken-mcnugget",
+    "insight": "Numbers ending in 5 can't be together at all, so they set the minimum.",
+    "check": "The digits 1 to 4 add up to at most 8, and 6 to 9 to at least 12 and at most 18, never 10.",
+    "diagnostic": {
+      "question": "Which step in finding numbers that must all be apart needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last digit 5",
+          "task": "Five numbers, all apart.",
+          "card": "chicken-mcnugget"
+        },
+        "recognition": {
+          "label": "Others",
+          "task": "Two subsets are enough."
+        },
+        "carelessness": {
+          "label": "Minimum",
+          "task": "5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest k for the integers 1 to 59?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-target-8": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Three random numbers are a random point in a cube.",
+    "check": "For two numbers the same idea gives half of the unit square: 1/2.",
+    "diagnostic": {
+      "question": "Which step in seeing the region in the cube needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cube",
+          "task": "Volume 1."
+        },
+        "recognition": {
+          "label": "Corner",
+          "task": "A pyramid with three edges of length 1."
+        },
+        "carelessness": {
+          "label": "Volume",
+          "task": "1/3 · 1/2 · 1.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the sum is at least 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-team-1": {
+    "practiceCard": "finite-differences",
+    "insight": "Equal second differences show the coefficient of n².",
+    "check": "n(n + 5): 1 · 6, 2 · 7, 3 · 8, 4 · 9 are 6, 14, 24, 36.",
+    "diagnostic": {
+      "question": "Which step in finding the formula from the differences needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differences",
+          "task": "8, 10, 12.",
+          "card": "finite-differences"
+        },
+        "recognition": {
+          "label": "Rest",
+          "task": "5, 10, 15, 20."
+        },
+        "carelessness": {
+          "label": "Insert 100",
+          "task": "100 · 105."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which term is 150?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-team-2": {
+    "practiceCard": "conditional-probability",
+    "insight": "Given the total, only the places of the five heads matter.",
+    "check": "The other cases: Sara 4 and Kaleb 1: 5 · 3 = 15, Sara 5 and Kaleb 0: 1. Together 30 + 10 + 15 + 1 = 56.",
+    "diagnostic": {
+      "question": "Which step in counting only the results with five heads needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Given",
+          "task": "56 equally likely orders.",
+          "card": "conditional-probability"
+        },
+        "recognition": {
+          "label": "Good",
+          "task": "30 + 10."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "40/56."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that Sara tossed exactly four heads?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-team-3": {
+    "practiceCard": "tangent-facts",
+    "insight": "The center sees the slanted side under a right angle, so the radius follows from the two pieces.",
+    "check": "With the Pythagorean theorem: 16² + (24 − 12)² = 256 + 144 = 400 = 20².",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angle",
+          "task": "Triangle DOC.",
+          "card": "tangent-facts"
+        },
+        "concept": {
+          "label": "Height",
+          "task": "r² = 4 · 16."
+        },
+        "recognition": {
+          "label": "Bases",
+          "task": "12 and 24."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "18 · 16."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter of the trapezoid?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-team-4": {
+    "insight": "Multiplying by (n + 1)/n means adding one nth of the number.",
+    "check": "For n = 2: 3 + 3/2 = 4.5 and 3 · 3/2 = 4.5.",
+    "diagnostic": {
+      "question": "Which step in writing the product as a sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "x + (n + 1)/n = x + x/n."
+        },
+        "recognition": {
+          "label": "Compare",
+          "task": "x = n + 1."
+        },
+        "carelessness": {
+          "label": "Insert",
+          "task": "2013."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the common result for the third term?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-team-5": {
+    "insight": "Sums of opposite pairs have the same total.",
+    "check": "12, 15, 29, 32 give the sums 27, 41, 44, 44, 47, 61.",
+    "diagnostic": {
+      "question": "Which step in finding the sum that occurs twice needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite pairs",
+          "task": "Each two add up to 88."
+        },
+        "recognition": {
+          "label": "Three sums",
+          "task": "a + b, a + c and b + c."
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "56 − 44."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are the other three integers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-team-6": {
+    "insight": "The sum of the first n odd numbers is n², and only primes fail.",
+    "check": "n = 64: 2¹² is needed, and 64! contains 2 to the power 63. n = 81: 3⁸ is needed, and 81! contains 3 to the power 40.",
+    "diagnostic": {
+      "question": "Which step in testing primes and composite numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "n²."
+        },
+        "concept": {
+          "label": "Primes",
+          "task": "n appears only once in n!."
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "50 − 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which composite number n does not have n² as a factor of n!?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-team-7": {
+    "practiceCard": "exponent-laws",
+    "insight": "Pairs of 2 and 5 make zeros, which add nothing to the digit sum.",
+    "check": "2^11 = 2048.",
+    "diagnostic": {
+      "question": "Which step in writing N with powers of 10 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "5¹²⁸ and 2¹⁵⁰.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Square root",
+          "task": "5⁶⁴ and 2⁷⁵."
+        },
+        "carelessness": {
+          "label": "Digits",
+          "task": "2048 and 64 zeros."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many digits does N have?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-team-8": {
+    "practiceCard": "trig-area",
+    "insight": "A kite in a circle has two right angles, so its axis is a diameter.",
+    "check": "a and b are √66 ± √6, with the product 66 − 6 = 60 and the squares 144 together.",
+    "diagnostic": {
+      "question": "Which step in seeing the right angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Right angles",
+          "task": "At B and D, so AC = 12."
+        },
+        "concept": {
+          "label": "Product",
+          "task": "ab = 60.",
+          "card": "trig-area"
+        },
+        "recognition": {
+          "label": "Sum",
+          "task": "(a + b)² = 144 + 120."
+        },
+        "carelessness": {
+          "label": "Perimeter",
+          "task": "2(a + b).",
+          "card": "ptolemys-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long are the two different sides?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-team-9": {
+    "insight": "Count the positions of the cube that is left, not the cubes that are removed.",
+    "check": "For edge 4 there are 8 positions, as the paper says.",
+    "diagnostic": {
+      "question": "Which step in counting the positions of a smaller cube needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Edges",
+          "task": "4, 3, 2 and 1."
+        },
+        "recognition": {
+          "label": "Positions",
+          "task": "(6 − k)³."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "8 + 27 + 64 + 125."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for a cube of 216 unit cubes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-mathcounts-national-team-10": {
+    "practiceCard": "angle-addition",
+    "insight": "Two points at the same distance from the corner make an isosceles triangle.",
+    "check": "The angles are 53.13° and 67.38°; their middle is 60.26°, and its tangent is 1.75.",
+    "diagnostic": {
+      "question": "Which step in choosing points at equal distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triples",
+          "task": "3, 4, 5 and 5, 12, 13."
+        },
+        "recognition": {
+          "label": "Same distance",
+          "task": "(39, 52) and (25, 60)."
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "(64, 112).",
+          "card": "angle-addition"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the slope of the line that halves the obtuse angle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
