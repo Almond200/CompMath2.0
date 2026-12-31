@@ -238751,5 +238751,1430 @@
       "elo": 1780,
       "reason": "Keep 1780: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
     }
+  },
+  "2013-ukmt-smc-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 700,
+      "elo": 700,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 620,
+      "elo": 620,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-3": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-4": {
+    "subject": "combinatorics",
+    "verification": "A computer counted 2 routes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-6": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-7": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-8": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-9": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-10": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-11": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-12": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-13": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-14": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-15": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-16": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-17": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-18": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-19": {
+    "subject": "geometry",
+    "verification": "A computer tested all 300 pairs: 108.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-20": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-21": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-22": {
+    "subject": "number theory",
+    "verification": "A computer counted 87 grime numbers.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-23": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-24": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2013-ukmt-smc-25": {
+    "subject": "combinatorics",
+    "verification": "A computer counted 81 routes.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 590,
+      "elo": 590,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-3": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-4": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-5": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-6": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-7": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-8": {
+    "subject": "geometry",
+    "verification": "A computer folded all 28 choices of six squares: 6 are nets.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-9": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-10": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-11": {
+    "subject": "combinatorics",
+    "verification": "A computer listed the heights: 9.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-12": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-13": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-14": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-15": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-16": {
+    "subject": "combinatorics",
+    "verification": "A computer tested all 720 orders: 12.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-17": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-18": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-19": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-20": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "done"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-21": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-22": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-23": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-24": {
+    "subject": "combinatorics",
+    "verification": "A computer checked that the 20 cards in this row are different and that all neighbors share a factor.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2015-ukmt-smc-25": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-1": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 640,
+      "elo": 640,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-2": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-3": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-4": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the angles are the question, and a figure would show only one case"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-5": {
+    "subject": "number theory",
+    "verification": "A computer tested all pairs of three-digit squares: only 324 and 625 fit.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-6": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-7": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-8": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-9": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-10": {
+    "subject": "combinatorics",
+    "verification": "A computer tried all orders of the digits: the product is always 30.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-11": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-12": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-13": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1030,
+      "elo": 1030,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-14": {
+    "subject": "number theory",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 860,
+      "elo": 860,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-15": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-16": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-17": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-18": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1370,
+      "elo": 1370,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-19": {
+    "subject": "geometry",
+    "verification": "A computer tested all sets: the smallest m is 11.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: no such quadrilateral exists, and that is the point"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-20": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-21": {
+    "subject": "algebra",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-22": {
+    "subject": "combinatorics",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1570,
+      "elo": 1570,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-23": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: only the lengths of the two space diagonals count"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-24": {
+    "subject": "geometry",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: the linked paper prints the figure"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
+  },
+  "2016-ukmt-smc-25": {
+    "subject": "number theory",
+    "verification": "A computer worked with the exact number: the units digit is 6, and 7n has 2016 digits.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "judged": false,
+      "previous": 1930,
+      "elo": 1930,
+      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+    }
   }
 }

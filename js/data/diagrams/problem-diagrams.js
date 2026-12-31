@@ -12113,6 +12113,13 @@
     return planeFig({ pts: { A, B, C, D, O, F, G }, polys: [["A B C D", DIM, "none"]], segs: [["A", "C", FNT, 1.4], ["B", "D", FNT, 1.4], ["B", "F", ACC, 1.7], ["G", "F", ACC, 1.7], ["G", "D", ACC, 1.7]], right: [["F", "B", "C"]], place: { A: [-12, 4], C: [12, 4], O: [-11, 14], F: [8, 16], G: [-4, -10], B: [2, -10], D: [0, 18] }, cap: "", ok: true }, 440, 220);
   })();
 
+  // ---- UKMT SMC 2015 ----
+
+  PROB["2015-ukmt-smc-20"] = (() => {
+    const s = Math.SQRT2, h = s / 2, O = [0, 0], A = [-h, h], B = [-s, 0], C = [-h, -h], D = [h, -h], E = [s, 0], F = [h, h];
+    return planeFig({ pts: { O, A, B, C, D, E, F, t1: [0, s + 0.15] }, quiet: ["O", "A", "B", "C", "D", "E", "F", "t1"], polys: [["O A B C", ACC, ACCS], ["O D E F", DIM, "none", 1.6, "5 4"]], more: at => [dot(at(O), ACC, 3.5), txt(add(at(O), [0, 38]), "center", undefined, 13), txt(add(at([-h, 0]), [0, 4]), "start", undefined, 13), txt(add(at([h, 0]), [0, 4]), "end", undefined, 13)], cap: "The pad at the start and after the turn; one corner stays at the center.", ok: true }, 400, 220);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
