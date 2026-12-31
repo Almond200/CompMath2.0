@@ -14625,4 +14625,44 @@
     for (let i = 0; i <= 48; i++) { a.push(onC(O, 2, 180 * i / 48)); b.push(onC(M, Math.SQRT2, 45 + 180 * i / 48)); }
     return planeFig({ pts: { O, P, Q, R, t: [-2.42, 2.42] }, quiet: ["t"], polys: [["P O R", ACC, ACCS]], segs: [["P", "Q", DIM, 1.8]], right: [["O", "P", "R"]], lens: [["P", "O", "2", 1, 14], ["O", "R", "2", 1, 12]], place: { P: [-12, 12] }, more: at => [PL(a.map(p => at(p))), PL(b.map(p => at(p)))], cap: "The triangle has the same area as the shaded moon.", ok: eq(dist(M, P), Math.SQRT2) }, 380, 290, 32);
   })();
+
+  PROB["2020-ukmt-imc-15"] = (() => {
+    const P = [0, 0], Q = [25, 0], F = [16, 0], R = [16, 12];
+    return planeFig({ pts: { P, Q, R, F }, quiet: ["F"], polys: [["P Q R", DIM, "none"], ["P F R", ACC, ACCS]], right: [["F", "P", "R"], ["R", "P", "Q"]], lens: [["P", "R", "2.4", -1, 15]], more: at => [txt(add(at([11, 3]), [0, 4]), "16", DIM, 15), txt(add(at([18.8, 3]), [0, 4]), "9", DIM, 15)], cap: "The numbers of small triangles in the two parts.", ok: eq(dist(P, R), 20) && eq(dist(Q, R), 15) }, 420, 250, 28);
+  })();
+  PROB["2020-ukmt-imc-19"] = (() => {
+    const PL = q => `<path d="M${q.map(p => p.map(v => v.toFixed(1)).join(" ")).join("L")}" fill="none" stroke="${DIM}" stroke-width="1.8"/>`;
+    const A = [0, 24], B = [24, 24], C = [0, 0], M = [12, 12], a = [], X = [0, 12], Y = [12, 24], T = [0, 24];
+    const O = [0, 24], K = [0, 0], L = [24, 24];
+    for (let i = 0; i <= 48; i++) a.push(onC(M, 12, 45 + 180 * i / 48));
+    return planeFig({ pts: { O, K, L, M, X, Y }, quiet: ["O", "K", "L", "M", "X", "Y"], polys: [["O K L", DIM, "none"]], segs: [["M", "X", ACC, 2.2], ["M", "Y", ACC, 2.2]], right: [["O", "K", "L"], ["X", "O", "M"], ["Y", "O", "M"]], lens: [["M", "X", "12", -1, 13], ["M", "Y", "12", 1, 14], ["K", "X", "12", -1, 16], ["X", "O", "12", -1, 16]], more: at => [PL(a.map(p => at(p)))], cap: "One corner of the outer square.", ok: eq(dist(M, X), 12) && eq(dist(M, Y), 12) }, 330, 320, 36);
+  })();
+  PROB["2020-ukmt-imc-21"] = (() => {
+    const PL = q => `<path d="M${q.map(p => p.map(v => v.toFixed(1)).join(" ")).join("L")}" fill="none" stroke="${DIM}" stroke-width="1.8"/>`;
+    const arc = (c, r) => { const q = []; for (let i = 0; i <= 48; i++) q.push(onC(c, r, 180 * i / 48)); return q; };
+    const O = [0, 0], A = [-2, 0], B = [2, 0], K = [-1, 0], L = [1, 0], X = [-1, 1], Y = [1, 1];
+    return planeFig({ pts: { O, A, B, K, L, X, Y, t: [0, 2] }, quiet: ["O", "A", "B", "K", "L", "X", "Y", "t"], polys: [["K L Y X", ACC, ACCS, 2]], segs: [["A", "B", DIM, 1.8]], lens: [["K", "L", "2", 1, 14], ["K", "X", "1", -1, 10]], more: at => [arc(O, 2), arc(K, 1), arc(L, 1), arc([0, 1], 1)].map(q => PL(q.map(p => at(p)))), cap: "The rectangle of 2 by 1 between the two lower centers.", ok: eq(dist(X, Y), 2) }, 420, 260, 28);
+  })();
+  PROB["2020-ukmt-imc-22"] = (() => {
+    const v = [90, 162, 234, 306, 18].map(t => onC([0, 0], 1, t)), [A, B, C, D, E] = v, u = norm(sub(A, E)), w = norm(sub(D, E)), X = add(E, mul(u, 1.55)), Y = add(E, mul(w, 1.75)), Z = [1.95, 0.62];
+    return planeFig({ pts: { A, B, C, D, E, X, Y, Z }, quiet: ["A", "B", "C", "D", "E", "X", "Y", "Z"], polys: [["A B C D E", DIM, "none"], ["E X Z Y", ACC, ACCS]], arcs: [["E", "A", "D", 16, "108°"], ["X", "E", "Z", 22], ["Z", "X", "Y", 16], ["Y", "Z", "E", 26]], ok: eq(dist(A, B), dist(E, A)) }, 380, 330, 24);
+  })();
+  PROB["2020-ukmt-imc-25"] = (() => {
+    const O = [0, 0], p = i => onC(O, 2, 120 - 60 * i), q = i => onC(O, 1, 30 - 120 * i), [P, Q, R, S, T, U] = [0, 1, 2, 3, 4, 5].map(p), X = q(0), Y = q(1), Z = q(2);
+    return planeFig({ pts: { P, Q, R, S, T, U, O, X, Y, Z }, quiet: ["X", "Y", "Z"], circles: [[O, 2, DIM, 1.8], [O, 1, FNT, 1.4]], segs: [["P", "Z", DIM, 1.8], ["Q", "X", DIM, 1.8], ["R", "X", DIM, 1.8], ["S", "Y", DIM, 1.8], ["T", "Y", DIM, 1.8], ["U", "Z", DIM, 1.8], ["P", "S", FNT, 1.4, "5 4"], ["R", "U", FNT, 1.4, "5 4"], ["Q", "T", FNT, 1.4, "5 4"]], lens: [["O", "X", "1", 1, 10]], place: { O: [-20, -9] }, more: (at, k, G) => [poly([G.O, G.Q, G.X], ACC, 2, ACCS), txt(add(at(mul(Q, 0.78)), [-9, 0]), "2", DIM, 13)], cap: "One of the six triangles, with 30° at O.", ok: eq(dist(P, Q), 2) && eq(dist(Q, X), dist(R, X)) }, 340, 350, 30);
+  })();
+  PROB["2019-ukmt-imc-15"] = (() => {
+    const h = Math.sqrt(3), P = [0, 0], A = [2, 0], B = [4, 0], C = [6, 0], D = [1, h], E = [3, h], F = [5, h], R = [7, h], H = [7, 0];
+    return planeFig({ pts: { P, A, B, C, D, E, F, R, H }, quiet: ["A", "B", "C", "D", "E", "F", "H"], polys: [["P C R D", DIM, "none"]], segs: [["D", "A", FNT, 1.6], ["A", "E", FNT, 1.6], ["E", "B", FNT, 1.6], ["B", "F", FNT, 1.6], ["F", "C", FNT, 1.6], ["P", "R", ACC, 2.4], ["P", "H", GLD, 1.8, "5 4"], ["H", "R", GLD, 1.8, "5 4"]], right: [["H", "P", "R"]], lens: [["P", "C", "6", 1, 14], ["C", "H", "1", 1, 14], ["H", "R", "√3", 1, 14]], ok: eq(dist(P, R), Math.sqrt(52)) }, 440, 190, 32);
+  })();
+  PROB["2019-ukmt-imc-21"] = (() => {
+    const Q = [0, 0], P = [2, 0], R = [0, 3], S = [0, 1.5];
+    return planeFig({ pts: { P, Q, R, S }, polys: [["P Q R", DIM, "none"], ["P Q S", ACC, ACCS]], right: [["Q", "P", "R"]], lens: [["Q", "P", "2", 1, 14], ["Q", "S", "3/2", -1, 18], ["S", "R", "3/2", -1, 18], ["S", "P", "5/2", -1, 18]], ok: eq(dist(S, P), 2.5) }, 290, 340, 36);
+  })();
+  PROB["2019-ukmt-imc-25"] = (() => {
+    const PL = q => `<path d="M${q.map(p => p.map(v => v.toFixed(1)).join(" ")).join("L")}" fill="none" stroke="${DIM}" stroke-width="1.8"/>`;
+    const s = 2 * Math.sqrt(3), t = 2 / Math.sqrt(3), A = [0, 0], B = [s, 0], C = [s / 2, 3], K = add(C, mul(norm(sub(A, C)), t)), al = (p, q) => add(p, mul(norm(sub(q, p)), t));
+    const k = al(A, C), l = al(B, A), m = al(C, B), arc = (c, a0) => { const q = []; for (let i = 0; i <= 48; i++) q.push(onC(c, 1, a0 + 180 * i / 48)); return q; };
+    return planeFig({ pts: { A, B, C, K: k, L: l, M: m }, quiet: ["B", "C", "M"], polys: [["A B C", DIM, "none"], ["A K L", ACC, ACCS]], right: [["K", "A", "L"]], arcs: [["A", "L", "K", 18, "60°"]], more: at => [arc(l, 0), arc(k, -120), arc(m, 120)].map(q => PL(q.map(p => at(p)))).concat([txt(add(at(add(mul(k, 0.75), mul(l, 0.25))), [3, -7]), "2", DIM, 13)]), ok: eq(dist(k, l), 2) && eq(dist(A, l), 4 / Math.sqrt(3)) }, 380, 340, 28);
+  })();
 })();
