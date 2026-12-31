@@ -14076,4 +14076,52 @@
     const r = 2 - Math.sqrt(3), O = [0, 0], M = [0, 1], N = [r, 0], S = [0.5, 1 - Math.sqrt(3) / 2], Y = [0, 2.12], X = [1.12, 0], a1 = [], a2 = []; for (let i = 0; i <= 40; i++) { a1.push(onC(M, 1, -90 + 180 * i / 40)); a2.push(onC(N, r, 180 * i / 40)); }
     return planeFig({ pts: { O, M, N, S, Y, X }, names: { M: "(0, 1)" }, quiet: ["O", "Y", "X"], segs: [["O", "Y", DIM, 1.6], ["O", "X", DIM, 1.6], ["M", "S", GLD, 2], ["N", "S", GLD, 2]], more: at => [pline(a1.map(at), DIM, 2), pline(a2.map(at), ACC, 2)], arcs: [["M", "O", "S", 44, "30°"]], place: { S: [15, 12], N: [0, 15], M: [-26, 0] }, ok: eq(dist(N, S), r) && eq(dist(M, S), 1) }, 300, 430, 34);
   })();
+
+  PROB["2016-mathcounts-national-sprint-16"] = (() => {
+    const A = [0, 0], B = [12, 0], C = triABC(12, 12, 12) && [6, 6 * Math.sqrt(3)], S = lerp(A, C, 0.5), R = lerp(B, C, 0.5), P = [1.6, 0], Q = [7.6, 0];
+    return planeFig({ pts: { A, B, C, P, Q, R, S }, quiet: ["A", "B", "C", "P", "Q", "R", "S"], polys: [["P Q R S", ACC, ACCS], ["A B C", DIM, "none"]], lens: [["P", "Q", "x", 1, 14], ["S", "R", "x", -1, 12], ["C", "R", "x", -1, 14], ["R", "B", "12 − x", -1, 26]], ok: eq(dist(P, Q), dist(S, R)) }, 380, 330, 26);
+  })();
+  PROB["2016-mathcounts-national-sprint-23"] = (() => {
+    const q = Math.SQRT2, P = [0, 0], O = [-q, -q], V = [q, -q], H = [0, -q], k = Math.sqrt(14), M = [0, k - q], N = [0, -k - q];
+    return planeFig({ pts: { P, O, V, H, M, N }, names: { V: "O′" }, circles: [[O, 4, DIM, 1.8, "none"], [V, 4, ACC, 1.8, "none"]], segs: [["M", "N", GLD, 2.2], ["O", "V", DIM, 1.5], ["O", "P", FNT, 1.4, "5 4"], ["V", "P", FNT, 1.4, "5 4"], ["O", "M", DIM, 1.5]], right: [["P", "O", "V"]], lens: [["O", "M", "4", 1, 12], ["O", "P", "2", 1, 10]], place: { P: [12, -10], H: [10, 15], O: [-12, 12], V: [14, 12], M: [0, -14], N: [0, 16] }, ok: eq(dist(O, M), 4) && eq(dist(V, M), 4) }, 430, 340, 24);
+  })();
+  PROB["2016-mathcounts-national-sprint-29"] = (() => {
+    const h = 1 / 7, A = [0, 1], C = [1, 1], E = [1, 0], G = [0, 0], B = [0.5, 1 + h], D = [1 + h, 0.5], F = [0.5, -h], H = [-h, 0.5];
+    return planeFig({ pts: { A, B, C, D, E, F, G, H }, polys: [["A B C D E F G H", DIM, "none"], ["A C E G", DIM, "none"], ["B D F H", ACC, ACCS]], segs: [["B", "F", GLD, 1.8, "5 4"]], ok: eq(dist(B, F), 9 / 7) }, 330, 320, 34);
+  })();
+  PROB["2016-mathcounts-national-sprint-30"] = (() => {
+    const h = Math.sqrt(50), A = [11.5, h], B = [0, 0], C = [23, 0], P = [9, 0], Q = [14, 0], M = [11.5, 0];
+    return planeFig({ pts: { A, B, C, P, Q, M }, polys: [["A B Q", "none", ACCS], ["A B C", DIM, "none"]], segs: [["A", "P", GLD, 2], ["A", "Q", DIM, 1.8], ["A", "M", FNT, 1.3, "5 4"]], right: [["M", "A", "C"]], lens: [["B", "P", "9", 1, 13], ["P", "M", "5/2", 1, 28], ["Q", "C", "9", 1, 13], ["A", "B", "9k", 1, 14], ["A", "P", "5k", 1, 12]], ok: eq(dist(A, B), 13.5) && eq(dist(A, P), 7.5) }, 500, 250, 36);
+  })();
+  PROB["2016-mathcounts-national-target-4"] = (() => {
+    const h = Math.sqrt(3) / 2, A = [0, 0], B = [1, 2 * h], C = [0.5, 3 * h], D = [-0.5, 3 * h], E = [-1, 2 * h], U = [-1.5, 3 * h], V = [1.5, 3 * h];
+    return planeFig({ pts: { A, B, C, D, E, U, V }, quiet: ["U", "V"], polys: [["A C D", ACC, ACCS], ["A B C D E", DIM, "none"]], segs: [["E", "U", FNT, 1.4, "5 4"], ["U", "D", FNT, 1.4, "5 4"], ["B", "V", FNT, 1.4, "5 4"], ["V", "C", FNT, 1.4, "5 4"]], lens: [["A", "B", "2", 1, 13], ["A", "E", "2", -1, 13], ["D", "C", "1", -1, 13], ["B", "V", "1", 1, 13], ["U", "E", "1", 1, 13], ["U", "D", "1", -1, 13], ["C", "V", "1", -1, 13]], ok: eq(dist(U, V), 3) }, 340, 320, 34);
+  })();
+  PROB["2016-mathcounts-national-target-5"] = (() => {
+    const r = 17.45, O = [0, 0], L = [-9, -14.95], R = [9, -14.95], H = [0, -14.95], T = [0, r], S = [0, -r], G = [-26, -14.95], K = [26, -14.95];
+    return planeFig({ pts: { O, L, R, H, T, S, G, K }, quiet: ["L", "R", "H", "T", "S", "G", "K"], circles: [[O, r, ACC, 1.8, ACCS]], segs: [["G", "L", DIM, 2], ["R", "K", DIM, 2], ["L", "R", GLD, 2], ["T", "S", DIM, 1.5]], lens: [["L", "H", "9", -1, 12], ["H", "R", "9", -1, 12], ["O", "T", "2r − 2.5", 1, 36]], place: { O: [-14, 0] }, more: at => [txt(at([5, -20]), "2.5", DIM, 13)], ok: eq(dist(O, L), r, 0.01) }, 440, 340, 26);
+  })();
+  PROB["2016-mathcounts-national-target-7"] = (() => {
+    const h = Math.sqrt(3) / 2, p = (i, j) => [i + j / 2, j * h], X = p(0, 0), Y = p(4, 0), Z = p(2, 3), P = p(1, 2), Q = p(2, 2), R = p(2, 1), U = p(4 / 3, 2), W = p(6 / 5, 9 / 5), pts = { X, Y, Z, P, Q, R, U, W }, segs = [];
+    for (let k = 0; k < 5; k++) { pts["a" + k] = p(0, k); pts["b" + k] = p(5 - k, k); pts["c" + k] = p(k, 0); pts["d" + k] = p(k, 5 - k); pts["e" + k] = p(5 - k, 0); pts["f" + k] = p(0, 5 - k); segs.push(["a" + k, "b" + k, FNT, 1.1], ["c" + k, "d" + k, FNT, 1.1], ["e" + k, "f" + k, FNT, 1.1]); }
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["X Y Z", "none", ACCS], ["P U W", GLD, GLDS, 1.5], ["P Q R", ACC, "none", 2.4]], segs, ok: eq(dist(P, U), 1 / 3) && eq(dist(P, W), 1 / 5) }, 420, 370, 18);
+  })();
+  PROB["2016-mathcounts-national-team-7"] = (() => {
+    const O = [0, 0], t = Math.atan2(1, 2.4), A = [-3, -3], B = [3, -3], C = [3, 3], D = [-3, 3], r = v => rotv(v, t), E = r(A), F = r(B), G = r(C), H = r(D);
+    const x = [["A", "B", "E", "F"], ["B", "C", "F", "G"], ["C", "D", "G", "H"], ["D", "A", "H", "E"]], pts = { A, B, C, D, E, F, G, H }, o = { ...pts };
+    const S = [lineInt(A, B, E, F), lineInt(B, C, E, F), lineInt(B, C, F, G), lineInt(C, D, F, G), lineInt(C, D, G, H), lineInt(D, A, G, H), lineInt(D, A, H, E), lineInt(A, B, H, E)];
+    S.forEach((q, i) => { pts["s" + i] = q; });
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["s0 s1 s2 s3 s4 s5 s6 s7", "none", ACCS], ["A B C D", DIM, "none"], ["E F G H", ACC, "none"]], lens: [["s1", "B", "1", -1, 11], ["B", "s0", "b", -1, 13], ["s0", "s1", "c", -1, 13]], ok: eq(dist(S[1], B), 1) && eq(dist(S[0], B), 2.4) }, 330, 330, 26);
+  })();
+  PROB["2016-mathcounts-national-team-9"] = (() => {
+    const way = [[0, 0], [1, 0], [2, 0], [2, 1], [2, 2], [1, 2], [0, 2], [0, 3], [0, 4], [1, 4], [2, 4], [2, 3], [3, 3], [4, 3], [4, 4]], pts = {}, polys = [], segs = [], cell = (x, y) => { const n = `${x}${y}`; pts["p" + n] = [x, -y]; pts["q" + n] = [x + 1, -y]; pts["r" + n] = [x + 1, -y - 1]; pts["s" + n] = [x, -y - 1]; return `p${n} q${n} r${n} s${n}`; };
+    way.forEach(c => polys.push([cell(...c), "none", ACCS]));
+    for (let x = 0; x < 5; x++) for (let y = 0; y < 5; y++) polys.push([cell(x, y), DIM, "none", 1.1]);
+    const mid2 = way.map(c => [c[0] + 0.5, -c[1] - 0.5]);
+    return planeFig({ pts, quiet: Object.keys(pts), polys, more: at => [pline(mid2.map(at), ACC, 2.6), dot(at(mid2[0]), ACC, 5), dot(at(mid2[14]), ACC, 5)], cap: "One of the six snakes with steps left and up.", ok: eq(way.length, 15) }, 290, 310, 16);
+  })();
+  PROB["2016-mathcounts-national-team-10"] = (() => {
+    const c = 10, a = c * (11 - Math.sqrt(85)) / 6, s = a * c / (a + c), t = s * s / a, A = [0, 0], B = [c, 0], C = [c, a], P = [c - s, 0], Q = [c - s, s], R = [c, s], S = [c - s - t, 0], T = [c - s - t, t], U = [c - s, t];
+    return planeFig({ pts: { A, B, C, P, Q, R, S, T, U }, quiet: ["P", "Q", "R", "S", "T", "U"], polys: [["T U Q", GLD, GLDS], ["P B R Q", ACC, ACCS], ["S P U T", ACC, "none"], ["A B C", DIM, "none"]], segs: [["B", "Q", FNT, 1.4, "5 4"]], lens: [["P", "B", "s", 1, 13], ["S", "P", "t", 1, 13]], ok: eq(t * (s - t) / (a * c), 9 / 289) }, 560, 230, 30);
+  })();
 })();
