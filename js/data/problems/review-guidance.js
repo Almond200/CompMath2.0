@@ -409069,5 +409069,2096 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2020-ukmt-smc-1": {
+    "insight": "Cancel one factor 20.",
+    "check": "20 · 20 · 5.05 = 400 · 5.05 = 2020.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cancel",
+          "task": "How can you write 2020 with 20?"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "What is 101 divided by 20?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 3030/(30 · 30), rounded to two decimals?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-2": {
+    "insight": "Which digit decides the remainder for 5?",
+    "check": "With remainders: 4 · 3 = 12, and 12 leaves 2.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last",
+          "task": "What is the last digit of the product?"
+        },
+        "recognition": {
+          "label": "Remainder",
+          "task": "What does a number with this ending leave for 5?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder when the product is divided by 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-3": {
+    "insight": "How many faces are hidden?",
+    "check": "Top and bottom show 5 faces each, and each of the four outer cubes shows 3 side faces: 10 + 12 = 22.",
+    "diagnostic": {
+      "question": "Which step in finding the surface area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Apart",
+          "task": "How many faces do five cubes have?"
+        },
+        "recognition": {
+          "label": "Glued",
+          "task": "How many faces are hidden at the glued places?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the surface area if one more cube is put on the middle one?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-4": {
+    "insight": "What do you get when you divide two neighboring products?",
+    "check": "2 · 10 · 10.1 · 10 = 2020.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divide",
+          "task": "What are q, r and s?"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "What is the sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is q · r · s?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-5": {
+    "insight": "Look at the squares of 11 and 111.",
+    "check": "11111² = 123454321.",
+    "diagnostic": {
+      "question": "Which step in finding the root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pattern",
+          "task": "What are the squares of 11 and 111?"
+        },
+        "recognition": {
+          "label": "Digits",
+          "task": "How many digits has the root?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the root of 12345654321?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-6": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Which numbers must divide the number of students?",
+    "check": "14 play the piano, 7 play hockey and 4 are in the play.",
+    "diagnostic": {
+      "question": "Which step in finding the number of hockey players needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiple",
+          "task": "What is the smallest common multiple of 2, 4 and 7?",
+          "card": "lcm-common-multiples"
+        },
+        "recognition": {
+          "label": "Size",
+          "task": "How many students are there?"
+        },
+        "carelessness": {
+          "label": "Quarter",
+          "task": "How many play hockey?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the number of students if one third plays hockey and one seventh is in the play, with fewer than 40 students?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-7": {
+    "practiceCard": "percent-change",
+    "insight": "Compare the drop with the first year.",
+    "check": "A fifth of 225 is 45, close to the 47 that are left.",
+    "diagnostic": {
+      "question": "Which step in finding the percentage needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drop",
+          "task": "By how much did the number go down?"
+        },
+        "recognition": {
+          "label": "Part",
+          "task": "Which part of the first number is this?",
+          "card": "percent-change"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the approximate percentage increase from 47 back to 225?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-8": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor before you calculate.",
+    "check": "11236 - 225 = 11011 = 7 · 11 · 11 · 13.",
+    "diagnostic": {
+      "question": "Which step in finding the largest prime factor needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "What are the two factors?",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Primes",
+          "task": "What are their prime factors?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest prime factor of 106² - 5²?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-9": {
+    "insight": "How far does a car go in one second?",
+    "check": "50 m/s · 3.6 = 180 km/h.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Units",
+          "task": "What is the speed in meters and seconds?"
+        },
+        "recognition": {
+          "label": "Second",
+          "task": "How far is that in one second?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far apart are they at 108 km/h?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-10": {
+    "insight": "Place Qasim first.",
+    "check": "The two lines are P R _ S Q _ and _ P R _ S Q.",
+    "diagnostic": {
+      "question": "Which step in finding the number between them needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pat",
+          "task": "Where can Pat and Qasim stand?"
+        },
+        "recognition": {
+          "label": "Roman",
+          "task": "Where does Roman stand then?"
+        },
+        "carelessness": {
+          "label": "Sam",
+          "task": "Which place is left for Sam?"
+        },
+        "timing": {
+          "label": "Rest",
+          "task": "Which places are left for Tara and Uma?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Who stands between Roman and Sam if Tara is at an end of the line?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-11": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Which edges of the pentagons are hidden?",
+    "check": "The lower pentagon shows 3 full sides, and the upper one shows 3 + √2 - √2 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Notch",
+          "task": "How long are the short sides of the notch?",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Single",
+          "task": "What is the perimeter of one pentagon?"
+        },
+        "carelessness": {
+          "label": "Hidden",
+          "task": "What length is hidden in both?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the octagon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-12": {
+    "insight": "Write the waistcoat with the price of the trousers.",
+    "check": "With T = 60 and W = 30 the jacket costs 100, and the suit costs 190.",
+    "diagnostic": {
+      "question": "Which step in finding the price of the suit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Replace",
+          "task": "What is a suit in terms of J and T?"
+        },
+        "recognition": {
+          "label": "Half",
+          "task": "How is this connected with the given sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What do four jackets and six pairs of trousers cost?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-13": {
+    "practiceCard": "legendres-formula",
+    "insight": "How many factors 2 does 16! have?",
+    "check": "For powers of 2 the count is always one less than the number: 16 - 1 = 15.",
+    "diagnostic": {
+      "question": "Which step in finding k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Meaning",
+          "task": "What must k count?"
+        },
+        "recognition": {
+          "label": "Count",
+          "task": "How many multiples of 2, 4, 8 and 16 are there?",
+          "card": "legendres-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is k for 20!?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-14": {
+    "insight": "Place the red disks first.",
+    "check": "Without the rule there would be 28 · 6 = 168 grids.",
+    "diagnostic": {
+      "question": "Which step in counting the grids needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "How many pairs of cells are there?"
+        },
+        "recognition": {
+          "label": "Bad",
+          "task": "How many pairs share an edge?"
+        },
+        "carelessness": {
+          "label": "Yellow",
+          "task": "How many places has the yellow disk?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many grids are there if the red disks must share an edge?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-15": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Cut the region at the radii to the tangent points.",
+    "check": "The value is about 34.4, more than the circle's 28.3.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radii",
+          "task": "Which angles does triangle VAO have?"
+        },
+        "recognition": {
+          "label": "Triangles",
+          "task": "What is the area of the two triangles?",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Sector",
+          "task": "Which part of the circle is left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the border of the region?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-16": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Complete the squares on both sides.",
+    "check": "(0, 2) fits: 4 - 4 = 0.",
+    "diagnostic": {
+      "question": "Which step in finding the diagram needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "What is the equation with complete squares?"
+        },
+        "recognition": {
+          "label": "Lines",
+          "task": "Which two lines are the solution?",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Cross",
+          "task": "Where do they meet?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which lines belong to y² - 2y = x² - 2x?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-17": {
+    "insight": "How large can the fraction be?",
+    "check": "15 + 3/(3/2) = 15 + 2 = 17.",
+    "diagnostic": {
+      "question": "Which step in finding p needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Range",
+          "task": "Between which numbers is the fraction?"
+        },
+        "recognition": {
+          "label": "First",
+          "task": "What is m?"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "What are n and p?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are m, n and p if the right side is 16?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-18": {
+    "practiceCard": "distance-midpoint",
+    "insight": "What are the nearest and the farthest point of C₃?",
+    "check": "The sum is 2 · 5, whatever the radius of C₃ is.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the radii needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Centers",
+          "task": "How far are the centers apart?",
+          "card": "distance-midpoint"
+        },
+        "recognition": {
+          "label": "Touch",
+          "task": "At which points can the circles touch?"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "What are the two radii?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the difference of the two radii?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-19": {
+    "insight": "Write p with q, s and t.",
+    "check": "t = 6: s = 1, r = 7, q = 2, p = 9.",
+    "diagnostic": {
+      "question": "Which step in counting the values of t needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "What is p in terms of q, s and t?"
+        },
+        "recognition": {
+          "label": "Bound",
+          "task": "How large can t be?"
+        },
+        "carelessness": {
+          "label": "Examples",
+          "task": "Does every smaller value occur?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible value of p?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-20": {
+    "practiceCard": "exponent-laws",
+    "insight": "Compare exponents.",
+    "check": "9² · 3 to the power -5/2 is 3 to the power 3/2, which is 3√3.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two",
+          "task": "What does the first equation say about the exponents?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Three",
+          "task": "What does the second one say?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "What are x and y?"
+        },
+        "timing": {
+          "label": "Power",
+          "task": "What is 5 to this sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 4 to the power x + y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-21": {
+    "insight": "Multiply out the square.",
+    "check": "The same with fewer zeros: (10⁷ + 2020)² = 100040404080400 has the digit sum 25.",
+    "diagnostic": {
+      "question": "Which step in finding the digit sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Expand",
+          "task": "What are the three parts of the square?"
+        },
+        "recognition": {
+          "label": "Places",
+          "task": "Do the parts overlap?"
+        },
+        "carelessness": {
+          "label": "Digits",
+          "task": "What are the three digit sums?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the digit sum of (10²⁰²⁰ + 1)²?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-22": {
+    "insight": "Use one letter for the short leg of the triangle.",
+    "check": "h = 0.382, and the rectangle is 1.618 by 0.618.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letter",
+          "task": "What are the measures of the pieces?"
+        },
+        "recognition": {
+          "label": "Sides",
+          "task": "What are the sides of the new rectangle?"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Which equation does the equal area give?"
+        },
+        "timing": {
+          "label": "Perimeter",
+          "task": "What is twice the sum of the sides?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio of the sides of the new rectangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-23": {
+    "insight": "Which quantity is the same for all x?",
+    "check": "296 · 27 = 7992.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same",
+          "task": "Which quotient does not depend on x?"
+        },
+        "recognition": {
+          "label": "Form",
+          "task": "What is f(x)?"
+        },
+        "carelessness": {
+          "label": "Insert",
+          "task": "What is the value?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is f(6)/f(3)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-24": {
+    "practiceCard": "law-of-cosines",
+    "insight": "Look for an isosceles triangle.",
+    "check": "The triangle has the sides 3, 5 and 7, with 120° opposite the 7.",
+    "diagnostic": {
+      "question": "Which step in finding SQ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parts",
+          "task": "How long are PT and TQ?"
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "Which triangle is isosceles?"
+        },
+        "carelessness": {
+          "label": "Cosine",
+          "task": "What does the law of cosines give?",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is PR?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-ukmt-smc-25": {
+    "insight": "What do the angles at the corner add up to?",
+    "check": "60° + 128.57° + 171.43° = 360°.",
+    "diagnostic": {
+      "question": "Which step in finding the largest p needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "Which equation do the angles give?"
+        },
+        "recognition": {
+          "label": "Close",
+          "task": "How do you make 1/p small?"
+        },
+        "carelessness": {
+          "label": "Cases",
+          "task": "What is the best n for each m?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is p if m = n = 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-1": {
+    "insight": "How many years are between the two birthdays?",
+    "check": "She was born in 1918, and 1918 + 100 = 2018.",
+    "diagnostic": {
+      "question": "Which step in finding the year needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Years",
+          "task": "What is the difference of the ages?"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "Which year is it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In which year did she have her 60th birthday?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-2": {
+    "insight": "Which numbers round to 40?",
+    "check": "39 = 3 · 13 is not a prime.",
+    "diagnostic": {
+      "question": "Which step in counting the terms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Range",
+          "task": "From where to where do numbers round to 40?"
+        },
+        "recognition": {
+          "label": "Primes",
+          "task": "Which primes are in this range?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many terms are equal to 50?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-3": {
+    "practiceCard": "angle-chasing",
+    "insight": "Add up the angles at the common point.",
+    "check": "108 + 108 + 36 + 108 = 360.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangle",
+          "task": "Why is the triangle isosceles?"
+        },
+        "recognition": {
+          "label": "Point",
+          "task": "Which four angles meet at the common point?",
+          "card": "angle-chasing"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "What is x?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would x be for two regular hexagons?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-4": {
+    "insight": "Write the divisions as fractions.",
+    "check": "60/12 = 5 and 15/60 = 1/4, and 5 divided by 1/4 is 20.",
+    "diagnostic": {
+      "question": "Which step in finding the digit sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fraction",
+          "task": "What is the left side as one fraction?"
+        },
+        "recognition": {
+          "label": "Solve",
+          "task": "What is k?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is k if the right side is 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-5": {
+    "insight": "Is the sum of four odd numbers odd or even?",
+    "check": "3 + 5 + 7 + 11 = 26 is even.",
+    "diagnostic": {
+      "question": "Which step in finding the largest prime needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parity",
+          "task": "What happens if all four primes are odd?"
+        },
+        "recognition": {
+          "label": "Two",
+          "task": "Which four primes are left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Can the sum of three consecutive primes be a prime?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-6": {
+    "practiceCard": "circle-basics",
+    "insight": "What decides the size of a sector?",
+    "check": "The angles are 60°, 120° and 180°.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles",
+          "task": "What are the three angles at the center?"
+        },
+        "recognition": {
+          "label": "Areas",
+          "task": "How do the areas depend on the angles?",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which part of the circle is the sector QOR?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-7": {
+    "practiceCard": "exponent-laws",
+    "insight": "Give all powers the same exponent.",
+    "check": "3⁴ = 81 is more than 4³ = 64 and 2⁵ = 32.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same",
+          "task": "Which exponent do all numbers have in common?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Bases",
+          "task": "What are the new bases?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of the numbers is the second largest?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-8": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Draw the segment PR.",
+    "check": "5, 12, 13 is a right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Segment",
+          "task": "How long is PR?",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Large",
+          "task": "What kind of triangle is PQR?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "Which area is taken away?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if S is on the other side of PR?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-9": {
+    "insight": "What are the remainders of the numbers for 5?",
+    "check": "One way: 0 and 5, 1 and 4, 6 and 9, 2 and 3, 7 and 8.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remainders",
+          "task": "Which remainders belong together?"
+        },
+        "recognition": {
+          "label": "Groups",
+          "task": "In how many ways can each group be paired?"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "What is the product?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there for the integers from 1 to 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-10": {
+    "insight": "How large can the angle for one person be?",
+    "check": "The numbers are 35, 27, 18 and 10, with the sum 90.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number of people needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Person",
+          "task": "Which condition must the angle for one person satisfy?"
+        },
+        "recognition": {
+          "label": "Divisor",
+          "task": "What is the greatest common divisor?"
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "How many people are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number for the angles 150°, 120° and 90°?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-11": {
+    "insight": "A counterexample must be an odd prime itself.",
+    "check": "9² - 2 = 79 is a prime anyway.",
+    "diagnostic": {
+      "question": "Which step in finding the counterexample needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Prime",
+          "task": "Which of the numbers are odd primes?"
+        },
+        "recognition": {
+          "label": "Test",
+          "task": "For which of them is p² - 2 not a prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 13 a counterexample?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-12": {
+    "insight": "Which number does N divide?",
+    "check": "111 = 7 · 15 + 6.",
+    "diagnostic": {
+      "question": "Which step in counting the integers N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "What does N divide?"
+        },
+        "recognition": {
+          "label": "Size",
+          "task": "How large must N be?"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "Which divisors are left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For how many N does 50 leave the remainder 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-13": {
+    "insight": "Simplify the roots.",
+    "check": "(1 + 3 + 10 + 2)/4 = 16/4 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the mean needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Simplify",
+          "task": "What are the numbers in terms of √2?"
+        },
+        "recognition": {
+          "label": "Mean",
+          "task": "What is the mean of all five?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which of 1, 2, 4, 6, 7 is the mean of the other four?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-14": {
+    "insight": "Compare the areas.",
+    "check": "15 = 5 · 3 and 12 = 6 · 2, so the 30 tiles form a 5 by 6 pattern.",
+    "diagnostic": {
+      "question": "Which step in finding the number of tiles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "What are the sides with a common factor k?"
+        },
+        "recognition": {
+          "label": "Area",
+          "task": "Which condition does the area give?"
+        },
+        "carelessness": {
+          "label": "Build",
+          "task": "Can the smallest rectangle really be made?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many tiles are needed for the ratio 1 : 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-15": {
+    "insight": "Count all sums first, then take away the ones a die can't show.",
+    "check": "Red 1 to 6 leaves the sums 9, 8, 7, 6, 5, 4 for the two others: 4 + 5 + 6 + 5 + 4 + 3 = 27.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Free",
+          "task": "How many ways are there without a limit?"
+        },
+        "recognition": {
+          "label": "Bad",
+          "task": "How many ways have a number above 6?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "What is left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In how many ways can the total be 11?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-16": {
+    "practiceCard": "lattice-points-gcd",
+    "insight": "Where is the next point on the line after the first one?",
+    "check": "The line through (2, 1) also goes through (4, 2), so it does not count.",
+    "diagnostic": {
+      "question": "Which step in counting the lines needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "What is true of the first point after O?",
+          "card": "lattice-points-gcd"
+        },
+        "recognition": {
+          "label": "Second",
+          "task": "When is the next point outside?"
+        },
+        "carelessness": {
+          "label": "List",
+          "task": "Which points are possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many lines pass through O and exactly two other points?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-17": {
+    "practiceCard": "circle-basics",
+    "insight": "Move one shaded piece to another place.",
+    "check": "The whole triangle has the area 2r², and the shaded area is half of it.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Point",
+          "task": "Where does the long side cross the circle?"
+        },
+        "recognition": {
+          "label": "Move",
+          "task": "Which piece is equal to the shaded segment?",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Triangle",
+          "task": "What is the area of the new shape?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the part of the circle that lies in the triangle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-18": {
+    "insight": "What is left when you cancel q! in p!?",
+    "check": "7!/3! = 5040/6 = 840.",
+    "diagnostic": {
+      "question": "Which step in finding p + q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cancel",
+          "task": "What kind of product is p!/q!?"
+        },
+        "recognition": {
+          "label": "Seven",
+          "task": "Which values can p have?"
+        },
+        "carelessness": {
+          "label": "Multiply",
+          "task": "Where does the product stop?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is p + q if the number is 336?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-19": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Why are the two small triangles similar?",
+    "check": "The larger angle of FGH is at G, since F is nearer to G.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Similar",
+          "task": "Which angles are equal?",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "Sides",
+          "task": "How long are FG and EH if GH = 2?"
+        },
+        "carelessness": {
+          "label": "Areas",
+          "task": "What is the ratio of the areas?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio of IG to IH?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-20": {
+    "insight": "How do the two distances compare?",
+    "check": "For n = 2 and s = 10, Dina runs 20 m and Laura 10 m.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Laura",
+          "task": "How far does Laura run?"
+        },
+        "recognition": {
+          "label": "Dina",
+          "task": "How far does Dina run in the same time?"
+        },
+        "carelessness": {
+          "label": "Equal",
+          "task": "Which equation holds when they meet?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How far does Laura run?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-21": {
+    "practiceCard": "exponent-laws",
+    "insight": "Find 2ᵐ and 2ᵏ first.",
+    "check": "m = 3 and k = 1 give p = 10, q = 6 and (100 - 36)/4 = 16 = 2⁴.",
+    "diagnostic": {
+      "question": "Which step in finding the expression needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Separate",
+          "task": "What are 2ᵐ and 2ᵏ in terms of p and q?"
+        },
+        "recognition": {
+          "label": "Multiply",
+          "task": "How do you get 2 to the power m + k?",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 2 to the power m - k?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-22": {
+    "practiceCard": "trig-area",
+    "insight": "Cut the triangle at the center of the circle.",
+    "check": "2 · 2² · sin 60° · sin 45° · sin 75° is about 4.73, and 3 + √3 is about 4.73.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Center",
+          "task": "What are the angles at the center?"
+        },
+        "recognition": {
+          "label": "Parts",
+          "task": "What are the areas of the three parts?",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "Add",
+          "task": "What is the sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of an equilateral triangle in this circle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-23": {
+    "practiceCard": "completing-the-square",
+    "insight": "Multiply in the form (a - b)(a + b).",
+    "check": "x² = 5: (8 - 4√5)(8 + 4√5) = 64 - 80 = -16.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiply",
+          "task": "What is the product?"
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "What is it as a square plus a number?",
+          "card": "completing-the-square"
+        },
+        "carelessness": {
+          "label": "Reach",
+          "task": "Is this value really taken?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the minimum of (x² - 2x + 2)(x² + 2x + 2)?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-24": {
+    "practiceCard": "work-rates",
+    "insight": "Which part of the task is done in one minute?",
+    "check": "Saba does 14/105 and Rayan 6/105, and 14 + 6 + 1 = 21.",
+    "diagnostic": {
+      "question": "Which step in finding Derin's time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rates",
+          "task": "What part is done in one minute each time?",
+          "card": "work-rates"
+        },
+        "recognition": {
+          "label": "Combine",
+          "task": "How do you get Derin's part alone?"
+        },
+        "carelessness": {
+          "label": "Time",
+          "task": "How long does Derin need?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long does Saba need alone?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-ukmt-smc-25": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Compare the path with the diagonal of the square.",
+    "check": "The other region has 12.5 + 3.5 = 16, and 9 + 16 = 25.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Which points does the path go through?"
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "What is the area of the square?"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Which area lies between the path and the diagonal?"
+        },
+        "timing": {
+          "label": "Shaded",
+          "task": "What is the shaded area?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is a side of the square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-1": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor n² - 1.",
+    "check": "3 · 8 · 15 · 24 = 8640 and 6 · 12 · 20 · 30 = 43200.",
+    "diagnostic": {
+      "question": "Which step in simplifying the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "What is each factor on top?",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "What is left of each pair?"
+        },
+        "carelessness": {
+          "label": "Chain",
+          "task": "What is left of the product?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the value if the product goes on to 9² - 1 and 9 · 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-2": {
+    "insight": "Can 2 be one of the five primes?",
+    "check": "3 + 5 + 7 + 11 + 17 = 43.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest prime needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parity",
+          "task": "Why is 2 not used?"
+        },
+        "recognition": {
+          "label": "Start",
+          "task": "What is the smallest sum?"
+        },
+        "carelessness": {
+          "label": "Next",
+          "task": "What is the next larger sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest prime that is the sum of three different odd primes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-3": {
+    "insight": "Of how many small triangles can a parallelogram consist?",
+    "check": "The six rhombi are turned by 60° from one to the next.",
+    "diagnostic": {
+      "question": "Which step in counting the parallelograms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two",
+          "task": "What do two neighboring triangles form?"
+        },
+        "recognition": {
+          "label": "More",
+          "task": "Can more triangles form a parallelogram?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many trapezoids are there in the figure?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-4": {
+    "insight": "Which part of the frame is shaded?",
+    "check": "The shaded area is 10.5.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Frame",
+          "task": "What is the area between the squares?"
+        },
+        "recognition": {
+          "label": "Half",
+          "task": "Why is half of it shaded?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio of the shaded region to the large square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-5": {
+    "insight": "Write the first two fractions with whole numbers.",
+    "check": "0.990 + 0.909 + 1 + 0.091 + 0.010 = 3.000.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Whole",
+          "task": "What are the first two fractions with whole numbers?"
+        },
+        "recognition": {
+          "label": "Pairs",
+          "task": "Which fractions add up to 1?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 1/1.001 + 1/1001?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-6": {
+    "practiceCard": "exponent-laws",
+    "insight": "Use the same base.",
+    "check": "4⁸⁰⁰ = 16⁴⁰⁰, and 16/8 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base",
+          "task": "What are the numbers as powers of 2?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Divide",
+          "task": "What happens to the exponents?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 9 to the power 300 divided by 27 to the power 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-7": {
+    "insight": "Which numbers of second class stamps are possible?",
+    "check": "170 + 330 = 500 pence, exactly £5.",
+    "diagnostic": {
+      "question": "Which step in finding the number of stamps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Five",
+          "task": "Why is b a multiple of 5?"
+        },
+        "recognition": {
+          "label": "Ending",
+          "task": "Which ending must 85a have?"
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "What is the smallest a?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest number of stamps if they cost 85p and 60p?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-8": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "Cut the figure into equal triangles.",
+    "check": "The side of the inner hexagon is 1/√3 of the outer one, and the area is 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Star",
+          "task": "How many small triangles make up the inner hexagon?",
+          "card": "regular-hexagon-area"
+        },
+        "recognition": {
+          "label": "Flat",
+          "task": "What is the area of a flat triangle at the edge?"
+        },
+        "carelessness": {
+          "label": "Fraction",
+          "task": "Which part of the whole is shaded?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the whole star?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-9": {
+    "insight": "What is a billionth of a second as a power of ten?",
+    "check": "In a second light goes 300 million meters, and a billionth of this is 0.3 m.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Time",
+          "task": "How do you write one billionth?"
+        },
+        "recognition": {
+          "label": "Multiply",
+          "task": "What is the distance in meters?"
+        },
+        "carelessness": {
+          "label": "Unit",
+          "task": "What is it in centimeters?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long does light need for 3 m, in nanoseconds?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-10": {
+    "insight": "Get rid of the fraction.",
+    "check": "The top is 1 - 4 + 12 = 9, and 9/3 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Clear",
+          "task": "What is the equation without the fraction?"
+        },
+        "recognition": {
+          "label": "Cancel",
+          "task": "Which terms cancel?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "What is x?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if the right side is 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-11": {
+    "insight": "How often does n appear in the top number?",
+    "check": "For example 2, 1, 1011 gives 2 and 1011, and then 2022.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letters",
+          "task": "What is the top number in terms of the bottom row?"
+        },
+        "recognition": {
+          "label": "Square",
+          "task": "Which squares divide 2022?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which values can n have if the top number is 2020?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-12": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Factor the difference of squares.",
+    "check": "The small case 66² - 33² = 33 · 99 = 3267 has the digit sum 18 = 9 · 2, and here 9 · 7 = 63.",
+    "diagnostic": {
+      "question": "Which step in finding the digit sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "What are the two factors?",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Multiply",
+          "task": "How do you multiply by 9999999 easily?"
+        },
+        "carelessness": {
+          "label": "Digits",
+          "task": "What are the digits of the result?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the digit sum of 666² - 333²?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-13": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Count every layer.",
+    "check": "39 + 12 + 9 = 60 and 39 + 24 + 27 = 90.",
+    "diagnostic": {
+      "question": "Which step in finding the area with three layers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Floor",
+          "task": "What is the sum of the three areas?"
+        },
+        "recognition": {
+          "label": "Rugs",
+          "task": "How does the area of the rugs count them?",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "What is left?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What area is covered by exactly one layer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-14": {
+    "insight": "What fraction is the second square of the first?",
+    "check": "Four corner triangles of area 1 leave 9 - 4 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "What is the area of the second square if KL = 3?"
+        },
+        "recognition": {
+          "label": "Again",
+          "task": "What happens in the next step?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What fraction is a fourth square made in the same way?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-15": {
+    "insight": "How do the two speeds compare?",
+    "check": "The tortoise goes 15 m more, to 40 m, and 100 - 60 = 40.",
+    "diagnostic": {
+      "question": "Which step in finding the meeting point needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Speeds",
+          "task": "What is the ratio of the speeds?"
+        },
+        "recognition": {
+          "label": "Share",
+          "task": "Which part of the 75 m does the hare run?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Where do they meet if the hare finished 60 m in front?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-16": {
+    "insight": "Find the point with x = y.",
+    "check": "Another point is (4/9, 1/9): 2/3 + 1/3 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the sketch needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ends",
+          "task": "Where does the curve meet the axes?"
+        },
+        "recognition": {
+          "label": "Middle",
+          "task": "Which point has equal coordinates?"
+        },
+        "carelessness": {
+          "label": "Compare",
+          "task": "Is it above or below the straight line?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which sketch fits x² + y² = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-17": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Find the area of the octagon first.",
+    "check": "The value is about 3.10.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "What square surrounds the octagon?",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "Octagon",
+          "task": "What is the area of the octagon?"
+        },
+        "carelessness": {
+          "label": "Triangles",
+          "task": "What is the area of the removed triangles?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of a regular octagon with side 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-18": {
+    "practiceCard": "exponent-laws",
+    "insight": "Use letters for 3ˣ and 3ʸ.",
+    "check": "a = √3/2 and b = 3√3/2 fit both equations.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letters",
+          "task": "What are the equations in a and b?",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Add",
+          "task": "What do you get when you add them?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 3ʸ - 3ˣ?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-19": {
+    "insight": "Subtract one equation from the other.",
+    "check": "Both quadratics have a positive discriminant: 8089 and 8085.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtract",
+          "task": "What is the difference of the equations?"
+        },
+        "recognition": {
+          "label": "Factor",
+          "task": "Which two cases are there?"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "How many solutions does each case have?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many pairs are there if 2022 is replaced by 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-20": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "How far is a lower corner from the center?",
+    "check": "s is about 6.32, and the points are 3.16 and 9.49 away: 10 + 90 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top",
+          "task": "How far is the upper side from the center?"
+        },
+        "recognition": {
+          "label": "Corner",
+          "task": "Where is a lower corner?"
+        },
+        "carelessness": {
+          "label": "Circle",
+          "task": "Which equation does the radius give?",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the square in a half circle of radius 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-21": {
+    "practiceCard": "circle-basics",
+    "insight": "Which triangle do the straight edge and the small diameter form?",
+    "check": "The large half circle has the area π, twice the small one.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Triangle",
+          "task": "What are the sides of the right triangle?"
+        },
+        "recognition": {
+          "label": "Large",
+          "task": "What is the radius of the large half circle?"
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "What is the area of one half?",
+          "card": "circle-basics"
+        },
+        "timing": {
+          "label": "Double",
+          "task": "What is the total?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the perimeter of the logo?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-22": {
+    "insight": "Square twice and separate the part with √2.",
+    "check": "√(9 - 5.657) = 1.828 = 2.828 - 1.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "What do you get after squaring once?"
+        },
+        "recognition": {
+          "label": "Again",
+          "task": "Which part must be 0 after squaring twice?"
+        },
+        "carelessness": {
+          "label": "Cases",
+          "task": "What happens for y = 0 and for A = 0?"
+        },
+        "timing": {
+          "label": "Check",
+          "task": "Which pair fits the first equation?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is √(9 + √32) in simple form?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-23": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Choose the side of the smallest square as the unit.",
+    "check": "The two slopes are 2 and -1/2, so the angle at I is a right angle.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Slopes",
+          "task": "How steep are the two sides?"
+        },
+        "recognition": {
+          "label": "Base",
+          "task": "How long is FL?"
+        },
+        "carelessness": {
+          "label": "Height",
+          "task": "Which small triangle is similar to FIL?",
+          "card": "triangle-similarity"
+        },
+        "timing": {
+          "label": "Area",
+          "task": "What is the area in square units, and what is it in full?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of triangle HIJ?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-24": {
+    "practiceCard": "sfft",
+    "insight": "Add pq to make a product.",
+    "check": "For p = 2 and q = 3 we get y = 8 and x = 4, and y - x = 4 = 1 · 4.",
+    "diagnostic": {
+      "question": "Which step in finding y - x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "How can the equation be written as a product?",
+          "card": "sfft"
+        },
+        "recognition": {
+          "label": "Largest",
+          "task": "When is y largest?"
+        },
+        "carelessness": {
+          "label": "Subtract",
+          "task": "What is y - x?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the smallest possible value of y?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-ukmt-smc-25": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Cut the solid through PQ and the middle of RS.",
+    "check": "The value is about 25.6.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Middle",
+          "task": "How long are PM and QM?",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Section",
+          "task": "What is the area of triangle PQM?"
+        },
+        "carelessness": {
+          "label": "Pyramids",
+          "task": "What are the heights of the two parts?"
+        },
+        "timing": {
+          "label": "Volume",
+          "task": "What is the sum of the volumes?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the volume if all six edges are 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

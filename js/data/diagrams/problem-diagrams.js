@@ -12120,6 +12120,18 @@
     return planeFig({ pts: { O, A, B, C, D, E, F, t1: [0, s + 0.15] }, quiet: ["O", "A", "B", "C", "D", "E", "F", "t1"], polys: [["O A B C", ACC, ACCS], ["O D E F", DIM, "none", 1.6, "5 4"]], more: at => [dot(at(O), ACC, 3.5), txt(add(at(O), [0, 38]), "center", undefined, 13), txt(add(at([-h, 0]), [0, 4]), "start", undefined, 13), txt(add(at([h, 0]), [0, 4]), "end", undefined, 13)], cap: "The pad at the start and after the turn; one corner stays at the center.", ok: true }, 400, 220);
   })();
 
+  // ---- UKMT SMC 2020 to 2022 ----
+
+  PROB["2020-ukmt-smc-18"] = (() => {
+    const O = [0, 0], P = [3, 4];
+    return planeFig({ pts: { O, P, x0: [-3, 0], x1: [5, 0], y0: [0, -2.6], y1: [0, 5] }, quiet: ["O", "P", "x0", "x1", "y0", "y1"], circles: [[O, 2, ACC, 2]], segs: [["x0", "x1", FNT, 1.3], ["y0", "y1", FNT, 1.3]], more: at => [dot(at(O), ACC, 3), dot(at(P), DIM, 3.5), txt(add(at(P), [0, -12]), "(3, 4)", undefined, 13), txt(add(at(O), [24, 16]), "(0, 0)", undefined, 13), txt(add(at([-1.41, 1.41]), [-10, -8]), "C₃", undefined, 14)], cap: "The circle C₃ and the common center of the two other circles.", ok: true }, 330, 320);
+  })();
+
+  PROB["2021-ukmt-smc-22"] = (() => {
+    const O = [0, 0], A = onC(O, 2, 85), B = onC(O, 2, 85 + 150), C = onC(O, 2, 85 - 90 );
+    return planeFig({ pts: { A, B, C, O }, quiet: ["A", "B", "C", "O"], circles: [[O, 2, FNT, 1.6]], polys: [["A B C", ACC, "none"]], arcs: [["A", "B", "C", 26, "60°"], ["B", "C", "A", 30, "45°"], ["C", "A", "B", 26, "75°"]], more: at => [dot(at(O), DIM, 3)], cap: "A triangle in a circle with radius 2.", ok: true }, 330, 320);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
