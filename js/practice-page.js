@@ -609,6 +609,14 @@ window.AppPracticePage = function (app) {
     return `<select class="study-filter" data-study-type aria-label="Recommendation type">
       <option value="all">All resources</option><option value="topic">Topics</option><option value="card">Cards</option><option value="activity">Activities</option></select>`;
   }
+  // The top of Next steps: the key idea, whether or not a mistake is marked (owner, 2026-12-31), and a place
+  // for the recommendations that follow from the marked mistakes. Empty for a problem with no follow-up.
+  function guidanceHtml(slug) {
+    const guide = activity.guidanceFor(slug);
+    if (!guide) return "";
+    return (guide.insight ? `<p><strong>Key idea:</strong> ${escapeAttr(guide.insight)}</p>` : "") +
+      '<div data-review-guidance hidden></div>';
+  }
   function nextStepsHtml(p) {
     const cards = [...new Set([...p.mainCards, ...p.cards, ...p.alternateCards])].filter(id => BY_ID[id]);
     const paths = p.tree.map(id => [...app.topicPath(id)].reverse());
@@ -631,9 +639,10 @@ window.AppPracticePage = function (app) {
       ["Textbook sections to review", [...new Set(lessons.map(app.studyLessonLink))].slice(0, 3)],
       ["Additional practice", practice]
     ].filter(([, links]) => links.length);
-    if (!sections.length) return "";
+    const guidance = guidanceHtml(p.slug);
+    if (!sections.length && !guidance) return "";
     return `<div class="review-next chain-study"><h4 class="chain-study-h">Next steps</h4>
-      ${activity.guidanceFor(p.slug) ? '<div data-review-guidance hidden></div>' : ""}
+      ${guidance}
       ${sections.map(([label, links]) => `<div class="review-resource-group"><h5>${label}</h5>${resourceList(links)}</div>`).join("")}</div>`;
   }
   const FOLLOW_UP_PROMPTS = {
@@ -680,27 +689,27 @@ window.AppPracticePage = function (app) {
     if (reasons.includes("timing")) {
       items.push(`<a href="#/practice/retry/${problem.slug}">Try this problem again untimed</a>`);
     }
-    const recommendations = items.length
-      ? '<h5>Initial recommendations based on your selections</h5>' + resourceList(items)
-      : '';
-    return '<p><strong>Key idea:</strong> ' + escapeAttr(guide.insight) + '</p>' + recommendations;
+    return items.length ? "<h5>Initial recommendations based on your selections</h5>" + resourceList(items) : "";
   }
   function wireMistakeReview(panel, slug, {source, setId, initial}) {
     const details = panel.querySelector(".review-mistake");
-    if (!details) return;
     if (!window.MATH_REVIEW_GUIDANCE) {
-      // The follow-up questions are still on their way: build the panel again when they arrive.
+      // The key ideas and follow-up questions are still on their way: add the key idea, and build the
+      // panel again, when they arrive. A correct answer has a key idea but no panel.
       window.AppAssets.lateAssets("practice").then(() => {
         const next = panel.querySelector(".review-next");
-        if (!details.isConnected || !next || !activity.guidanceFor(slug)) return;
+        if (!next?.isConnected) return;
+        next.querySelector("h4").insertAdjacentHTML("afterend", guidanceHtml(slug));
+        renderMath(next);
+        if (!details || !activity.guidanceFor(slug)) return;
         const parts = "summary, button, input", at = [...details.querySelectorAll(parts)].indexOf(document.activeElement);
         const fresh = details.cloneNode(true);
         details.replaceWith(fresh);
-        next.querySelector("h4").insertAdjacentHTML("afterend", '<div data-review-guidance hidden></div>');
         wireMistakeReview(panel, slug, {source, setId});
         if (at >= 0) fresh.querySelectorAll(parts)[at]?.focus({preventScroll:true});
       }, () => {});
     }
+    if (!details) return;
     const buttons = [...details.querySelectorAll("[data-mistake-reason]")];
     const selection = details.querySelector("[data-mistake-selection]");
     const clear = details.querySelector(".review-mistake-clear");

@@ -487,10 +487,13 @@ async function checkAnchorReview(browser) {
   await panel.locator('[data-mistake-reason="starting"]').click();
   const next = page.locator('.review-next');
   const guidance = next.locator('[data-review-guidance]');
+  const keyIdea = next.getByText(/^Key idea:/);
+  assert.equal(await keyIdea.count(), 1, 'the key idea shows');
   await panel.locator('[data-mistake-reason="concept"]').click();
   const skill = panel.locator('[data-diagnosis="concept"]');
   await skill.click();
   await guidance.locator('a[href="#/f/triangle-congruence"]').waitFor();
+  assert.equal(await keyIdea.count(), 1, 'the key idea stays, once, after the follow-up is answered');
   await page.goto(base + '/#/arena');
   await page.locator('#arena-study .arena-study-row h4 a[href="#/f/triangle-congruence"]').waitFor();
   await page.goto(base + '/#/arena/review/anchor-review/1');
