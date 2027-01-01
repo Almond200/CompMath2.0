@@ -5753,7 +5753,7 @@
     (f.lens || []).forEach(([p, q, s, side = 1, d = 12]) => {
       const u = perp(norm(sub(G[q], G[p]))); parts.push(txt(add(add(mid(G[p], G[q]), mul(u, side * d)), [0, 4]), s, DIM, 12));
     });
-    parts.push(cap(W, H, f.cap + MM(f.ok)));
+    parts.push(cap(W, H, (f.cap || "") + MM(f.ok)));
     return wrap(W, H, parts);
   }
   // A triangle from its sides: B at the origin, C at (a, 0), A above.
