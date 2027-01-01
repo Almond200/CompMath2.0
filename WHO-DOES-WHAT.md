@@ -27,6 +27,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | The key idea always shows at the top of Next steps | CHANGELOG | 2027-01-01 |
 | Claude | The text inside the boxes of saved sets (Resume a set, Finished sets) | CHANGELOG | 2026-12-30 |
 | Claude | One rule for the hover boxes, boxes on links to textbook sections, rows of links as bullet lists | CHANGELOG | 2026-12-30 |
 | Claude | The accessibility check on GitHub, which failed now and then because it read a new tab too early | CHANGELOG | 2026-12-29 |
