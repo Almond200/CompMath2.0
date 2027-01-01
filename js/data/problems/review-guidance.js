@@ -13344,23 +13344,35 @@ window.MATH_REVIEW_GUIDANCE = {
     check: "Check each case against all three forbidden adjacencies and count swaps of distinct people."
   },
   "2018-pumac-division-b-geometry-2": {
-    insight: "A slice through the cone’s axis reveals a right triangle joining the sphere center, the base center and the base rim.",
-    practiceCard: "pythagorean-theorem",
-    steps: [
-      {
-        card: "pythagorean-theorem",
-        step: "Finding the base plane’s distance from the sphere center",
-        attempt: "I sketched the solids but could not find the height.",
-        tip: "Slice through the cone axis and draw a radius to the base rim."
-      },
-      {
-        card: "prism-pyramid-volumes",
-        step: "Using the cone height in its volume formula",
-        attempt: "I wrote the volume formula but used the center-to-base distance as the height.",
-        tip: "Measure from the apex to the base plane before substituting into the volume formula."
+    "practiceCard": "pythagorean-theorem",
+    "insight": "A cut through the axis of the cone shows a right triangle in the sphere.",
+    "check": "The height is about 11.2, less than the diameter 12 of the sphere.",
+    "diagnostic": {
+      "question": "Which step in finding the volume of the cone needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut",
+          "task": "Which right triangle has the radius of the sphere as its longest side?",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Side",
+          "task": "On which side of the center does the base lie?"
+        },
+        "concept": {
+          "label": "Volume",
+          "task": "Which height goes into the volume formula?",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the volume of the other cone, with the height less than 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
       }
-    ],
-    check: "Use the height condition to choose between the two possible base planes before computing the cone volume."
+    }
   },
   "2018-amc-10b-16": {
     insight: "A cube differs from its base by the product of three consecutive integers, so replacing every cube by its base preserves the sum modulo six.",
@@ -13382,23 +13394,35 @@ window.MATH_REVIEW_GUIDANCE = {
     check: "Write out the first two powers of 2 modulo 6 and check which residue belongs to an even exponent."
   },
   "2018-pumac-division-a-number-theory-1": {
-    insight: "The first power alternates in sign modulo 13, so look for the exponents where the second power cancels it.",
-    practiceCard: "cycle-hunting",
-    steps: [
-      {
-        card: "modular-basics",
-        step: "Reducing the two bases modulo thirteen",
-        attempt: "I tried computing the powers themselves.",
-        tip: "Replace 25 with minus one before examining its powers."
-      },
-      {
-        card: "cycle-hunting",
-        step: "Combining the two residue cycles",
-        attempt: "I listed residues but could not tell which exponents cancel.",
-        tip: "Align the two cycles by exponent and mark the positions where their sum is zero."
+    "practiceCard": "modular-basics",
+    "insight": "The powers of 25 only change their sign modulo 13.",
+    "check": "For n = 3 the sum is 15625 + 729 = 16354 = 13 · 1258.",
+    "diagnostic": {
+      "question": "Which step in finding the count needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reduce",
+          "task": "What are 25 and 9 modulo 13?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Cycles",
+          "task": "For which n do the two powers cancel?",
+          "card": "cycle-hunting"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many such n are there up to 2017?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many n make the difference of the two powers a multiple of 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
       }
-    ],
-    check: "Test the parity and the power cycle together, then check both endpoints of the resulting progression."
+    }
   },
   "2018-amc-10b-17": {
     diagnostic: {

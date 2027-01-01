@@ -248739,7 +248739,7 @@
   },
   "2018-pumac-division-b-geometry-2": {
     "subject": "geometry",
-    "verification": "Solved again and compared with the published answer, 30; a computer gives the same volume for both forms. The follow-up was read again and fits the solution.",
+    "verification": "Solved again and compared with the published answer, 30; a computer gives the same volume for both forms.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -248761,7 +248761,7 @@
   },
   "2018-pumac-division-a-number-theory-1": {
     "subject": "number theory",
-    "verification": "Solved again and compared with the published answer, 336; a computer counted 336 values of n. The follow-up was read again and fits the solution.",
+    "verification": "Solved again and compared with the published answer, 336; a computer counted 336 values of n.",
     "steps": {
       "solved": "done",
       "solution": "done",
