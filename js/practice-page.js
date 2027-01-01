@@ -614,7 +614,7 @@ window.AppPracticePage = function (app) {
   function guidanceHtml(slug) {
     const guide = activity.guidanceFor(slug);
     if (!guide) return "";
-    return (guide.insight ? `<p><strong>Key idea:</strong> ${escapeAttr(guide.insight)}</p>` : "") +
+    return (guide.insight ? `<div class="review-resource-group"><h5>Key idea</h5><p>${escapeAttr(guide.insight)}</p></div>` : "") +
       '<div data-review-guidance hidden></div>';
   }
   function nextStepsHtml(p) {
@@ -794,7 +794,7 @@ window.AppPracticePage = function (app) {
         for (const group of nextSteps.querySelectorAll(".review-resource-group")) {
           const items = [...group.querySelectorAll("li")];
           for (const item of items) item.hidden = recommended.has(item.querySelector("a")?.href);
-          group.hidden = items.every(item => item.hidden);
+          group.hidden = items.length > 0 && items.every(item => item.hidden);
         }
       }
       clear.hidden = reasons.length === 0;
