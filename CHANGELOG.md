@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**UKMT Intermediate Challenge 2018 and 2017: our own solutions (Claude, 2027-01-01; asked for by the owner).** The 50 problems of the UKMT Intermediate Mathematical Challenge 2018 and 2017 now have a solution in our own words, a follow-up for mistakes and a register entry. The questions stay on the linked papers. Nine problems have a figure of our own.
+
 **UKMT SMC 2020 to 2022: our own solutions (Claude, 2026-12-31; asked for by the owner).** 75 UKMT problems now have a solution in our own words, a Mark your mistake follow-up and a register entry. The questions stay on the linked papers. 2 of them have a figure of our own. No answer and no rating changed.
 
 **UKMT Intermediate Challenge 2020 and 2019: our own solutions (Claude, 2026-12-31; asked for by the owner).** The 50 problems of the UKMT Intermediate Mathematical Challenge 2020 and 2019 now have a solution in our own words, a follow-up for mistakes and a register entry. The questions stay on the linked papers. Eight problems have a figure of our own.
