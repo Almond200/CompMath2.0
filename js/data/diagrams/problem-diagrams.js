@@ -12132,6 +12132,23 @@
     return planeFig({ pts: { A, B, C, O }, quiet: ["A", "B", "C", "O"], circles: [[O, 2, FNT, 1.6]], polys: [["A B C", ACC, "none"]], arcs: [["A", "B", "C", 26, "60°"], ["B", "C", "A", 30, "45°"], ["C", "A", "B", 26, "75°"]], more: at => [dot(at(O), DIM, 3)], cap: "A triangle in a circle with radius 2.", ok: true }, 330, 320);
   })();
 
+  // ---- UKMT SMC 2023 to 2026 ----
+
+  PROB["2023-ukmt-smc-13"] = (() => {
+    const O = [0, 0], [P, Q, R, S, T] = [126, 54, -18, -90, -162].map(d => onC(O, 1, d)), U = lineInt(S, T, P, add(P, [0, -1]));
+    return planeFig({ pts: { P, Q, R, S, T, U }, polys: [["P Q R S T", DIM, "none"], ["P U T", ACC, ACCS]], right: [["P", "Q", "U"]], place: { P: [-8, -9], Q: [8, -9], R: [12, 4], S: [0, 17], T: [-12, 4], U: [-4, 16] }, cap: "The regular pentagon with the right angle at P.", ok: true }, 330, 310);
+  })();
+
+  PROB["2023-ukmt-smc-23"] = (() => {
+    const A = [0, 0], B = [3, 0], C = [3, 1], D = [0, 1], E = [5 / 3, 0], F = [4 / 3, 1], n = norm(sub(C, A)), k = sub(D, [1.5, 0.5]), t = (k[0] * n[0] + k[1] * n[1]) * 2, G = sub(D, mul(n, t));
+    return planeFig({ pts: { A, B, C, D, E, F, G }, quiet: ["A", "B", "C", "D", "E", "F", "G"], polys: [["E B C G F", ACC, ACCS]], segs: [["E", "A", FNT, 1.5, "5 4"], ["A", "D", FNT, 1.5, "5 4"], ["D", "F", FNT, 1.5, "5 4"], ["F", "C", DIM, 1.4, "5 4"], ["E", "C", DIM, 1.4, "5 4"]], more: at => [txt(add(at([0, 0.5]), [-10, 4]), "1", undefined, 13), txt(add(at([0.83, 0]), [0, 18]), "total length 3", undefined, 13)], cap: "The paper before the fold (dashed) and the pentagon after it.", ok: true }, 420, 230);
+  })();
+
+  PROB["2026-ukmt-smc-23"] = (() => {
+    const Q = [3, 17], P = [23, 17], S = [26, 0], R = [0, 0];
+    return planeFig({ pts: { P, Q, R, S }, polys: [["P Q R S", DIM, "none"]], segs: [["Q", "S", ACC, 2]], lens: [["Q", "P", "20", -1], ["R", "S", "26", 1], ["Q", "R", "n", -1], ["P", "S", "n", 1]], place: { Q: [-8, -8], P: [8, -8], R: [-8, 15], S: [8, 15] }, cap: "The trapezoid with the diagonal QS (not to scale).", ok: true }, 360, 290);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
