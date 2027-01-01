@@ -4,6 +4,8 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 
 **No stray word under a figure (Claude, 2027-01-01).** 84 of the newest solution figures, in MATHCOUNTS and UKMT, showed the word "undefined" where a caption would stand, because they have no caption. They now show none. `tools/check-diagrams.py` finds this kind of mistake from now on.
 
+**UKMT SMC 2023 to 2026: our own solutions (Claude, 2027-01-01; asked for by the owner).** 100 UKMT problems now have a solution in our own words, a Mark your mistake follow-up and a register entry. The questions stay on the linked papers. 3 of them have a figure of our own. No answer and no rating changed.
+
 **UKMT Intermediate Challenge 2016 and 2015: our own solutions (Claude, 2027-01-01; asked for by the owner).** The 50 problems of the UKMT Intermediate Mathematical Challenge 2016 and 2015 now have a solution in our own words, a follow-up for mistakes and a register entry. The questions stay on the linked papers. Eight problems have a figure of our own.
 
 **The key idea always shows (Claude, 2027-01-01; asked for by the owner).** In the review of a problem in Practice and Arena, Next steps now opens with the problem's key idea wherever one is written. Before, it showed only after a reason was picked under Mark your mistake, and went away again once the follow-up question was answered; a correct answer never showed it. Problems without a key idea look as before.
