@@ -14720,4 +14720,44 @@
     const x = Math.PI / 3 + Math.sqrt(3) / 2 - 1, O = [0, 0], A = [-1, x], B = [1, x], C = [1, x + 2], D = [-1, x + 2], h = Math.sqrt(3), P = [-1, h], Q = [1, h], M = [0, x];
     return planeFig({ pts: { O, A, B, C, D, P, Q, M }, quiet: ["A", "B", "C", "D", "P", "Q", "M"], circles: [[O, 2, DIM, 1.8]], polys: [["A B C D", DIM, "none"], ["O P Q", ACC, ACCS]], segs: [["O", "M", GLD, 2]], lens: [["P", "Q", "2", 1, 13], ["O", "P", "2", -1, 13], ["O", "Q", "2", 1, 13], ["O", "M", "x", 1, 6]], ok: eq(dist(O, P), 2) && eq(dist(P, Q), 2) }, 320, 360, 24);
   })();
+
+  PROB["2016-ukmt-imc-20"] = (() => {
+    const PL = q => `<path d="M${q.map(p => p.map(v => v.toFixed(1)).join(" ")).join("L")}" fill="none" stroke="${DIM}" stroke-width="1.8"/>`, seq = (c, a) => Array.from({ length: 61 }, (_, i) => onC(c, 5, a + 3 * i));
+    const O = [5, 0], U = [5, 8], M = [5, 4], P = [8, 4], Q = [2, 4];
+    return planeFig({ pts: { a: [0, 0], b: [10, 0], c: [10, 8], d: [0, 8], O, U, M, P, Q }, quiet: ["a", "b", "c", "d", "O", "U", "M", "P", "Q"], polys: [["a b c d", DIM, "none"], ["O P M", ACC, ACCS]], segs: [["Q", "M", GLD, 1.8], ["U", "M", FNT, 1.5, "5 4"]], lens: [["O", "P", "5", 1, 13], ["M", "P", "3", -1, 13], ["O", "M", "4", -1, 13]], right: [["M", "P", "O"]], more: at => [PL(seq(O, 0).map(at)), PL(seq(U, 180).map(at))], ok: eq(dist(O, P), 5) && eq(dist(U, P), 5) }, 400, 330, 22);
+  })();
+  PROB["2016-ukmt-imc-21"] = (() => {
+    const k = Math.SQRT1_2, w = 1 + 2 * k, pts = { a: [k, 0], b: [1 + k, 0], c: [w, k], d: [w, 1 + k], e: [1 + k, w], f: [k, w], g: [0, 1 + k], h: [0, k], p: [0, 0], q: [w, 0], r: [w, w], s: [0, w], m: [k, 1 + k], n: [1 + k, 1 + k] };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["p q r s", FNT, "none", 1.5, "5 4"], ["a b c d e f g h", DIM, "none"], ["g d e f", ACC, ACCS]], segs: [["f", "m", GLD, 1.6, "5 4"], ["e", "n", GLD, 1.6, "5 4"]], lens: [["f", "e", "1", -1, 13], ["g", "m", "k", 1, 13], ["n", "d", "k", 1, 13], ["f", "m", "k", -1, 11]], ok: eq(dist(pts.g, pts.f), 1) }, 340, 340, 26);
+  })();
+  PROB["2016-ukmt-imc-23"] = (() => {
+    const PL = q => `<path d="M${q.map(p => p.map(v => v.toFixed(1)).join(" ")).join("L")}" fill="none" stroke="${DIM}" stroke-width="2"/>`, R = Math.SQRT2, arc = t => Array.from({ length: 31 }, (_, i) => onC(onC([0, 0], 2, t), R, t + 135 + 3 * i));
+    const O = [0, 0], C = [2, 0], A = [1, 1], B = [1, -1], T = [2 - R, 0], M = [1, 0];
+    return planeFig({ pts: { O, C, A, B, T, M, D: [-1, 1], E: [-1, -1] }, quiet: ["A", "B", "T", "M", "D", "E"], circles: [[O, 2 - R, DIM, 2]], polys: [["A C B", ACC, ACCS], ["A D E B", FNT, "none", 1.5, "5 4"]], segs: [["O", "C", GLD, 2]], lens: [["A", "C", "√2", 1, 15], ["M", "C", "1", -1, 12]], more: at => [0, 90, 180, 270].map(t => PL(arc(t).map(at))), ok: eq(dist(A, C), R) && eq(dist(O, T) + R, 2) }, 420, 300, 24);
+  })();
+  PROB["2015-ukmt-imc-6"] = (() => {
+    const h = Math.sqrt(3) / 2, pts = { A: [0, 0], B: [2, 0], C: [1, 2 * h], p: [1, 0], q: [1.5, h], r: [0.5, h], O: [4, h] }, v = [0, 60, 120, 180, 240, 300].map(t => onC([4, h], 1, t)), polys = [["A B C", ACC, ACCS]];
+    v.forEach((x, i) => { pts["v" + i] = x; });
+    polys.push(["v0 v1 v2 v3 v4 v5", ACC, ACCS]);
+    return planeFig({ pts, quiet: Object.keys(pts), polys, segs: [["p", "q", DIM, 1.6], ["q", "r", DIM, 1.6], ["r", "p", DIM, 1.6], ["v0", "v3", DIM, 1.6], ["v1", "v4", DIM, 1.6], ["v2", "v5", DIM, 1.6]], ok: eq(dist(pts.p, pts.q), dist(pts.v0, pts.v1)) }, 420, 190, 18);
+  })();
+  PROB["2015-ukmt-imc-19"] = (() => {
+    const pts = { a: [0, 0], b: [11, 0], c: [11, 11], d: [0, 11], P: [1, 1], Q: [9, 2], R: [8, 8], S: [4, 7], a1: [1, 0], a2: [0, 1], b1: [9, 0], b2: [11, 2], c1: [11, 8], c2: [8, 11], d1: [0, 7], d2: [4, 11] };
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["a b c d", DIM, "none"], ["P Q R S", ACC, ACCS]], segs: [["a1", "P", DIM, 1.7], ["a2", "P", DIM, 1.7], ["b1", "Q", DIM, 1.7], ["b2", "Q", DIM, 1.7], ["c1", "R", DIM, 1.7], ["c2", "R", DIM, 1.7], ["d1", "S", DIM, 1.7], ["d2", "S", DIM, 1.7]], lens: [["a1", "b1", "8", 1, 14], ["b1", "b", "2", 1, 14], ["b2", "c1", "6", 1, 14], ["c1", "c", "3", 1, 14], ["d2", "c2", "4", -1, 14], ["d", "d2", "4", -1, 14], ["a2", "d1", "6", -1, 14], ["a", "a1", "1", 1, 14]], ok: eq(dist(pts.b1, pts.Q), 2) }, 360, 360, 34);
+  })();
+  PROB["2015-ukmt-imc-22"] = (() => {
+    const pts = { a: [0, 0], b: [12, 0], c: [12, 12], d: [0, 12] }, polys = [], put = (x, y) => { const n = "s" + polys.length + "_"; [[1, 0], [0, 1], [-1, 0], [0, -1]].forEach((q, i) => { pts[n + i] = [x + q[0], y + q[1]]; }); polys.push([[0, 1, 2, 3].map(i => n + i).join(" "), ACC, ACCS, 1.5]); };
+    for (let i = 0; i < 5; i++) { put(1 + i, 7 + i); put(7 + i, 11 - i); put(11 - i, 5 - i); put(5 - i, 1 + i); }
+    [[2, 6], [6, 10], [10, 6], [6, 2]].forEach(q => put(...q));
+    Object.assign(pts, { m0: [0, 12], m1: [5, 12], m2: [7, 12] });
+    return planeFig({ pts, quiet: Object.keys(pts), polys: [["a b c d", DIM, "none"], ...polys], lens: [["m0", "m1", "5", -1, 13], ["m1", "m2", "2", -1, 13], ["m2", "c", "5", -1, 13]], ok: polys.length === 24 }, 340, 350, 28);
+  })();
+  PROB["2015-ukmt-imc-24"] = (() => {
+    const PL = q => `<path d="M${q.map(p => p.map(v => v.toFixed(1)).join(" ")).join("L")}" fill="none" stroke="${DIM}" stroke-width="1.8"/>`, S = [0, 0], T = [0, 13], U = [-13, 13], R = [-13, 0], P = [-5, 12], F = [-5, 0], a = [-13, 12], b = [-5, 13];
+    return planeFig({ pts: { S, T, U, R, P, F, a, b }, quiet: ["F", "a", "b"], polys: [["R S T U", DIM, "none"], ["S P F", ACC, ACCS]], segs: [["a", "P", GLD, 1.8], ["P", "b", GLD, 1.8]], lens: [["a", "P", "8", 1, 14], ["P", "b", "1", -1, 9], ["P", "S", "s", -1, 13], ["P", "F", "s − 1", 1, 24], ["F", "S", "s − 8", 1, 15]], right: [["F", "S", "P"]], place: { P: [16, 9] }, more: at => [PL(Array.from({ length: 46 }, (_, i) => at(onC(S, 13, 90 + 2 * i))))], ok: eq(dist(S, P), 13) }, 380, 380, 34);
+  })();
+  PROB["2015-ukmt-imc-25"] = (() => {
+    const A = [0, 0], B = [6, 6], C = [10, 0], P = add(B, mul(sub(A, B), 0.25)), Q = add(C, mul(sub(B, C), 0.25)), R = [2.5, 0];
+    return planeFig({ pts: { A, B, C, P, Q, R }, quiet: ["P", "Q", "R"], polys: [["A B C", DIM, "none"], ["R C Q", DIM, "none"], ["B P Q", DIM, "none"]], more: (at, k, G) => [poly([G.A, G.P, G.Q, G.R], ACC, 2, ACCS), txt(add(at(mul(add(add(B, P), Q), 1 / 3)), [0, 4]), "3/16", DIM, 13), txt(add(at(mul(add(add(C, R), Q), 1 / 3)), [4, 5]), "3/16", DIM, 13)], ok: eq(dist(B, P) * 4, dist(A, B)) }, 420, 290, 28);
+  })();
 })();

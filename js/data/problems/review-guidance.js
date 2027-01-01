@@ -412587,5 +412587,1413 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2016-ukmt-imc-1": {
+    "insight": "Take away the 2000 first, then the 16.",
+    "check": "4086 + 2016 = 6102.",
+    "diagnostic": {
+      "question": "Which step in subtracting in two steps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "6102 − 2000 = 4102."
+        },
+        "carelessness": {
+          "label": "Then",
+          "task": "4102 − 16 = 4086."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 7102 − 2017?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-2": {
+    "insight": "Compare the distances from 1, not the fractions.",
+    "check": "Each distance has the top 1, and the largest bottom is 11.",
+    "diagnostic": {
+      "question": "Which step in writing the distance from 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distances",
+          "task": "1/8, 1/7, 1/10, 1/11, 1/10."
+        },
+        "carelessness": {
+          "label": "Smallest",
+          "task": "1/11."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 12/11 or 10/11 closer to 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-3": {
+    "insight": "The values are small enough to test one by one.",
+    "check": "41 and 61 have no divisor 2, 3, 5 or 7.",
+    "diagnostic": {
+      "question": "Which step in testing each value for prime divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Values",
+          "task": "5, 13, 25, 41, 61."
+        },
+        "carelessness": {
+          "label": "Not prime",
+          "task": "Only 25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 6² + 7² a prime?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-4": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "The number of days must be a multiple of 5 and of 7.",
+    "check": "35 is 7 cakes and 5 weeks later.",
+    "diagnostic": {
+      "question": "Which step in using both rhythms, 5 days and 7 days needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cakes",
+          "task": "Multiples of 5."
+        },
+        "recognition": {
+          "label": "Thursdays",
+          "task": "Multiples of 7."
+        },
+        "carelessness": {
+          "label": "Both",
+          "task": "35.",
+          "card": "lcm-common-multiples"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "After how many days if the cake is baked every sixth day?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-5": {
+    "insight": "The second sign gives half the way as a number.",
+    "check": "2 · 200 − 7 = 393.",
+    "diagnostic": {
+      "question": "Which step in subtracting before doubling needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Second sign",
+          "task": "196 and 1/2 miles left."
+        },
+        "carelessness": {
+          "label": "Double",
+          "task": "393."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the way if the second sign comes 5 miles later?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-6": {
+    "insight": "The difference between the two parts is a third of all.",
+    "check": "12 goats and 24 sheep.",
+    "diagnostic": {
+      "question": "Which step in seeing that the difference is one third needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Parts",
+          "task": "1/3 and 2/3."
+        },
+        "recognition": {
+          "label": "Difference",
+          "task": "1/3 is 12."
+        },
+        "carelessness": {
+          "label": "All",
+          "task": "3 · 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there if a quarter are goats?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-7": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Use the inside angles at the two notches.",
+    "check": "27 + 24 + 23 + 26 = 100 and 100 = 75 + 25.",
+    "diagnostic": {
+      "question": "Which step in turning the outside angles into inside angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Hexagon",
+          "task": "720°.",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Notches",
+          "task": "285° and 360° − x."
+        },
+        "carelessness": {
+          "label": "Equation",
+          "task": "745 − x = 720."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is x if the angle of 75° becomes 80°?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-8": {
+    "insight": "Move the decimal points so that both products share a factor.",
+    "check": "2.017 · 2016 is about 4066 and the other product about 2049.",
+    "diagnostic": {
+      "question": "Which step in moving the decimal point needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rewrite",
+          "task": "10.16 · 201.7 = 1016 · 2.017."
+        },
+        "recognition": {
+          "label": "Factor out",
+          "task": "2016 − 1016 = 1000."
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "2017."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 3.5 · 78 + 35 · 2.2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-9": {
+    "insight": "Go from seconds to a minute to an hour.",
+    "check": "5.5/19.6 · 3.6 is about 1.01.",
+    "diagnostic": {
+      "question": "Which step in changing seconds to hours needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Minute",
+          "task": "About 16.5 m."
+        },
+        "recognition": {
+          "label": "Hour",
+          "task": "About 990 m."
+        },
+        "carelessness": {
+          "label": "Kilometers",
+          "task": "About 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long would he need for 100 m?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-10": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Two neighboring angles that add up to 180° show parallel sides.",
+    "check": "A kite needs two equal angles, and here all four are different.",
+    "diagnostic": {
+      "question": "Which step in using neighboring angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle sum",
+          "task": "12x = 360.",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Angles",
+          "task": "30°, 150°, 60°, 120°."
+        },
+        "carelessness": {
+          "label": "Parallel",
+          "task": "30 + 150 = 180 and 60 + 120 = 180."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which shape has the angles x, 2x, x, 2x in order?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-11": {
+    "insight": "The eight squares in the row form a ring, and half a ring further is the opposite face.",
+    "check": "Third place and 4 more is the seventh place, D.",
+    "diagnostic": {
+      "question": "Which step in counting four places along the belt needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Belt",
+          "task": "8 squares in a ring."
+        },
+        "recognition": {
+          "label": "Opposite",
+          "task": "4 places further."
+        },
+        "carelessness": {
+          "label": "From P",
+          "task": "D."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which face is opposite to B?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-12": {
+    "insight": "Half the sum, plus and minus half the difference, gives the two numbers.",
+    "check": "(49 − 4)/4 = 45/4.",
+    "diagnostic": {
+      "question": "Which step in finding the two numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Numbers",
+          "task": "4.5 and 2.5."
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "11.25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product if the difference is 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-13": {
+    "insight": "The corner circles belong to two sides, so they count twice.",
+    "check": "Corners 6, 3, 7, 4, 1, 5, 2 clockwise from the top work, for example 6 + 10 + 3 = 19.",
+    "diagnostic": {
+      "question": "Which step in counting the corner numbers twice needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "The numbers 8 to 14 have the sum 77."
+        },
+        "recognition": {
+          "label": "Corners",
+          "task": "Twice 28."
+        },
+        "carelessness": {
+          "label": "Each total",
+          "task": "133 ÷ 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the total if 1 to 7 are in the middles and 8 to 14 at the corners?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-14": {
+    "insight": "Nobody counts as their own brother or sister.",
+    "check": "A brother has 4 brothers and 6 sisters, and 6 is 50% more than 4.",
+    "diagnostic": {
+      "question": "Which step in leaving each child out of their own count needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Family",
+          "task": "n boys and n + 1 girls."
+        },
+        "recognition": {
+          "label": "Brother",
+          "task": "n + 1 = 3/2 · (n − 1)."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "n = 5, 11 children."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are there if each brother has twice as many sisters as brothers?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-15": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Draw the radius to an upper corner of the square.",
+    "check": "4/5 + 1/5 = 1.",
+    "diagnostic": {
+      "question": "Which step in drawing the radius to the corner needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Symmetry",
+          "task": "The center halves the side."
+        },
+        "recognition": {
+          "label": "Right triangle",
+          "task": "Legs s/2 and s, hypotenuse 1.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "s² = 4/5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the largest square in a whole circle of radius 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-16": {
+    "insight": "Compare the powers of 2 and 3 with those of 24.",
+    "check": "The first three have only 2².",
+    "diagnostic": {
+      "question": "Which step in factoring 24 first needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "24 = 2³ · 3."
+        },
+        "carelessness": {
+          "label": "Test",
+          "task": "Only the last has 2³."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many of them are divisible by 36?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-17": {
+    "practiceCard": "circle-basics",
+    "insight": "The square of the radius is halfway between the other two squares.",
+    "check": "100 − 4 = 96 = 196 − 100.",
+    "diagnostic": {
+      "question": "Which step in using the squares of the radii needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rings",
+          "task": "r² − 4 and 196 − r².",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Equal",
+          "task": "r² = 100."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the radius if the circles have radii 1 cm and 7 cm?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-18": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "By Pythagoras the largest square is half of the total.",
+    "check": "18 + 18 + 36 = 72.",
+    "diagnostic": {
+      "question": "Which step in using Pythagoras for the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Largest square",
+          "task": "36.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Small squares",
+          "task": "18 each."
+        },
+        "carelessness": {
+          "label": "Triangle",
+          "task": "18 ÷ 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is the longest side?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-19": {
+    "practiceCard": "mean-median-mode",
+    "insight": "One very large number is needed to lift the mean to 10, above the two nines.",
+    "check": "1 + 2 + 7 + 9 + 9 + 32 = 60.",
+    "diagnostic": {
+      "question": "Which step in leaving room for a large number above the nines needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Nines",
+          "task": "At least two, above the median.",
+          "card": "mean-median-mode"
+        },
+        "concept": {
+          "label": "Up to 5",
+          "task": "No room for a larger number."
+        },
+        "carelessness": {
+          "label": "Six",
+          "task": "1, 2, 7, 9, 9, 32."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest possible integer in a list of six?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-20": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Join a center to a crossing point and use the height halfway.",
+    "check": "3² + 4² = 5².",
+    "diagnostic": {
+      "question": "Which step in finding the right triangle with a radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Centers",
+          "task": "8 apart, radius 5."
+        },
+        "recognition": {
+          "label": "Right triangle",
+          "task": "4 and 5 give 3.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Width",
+          "task": "2 · 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How high is the overlap in the middle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-21": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Complete the octagon to a square and measure all with the leg of the corner triangle.",
+    "check": "k is about 0.707: trapezoid 1.207, octagon 4.828.",
+    "diagnostic": {
+      "question": "Which step in adding the corner triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corners",
+          "task": "Legs k with 2k² = 1.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "Trapezoid",
+          "task": "k + 1/2."
+        },
+        "carelessness": {
+          "label": "Octagon",
+          "task": "2 + 4k."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What part of the octagon is the rectangle in the middle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-22": {
+    "practiceCard": "truth-tellers-logic",
+    "insight": "Count the liars that can sit between two people who tell the truth.",
+    "check": "In T L L each liar sits next to one person who tells the truth, so what they say is false.",
+    "diagnostic": {
+      "question": "Which step in finding how many liars fit between needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Truth",
+          "task": "Two liars beside them.",
+          "card": "truth-tellers-logic"
+        },
+        "recognition": {
+          "label": "Gaps",
+          "task": "1 or 2 liars."
+        },
+        "carelessness": {
+          "label": "Extremes",
+          "task": "1008 and 672."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the difference for a circle of 12 people?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-23": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Find the center of an arc, outside the square.",
+    "check": "2 − 1.414 = 0.586, less than 1.",
+    "diagnostic": {
+      "question": "Which step in finding the center of the arc needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Arc",
+          "task": "Radius √2, center 1 outside the square.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Centers",
+          "task": "OC = 1 + 1 = 2."
+        },
+        "carelessness": {
+          "label": "Touching",
+          "task": "2 − √2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area between the arcs, with the small circle included?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-24": {
+    "practiceCard": "work-rates",
+    "insight": "Add the parts of the way done in one second.",
+    "check": "In 36 seconds: 36/60 + 36/90 = 0.6 + 0.4 = 1.",
+    "diagnostic": {
+      "question": "Which step in adding speeds, not times needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Per second",
+          "task": "1/60 and 1/90.",
+          "card": "work-rates"
+        },
+        "recognition": {
+          "label": "Together",
+          "task": "1/36."
+        },
+        "carelessness": {
+          "label": "Time",
+          "task": "36 seconds."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long does she need if she walks twice as fast?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-ukmt-imc-25": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "Find how many triangles belong to one hexagon.",
+    "check": "1/13 is about 0.077.",
+    "diagnostic": {
+      "question": "Which step in counting the triangles for one hexagon needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting sides",
+          "task": "2 triangles for each hexagon."
+        },
+        "recognition": {
+          "label": "Areas",
+          "task": "Hexagon 24, triangle 1.",
+          "card": "regular-hexagon-area"
+        },
+        "carelessness": {
+          "label": "Fraction",
+          "task": "2/26."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What fraction is black if the triangles have the same side as the hexagons and fill whole sides?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-1": {
+    "insight": "Work from left to right and keep the places apart.",
+    "check": "1.03 − 0.204 = 0.826.",
+    "diagnostic": {
+      "question": "Which step in lining up the decimal places needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "0.8, then 0.83."
+        },
+        "carelessness": {
+          "label": "Last step",
+          "task": "0.826."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is 1 − 0.3 + 0.05 − 0.007?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-2": {
+    "insight": "Round the time to 12 minutes.",
+    "check": "12 · 130 = 1560.",
+    "diagnostic": {
+      "question": "Which step in rounding 11 minutes 57 seconds needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Time",
+          "task": "About 12 minutes."
+        },
+        "carelessness": {
+          "label": "Divide",
+          "task": "About 131."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "About how many steps is that in 10 seconds?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-3": {
+    "insight": "A half of a third is a product of fractions.",
+    "check": "1/6 + 1/12 = 1/4 and 1/4 + 1/20 = 3/10.",
+    "diagnostic": {
+      "question": "Which step in multiplying for each \"of\" needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Products",
+          "task": "1/6, 1/12, 1/20."
+        },
+        "recognition": {
+          "label": "Common bottom",
+          "task": "10/60 + 5/60 + 3/60."
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "18/60 = 3/10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is it with a fifth of a sixth added?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-4": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Follow the sides of the pentagon and add up the turns.",
+    "check": "At the right corner: 18 + 108 + 54 = 180.",
+    "diagnostic": {
+      "question": "Which step in following the turns of the pentagon needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turns",
+          "task": "72° at each corner.",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Second side",
+          "task": "144° from the level."
+        },
+        "carelessness": {
+          "label": "Upright",
+          "task": "144 − 90."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle between the lower right side of the pentagon and the square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-5": {
+    "practiceCard": "exponent-laws",
+    "insight": "An even exponent always gives a square, and so does a square as the base.",
+    "check": "1, 81, 64 and 25 are the squares of 1, 9, 8 and 5.",
+    "diagnostic": {
+      "question": "Which step in looking at the exponents first needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even exponents",
+          "task": "A, C and E are squares.",
+          "card": "exponent-laws"
+        },
+        "recognition": {
+          "label": "Base 4",
+          "task": "4³ = 8²."
+        },
+        "carelessness": {
+          "label": "Left over",
+          "task": "2⁵ = 32."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 9 to the 5th power a square?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-6": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "Cut both shapes into equal small triangles.",
+    "check": "With sides 2 and 1 both perimeters are 6.",
+    "diagnostic": {
+      "question": "Which step in cutting both into the same triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "2 and 1."
+        },
+        "recognition": {
+          "label": "Small triangles",
+          "task": "4 and 6.",
+          "card": "regular-hexagon-area"
+        },
+        "carelessness": {
+          "label": "Ratio",
+          "task": "2 to 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the ratio if the two shapes have sides of the same length?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-7": {
+    "practiceCard": "eulers-polyhedron-formula",
+    "insight": "Three edges on the ground and three that go to the top.",
+    "check": "4 − 6 + 4 = 2.",
+    "diagnostic": {
+      "question": "Which step in counting the edges at the bottom and at the top needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Vertices",
+          "task": "4."
+        },
+        "recognition": {
+          "label": "Edges",
+          "task": "3 + 3 = 6.",
+          "card": "eulers-polyhedron-formula"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "24."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the product for a cube?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-8": {
+    "insight": "One away from a multiple of 10 means the last digit 1 or 9.",
+    "check": "49 = 50 − 1 and 81 = 80 + 1.",
+    "diagnostic": {
+      "question": "Which step in looking at the last digit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Last digit",
+          "task": "1 or 9."
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "49 and 81."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many three-digit squares below 400 do the same?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-9": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "The marked angles are the outside angles, each of them twice.",
+    "check": "The inside angles have 540° together: 2 · (5 · 180 − 540) = 720.",
+    "diagnostic": {
+      "question": "Which step in seeing outside angles in pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Each corner",
+          "task": "Two equal outside angles."
+        },
+        "recognition": {
+          "label": "One round",
+          "task": "360°.",
+          "card": "polygon-angle-sums"
+        },
+        "carelessness": {
+          "label": "Twice",
+          "task": "720."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the sum for a hexagon?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-10": {
+    "insight": "The number has exactly two factors 2.",
+    "check": "4 · 3 = 12 leaves 4, and so does 4 · 5 = 20.",
+    "diagnostic": {
+      "question": "Which step in using that the other factors are odd needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Twos",
+          "task": "4 times an odd number."
+        },
+        "carelessness": {
+          "label": "Remainder",
+          "task": "8k + 4 leaves 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the remainder when it is divided by 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-11": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Turn the mean into a sum, then make the others small.",
+    "check": "1 + 2 + 18 = 21.",
+    "diagnostic": {
+      "question": "Which step in choosing two different small numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "21.",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "Smallest others",
+          "task": "1 and 2."
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "18."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest of four different positive integers with the mean 7?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-12": {
+    "insight": "Look for the place where a step does not change the color.",
+    "check": "Each bottom square at the edge has three black neighbors and one white one, across the edge.",
+    "diagnostic": {
+      "question": "Which step in finding the edge where the color stays needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Colors",
+          "task": "Only the front edge of the box keeps the color."
+        },
+        "recognition": {
+          "label": "Time",
+          "task": "Two steps to the edge, one across, one left."
+        },
+        "carelessness": {
+          "label": "End",
+          "task": "3 black squares on each side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many black squares are possible after three steps?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-13": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "The two triangles have the same height, so only the sum of their bases counts.",
+    "check": "The shaded part is half of the rectangle, 42 ÷ 2.",
+    "diagnostic": {
+      "question": "Which step in adding the two bases needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Height",
+          "task": "3 for both."
+        },
+        "recognition": {
+          "label": "Bases",
+          "task": "14 together."
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "1/2 · 14 · 3.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area with three such triangles in a row?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-14": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Adding the mean to a list leaves the mean as it is.",
+    "check": "8, 44, 26: the sum is 78 and the mean 26 again.",
+    "diagnostic": {
+      "question": "Which step in seeing that all later terms are equal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Third term",
+          "task": "The mean of the first two.",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "Later terms",
+          "task": "All equal to the third."
+        },
+        "carelessness": {
+          "label": "Second term",
+          "task": "52 − 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the second term if the tenth is 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-15": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Neighboring stripes have the same slope, so they differ by a rectangle.",
+    "check": "The stripes are 24, 72, 120, 168, 216 and 264, with the sum 864 = 72 · 24/2.",
+    "diagnostic": {
+      "question": "Which step in comparing two neighboring stripes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Stripe",
+          "task": "12 wide.",
+          "card": "similar-figures-ratios"
+        },
+        "recognition": {
+          "label": "Drop",
+          "task": "4 for each stripe."
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "12 · 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the difference with 4 stripes?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-16": {
+    "insight": "A product is prime only if one factor is 1.",
+    "check": "2 + 1, 2 · 1 and 2 ÷ 1 are prime.",
+    "diagnostic": {
+      "question": "Which step in starting with the product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Prime only for n = 1."
+        },
+        "concept": {
+          "label": "All four",
+          "task": "Not possible with m − 1, m and m + 1."
+        },
+        "carelessness": {
+          "label": "Three",
+          "task": "m = 2, n = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many are prime for m = 3 and n = 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-17": {
+    "practiceCard": "handshakes-diagonals",
+    "insight": "Each join uses two edges of panels.",
+    "check": "60 vertices − 90 edges + 32 faces = 2.",
+    "diagnostic": {
+      "question": "Which step in counting every join twice needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Edges of panels",
+          "task": "60 + 120 = 180."
+        },
+        "carelessness": {
+          "label": "Joins",
+          "task": "180 ÷ 2.",
+          "card": "handshakes-diagonals"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "At how many of these joins do two hexagons meet?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-18": {
+    "insight": "Compare the two loads, and the box cancels.",
+    "check": "From 10 and 20 to 20 and 30 to 40 and 50: 3, 4.8, 8.4.",
+    "diagnostic": {
+      "question": "Which step in subtracting the two loads needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Difference",
+          "task": "20 plates and 20 cups are 3.6 kg."
+        },
+        "recognition": {
+          "label": "Half",
+          "task": "1.8 kg."
+        },
+        "carelessness": {
+          "label": "First load",
+          "task": "4.8 − 1.8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What do the box, 30 plates and 40 cups weigh?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-19": {
+    "practiceCard": "trapezoid-parallelogram-areas",
+    "insight": "Take the squares and the four trapezoids away from the large square.",
+    "check": "30 + 56 + 35 = 121.",
+    "diagnostic": {
+      "question": "Which step in using trapezoids along the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squares",
+          "task": "121 and 30."
+        },
+        "recognition": {
+          "label": "Trapezoids",
+          "task": "12 + 15 + 14 + 15 = 56.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "35."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if all four small squares have the side 3 cm?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-20": {
+    "practiceCard": "permutations-combinations",
+    "insight": "The last character is fixed, so it adds no choice.",
+    "check": "90 pairs of digits for each letter.",
+    "diagnostic": {
+      "question": "Which step in seeing that the last digit is not free needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Letter",
+          "task": "3."
+        },
+        "recognition": {
+          "label": "Digits",
+          "task": "10 · 9.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Product",
+          "task": "270."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many codes are there if the two digits may be equal?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-21": {
+    "insight": "The overlap belongs to both rectangles but counts once in the total.",
+    "check": "With A = 9: X = 2, total 16, and 2 is an eighth of 16.",
+    "diagnostic": {
+      "question": "Which step in taking the overlap away once needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Total",
+          "task": "2A − X."
+        },
+        "recognition": {
+          "label": "Equation",
+          "task": "8X = 2A − X."
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "X = 2A/9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What fraction is it if the overlap is a fifth of the total?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-22": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Use half a diagonal of a small square as the unit.",
+    "check": "24 · 2 = 48 and 3 · 48 = 144.",
+    "diagnostic": {
+      "question": "Which step in measuring in half diagonals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Count",
+          "task": "24 small squares."
+        },
+        "recognition": {
+          "label": "Small square",
+          "task": "Area 2.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Large square",
+          "task": "12 · 12 = 144."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What fraction is the white part in the middle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-23": {
+    "insight": "Count how many arrangements come before, letter by letter.",
+    "check": "The last ones after UKIMC are UKMCI, UKMIC and the six with UM: 112 + 8 = 120.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements before needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Order",
+          "task": "C, I, K, M, U."
+        },
+        "recognition": {
+          "label": "Before",
+          "task": "96 + 12 + 2 + 1 = 111."
+        },
+        "carelessness": {
+          "label": "Position",
+          "task": "112."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which arrangement is in position 100?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-24": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "P is as far from S as the corners T and R are.",
+    "check": "12² + 5² = 13².",
+    "diagnostic": {
+      "question": "Which step in using the distance from S to P needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Radius",
+          "task": "SP = s."
+        },
+        "recognition": {
+          "label": "Right triangle",
+          "task": "Legs s − 1 and s − 8.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Solve",
+          "task": "s = 13, since 5 is too small."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the side if P is 2 units from TU and 9 from RU?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-ukmt-imc-25": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "A triangle at a corner takes the product of the two side fractions.",
+    "check": "The third such triangle at A has 3/16, and the inner triangle 7/16: together 10/16.",
+    "diagnostic": {
+      "question": "Which step in multiplying the fractions of the two sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At B",
+          "task": "1/4 · 3/4 = 3/16.",
+          "card": "same-base-area-ratio"
+        },
+        "recognition": {
+          "label": "At C",
+          "task": "3/16."
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "10/16 = 5/8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What fraction is the triangle of the three marked points?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
