@@ -17,7 +17,6 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | Our own solutions for the link-only Math Prize for Girls and UKMT Senior papers (the solutions for HMMT, BMT, AHSME, Duke, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, ARML, BmMT, MBMT, Calgary Junior, Lehigh and UMD are done) | `claude/solutions-a` | 2026-12-27 | In progress |
 | Claude | The rules for working on a problem put straight, and the repairs of the rules audit | `claude/project-thread-0izu94` | 2026-12-27 | Finished |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
@@ -26,6 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Solutions, first part: HMMT, BMT, AHSME, Duke, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, ARML, BmMT, MBMT, Calgary Junior, Lehigh, UMD, Math Prize for Girls and UKMT Senior | CHANGELOG | 2027-01-01 |
 | Claude | Solutions, second part: PUMaC, SMT, Pascal, Cayley, Fermat, Utah, Columbus State, the AMC and AIME review, MATHCOUNTS, UKMT Junior and Intermediate | 918 to 1068 | 2027-01-01 |
 | Claude | The key idea always shows at the top of Next steps | CHANGELOG | 2027-01-01 |
 | Claude | The text inside the boxes of saved sets (Resume a set, Finished sets) | CHANGELOG | 2026-12-30 |

@@ -12149,6 +12149,18 @@
     return planeFig({ pts: { P, Q, R, S }, polys: [["P Q R S", DIM, "none"]], segs: [["Q", "S", ACC, 2]], lens: [["Q", "P", "20", -1], ["R", "S", "26", 1], ["Q", "R", "n", -1], ["P", "S", "n", 1]], place: { Q: [-8, -8], P: [8, -8], R: [-8, 15], S: [8, 15] }, cap: "The trapezoid with the diagonal QS (not to scale).", ok: true }, 360, 290);
   })();
 
+  // ---- last look ----
+
+  PROB["2015-bmt-geometry-10"] = (() => {
+    const L = Math.sqrt(21), B = [0, 0], C = [L, 0], cb = (16 + 21 - 25) / (8 * L), A = [4 * cb, 4 * Math.sqrt(1 - cb * cb)], F = lerp(B, A, 0.25), E = lerp(C, A, 0.4), d = 2 * Math.sqrt(10) - L, D = [d, 0], r = ((F[0] - d) ** 2 + F[1] ** 2) / (2 * F[1]);
+    return planeFig({ pts: { A, B, C, D, E, F }, circles: [[[d, r], r, FNT, 1.6]], polys: [["A B C", DIM, "none"], ["D E F", ACC, "none"]], place: { A: [0, -10], B: [-9, 14], C: [9, 14], D: [0, 18], E: [13, -4], F: [-13, -4] }, cap: "The circle through E and F touches BC at D.", ok: true }, 360, 330);
+  })();
+
+  PROB["2018-pumac-division-b-geometry-2"] = (() => {
+    const O = [0, 0], h = 3 * Math.sqrt(3), V = [0, 6], M = [0, -h], P = [-3, -h], Q = [3, -h];
+    return planeFig({ pts: { O, V, M, P, Q }, quiet: ["V", "M", "P", "Q", "O"], circles: [[O, 6, FNT, 1.8]], polys: [["P V Q", ACC, ACCS]], segs: [["V", "M", DIM, 1.4, "5 4"]], lens: [["M", "Q", "3", 1]], more: at => [dot(at(O), DIM, 3.5)], cap: "A cut through the axis of the cone; the dot is the center of the sphere with radius 6.", ok: true }, 320, 320);
+  })();
+
   // ==== end: CMIMC to UMD ====
 
   PROB["2025-pumac-division-a-geometry-4"] = PROB["2025-pumac-division-b-geometry-6"] = (() => {
