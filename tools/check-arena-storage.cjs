@@ -487,7 +487,7 @@ async function checkAnchorReview(browser) {
   await panel.locator('[data-mistake-reason="starting"]').click();
   const next = page.locator('.review-next');
   const guidance = next.locator('[data-review-guidance]');
-  const keyIdea = next.getByText(/^Key idea:/);
+  const keyIdea = next.getByRole('heading', {name:'Key idea', exact:true});
   assert.equal(await keyIdea.count(), 1, 'the key idea shows');
   await panel.locator('[data-mistake-reason="concept"]').click();
   const skill = panel.locator('[data-diagnosis="concept"]');
