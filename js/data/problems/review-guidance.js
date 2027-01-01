@@ -13344,23 +13344,35 @@ window.MATH_REVIEW_GUIDANCE = {
     check: "Check each case against all three forbidden adjacencies and count swaps of distinct people."
   },
   "2018-pumac-division-b-geometry-2": {
-    insight: "A slice through the cone’s axis reveals a right triangle joining the sphere center, the base center and the base rim.",
-    practiceCard: "pythagorean-theorem",
-    steps: [
-      {
-        card: "pythagorean-theorem",
-        step: "Finding the base plane’s distance from the sphere center",
-        attempt: "I sketched the solids but could not find the height.",
-        tip: "Slice through the cone axis and draw a radius to the base rim."
-      },
-      {
-        card: "prism-pyramid-volumes",
-        step: "Using the cone height in its volume formula",
-        attempt: "I wrote the volume formula but used the center-to-base distance as the height.",
-        tip: "Measure from the apex to the base plane before substituting into the volume formula."
+    "practiceCard": "pythagorean-theorem",
+    "insight": "A cut through the axis of the cone shows a right triangle in the sphere.",
+    "check": "The height is about 11.2, less than the diameter 12 of the sphere.",
+    "diagnostic": {
+      "question": "Which step in finding the volume of the cone needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut",
+          "task": "Which right triangle has the radius of the sphere as its longest side?",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Side",
+          "task": "On which side of the center does the base lie?"
+        },
+        "concept": {
+          "label": "Volume",
+          "task": "Which height goes into the volume formula?",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the volume of the other cone, with the height less than 6?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
       }
-    ],
-    check: "Use the height condition to choose between the two possible base planes before computing the cone volume."
+    }
   },
   "2018-amc-10b-16": {
     insight: "A cube differs from its base by the product of three consecutive integers, so replacing every cube by its base preserves the sum modulo six.",
@@ -13382,23 +13394,35 @@ window.MATH_REVIEW_GUIDANCE = {
     check: "Write out the first two powers of 2 modulo 6 and check which residue belongs to an even exponent."
   },
   "2018-pumac-division-a-number-theory-1": {
-    insight: "The first power alternates in sign modulo 13, so look for the exponents where the second power cancels it.",
-    practiceCard: "cycle-hunting",
-    steps: [
-      {
-        card: "modular-basics",
-        step: "Reducing the two bases modulo thirteen",
-        attempt: "I tried computing the powers themselves.",
-        tip: "Replace 25 with minus one before examining its powers."
-      },
-      {
-        card: "cycle-hunting",
-        step: "Combining the two residue cycles",
-        attempt: "I listed residues but could not tell which exponents cancel.",
-        tip: "Align the two cycles by exponent and mark the positions where their sum is zero."
+    "practiceCard": "modular-basics",
+    "insight": "The powers of 25 only change their sign modulo 13.",
+    "check": "For n = 3 the sum is 15625 + 729 = 16354 = 13 · 1258.",
+    "diagnostic": {
+      "question": "Which step in finding the count needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reduce",
+          "task": "What are 25 and 9 modulo 13?",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Cycles",
+          "task": "For which n do the two powers cancel?",
+          "card": "cycle-hunting"
+        },
+        "carelessness": {
+          "label": "Count",
+          "task": "How many such n are there up to 2017?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many n make the difference of the two powers a multiple of 13?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
       }
-    ],
-    check: "Test the parity and the power cycle together, then check both endpoints of the resulting progression."
+    }
   },
   "2018-amc-10b-17": {
     diagnostic: {
@@ -416873,6 +416897,421 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "How many ways are there for the diagram with side-length 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-february-geometry-1": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Ask how many angles can be large at the same time.",
+    "check": "With the angles 119.9, 119.9, 119.9 and 0.3 only one angle is below 119.9.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest d needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "What is left for the fourth angle if three are 120° or more?",
+          "card": "polygon-angle-sums"
+        },
+        "recognition": {
+          "label": "Two",
+          "task": "Why are at least two angles below 120°?",
+          "card": "pigeonhole"
+        },
+        "carelessness": {
+          "label": "Smaller",
+          "task": "Which quadrilateral shows that no smaller d works?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the answer for pentagons and at least two angles?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-february-geometry-2": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "The three pieces have the same height.",
+    "check": "With t = 1/2 the rectangle is 1.5 by 0.866, and its diagonal is 1.732.",
+    "diagnostic": {
+      "question": "Which step in finding BD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Areas",
+          "task": "How does E divide the side AB?",
+          "card": "triangle-area-standard"
+        },
+        "recognition": {
+          "label": "Similar",
+          "task": "Which right triangles are similar?",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Use EF",
+          "task": "What is EF in terms of t?",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the angle between the diagonal and the longer side?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-february-geometry-3": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Draw the circle of points P for a few positions of X.",
+    "check": "The full last circle has 3.14, and the region has 3.83.",
+    "diagnostic": {
+      "question": "Which step in finding the area of S needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circles",
+          "task": "Which curve do the points P form for one X?"
+        },
+        "recognition": {
+          "label": "Tangents",
+          "task": "Which two lines do all circles touch?",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Kite",
+          "task": "How long are the tangents from A to the last circle?",
+          "card": "tangent-facts"
+        },
+        "timing": {
+          "label": "Sector",
+          "task": "Which part of the last circle is left?",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area if AX = PX · √2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-february-geometry-4": {
+    "practiceCard": "parallelogram-area",
+    "insight": "Compare the two parallelograms: what do they share?",
+    "check": "λ = 1/6: [AGB] = 12 and [CGB] = 2, with the difference 10.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Share",
+          "task": "What do the areas say about B and C?",
+          "card": "parallelogram-area"
+        },
+        "recognition": {
+          "label": "Similar",
+          "task": "How does G divide the segments AC and BD?",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Equation",
+          "task": "Which two values can the ratio have?",
+          "card": "same-base-area-ratio"
+        },
+        "timing": {
+          "label": "Hexagon",
+          "task": "Which triangles are added to the parallelogram?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the hexagon in the other case?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-february-geometry-5": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Which special line is BD for the circle?",
+    "check": "The areas are about 1.207 and 0.207.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "Which two angles at A, B and C are equal?",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "Tangent",
+          "task": "Why is BD a tangent?",
+          "card": "tangent-chord-angle"
+        },
+        "carelessness": {
+          "label": "Length",
+          "task": "How long are BD and BC?",
+          "card": "tangent-facts"
+        },
+        "timing": {
+          "label": "Height",
+          "task": "How far is BC from the center?",
+          "card": "chord-length"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the length of AB in the acute case, squared?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-february-geometry-6": {
+    "practiceCard": "tangent-circles",
+    "insight": "Work with the centers of the disks only.",
+    "check": "The long shape has its end centers 2 + 2√3 apart, so the radius is 1 + √3 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding R - r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Centers",
+          "task": "What do you know about the distances of the centers?",
+          "card": "tangent-circles"
+        },
+        "recognition": {
+          "label": "Smallest",
+          "task": "Why can't all centers be less than 2 away from a point?",
+          "card": "proof-by-contradiction"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "How far can B be from the middle of AD?",
+          "card": "midsegment-theorem"
+        },
+        "timing": {
+          "label": "Shape",
+          "task": "Which arrangement reaches this distance?",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are r and R for four disks in a ring?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-february-geometry-8": {
+    "practiceCard": "coordinate-bash",
+    "insight": "Put BC on the x-axis with its middle at the origin.",
+    "check": "q = 1.714 and p = 1.786: AB + AC = 2.857 + 2.143 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Where are O and H?",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "Middle",
+          "task": "When is the middle of OH on BC?",
+          "card": "distance-midpoint"
+        },
+        "carelessness": {
+          "label": "Ellipse",
+          "task": "Which curve does the perimeter give for A?",
+          "card": "ellipse-properties"
+        },
+        "timing": {
+          "label": "Area",
+          "task": "What is the height, and what is the area?",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What are AB and AC?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-february-geometry-9": {
+    "practiceCard": "plane-cross-section",
+    "insight": "Use the symmetry of the plane and one unknown slope.",
+    "check": "PQ² = 1 + 49 = 50 and QR² = 25 + 25 = 50.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Plane",
+          "task": "What is the equation of the plane?",
+          "card": "plane-cross-section"
+        },
+        "recognition": {
+          "label": "Equal",
+          "task": "Which equation do the equal sides give?",
+          "card": "distance-3d"
+        },
+        "carelessness": {
+          "label": "Slope",
+          "task": "Why is a = 7 the only solution?"
+        },
+        "timing": {
+          "label": "Project",
+          "task": "What is the area seen from above, and how is it tilted?",
+          "card": "projected-area-cosine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is AP?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-february-geometry-10": {
+    "practiceCard": "triangle-13-14-15",
+    "insight": "Find one rule for the new corners and use it nine times.",
+    "check": "On the way the two smaller hexagons have the areas 926 and 3956.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Place",
+          "task": "Where can you put the triangle so that all corners are whole numbers?",
+          "card": "triangle-13-14-15"
+        },
+        "recognition": {
+          "label": "Rule",
+          "task": "What are the two new corners of a square on a given side?",
+          "card": "rotation-90"
+        },
+        "carelessness": {
+          "label": "Repeat",
+          "task": "In which order are the nine squares built?",
+          "card": "squares-on-triangle-flanks"
+        },
+        "timing": {
+          "label": "Area",
+          "task": "How do you get the area from the corners?",
+          "card": "shoelace-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the area of the first hexagon for an equilateral triangle with side 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-geometry-6": {
+    "practiceCard": "trig-area",
+    "insight": "How large can the area be with two given sides?",
+    "check": "The best possible area with two sides 10 is 50, for a right angle.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bound",
+          "task": "What is the largest area for two given sides?",
+          "card": "trig-area"
+        },
+        "recognition": {
+          "label": "Third",
+          "task": "What is the area in terms of the third side?",
+          "card": "herons-formula"
+        },
+        "carelessness": {
+          "label": "Integer",
+          "task": "Which integer is the best third side?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the largest area if at most one side is greater than 5?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-discrete-math-8": {
+    "practiceCard": "conditional-probability",
+    "insight": "First pretend that every opponent is stronger.",
+    "check": "With 2 players the same formula gives 1/4 · (1 + 2) = 3/4, as it should.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Simple",
+          "task": "What is the probability if all opponents are stronger?"
+        },
+        "recognition": {
+          "label": "Meet",
+          "task": "How likely is a meeting with the lowest player in round j?",
+          "card": "conditional-probability"
+        },
+        "carelessness": {
+          "label": "Gain",
+          "task": "How does the meeting change the probability?"
+        },
+        "timing": {
+          "label": "Sum",
+          "task": "What is the sum over the ten rounds?",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is the probability that the lowest player wins?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-geometry-10": {
+    "practiceCard": "law-of-sines",
+    "insight": "How is the distance from D connected with the height above the tangent?",
+    "check": "Such a circle exists: with BD = 2√10 - √21 the squares of ED and FD are in the ratio 1.6.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Height",
+          "task": "What is XD² for a point X on the circle?"
+        },
+        "recognition": {
+          "label": "Ratio",
+          "task": "What are the heights of E and F above BC?"
+        },
+        "carelessness": {
+          "label": "Sines",
+          "task": "What is sin C divided by sin B?",
+          "card": "law-of-sines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How long is BC? (The angle at A is 60°.)"
         },
         "none": {
           "label": "None of these describes my difficulty."

@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The last 15 solutions have their follow-ups (Claude, 2027-01-01; asked for by the owner).** Fifteen problems from 2015 to 2019 (HMMT, BMT and PUMaC) had a solution but no review record, and 12 of them no follow-up (the three from PUMaC had one in an older form). They were solved again, their solutions are shorter now, and two have a new figure. Every problem that isn't voided now has a solution. In the review register, 286 Math Prize for Girls and UKMT Senior entries said that a textbook solution was read; the problems were in fact solved from the linked papers, and the entries now say so. No answer and no rating changed.
+
 **No stray word under a figure (Claude, 2027-01-01).** 84 of the newest solution figures, in MATHCOUNTS and UKMT, showed the word "undefined" where a caption would stand, because they have no caption. They now show none. `tools/check-diagrams.py` finds this kind of mistake from now on.
 
 **UKMT SMC 2023 to 2026: our own solutions (Claude, 2027-01-01; asked for by the owner).** 100 UKMT problems now have a solution in our own words, a Mark your mistake follow-up and a register entry. The questions stay on the linked papers. 3 of them have a figure of our own. No answer and no rating changed.
