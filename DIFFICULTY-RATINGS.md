@@ -4,7 +4,7 @@ Every problem has an Elo rating. Practice, the random problem, mocks, Arena, con
 
 ## How a rating is judged
 
-This is the whole rule (owner, 2026-12-27; points 3 and 4 changed 2027-01-02). It replaces every other method described in this file or in the audits.
+This is the whole rule (owner, 2026-12-27; points 3 and 4 changed 2027-01-01). It replaces every other method described in this file or in the audits.
 
 1. **There is one scale, the app's current one.** It began with LIVE's ratings of AMC and AIME problems, and every estimate and formula was fitted to it. A single LIVE number can still be wrong. A rating stays unless it is way off beside others in its contest and beside modern problems of the same kind.
 2. **Solve the problem first.** Then compare it with problems whose routes ask for about as much: what must be known, the hardest step to find, and the work after it. A loose description of a range ("What each range is like" below) helps when a comparison is vague. It never decides alone.
@@ -13,7 +13,7 @@ This is the whole rule (owner, 2026-12-27; points 3 and 4 changed 2027-01-02). I
    - a way of judging that first passed a test against real results, on problems it was not fitted to and at the same level. None has passed yet.
 
    Anything else that looks way off goes on the list in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md). Work on the ratings starts only when the owner asks. Once asked for, the agent decides by this rule and doesn't send a list first (owner, 2026-12-27). Record the old number, the new one and why, on every copy of the problem.
-4. **LIVE's ratings can be changed too, by the same rule** (owner, 2026-12-27; approved again 2027-01-02). The owner finds AMC problems rated too low and late AIME problems too high; that is a direction to test, not a number. None has been changed so far. `tools/import-live-ratings.py` still puts LIVE's value over any other, so teach it to keep a corrected rating before changing the first one. **Ratings from official solve counts stay fixed** (HMMT from 2010 on, and Lehigh's years with counts). LIVE's values are refreshed only when the owner asks, and what would change is shown first.
+4. **LIVE's ratings can be changed too, by the same rule** (owner, 2026-12-27; approved again 2027-01-01). The owner finds AMC problems rated too low and late AIME problems too high; that is a direction to test, not a number. None has been changed so far. `tools/import-live-ratings.py` still puts LIVE's value over any other, so teach it to keep a corrected rating before changing the first one. **Ratings from official solve counts stay fixed** (HMMT from 2010 on, and Lehigh's years with counts). LIVE's values are refreshed only when the owner asks, and what would change is shown first.
 5. **Moving a whole contest is the owner's decision.**
 
 A new problem has no old number: place it by step 2, close to trusted ratings at a similar place in a similar contest, since a number guessed from the solution alone comes out too low. Give a one-line reason. A rating that nobody has judged is recorded as not judged (CONVENTIONS §11, "Finishing a problem").
