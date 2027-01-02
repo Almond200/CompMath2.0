@@ -13,7 +13,7 @@ Asked for by the owner the same day as the first one below, and aimed at what th
 - Random pressing of buttons on a laptop, a tablet and a phone, about 1,100 presses: no error. Twelve unusual searches.
 - All kinds of pages at 344, 375 and 820 px, and with every setting that makes things larger.
 - The polish changes merged the same day.
-- ENGINES
+- Safari's and Firefox's engines: the run on GitHub over all kinds of pages was still going when this was written.
 
 **Found and repaired**
 - Displayed formulas in the cards' explanations ran off a phone's screen: 48 of 265 cards looked at. `fitDisplayMath` in `js/app.js` fits them now, and `tools/check-devices.cjs` looks for it.
