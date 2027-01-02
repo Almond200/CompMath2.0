@@ -13,11 +13,11 @@ Asked for by the owner the same day as the first one below, and aimed at what th
 - Random pressing of buttons on a laptop, a tablet and a phone, about 1,100 presses: no error. Twelve unusual searches.
 - All kinds of pages at 344, 375 and 820 px, and with every setting that makes things larger.
 - The polish changes merged the same day.
-- Safari's and Firefox's engines: the run on GitHub over all kinds of pages was still going when this was written.
+- Safari's and Firefox's engines, on GitHub: about 60 kinds of pages and a sample of cards, problems and lessons, at 1280 and 375 px and on paper, beside Chromium. `check-devices` and `check-math-tools` pass. One fault, the profile tables (repaired). Firefox's console notes a few formulas' hidden copies for screen readers as malformed; what is seen is right.
 
 **Found and repaired**
 - Displayed formulas in the cards' explanations ran off a phone's screen: 48 of 265 cards looked at. `fitDisplayMath` in `js/app.js` fits them now, and `tools/check-devices.cjs` looks for it.
-- At the largest text size on a phone, 28 of 88 cards, and the topic and contest pages, had a table wider than the screen.
+- At the largest text size on a phone, 28 of 88 cards, and the topic and contest pages, had a table wider than the screen. In windows of 641 to about 1000 px, and on paper in Safari's and Firefox's engines, the profile tables were up to 57 px too wide.
 - Draggable figures whose caption became false in some position: Ptolemy, the cyclic quadrilateral, Brahmagupta, Pick, the tangent and chord, the isogonal conjugate, the butterfly, Ceva, the Fermat point, and the angle of two chords or secants. `tools/check-math-tools.cjs` now drags these ten at random and compares the numbers.
 - The absolute value tool, the function grapher, the reflection principle, Fermat's little theorem and the modular inverse.
 - On paper: empty charts on topic and contest pages, pale text when printing from the dark theme, and folded contests missing from a printed card.
