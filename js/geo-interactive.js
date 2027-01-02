@@ -42,6 +42,24 @@
     if (d[1] > 1e-9) t = Math.min(t, (h - pad - A[1]) / d[1]); if (d[1] < -1e-9) t = Math.min(t, (pad - A[1]) / d[1]);
     return t; }
 
+  // Whether points on a circle follow one another in this order, clockwise on the screen, at least
+  // gap radians apart.
+  function inOrder(list, cen, gap) {
+    var turn = 0;
+    for (var i = 0; i < list.length; i++) {
+      var P = sub(list[i], cen), Q = sub(list[(i + 1) % list.length], cen), d = Math.atan2(Q[1], Q[0]) - Math.atan2(P[1], P[0]);
+      while (d < 0) d += 2 * Math.PI;
+      if (d < (gap || 0.12)) return false;
+      turn += d;
+    }
+    return turn < 2 * Math.PI + 1e-6;
+  }
+  // Whether P lies inside triangle ABC, and not right at a side.
+  function inTri(P, A, B, C) {
+    var w = function (X, Y, Z) { return (Y[0] - X[0]) * (Z[1] - X[1]) - (Y[1] - X[1]) * (Z[0] - X[0]); }, all = w(A, B, C);
+    return !!all && Math.min(w(P, B, C) / all, w(P, C, A) / all, w(P, A, B) / all) > 0.03;
+  }
+
   // ---- svg string builders ----
   var r1 = function (x) { return Math.round(x * 10) / 10; };
   function seg(a, b, cls) { return '<line x1="' + r1(a[0]) + '" y1="' + r1(a[1]) + '" x2="' + r1(b[0]) + '" y2="' + r1(b[1]) + '" class="' + (cls || "gl") + '"/>'; }
@@ -141,6 +159,9 @@
             Math.max(vy + 10, Math.min(vy + cfg.h - 10, xy[1]))];
       if (d && d.constrain) xy = d.constrain(xy, pts);
       if (tri && tri.indexOf(dragging) >= 0) { var next = {}; tri.forEach(function (k) { next[k] = pts[k]; }); next[dragging] = xy; if (flat(next)) return; }
+      // A drag that would leave the case the widget is about (corners in order around a circle, a point
+      // inside its triangle) stops at the last position where what the caption says is true.
+      if (cfg.valid) { var moved = {}; Object.keys(pts).forEach(function (k) { moved[k] = pts[k]; }); moved[dragging] = xy; if (!cfg.valid(moved)) return; }
       pts[dragging] = xy; redraw();
     });
     function end(e) { if (dragging) { try { svg.releasePointerCapture(e.pointerId); } catch (_) {} dragging = null; } }
@@ -585,8 +606,8 @@
   W["cevas-theorem"] = { mount: function (host) {
     mountGeo(host, {
       title: "Ceva",
-      hint: "Drag P.",
-      w: 420, h: 340,
+      hint: "Drag P inside the triangle, or a vertex.",
+      w: 420, h: 340, valid: function (q) { return inTri(q.P, q.A, q.B, q.C); },
       init: { A: [210, 60], B: [80, 285], C: [355, 275], P: [215, 200] },
       drag: { A: {}, B: {}, C: {}, P: {} },
       render: function (p) {
@@ -597,7 +618,7 @@
           dotS(D, "gd-gold", 3.5) + dotS(E, "gd-gold", 3.5) + dotS(F, "gd-gold", 3.5) +
           dotS(p.A, "gd") + dotS(p.B, "gd") + dotS(p.C, "gd") + dotS(p.P, "gd-grn", 5) +
           lbl(p.A, p.P, "A") + lbl(p.B, p.P, "B") + lbl(p.C, p.P, "C") + txt(add(p.P, [8, -6]), "P", "gt-grn");
-        return { body: body, caption: "(BD/DC)(CE/EA)(AF/FB) = <b>" + fmt(prod) + "</b> ≈ 1 for any interior point P, and that&rsquo;s exactly when the three cevians concur." };
+        return { body: body, caption: "(BD/DC)(CE/EA)(AF/FB) = <b>" + fmt(prod) + "</b> for every point P inside the triangle: the product is 1 exactly when the three cevians concur." };
       }
     });
   } };
@@ -789,8 +810,8 @@
     var cen = [215, 200], r = 140;
     mountGeo(host, {
       title: "Ptolemy",
-      hint: "Drag the corners.",
-      w: 430, h: 400,
+      hint: "Drag the corners; they stay on the circle, in the order A, B, C, D around it.",
+      w: 430, h: 400, valid: function (q) { return inOrder([q.A, q.B, q.C, q.D], cen); },
       init: { A: projectToCircle([90, 90], cen, r), B: projectToCircle([340, 90], cen, r), C: projectToCircle([350, 320], cen, r), D: projectToCircle([90, 320], cen, r) },
       drag: {
         A: { constrain: function (xy) { return projectToCircle(xy, cen, r); } },
@@ -834,9 +855,23 @@
           if (onB) { B++; marks += dotS(toScreen([x, y]), "gd-gold", 4); }
           else if (inPoly(x, y, poly)) { I++; marks += dotS(toScreen([x, y]), "gd-grn", 4); }
         }
+        // The theorem is about a simple polygon: no two edges may cross, touch or run back over each other.
+        var turn = function (a, b, c) { return Math.sign((b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0])); };
+        var simple = true, n = poly.length;
+        for (var s = 0; s < n; s++) {
+          var a0 = poly[s], a1 = poly[(s + 1) % n], a2 = poly[(s + 2) % n];
+          if (!turn(a0, a1, a2) && dot(sub(a0, a1), sub(a2, a1)) >= 0) simple = false;
+          for (var t = s + 2; t < n; t++) {
+            if (s === 0 && t === n - 1) continue;
+            var b0 = poly[t], b1 = poly[(t + 1) % n];
+            if (onSeg(b0[0], b0[1], a0, a1) || onSeg(b1[0], b1[1], a0, a1) || onSeg(a0[0], a0[1], b0, b1) || onSeg(a1[0], a1[1], b0, b1) ||
+                (turn(a0, a1, b0) * turn(a0, a1, b1) < 0 && turn(b0, b1, a0) * turn(b0, b1, a1) < 0)) simple = false;
+          }
+        }
         var area = Math.abs(sarea(keys.map(function (k) { return p[k]; }))) / (G * G);
         var body = grid + polyS(keys.map(function (k) { return p[k]; }), "gtri-fill") + marks +
           keys.map(function (k) { return dotS(p[k], "gd-acc", 5); }).join("");
+        if (!simple) return { body: body, caption: "Two edges cross or touch, so this is not a simple polygon and Pick&rsquo;s theorem says nothing about it. Drag a corner back to separate them." };
         return { body: body, caption: "Interior I = <b>" + I + "</b> (green), Boundary B = <b>" + B + "</b> (gold). &nbsp; I + B/2 − 1 = <b>" + (I + B / 2 - 1) + "</b> &nbsp;=&nbsp; Area = <b>" + Math.round(area * 100) / 100 + "</b>." };
       }
     });
@@ -901,12 +936,17 @@
       render: function (p) {
         var apexBC = equiApex(p.B, p.C, p.A), apexCA = equiApex(p.C, p.A, p.B);
         var Fp = lineInt(p.A, apexBC, p.B, apexCA), minSum = dist(p.A, apexBC);
+        // With an angle of 120° or more, the best point is that vertex itself.
+        var wide = [["A", "B", "C"], ["B", "C", "A"], ["C", "A", "B"]].filter(function (v) { return angleDeg(p[v[0]], p[v[1]], p[v[2]]) >= 120; })[0];
+        if (wide) { Fp = p[wide[0]]; minSum = dist(Fp, p[wide[1]]) + dist(Fp, p[wide[2]]); }
         var sum = dist(p.P, p.A) + dist(p.P, p.B) + dist(p.P, p.C);
         var body = polyS([p.A, p.B, p.C], "gtri") +
           seg(p.P, p.A, "gl-acc") + seg(p.P, p.B, "gl-acc") + seg(p.P, p.C, "gl-acc") +
           dotS(Fp, "gd-gold", 6) + dotS(p.A, "gd") + dotS(p.B, "gd") + dotS(p.C, "gd") + dotS(p.P, "gd-grn", 5) +
-          lbl(p.A, Fp, "A") + lbl(p.B, Fp, "B") + lbl(p.C, Fp, "C") + txt(add(Fp, [8, -6]), "F", "gt-gold") + txt(add(p.P, [8, 12]), "P", "gt-grn");
-        return { body: body, caption: "PA + PB + PC = <b>" + uL(sum) + "</b>. The minimum is <b>" + uL(minSum) + "</b>, reached at the Fermat point F (gold), where the three sides subtend 120° each (for triangles with all angles < 120°)." };
+          ["A", "B", "C"].map(function (k) { return lbl(p[k], centroid(p.A, p.B, p.C), k); }).join("") + txt(add(Fp, wide ? [10, 16] : [8, -6]), "F", "gt-gold") + txt(add(p.P, [8, 12]), "P", "gt-grn");
+        return { body: body, caption: "PA + PB + PC = <b>" + uL(sum) + "</b>. The minimum is <b>" + uL(minSum) + "</b>, reached at the Fermat point F (gold), " + (wide
+          ? "which is the vertex " + wide[0] + " here, because the angle there is 120° or more."
+          : "where the three sides subtend 120° each, since every angle of the triangle is under 120°.") };
       }
     });
   } };
@@ -954,8 +994,8 @@
     var cen = [215, 195], r = 140;
     mountGeo(host, {
       title: "Cyclic quadrilateral",
-      hint: "Drag the corners; they stay on the circle. Keep them in the order A, B, C, D around it.",
-      w: 430, h: 390,
+      hint: "Drag the corners; they stay on the circle, in the order A, B, C, D around it.",
+      w: 430, h: 390, valid: function (q) { return inOrder([q.A, q.B, q.C, q.D], cen); },
       init: { A: projectToCircle([100, 90], cen, r), B: projectToCircle([340, 110], cen, r), C: projectToCircle([350, 300], cen, r), D: projectToCircle([95, 300], cen, r) },
       drag: (function () { var d = {}; ["A", "B", "C", "D"].forEach(function (k) { d[k] = { constrain: function (xy) { return projectToCircle(xy, cen, r); } }; }); return d; })(),
       render: function (p) {
@@ -974,8 +1014,8 @@
     var cen = [215, 195], r = 135;
     mountGeo(host, {
       title: "Brahmagupta",
-      hint: "Drag the corners; they stay on the circle. Keep them in the order A, B, C, D around it.",
-      w: 430, h: 390,
+      hint: "Drag the corners; they stay on the circle, in the order A, B, C, D around it.",
+      w: 430, h: 390, valid: function (q) { return inOrder([q.A, q.B, q.C, q.D], cen); },
       init: { A: projectToCircle([110, 100], cen, r), B: projectToCircle([335, 110], cen, r), C: projectToCircle([350, 300], cen, r), D: projectToCircle([100, 300], cen, r) },
       drag: (function () { var d = {}; ["A", "B", "C", "D"].forEach(function (k) { d[k] = { constrain: function (xy) { return projectToCircle(xy, cen, r); } }; }); return d; })(),
       render: function (p) {
@@ -1283,20 +1323,21 @@
     var O = [210, 200], R = 135;
     mountGeo(host, {
       title: "Tangent-chord angle = inscribed angle in the alternate segment",
-      hint: "Drag T, A, and B; all three stay on the circle, with B on the far arc for the equal angles.",
-      w: 420, h: 390,
+      hint: "Drag T, A, and B; all three stay on the circle. The angle is measured to the gold half of the tangent, on the other side of TA from B.",
+      w: 420, h: 390, valid: function (q) { return Math.min(dist(q.T, q.A), dist(q.A, q.B), dist(q.B, q.T)) > 16; },
       init: { T: projectToCircle([210, 65], O, R), A: projectToCircle([345, 260], O, R), B: projectToCircle([80, 250], O, R) },
       drag: (function () { var d = {}; ["T", "A", "B"].forEach(function (k) { d[k] = { constrain: function (xy) { return projectToCircle(xy, O, R); } }; }); return d; })(),
       render: function (p) {
         ["T", "A", "B"].forEach(function (k) { p[k] = projectToCircle(p[k], O, R); });
         var tanDir = perp(sub(p.T, O)), tp1 = add(p.T, mul(norm(tanDir), 120)), tp2 = sub(p.T, mul(norm(tanDir), 120));
-        var chordDir = sub(p.A, p.T);
-        var tcAngle = Math.acos(Math.max(-1, Math.min(1, Math.abs(dot(norm(tanDir), norm(chordDir))))) ) * 180 / Math.PI;
+        // The equal angle opens away from B, so it is obtuse when B sits on the shorter arc TA.
+        var side = function (X) { return (p.A[0] - p.T[0]) * (X[1] - p.T[1]) - (p.A[1] - p.T[1]) * (X[0] - p.T[0]); };
+        var away = side(tp1) * side(p.B) < 0 ? tp1 : tp2, tcAngle = angleDeg(p.T, away, p.A);
         var insc = angleDeg(p.B, p.T, p.A);
-        var body = circ(O, R, "gc") + seg(tp1, tp2, "gl") + seg(p.T, p.A, "gl-acc") + seg(p.B, p.T, "gl-dash") + seg(p.B, p.A, "gl-dash") +
+        var body = circ(O, R, "gc") + seg(tp1, tp2, "gl") + seg(p.T, away, "gl-gold") + seg(p.T, p.A, "gl-acc") + seg(p.B, p.T, "gl-dash") + seg(p.B, p.A, "gl-dash") +
           dotS(O, "gd", 2) + dotS(p.T, "gd-gold", 5) + dotS(p.A, "gd-acc") + dotS(p.B, "gd-acc") +
           txt(add(p.T, [0, -12]), "T", "gt-gold") + lbl(p.A, O, "A", "gt-acc") + lbl(p.B, O, "B");
-        return { body: body, caption: "The angle between the tangent at T and chord TA is <b>" + fmt(tcAngle) + "°</b>, equal to the inscribed angle ∠TBA = <b>" + fmt(insc) + "°</b> in the alternate segment." };
+        return { body: body, caption: "The angle between the tangent at T (its gold half) and chord TA is <b>" + fmt(tcAngle) + "°</b>, equal to the inscribed angle ∠TBA = <b>" + fmt(insc) + "°</b> in the alternate segment." };
       }
     });
   } };
@@ -1333,9 +1374,10 @@
     var O = [215, 195], R = 150;
     mountGeo(host, {
       title: "Butterfly theorem",
-      hint: "Drag the four chord ends; they stay on the circle.",
-      w: 430, h: 390,
-      init: { P: projectToCircle([80, 120], O, R), Q: projectToCircle([360, 250], O, R), A: projectToCircle([120, 300], O, R), C: projectToCircle([330, 90], O, R) },
+      hint: "Drag P, Q, A or C; they stay on the circle, in the order P, A, C, Q around it.",
+      // A and C stay on the same side of PQ, which is the theorem's figure: then X and Y are on the chord.
+      w: 430, h: 390, valid: function (q) { return inOrder([q.P, q.A, q.C, q.Q], O, 0.2); },
+      init: { P: projectToCircle([75, 250], O, R), Q: projectToCircle([355, 250], O, R), A: projectToCircle([130, 75], O, R), C: projectToCircle([275, 50], O, R) },
       drag: (function () { var d = {}; ["P", "Q", "A", "C"].forEach(function (k) { d[k] = { constrain: function (xy) { return projectToCircle(xy, O, R); } }; }); return d; })(),
       render: function (p) {
         ["P", "Q", "A", "C"].forEach(function (k) { p[k] = projectToCircle(p[k], O, R); });
@@ -1346,8 +1388,9 @@
           seg(p.A, B, "gl-dash") + seg(p.C, D, "gl-dash") + seg(p.A, D, "gl-acc") + seg(B, p.C, "gl-acc") +
           dotS(M, "gd", 3) + dotS(X, "gd-gold", 4.5) + dotS(Y, "gd-gold", 4.5) +
           [p.A, B, p.C, D].map(function (q) { return dotS(q, "gd-acc", 3.5); }).join("") + dotS(p.P, "gd", 3) + dotS(p.Q, "gd", 3) +
+          lbl(p.P, O, "P") + lbl(p.Q, O, "Q") + lbl(p.A, O, "A") + lbl(B, O, "B") + lbl(p.C, O, "C") + lbl(D, O, "D") +
           txt(add(M, [0, 16]), "M") + txt(add(X, [0, -10]), "X", "gt-gold") + txt(add(Y, [0, -10]), "Y", "gt-gold");
-        return { body: body, caption: "M is the midpoint of chord PQ. Two chords through M make the &ldquo;wings&rdquo; meet PQ at X and Y with MX = <b>" + uL(dist(M, X)) + "</b> = MY = <b>" + uL(dist(M, Y)) + "</b>." };
+        return { body: body, caption: "M is the midpoint of chord PQ. Two chords AB and CD through M make the &ldquo;wings&rdquo; AD and BC, which meet PQ at X and Y with MX = <b>" + uL(dist(M, X)) + "</b> = MY = <b>" + uL(dist(M, Y)) + "</b>." };
       }
     });
   } };
@@ -1707,7 +1750,7 @@
     mountGeo(host, {
       title: "Chord angle",
       hint: "Drag the four endpoints.",
-      w: 440, h: 390,
+      w: 440, h: 390, valid: function (q) { return dist(q.A, q.B) > 16 && dist(q.C, q.D) > 16; },
       init: {
         A: projectToCircle([90, 100], O, R), B: projectToCircle([320, 300], O, R),
         C: projectToCircle([330, 100], O, R), D: projectToCircle([100, 300], O, R)
@@ -1716,17 +1759,23 @@
       render: function (p) {
         ["A", "B", "C", "D"].forEach(function (k) { p[k] = projectToCircle(p[k], O, R); });
         var P = lineInt(p.A, p.B, p.C, p.D);
-        function arcDeg(X, Y) { var a = Math.atan2(X[1] - O[1], X[0] - O[0]), b = Math.atan2(Y[1] - O[1], Y[0] - O[0]); var d = b - a; while (d < 0) d += 2 * Math.PI; while (d > 2 * Math.PI) d -= 2 * Math.PI; return d * 180 / Math.PI; }
-        var arcAC = Math.min(arcDeg(p.A, p.C), arcDeg(p.C, p.A));
-        var arcBD = Math.min(arcDeg(p.B, p.D), arcDeg(p.D, p.B));
-        var inside = dist(P, O) < R - 2;
+        function arcDeg(X, Y) { var d = Math.atan2(Y[1] - O[1], Y[0] - O[0]) - Math.atan2(X[1] - O[1], X[0] - O[0]); while (d < 0) d += 2 * Math.PI; return d * 180 / Math.PI; }
+        // The arcs that count are the ones with no other endpoint on them: AC and BD when the chords
+        // cross, and otherwise the two arcs between the chords, which are BC and DA if the order is A, B, C, D.
+        function arcClear(X, Y, Z) { return arcDeg(X, Z) < arcDeg(X, Y) ? arcDeg(Y, X) : arcDeg(X, Y); }
+        var inside = (arcDeg(p.A, p.C) < arcDeg(p.A, p.B)) !== (arcDeg(p.A, p.D) < arcDeg(p.A, p.B));
+        var swap = !inside && (arcDeg(p.A, p.C) < arcDeg(p.A, p.D)) === (arcDeg(p.A, p.B) < arcDeg(p.A, p.D));
+        var n1 = swap ? "BC" : "AC", n2 = swap ? "AD" : "BD";
+        var arc1 = swap ? arcClear(p.B, p.C, p.A) : arcClear(p.A, p.C, p.B), arc2 = swap ? arcClear(p.A, p.D, p.B) : arcClear(p.B, p.D, p.A);
         var body = circ(O, R, "gc") + seg(p.A, p.B, "gl-acc") + seg(p.C, p.D, "gl-gold") +
           dotS(O, "gd", 2.5) + dotS(P, "gd-grn", 5) +
           dotS(p.A, "gd-acc", 4) + dotS(p.B, "gd-acc", 4) + dotS(p.C, "gd-gold", 4) + dotS(p.D, "gd-gold", 4) +
-          lbl(p.A, O, "A", "gt-acc") + lbl(p.B, O, "B", "gt-acc") + lbl(p.C, O, "C", "gt-gold") + lbl(p.D, O, "D", "gt-gold");
+          lbl(p.A, O, "A", "gt-acc") + lbl(p.B, O, "B", "gt-acc") + lbl(p.C, O, "C", "gt-gold") + lbl(p.D, O, "D", "gt-gold") + txt(add(P, [8, -8]), "P", "gt-grn");
+        var arcs = fmt(arc1) + "° " + (inside ? "+" : "−") + " " + fmt(arc2) + "°";
         var cap = inside
-          ? "The chords meet inside: the angle at P is <b>half the sum</b> of the two intercepted arcs, ½(" + fmt(arcAC) + "° + " + fmt(arcBD) + "°) = <b>" + fmt((arcAC + arcBD) / 2) + "°</b>."
-          : "The lines meet outside: the angle at P is <b>half the difference</b> of the intercepted arcs, ½|" + fmt(arcAC) + "° − " + fmt(arcBD) + "°| = <b>" + fmt(Math.abs(arcAC - arcBD) / 2) + "°</b>.";
+          ? "The chords meet inside: the angle at P is <b>half the sum</b> of the two intercepted arcs, " + n1 + " and " + n2 + ": ½(" + arcs + ") = <b>" + fmt((arc1 + arc2) / 2) + "°</b>."
+          : Math.abs(arc1 - arc2) < 0.5 ? "The chords are parallel, so the lines never meet: the arcs " + n1 + " and " + n2 + " between them are equal."
+          : "The lines meet outside: the angle at P is <b>half the difference</b> of the two arcs between them, " + n1 + " and " + n2 + ": ½|" + arcs + "| = <b>" + fmt(Math.abs(arc1 - arc2) / 2) + "°</b>.";
         return { body: body, caption: cap + " Drag an endpoint until P crosses the circle to switch between the two rules." };
       }
     });
@@ -2148,8 +2197,8 @@
   W["isogonal-conjugate"] = { mount: function (host) {
     mountGeo(host, {
       title: "Isogonal conjugate",
-      hint: "Drag P, or the vertices. Reflecting AP, BP, CP in the angle bisectors at A, B, C gives three gold lines, and they always meet at one point P*.",
-      w: 420, h: 400, init: { A: [170, 70], B: [70, 320], C: [360, 310], P: [125, 262] }, drag: { A: {}, B: {}, C: {}, P: {} },
+      hint: "Drag P inside the triangle, or the vertices. Reflecting AP, BP, CP in the angle bisectors at A, B, C gives three gold lines, and they always meet at one point P*.",
+      w: 420, h: 400, valid: function (q) { return inTri(q.P, q.A, q.B, q.C); }, init: { A: [170, 70], B: [70, 320], C: [360, 310], P: [125, 262] }, drag: { A: {}, B: {}, C: {}, P: {} },
       render: function (p) {
         var A = p.A, B = p.B, C = p.C, a = dist(B, C), b = dist(C, A), c = dist(A, B);
         var x = Math.abs(sarea([p.P, B, C])), y = Math.abs(sarea([p.P, C, A])), z = Math.abs(sarea([p.P, A, B]));

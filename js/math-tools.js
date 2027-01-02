@@ -244,7 +244,7 @@
   function makeEval(expr) {
     // tokenize
     var s = expr.replace(/\s+/g, ""), i = 0;
-    function num() { var j = i; while (i < s.length && /[0-9.]/.test(s[i])) i++; return parseFloat(s.slice(j, i)); }
+    function num() { var j = i; while (i < s.length && /[0-9.]/.test(s[i])) i++; var t = s.slice(j, i); if (!/^(\d+\.?\d*|\.\d+)$/.test(t)) throw new Error("'" + t + "' is not a number"); return parseFloat(t); }
     var FUNCS = { sin: Math.sin, cos: Math.cos, tan: Math.tan, sqrt: Math.sqrt, abs: Math.abs, ln: Math.log, log: function (v) { return Math.log(v) / Math.LN10; }, exp: Math.exp };
     function parseE(x) {
       function atom() {
@@ -255,8 +255,19 @@
         if (name === "x") return x;
         if (name === "pi") return Math.PI;
         if (name === "e") return Math.E;
-        if (FUNCS[name]) { return FUNCS[name](unary()); }
+        if (FUNCS[name]) {
+          var pw = /^\^(\d+)/.exec(s.slice(i)); if (pw) i += pw[0].length;             // sin^2 x is (sin x)^2
+          var arg = FUNCS[name](argument()); return pw ? Math.pow(arg, +pw[1]) : arg;
+        }
         throw new Error(name ? "unknown '" + name + "'" : "unexpected '" + (s[i] || "end") + "'");
+      }
+      // What a function applies to: its bracket and no more, so sin(x)^2 is (sin x)^2; without a
+      // bracket, the product written right after it, so sin 2x is sin(2x).
+      function argument() {
+        if (s[i] === "(") return atom();
+        var v = unary();
+        while (/^(x|pi|e(?!xp))/.test(s.slice(i))) v *= powE();
+        return v;
       }
       // unary minus binds looser than ^, so -x^2 = -(x^2)
       function powE() { var b = atom(); if (s[i] === "^") { i++; return Math.pow(b, unary()); } return b; }
@@ -560,9 +571,29 @@
   // occurrence of x, walking from that leaf up to the root is exactly the list of
   // transformations, innermost first.
   W["abs-value-graphing"] = { mount: function (host) {
+    // A bar right after a complete operand can close the group it is in or open a new one: |2|x|-3| is
+    // |2|x| - 3|, and not |2| x |-3|. parse() tries the readings in turn and keeps the first with no absolute
+    // value of a plain number, or the first that can be read at all.
     function parse(src) {
-      var s2 = String(src).replace(/^\s*y\s*=/, "").replace(/\s+/g, "");
-      var i = 0, absDepth = 0;
+      var s2 = String(src).replace(/^\s*y\s*=/, "").replace(/\s+/g, ""), first = null, opens = [];
+      var plain = function (n) { return n.op !== "x" && (!n.a || plain(n.a)) && (!n.b || plain(n.b)); };
+      var odd = function (n) { return (n.op === "abs" && plain(n.a)) || !!(n.a && odd(n.a)) || !!(n.b && odd(n.b)); };
+      for (var tries = 0; tries < 300; tries++) {
+        var got = read(s2, opens), root = got.root;
+        if (root && !odd(root)) return root;
+        if (root && !first) first = root;
+        // the next reading: the last bar read as closing is read as opening
+        opens = got.opens; while (opens.length && opens[opens.length - 1]) opens.pop();
+        if (!opens.length) break;
+        opens[opens.length - 1] = true;
+      }
+      if (!first) throw 0;
+      return first;
+    }
+    // One reading. opens[k] says whether the k-th bar that could do either opens a group; past its end, they close.
+    function read(s2, given) {
+      var i = 0, absDepth = 0, opens = [];
+      var asked = -1;                // the last such bar: the callers above see it again after it is decided
       function peek() { return s2[i]; }
       function eat(c) { if (s2[i] === c) { i++; return true; } return false; }
       function expr() {
@@ -575,24 +606,21 @@
         for (;;) {
           if (eat("*")) { n = { op: "*", a: n, b: factor() }; continue; }
           if (eat("/")) { n = { op: "/", a: n, b: factor() }; continue; }
-          // Implicit multiplication: 2x, 3|x|, 2(x+1). A bar is ambiguous, so use position:
-          // here we sit just after a complete operand, and inside a |...| group that bar can
-          // only be the closer. Without this, the closing bar of |x| was read as the opening
-          // bar of a new factor and every expression failed to parse.
+          // Implicit multiplication: 2x, 3|x|, 2(x+1).
           var c = peek();
-          if (c === "|" && absDepth > 0) return n;
+          if (c === "|" && absDepth > 0) {
+            if (i !== asked) { asked = i; opens.push(!!given[opens.length]); }
+            if (!opens[opens.length - 1]) return n;
+          }
           if (c && (/[0-9.xX(|]/.test(c) || s2.substr(i, 4) === "sqrt")) { n = { op: "*", a: n, b: factor() }; continue; }
           return n;
         }
       }
       function factor() {
-        var n = unary();
+        if (eat("-")) return { op: "neg", a: factor() };      // looser than ^, so -x^2 is -(x^2)
+        var n = primary();
         if (eat("^")) n = { op: "^", a: n, b: factor() };
         return n;
-      }
-      function unary() {
-        if (eat("-")) return { op: "neg", a: unary() };
-        return primary();
       }
       function primary() {
         if (eat("(")) { var n = expr(); if (!eat(")")) throw 0; return n; }
@@ -600,14 +628,14 @@
         if (eat("|")) { absDepth++; var m = expr(); absDepth--; if (!eat("|")) throw 0; return { op: "abs", a: m }; }
         if (s2.substr(i, 4) === "sqrt") { i += 4; if (!eat("(")) throw 0; var q = expr(); if (!eat(")")) throw 0; return { op: "sqrt", a: q }; }
         if (peek() === "x" || peek() === "X") { i++; return { op: "x" }; }
-        var m2 = /^\d+(\.\d+)?/.exec(s2.slice(i));
+        var m2 = /^(\d+(\.\d+)?|\.\d+)/.exec(s2.slice(i));
         if (!m2) throw 0;
         i += m2[0].length;
         return { op: "num", v: parseFloat(m2[0]) };
       }
-      var root = expr();
-      if (i !== s2.length) throw 0;
-      return root;
+      var root = null;
+      try { root = expr(); if (i !== s2.length) root = null; } catch (e) { root = null; }
+      return { root: root, opens: opens };
     }
     function evalAt(n, x) {
       switch (n.op) {
@@ -636,7 +664,10 @@
         case "sqrt": return "\\sqrt{" + tex(n.a, 0) + "}";
         case "/": return "\\frac{" + tex(n.a, 0) + "}{" + tex(n.b, 0) + "}";
         case "^": return wrap(tex(n.a, 5) + "^{" + tex(n.b, 0) + "}", 4);
-        case "*": return wrap(tex(n.a, 2) + tex(n.b, 2), 2);
+        case "*":
+          var left = tex(n.a, 2), right = tex(n.b, 2);
+          if (right[0] === "-") right = "\\left(" + right + "\\right)";
+          return wrap(left + (/^\d/.test(right) ? " \\cdot " : "") + right, 2);
         default: return wrap(tex(n.a, P[n.op]) + " " + n.op + " " + tex(n.b, P[n.op] + 1), P[n.op]);
       }
     }
@@ -650,7 +681,12 @@
       if (!path || path === "many") return [root];
       return path.slice().reverse();            // x first, then each enclosing step
     }
+    function hasX(n) { return !!n && (n.op === "x" || hasX(n.a) || hasX(n.b)); }
     function describe(n) {
+      if (hasX(n.a) && hasX(n.b)) return "x appears more than once, so the whole graph is drawn in one step";
+      if (n.op === "-" && hasX(n.b)) return "subtracting from a constant flips the graph over the x-axis, then shifts it vertically";
+      if (n.op === "/" && hasX(n.b)) return "dividing by the previous graph turns each of its roots into a vertical asymptote";
+      if (n.op === "^" && hasX(n.b)) return "with x in the exponent, the graph grows or decays exponentially";
       switch (n.op) {
         case "x": return "start from x itself";
         case "abs": return "the bars fold everything below the axis up, adding a corner at each root";
@@ -752,22 +788,26 @@
       '<svg viewBox="0 0 380 270" class="tool-svg rp-svg"></svg><div class="tool-cap rp-cap"></div></div>';
     var svg = host.querySelector(".rp-svg"), cap = host.querySelector(".rp-cap");
 
-    // A path is bad when it ever reaches y = x + 1. Reflecting everything after the first
-    // such step swaps the remaining R and U moves, landing at (h-1, w+1).
+    function shuffled(w, h) {
+      var mv = [], i;
+      for (i = 0; i < w; i++) mv.push("R");
+      for (i = 0; i < h; i++) mv.push("U");
+      for (i = mv.length - 1; i > 0; i--) { var q = Math.floor(Math.random() * (i + 1)); var t = mv[i]; mv[i] = mv[q]; mv[q] = t; }
+      return mv;
+    }
+    // A path is bad when it ever reaches y = x + b. Below h = b there is none. Up to h = w + b, a random
+    // path to the mirrored end (h - b, w + b), reflected after its first touch, gives every bad path the
+    // same chance, however rare the bad ones are. Past that, the endpoint is beyond the barrier and every
+    // path is bad.
     function randomBad(w, h, bb) {
-      for (var tries = 0; tries < 400; tries++) {
-        var mv = [], i;
-        for (i = 0; i < w; i++) mv.push("R");
-        for (i = 0; i < h; i++) mv.push("U");
-        for (i = mv.length - 1; i > 0; i--) { var q = Math.floor(Math.random() * (i + 1)); var t = mv[i]; mv[i] = mv[q]; mv[q] = t; }
-        var x = 0, y = 0, hit = -1;
-        for (i = 0; i < mv.length; i++) {
-          if (mv[i] === "R") x++; else y++;
-          if (y === x + bb && hit === -1) hit = i;
-        }
-        if (hit !== -1) return { moves: mv, hit: hit };
+      if (h < bb) return null;
+      var past = h > w + bb, mv = past ? shuffled(w, h) : shuffled(h - bb, w + bb), x = 0, y = 0, hit = -1;
+      for (var i = 0; i < mv.length; i++) {
+        if (hit !== -1) { if (!past) mv[i] = mv[i] === "R" ? "U" : "R"; continue; }
+        if (mv[i] === "R") x++; else y++;
+        if (y === x + bb) hit = i;
       }
-      return null;
+      return { moves: mv, hit: hit, past: past };
     }
 
     function draw(newPath) {
@@ -806,17 +846,18 @@
           }
         }
         s2 += '<path d="' + d + '" class="fg-curve"/>';
-        s2 += '<path d="' + d2 + '" class="gl-gold" fill="none" stroke-dasharray="5 4"/>';
+        if (!st.past) s2 += '<path d="' + d2 + '" class="gl-gold" fill="none" stroke-dasharray="5 4"/>';
         s2 += '<circle cx="' + r2(X(0)) + '" cy="' + r2(Y(0)) + '" r="4" class="gd"/>';
         s2 += '<circle cx="' + r2(X(w)) + '" cy="' + r2(Y(h)) + '" r="4.5" class="gd-acc"/>';
-        s2 += '<circle cx="' + r2(X(st.hit >= 0 ? 0 : 0) + 0) + '" cy="0" r="0" class="gd"/>';
         var fx = 0, fy = 0;
         for (i = 0; i <= st.hit; i++) { if (st.moves[i] === "R") fx++; else fy++; }
         s2 += '<circle cx="' + r2(X(fx)) + '" cy="' + r2(Y(fy)) + '" r="4.5" class="gd-gold"/>';
-        s2 += '<circle cx="' + r2(X(rx)) + '" cy="' + r2(Y(ry)) + '" r="4.5" class="gd-gold"/>';
-        s2 += '<text x="' + r2(X(rx) + 7) + '" y="' + r2(Y(ry) - 5) + '" class="gt-gold" font-size="11">(' + rx + ', ' + ry + ')</text>';
+        if (!st.past) s2 += '<circle cx="' + r2(X(rx)) + '" cy="' + r2(Y(ry)) + '" r="4.5" class="gd-gold"/>';
+        if (!st.past) s2 += '<text x="' + r2(X(rx) + 7) + '" y="' + r2(Y(ry) - 5) + '" class="gt-gold" font-size="11">(' + rx + ', ' + ry + ')</text>';
         var good = nCr(w + h, h) - nCr(w + h, h - bb);
-        capMsg = "The solid path touches the barrier at the gold point; reflecting everything after that touch " +
+        capMsg = st.past ? "(" + w + ", " + h + ") lies beyond y = x + " + bb + ", so each of the " + nCr(w + h, h) + " paths to it must touch the barrier " +
+                 "(this one does so first at the gold point): there are <b>0</b> good paths."
+               : "The solid path touches the barrier at the gold point; reflecting everything after that touch " +
                  "(dashed) lands at (" + rx + ", " + ry + "), the mirror of (" + w + ", " + h + "). " +
                  "Bad paths correspond one-to-one with paths to that mirrored endpoint, so good paths = " +
                  "C(" + (w + h) + ", " + h + ") &minus; C(" + (w + h) + ", " + (h - bb) + ") = " +
@@ -998,8 +1039,8 @@
       if (!isPrime(p)) { out.innerHTML = '<div class="tool-cap"><b>' + p + "</b> is not prime, so Fermat&rsquo;s little theorem need not hold. (Powers can still be explored with the “powers mod m” tool.)</div>"; return; }
       var r = modpow(a, p - 1, p), ra = modpow(a, p, p);
       out.innerHTML =
-        '<div class="tool-sub">' + K(a + "^{" + (p - 1) + "} \\equiv " + r + " \\pmod{" + p + "}") + "</div>" +
-        '<div class="tool-cap">' + (a % p === 0 ? "Here p ∣ a, so aᵖ⁻¹ ≡ 0. " : "Since p ∤ a, aᵖ⁻¹ ≡ 1 (mod p). ") + "Always aᵖ ≡ a (mod p): " + a + "<sup>" + p + "</sup> ≡ " + ra + " ≡ " + ((a % p) + p) % p + ".</div>";
+        '<div class="tool-sub">' + K((a < 0 ? "(" + a + ")" : a) + "^{" + (p - 1) + "} \\equiv " + r + " \\pmod{" + p + "}") + "</div>" +
+        '<div class="tool-cap">' + (a % p === 0 ? "Here p ∣ a, so aᵖ⁻¹ ≡ 0. " : "Since p ∤ a, aᵖ⁻¹ ≡ 1 (mod p). ") + "Always aᵖ ≡ a (mod p): " + (a < 0 ? "(" + a + ")" : a) + "<sup>" + p + "</sup> ≡ " + ra + " ≡ " + ((a % p) + p) % p + ".</div>";
     }
     host.querySelector(".fl-go").addEventListener("click", run); wireEnter(host, ".fl-a,.fl-p", run); run();
   } };
@@ -1322,7 +1363,7 @@
       if (steps.length > 13) steps = steps.slice(0, 11).concat(["… " + (steps.length - 12) + " more steps …", steps[steps.length - 1]]);
       var prod = BigInt(ar) * BigInt(inv), quo = prod / BigInt(m);
       out.innerHTML =
-        '<div class="tool-sub">' + a + "<sup>−1</sup> ≡ <b>" + inv + "</b> (mod " + m + ")</div>" +
+        '<div class="tool-sub">' + (a < 0 ? "(" + a + ")" : a) + "<sup>−1</sup> ≡ <b>" + inv + "</b> (mod " + m + ")</div>" +
         '<div class="tool-fact">' + K(ar + " \\cdot " + inv + " = " + prod + " = " + quo + " \\cdot " + m + " + 1 \\equiv 1 \\pmod{" + m + "}") + "</div>" +
         '<div class="tool-cap">Euclid downward: ' + steps.join(" &nbsp;·&nbsp; ") + '. Back-substituting gives Bézout ' + ar + "·(" + e[1] + ") + " + m + "·(" + e[2] + ") = 1; reducing the coefficient of a mod " + m + " gives <b>" + inv + "</b>." +
         (isPrime(m) ? " Since m = " + m + " is prime, Fermat also gives a<sup>−1</sup> ≡ a<sup>m−2</sup> = " + ar + "<sup>" + (m - 2) + "</sup> ≡ " + modpow(ar, m - 2, m) + "." : "") + "</div>";
