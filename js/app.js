@@ -50,7 +50,7 @@
     get CT_YEARS() { return CT_YEARS; },
     get ctGroupsOf() { return ctGroupsOf; },
     get ctYearsOpen() { return ctYearsOpen; },
-    get currentTheme() { return currentTheme; },
+    get themeChoice() { return themeChoice; },
     get DB_TREE() { return DB_TREE; },
     get DENSITIES() { return DENSITIES; },
     get detailBodyHtml() { return detailBodyHtml; },
@@ -144,6 +144,7 @@
     get render() { return render; },
     get renderListSurface() { return renderListSurface; },
     get renderMath() { return renderMath; },
+    get toDisplayLatex() { return toDisplayLatex; },
     get renderTopicPracticeSet() { return renderTopicPracticeSet; },
     get resourceList() { return resourceList; },
     get runCommand() { return runCommand; },
@@ -437,6 +438,10 @@
   const NOTATIONS = ["sigma", "expanded"];
   const ANGLE_MODES = ["degrees", "radians"];
   const TEXT_SIZES = ["normal", "large", "larger"];
+  // The theme chosen: "light" (the default), "dark", or "device", which follows the device's own.
+  const THEMES = ["light", "dark", "device"], deviceDark = window.matchMedia("(prefers-color-scheme: dark)");
+  let themeChoice = "light";
+  try { const v = localStorage.getItem("theme"); if (THEMES.includes(v)) themeChoice = v; } catch (e) { /* ignore */ }
   // How many rows of a card's formulas a browsing card shows: 1, 2, 3, or all of them. A card's
   // own page always shows every form.
   const FORMULA_LINES = ["1", "2", "3", "all"];
@@ -802,8 +807,8 @@
     return out;
   }
 
-  // Matchable fragments of a latex string: the whole compact form plus each
-  // "="/comma-separated piece. Each fragment keeps a paren-less canonical form
+  // Matchable fragments of a latex string: the whole compact form, each formula in it, and each
+  // side of an "=". Each fragment keeps a paren-less canonical form
   // (cn) — \frac conversion inserts parens the user would never type — and a
   // variable-blind skeleton (s).
   function mathFragments(tex) {
@@ -816,9 +821,10 @@
       const cn = c.replace(/[()]/g, "");
       frags.push({ cn, s: skeletonOf(cn) });
     };
-    const compact = latexToCompact(tex);
-    compact.split(/[=,;]/).forEach(push);
-    push(compact);
+    // Formulas written beside or below each other (\\qquad, \\\\, \\iff) are separate pieces.
+    const lines = tex.split(/\\\\|\\q?quad\b|\\iff\b/).map(latexToCompact);
+    lines.forEach(line => { line.split("=").forEach(push); push(line); });
+    push(latexToCompact(tex));
     return frags;
   }
 
@@ -837,7 +843,8 @@
     if (!mf) return 0;
     let best = 0;
     for (const f of entry.mathFrags) {
-      if (f.cn === mf.qcn) best = Math.max(best, 60);
+      // A whole formula typed exactly as the card has it outweighs the loose words around it.
+      if (f.cn === mf.qcn) best = Math.max(best, mf.qcn.length >= 8 ? 200 : 60);
       else if (mf.qcn.length >= 4 && (f.cn.includes(mf.qcn) || mf.qcn.includes(f.cn))) best = Math.max(best, 34);
       if (f.s === mf.qs && mf.qs.length >= 4) best = Math.max(best, 30);
       else if (mf.qs.length >= 5 && (f.s.includes(mf.qs) || mf.qs.includes(f.s))) best = Math.max(best, 16);
@@ -1612,7 +1619,7 @@
 
   // A card merged into another keeps working at its old address, so bookmarks and shared
   // links land on the card that absorbed it.
-  const MERGED_IDS = { "sp-substitution": "symmetric-polynomial-strategies", "picks-triangular-lattice": "picks-theorem-general", "hexagon-diagonals": "regular-hexagon-area", "cyclic-quad-diagonals": "ptolemy-second-theorem", "same-remainder": "subtract-equal-remainders", "ramsey-33": "pigeonhole", "moser-circle": "plane-regions", "incenter-area-split": "inradius-area" };
+  const MERGED_IDS = { "sp-substitution": "symmetric-polynomial-strategies", "picks-triangular-lattice": "picks-theorem-general", "hexagon-diagonals": "regular-hexagon-area", "cyclic-quad-diagonals": "ptolemy-second-theorem", "same-remainder": "subtract-equal-remainders", "ramsey-33": "pigeonhole", "moser-circle": "plane-regions", "incenter-area-split": "inradius-area", "pairwise-sum-product": "useful-factorizations", "picks-with-holes": "picks-theorem" };
   function getRoute() {
     let m = location.hash.match(/^#\/f\/([\w-]+)$/);
     if (m && BY_ID[m[1]]) return { type: "formula", entry: BY_ID[m[1]] };
@@ -2316,7 +2323,7 @@
   // fitting the list looks like; 0.7-0.8 is the plateau, and 0.75 sits in its middle.
   let SYN_W = 0.75;
 
-  function scoreEntry(entry, queryLower, tokens, mathForms, queryBigrams) {
+  function scoreEntry(entry, queryLower, tokens, mathForms, queryBigrams, typed) {
     let total = 0;
     // Coverage replaces the old weak-link penalty AND the dead-word slack rule
     // with a single number: what share of the query's *information* this card
@@ -2367,7 +2374,8 @@
       // Covering most of the name is strong evidence; being one word of four is not.
       total += 30 * (queryLower.length / entry.nameLower.length);
     }
-    if (entry.tagPhrases.includes(queryLower)) total += 40;
+    // Also as it was typed, since queryLower has its operators spelled out ("3-4-5", "1/x + 1/y").
+    if (entry.tagPhrases.includes(queryLower) || entry.tagPhrases.includes(typed)) total += 40;
 
     // Typed-formula match against the entry's own math.
     const mScore = mathMatchScore(entry, mathForms);
@@ -2432,7 +2440,7 @@
     // A text search is global: it ignores the per-section level/importance
     // filters, which are local to each of the four category pages, not to search.
     for (const entry of ALL) {
-      const { total, matchedAll } = scoreEntry(entry, queryLower, tokens, mathForms, queryBigrams);
+      const { total, matchedAll } = scoreEntry(entry, queryLower, tokens, mathForms, queryBigrams, rawQuery.toLowerCase());
       if (total <= 0) continue;
       if (matchedAll) anyFull = true;
       scored.push({ entry, score: total });
@@ -3040,13 +3048,8 @@
 
       if (P.rows.time) rows.push(P.rows.time);
     }
-    // Role: the authored sentence, plus how often the card appears among the recorded main ideas.
-    // A formula is never said to solve a problem, only to be its central idea.
-    const withMain = probs.filter(p => p.mainCards.length);
-    const mainTxt = withMain.length
-      ? ` ${k === "formula" ? "A main idea" : k === "method" ? "A primary move" : "A main shape"} in ${withMain.filter(p => p.mainCards.includes(f.id) || p.mainCards.includes(TWIN_OF[f.id])).length.toLocaleString("en-US")} of the ${withMain.length.toLocaleString("en-US")} problem${withMain.length === 1 ? "" : "s"} with main ideas recorded.`
-      : "";
-    if (authored || mainTxt) rows.push(row("Role", `${authored ? linkifyCards(authored) : ""}${mainTxt}`));
+    // Role: the authored sentence.
+    if (authored) rows.push(row("Role", linkifyCards(authored)));
     // A pattern's methods are listed under "Methods and Formulas to Try", so its profile does not
     // repeat them.
     // Statistical neighbours from the tagged problems (the section note says so): a method's
@@ -3100,12 +3103,12 @@
   // Connected formulas (js/data/connected.js): on a few broad cards, the cards that are part of
   // the same idea. Curated, where Related is computed, but drawn exactly like Related: a row of
   // name chips. Each entry's note records why it belongs; it is for editors and is not shown.
-  // Shown on every card, hand-picked ones only, so it says "None yet" until some are chosen;
-  // the statistical neighbours are in the contest profile.
+  // Hand-picked ones only: a card that has none shows no such section (owner, 2027-01-02), and the
+  // statistical neighbours are in the contest profile.
   function connectedHtml(f) {
     const list = ((window.MATH_CONNECTED || {})[f.id] || []).filter(c => BY_ID[c.id]);
     const title = { formula: "Related formulas", method: "Related methods", pattern: "Related patterns" }[kindOf(f)];
-    return `<div class="connected"><h4>${title}</h4>${list.length ? cardLinkList(list.map(c => c.id)) : `<p class="related-empty">None yet.</p>`}</div>`;
+    return list.length ? `<div class="connected"><h4>${title}</h4>${cardLinkList(list.map(c => c.id))}</div>` : "";
   }
 
   // Back can revisit entries that Settings cannot edit. A reset token invalidates
@@ -3264,7 +3267,6 @@
     render(); window.scrollTo(0, y);
     document.querySelector(`[data-ct-years="${CSS.escape(f)}"]`)?.focus({ preventScroll: true });
   });
-  const famWritten = f => Object.keys(DB_TREE[f]).reduce((n, y) => n + DB_TREE[f][y].filter(p => p.hasStrategy).length, 0);
   // Whether the Practice page lists the contests still to come (hidden until asked for).
   let showUnwritten = false;
 
@@ -3746,7 +3748,7 @@
         </section>
         <section class="pt-block"><div class="pt-head">Appearance</div>
           <div class="pt-label">Text</div>${seg("text", state.text, [["normal", "Normal"], ["large", "Large"], ["larger", "Larger"]])}
-          <div class="pt-label">Theme</div>${seg("theme", currentTheme(), [["light", "Light"], ["dark", "Dark"]])}
+          <div class="pt-label">Theme</div>${seg("theme", themeChoice, [["light", "Light"], ["dark", "Dark"], ["device", "Match device"]])}
         </section>
       </div></aside>`;
   }
@@ -4467,6 +4469,7 @@
 
         </section>
         <p class="daily-note">Try it first, then open it for the ideas it uses and the strategy.</p>
+        ${practiceEligible(p) ? `<a class="hp-btn daily-answer" href="#/practice/retry/${p.slug}">Answer this problem</a>` : ""}
       </div>`;
   }
   function recentRowsHtml(limit, kinds) {
@@ -4566,15 +4569,14 @@
       </section>`;
   }
   // Practice at a glance: the main contests, how many problems each has and how many are
-  // written up, with a way into the latest year.
+  // has, with a way into the latest year.
   function practiceGlanceHtml() {
     const main = FAMILIES.filter(f => /^(AMC 8|AJHSME|AMC 10|AMC 12|AIME)$/.test(f));
     const rows = main.map(f => {
       const years = Object.keys(DB_TREE[f]).sort();
       const all = years.reduce((n, y) => n + DB_TREE[f][y].length, 0);
-      const done = famWritten(f);
       const latest = years[years.length - 1];
-      return `<a class="pg-row" href="#/problems/${famSlug(f)}/${latest}"><span class="pg-fam">${f}</span><span class="pg-n">${all.toLocaleString("en-US")} problems, ${years[0]}&ndash;${latest}</span><span class="pg-done">${done.toLocaleString("en-US")} written up</span></a>`;
+      return `<a class="pg-row" href="#/problems/${famSlug(f)}/${latest}"><span class="pg-fam">${f}</span><span class="pg-n">${all.toLocaleString("en-US")} problems, ${years[0]}&ndash;${latest}</span></a>`;
     }).join("");
     return `<section class="hp-panel hm-glance">
         <div class="hm-h-row"><h2 class="hp-label">Practice at a glance</h2><a class="hm-more hm-more-practice" href="#/practice/contests">See all ${uiIcon("arrow-right")}</a></div>
@@ -4882,7 +4884,8 @@
       if (location.hash.startsWith("#/settings")) renderSettingsPage();
     }
     if (event.key === "theme") {
-      setTheme(event.newValue);
+      themeChoice = THEMES.includes(event.newValue) ? event.newValue : "light";
+      setTheme(themeChoice);
       if (location.hash.startsWith("#/settings")) renderSettingsPage();
     }
     if (event.key === "mq-lists" && pullLists()) {
@@ -5645,9 +5648,11 @@
       if (route.retrySlug) {
         const problem = PROBLEM_BY_SLUG[route.retrySlug];
         if (!problem || !practiceEligible(problem)) { location.replace("#/practice"); return; }
-        topicPracticeSet = practiceSessions.create(refShort(problem.ref), "Any", [problem.slug]);
-        markPaperProblems(topicPracticeSet, [problem]);
-        savePractice();
+        // An unfinished set of this one problem is opened again, so the button never piles up copies.
+        let open = null;
+        try { open = practiceSessions.read(localStorage).find(s => s.status !== "finished" && s.kind !== "mock" && s.slugs.length === 1 && s.slugs[0] === problem.slug); } catch (err) {}
+        topicPracticeSet = open || practiceSessions.create(refShort(problem.ref), "Any", [problem.slug]);
+        if (!open) { markPaperProblems(topicPracticeSet, [problem]); savePractice(); }
         location.replace("#/practice/set/" + topicPracticeSet.id);
         return;
       }
@@ -6268,22 +6273,21 @@
     window.scrollTo({ top: 0 });
   });
 
-  // Light / dark theme (persisted; default dark), now chosen on the Settings page rather than
+  // Light, dark or the device's own theme (persisted; default light), chosen on the Settings page rather than
   // by a lone topbar toggle. The early inline script in index.html applies the saved choice
   // before paint to avoid a flash, which is why this keeps its own localStorage key instead of
   // joining mq-settings — that store is parsed far too late to help.
-  function currentTheme() {
-    return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
-  }
   function setTheme(v) {
-    const next = v === "light" ? "light" : "dark";
+    const next = v === "dark" || (v === "device" && deviceDark.matches) ? "dark" : "light";
     document.documentElement.setAttribute("data-theme", next);
     return next;
   }
   function applyTheme(v) {
-    const next = setTheme(v);
-    try { localStorage.setItem("theme", next); } catch (e) { /* ignore */ }
+    themeChoice = v; setTheme(v);
+    try { localStorage.setItem("theme", v); } catch (e) { /* ignore */ }
   }
+  // "Match device" follows the device while the app is open, too.
+  deviceDark.addEventListener?.("change", () => { if (themeChoice === "device") setTheme(themeChoice); });
 
   // The sidebar is built once at startup and owns a delegated listener, so wiki mode cannot
   // rebuild it. A root attribute lets CSS fold the subsection lists away instead.

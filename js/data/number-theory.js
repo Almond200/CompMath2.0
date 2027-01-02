@@ -614,11 +614,21 @@ window.MATH_SECTIONS.push({
           level: ["AMC10", "AMC12", "AIME"]
         },
         {
+          id: "consecutive-sums",
+          name: "Sums of Consecutive Integers",
+          latex: String.raw`n = a + (a+1) + \cdots + (a+k-1) \iff 2n = k(2a+k-1), \qquad \#\text{ways} = \#\text{odd divisors of } n`,
+          description: String.raw`A positive integer $n$ is a sum of $k$ consecutive integers that start at $a$ exactly when $2n = k(2a + k - 1)$, so every such sum is a way to factor $2n$ into two numbers of opposite parity. That gives the count at once: the number of ways to write $n$ as a sum of one or more consecutive positive integers is the number of odd divisors of $n$. Use it whenever a problem asks for which lengths, or in how many ways, a number is a run of consecutive integers. The number $n$ by itself counts as one way, so questions about two or more terms need one less.`,
+          keywords: ["consecutive integers", "sum of consecutive integers", "consecutive positive integers", "number of odd divisors", "run of integers", "ways to write as a sum of consecutive integers", "polite number", "opposite parity"],
+          importance: "medium",
+          tier: "AMC",
+          level: ["AMC10", "AMC12", "AIME"]
+        },
+        {
           id: "pythagorean-triples",
           name: "Pythagorean Triple Parametrization",
           latex: String.raw`(a, b, c) = (m^2 - n^2,\; 2mn,\; m^2 + n^2)`,
           description: String.raw`A Pythagorean triple is a set of positive integers $a$, $b$, $c$ with $a^2 + b^2 = c^2$, and every primitive one, with no common factor, is $(m^2 - n^2, 2mn, m^2 + n^2)$ for coprime $m \gt n$ of opposite parity, up to swapping the legs. Every triple is a multiple of a primitive one.`,
-          keywords: ["primitive triple", "parametrize", "m and n", "generate triples"],
+          keywords: ["primitive triple", "parametrize", "m and n", "generate triples", "3-4-5", "3-4-5 triangle", "5-12-13", "8-15-17", "7-24-25", "pythagorean triples list"],
           importance: "high",
           tier: "AMC",
           level: ["AMC10", "AMC12", "AIME"]

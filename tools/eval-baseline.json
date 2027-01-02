@@ -1,24 +1,30 @@
 {
- "when": "2026-12-25",
- "top1": 227,
- "top3": 241,
- "n": 247,
- "mrr": 0.9477,
+ "when": "2027-01-02",
+ "top1": 244,
+ "top3": 257,
+ "n": 264,
+ "mrr": 0.9506,
  "sets": {
   "original": {
    "n": 187,
    "top1": 167,
-   "top3": 181,
-   "mrr": 0.9309
+   "top3": 180,
+   "mrr": 0.9303
   },
   "2026-12": {
    "n": 60,
    "top1": 60,
    "top3": 60,
    "mrr": 1
+  },
+  "2027-01": {
+   "n": 17,
+   "top1": 17,
+   "top3": 17,
+   "mrr": 1
   }
  },
- "cards": 793,
+ "cards": 795,
  "backend": "model2vec",
  "vectorsPerCard": 4,
  "rows": [
@@ -340,7 +346,7 @@
   {
    "q": "triangle whose vertices are the midpoints of another triangle",
    "want": "medial-triangle",
-   "rank": 5
+   "rank": 6
   },
   {
    "q": "circle through the midpoints and feet of altitudes",
@@ -565,7 +571,7 @@
   {
    "q": "factor x^4 + 4",
    "want": "forced-difference-of-squares | useful-factorizations",
-   "rank": 3
+   "rank": 4
   },
   {
    "q": "equation with the same value at two points",
@@ -1316,6 +1322,108 @@
    "want": "subtract-equal-remainders",
    "rank": 1,
    "added": "2026-12"
+  },
+  {
+   "q": "3-4-5 triangle",
+   "want": "pythagorean-triples",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "odds in favor to probability",
+   "want": "basic-probability",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "permutations with repeated letters",
+   "want": "multiset-permutations",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "crossing ladders",
+   "want": "trapezoid-special-segments",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "cauchy schwarz with square roots",
+   "want": "cauchy-schwarz",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "ways to split people into pairs",
+   "want": "permutations-combinations",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "1/x + 1/y = 1/n",
+   "want": "sfft",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "length of a belt around circles",
+   "want": "common-tangent-lengths",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "write a number as a sum of consecutive integers",
+   "want": "consecutive-sums",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "surface area of a box",
+   "want": "prism-surface-area",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "surface area of a cylinder",
+   "want": "prism-surface-area",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "lateral area of a frustum",
+   "want": "frustum-volume",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "triangle with perpendicular medians",
+   "want": "centroid-division",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "a function that is its own inverse",
+   "want": "inverse-function-properties",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "count tilted squares in a grid of dots",
+   "want": "rectangles-in-grid",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "pick's theorem for a polygon with holes",
+   "want": "picks-theorem",
+   "rank": 1,
+   "added": "2027-01"
+  },
+  {
+   "q": "(a+b)(b+c)(c+a)",
+   "want": "useful-factorizations",
+   "rank": 1,
+   "added": "2027-01"
   }
  ]
 }

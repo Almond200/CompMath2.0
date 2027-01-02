@@ -1602,7 +1602,6 @@
     "common-chord-length": "formula",
     "polar-coordinates": "formula",
     "isoperimetric-facts": "formula",
-    "pairwise-sum-product": "formula",
     "factorial-telescoping": "formula",
     "reduction-identities": "formula",
     "absolute-value-identities": "formula",
@@ -1620,7 +1619,6 @@
     "gergonne-nagel-points": "formula",
     "ptolemy-second-theorem": "formula",
     "picks-theorem-general": "formula",
-    "picks-with-holes": "formula",
     "vector-projection": "formula",
     "harmonic-quadrilateral": "formula",
     "cauchy-functional-equations": "formula",
@@ -1877,7 +1875,9 @@
     "fibonacci-doubling": "formula",
     "matrix-geometric-series": "formula",
     "landaus-theorem": "formula",
-    "trig-menelaus": "formula"
+    "trig-menelaus": "formula",
+    "consecutive-sums": "formula",
+    "prism-surface-area": "formula"
   },
   "placeholders": {},
   "ledger": {
@@ -6633,20 +6633,6 @@
         "rewritten -> Contest profile"
       ]
     ],
-    "pairwise-sum-product": [
-      [
-        "Why it works",
-        "kept -> Why it works"
-      ],
-      [
-        "How to use it",
-        "moved -> Useful observations"
-      ],
-      [
-        "On contests",
-        "rewritten -> Contest profile"
-      ]
-    ],
     "factorial-telescoping": [
       [
         "Why it works",
@@ -6872,20 +6858,6 @@
       ]
     ],
     "picks-theorem-general": [
-      [
-        "Why it works",
-        "kept -> Why it works"
-      ],
-      [
-        "How to use it",
-        "moved -> Useful observations"
-      ],
-      [
-        "On contests",
-        "rewritten -> Contest profile"
-      ]
-    ],
-    "picks-with-holes": [
       [
         "Why it works",
         "kept -> Why it works"
@@ -9210,6 +9182,18 @@
       ]
     ],
     "trig-menelaus": [
+      [
+        "(new card)",
+        "written directly in the formula template"
+      ]
+    ],
+    "consecutive-sums": [
+      [
+        "(new card)",
+        "written directly in the formula template"
+      ]
+    ],
+    "prism-surface-area": [
       [
         "(new card)",
         "written directly in the formula template"

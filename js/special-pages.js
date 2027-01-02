@@ -189,15 +189,15 @@ window.AppSpecialPages = function (app) {
           body: `<p class="special-note">${probs.length} problem${probs.length === 1 ? " is" : "s are"} tagged with <a href="#/f/${e.formula.id}">${e.formula.name}</a>.</p>` + (probs.length ? problemLinks(probs) : "") };
       } },
     { name: "Unclassified", editors: true, example: "Special:Unclassified",
-      desc: "Practice problems still waiting for a pattern, a method, or any card at all.",
+      desc: "Practice problems without a pattern, a method, or any card at all.",
       page: () => {
         const kinds = p => new Set(p.cards.map(id => BY_ID[id].kind));
         const none = app.PROBLEM_DB.filter(p => !p.cards.length);
         const noMethod = app.PROBLEM_DB.filter(p => p.cards.length && !kinds(p).has("method")).length;
         const noPattern = app.PROBLEM_DB.filter(p => p.cards.length && !kinds(p).has("pattern")).length;
         return { title: "Unclassified problems",
-          body: `<p class="special-note">Problems are classified only where a card honestly fits, so these gaps are flagged rather than filled. ${noMethod} tagged problems have no method yet, and ${noPattern} have no pattern.</p>` +
-            `<h3 class="st-head">No card fits yet (${none.length})</h3>` + (none.length ? problemLinks(none) : `<p class="special-note">None.</p>`) };
+          body: `<p class="special-note">A problem names a card only where its solution really uses one. Most of the problems below need only arithmetic or careful counting, so they have none on purpose. Of the problems with cards, ${noMethod.toLocaleString("en-US")} name no method and ${noPattern.toLocaleString("en-US")} name no pattern.</p>` +
+            `<h3 class="st-head">Without a card (${none.length.toLocaleString("en-US")})</h3>` + (none.length ? problemLinks(none) : `<p class="special-note">None.</p>`) };
       } },
     { name: "Recent", example: "Special:Recent",
       desc: "The cards and problems you opened most recently in this browser.",

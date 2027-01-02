@@ -110,7 +110,6 @@ trapezoid-consecutive-angles
 weighted-am-gm            # via weighted Jensen, equality
 reciprocal-power-sums     # first few and the cosine form derived
 miquels-theorem           # spiral-similarity Key form restated correctly and proved
-pairwise-sum-product      # companion identity proved
 turans-theorem            # Mantel and the induction proof
 triangle-sin2-sum-ratio   # product form and the bound by Euler's inequality
 gcd-power-minus-one       # divisibility, repunits, a^m - b^m, observations
@@ -208,7 +207,6 @@ markovs-inequality
 floor-sum-reciprocity
 droz-farny                # collinearity by equal slopes (marker scan)
 conic-classification      # invariance by det of the quadratic form (marker scan)
-picks-with-holes          # Pick applied to the outer polygon and the holes (marker scan)
 sum-of-three-squares      # converse quoted with a reference (marker scan)
 base10-curiosities        # cyclic number and 1089 proved; finite facts checked by computer (marker scan)
 # second pass (proof-depth --dense), 2026-10-24

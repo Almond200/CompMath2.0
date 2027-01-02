@@ -2,7 +2,8 @@
 // directly part of the same idea. It renders on the card's page after Practice problems and before
 // Related, as the same row of name chips Related uses. Each note says in one line how the card
 // connects; it is the editor's justification for the link and is not displayed. Related is computed and means "explore
-// more"; this is curated and means "these belong to this card". Only broad cards get one.
+// more"; this is curated and means "these belong to this card". Only broad cards get one, and a card
+// without one shows no such section.
 // Checked by tools/check-lists.py: every id must resolve, and no card may list itself or repeat.
 window.MATH_CONNECTED = {
   "p-adic-valuation": [

@@ -56,6 +56,8 @@ async function everySetting(browser) {
       await page.locator(`[data-set="${key}"][data-val="${value}"]`).click();
       const now = await pictures(`${key}-${value}`), seen = [];
       for (const k of Object.keys(start)) { const n = await differing(start[k], now[k]); if (n > 30) seen.push(`${k} ${n}`), changed.add(k); }
+      // "Match device" looks like the light or the dark theme, whichever the device has.
+      if (value === 'device') { console.log('theme device: as the device'); continue; }
       // Each option looks different from every other, not only from the first.
       for (const [other, then] of drawn) {
         let apart = false;

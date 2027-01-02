@@ -16,7 +16,7 @@ window.MATH_SECTIONS.push({
           name: "Permutations & Combinations",
           latex: String.raw`P(n, k) = \frac{n!}{(n-k)!}, \qquad \binom{n}{k} = \frac{n!}{k!(n-k)!}`,
           description: String.raw`A permutation is an ordered selection and a combination is an unordered one: from $n$ distinct objects there are $P(n, k) = \frac{n!}{(n-k)!}$ ways to choose $k$ in order and $\binom nk = \frac{n!}{k!(n-k)!}$ ways to choose $k$ as a set. The only question to ask is whether order matters, as it does for a ranked top three and does not for a committee. The two counts differ exactly by the $k!$ ways to order a chosen set, $P(n, k) = k!\binom nk$. Both assume the objects are distinct; repeated objects need the [[multiset-permutations|multiset formula]] instead.`,
-          keywords: ["choose", "arrange", "order matters", "factorial", "nCk", "nPk", "in a row", "line up", "n factorial"],
+          keywords: ["choose", "arrange", "order matters", "factorial", "nCk", "nPk", "in a row", "line up", "n factorial", "split into pairs", "pair up people"],
           importance: "high",
           tier: "AMC",
           level: ["MATHCOUNTS", "AMC10"]
@@ -26,7 +26,7 @@ window.MATH_SECTIONS.push({
           name: "Arrangements with Repeated Objects",
           latex: String.raw`\frac{n!}{n_1!\, n_2! \cdots n_k!}`,
           description: String.raw`The number of arrangements of $n$ objects in a row, when some of them are identical, is $\frac{n!}{n_1!\,n_2! \cdots n_k!}$, where $n_1, n_2, \ldots, n_k$ are the sizes of the groups of identical objects. It counts words with repeated letters, such as $\frac{11!}{4!\,4!\,2!}$ for MISSISSIPPI, and anything that can be written as such a word: a lattice path, for example, is a string of right and up steps. The expression is also called a multinomial coefficient, and with two groups it is the binomial coefficient $\binom nk$.`,
-          keywords: ["identical objects", "mississippi", "multinomial", "repeated letters"],
+          keywords: ["identical objects", "mississippi", "multinomial", "repeated letters", "permutations with repetition", "permutations with repeated letters", "anagrams"],
           importance: "high",
           tier: "AMC",
           level: ["MATHCOUNTS", "AMC10"]
@@ -66,7 +66,7 @@ window.MATH_SECTIONS.push({
           name: "Rectangles in a Grid",
           latex: String.raw`\#\text{rectangles in } m \times n \text{ grid} = \binom{m+1}{2}\binom{n+1}{2}`,
           description: String.raw`A rectangle in an $m \times n$ grid is fixed by the two vertical and the two horizontal lines that hold its sides. So choose $2$ of the $m + 1$ vertical lines and $2$ of the $n + 1$ horizontal lines. Counting only squares is a different sum: an $n \times n$ grid has $\sum_{k=1}^{n} k^2$ of them.`,
-          keywords: ["count rectangles", "count squares", "grid lines", "count rectangles in a grid", "choose two horizontal two vertical lines", "grid rectangles and squares"],
+          keywords: ["count rectangles", "count squares", "grid lines", "count rectangles in a grid", "choose two horizontal two vertical lines", "grid rectangles and squares", "tilted squares", "squares in a dot grid"],
           importance: "medium",
           tier: "AMC",
           level: ["MATHCOUNTS", "AMC10"]
@@ -220,7 +220,7 @@ window.MATH_SECTIONS.push({
           latex: String.raw`k\binom{n}{k} = n\binom{n-1}{k-1}, \qquad \sum_{k=0}^{n} k\binom{n}{k} = n \cdot 2^{n-1}`,
           latexPlain: String.raw`k\binom{n}{k} = n\binom{n-1}{k-1}, \qquad 1\binom{n}{1} + 2\binom{n}{2} + \cdots + n\binom{n}{n} = n \cdot 2^{n-1}`,
           description: String.raw`The Committee–Chair Identity counts the committees of $k$ people with a chair, chosen from $n$ people, in two ways: committee first or chair first. It moves the factor $k$ out of a sum of binomial coefficients. Differentiating $(1+x)^n$ gives the sum version.`,
-          keywords: ["absorption", "k choose", "weighted sum", "committee"],
+          keywords: ["absorption", "k choose", "weighted sum", "committee", "binomial coefficient over k plus 1", "reciprocal weights"],
           importance: "medium",
           tier: "AMC",
           level: ["AMC12", "AIME"]
@@ -563,7 +563,7 @@ window.MATH_SECTIONS.push({
           name: "Basic Probability & Union",
           latex: String.raw`P(A) = \frac{\#\text{favorable}}{\#\text{total}}, \qquad P(A \cup B) = P(A) + P(B) - P(A \cap B), \qquad P(\text{not } A) = 1 - P(A)`,
           description: String.raw`The probability of an event, when every outcome is equally likely, is the number of outcomes in the event divided by the total number of outcomes. That turns a probability question into two counting questions, so every counting tool applies. Favorable over total holds only when the outcomes really are equally likely, so check that first. The rules for "$A$ or $B$" (add the two probabilities and subtract the overlap, which was counted twice) and for "not $A$" ($1 - P(A)$) hold for any probabilities, equally likely or not.`,
-          keywords: ["favorable outcomes", "union", "complement", "probability basics", "favorable over total", "addition rule probability"],
+          keywords: ["favorable outcomes", "union", "complement", "probability basics", "favorable over total", "addition rule probability", "odds", "odds in favor", "odds against", "chance"],
           importance: "high",
           tier: "AMC",
           level: ["MATHCOUNTS", "AMC10"]

@@ -100,5 +100,7 @@ window.NEW_CARD_BATCHES = [
   { label: "Landau's Theorem", date: "2026-12-26",
     ids: ["landaus-theorem"] },
   { label: "Owner request: Trigonometric Menelaus (P89)", date: "2026-12-27",
-    ids: ["trig-menelaus"] }
+    ids: ["trig-menelaus"] },
+  { label: "Overall audit: sums of consecutive integers (P90), surface area of prisms and cylinders (P91)", date: "2027-01-02",
+    ids: ["consecutive-sums", "prism-surface-area"] }
 ];

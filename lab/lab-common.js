@@ -9,7 +9,9 @@ window.LabData = (function () {
   // Match whatever theme the app was last left in, so opening a lab page is not a flashbang.
   function applyTheme() {
     var t = "light";
-    try { t = localStorage.getItem("theme") === "dark" ? "dark" : "light"; } catch (e) {}
+    try { t = localStorage.getItem("theme"); } catch (e) {}
+    if (t === "device") t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    else if (t !== "dark") t = "light";
     document.documentElement.setAttribute("data-theme", t);
     return t;
   }

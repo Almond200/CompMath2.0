@@ -38,7 +38,7 @@ window.MATH_SECTIONS.push({
           name: "Altitude to the Hypotenuse (Geometric Mean Relations)",
           latex: String.raw`h = \frac{ab}{c}, \qquad h^2 = pq, \qquad a^2 = pc, \qquad b^2 = qc`,
           description: String.raw`Dropping the altitude from the right angle to the hypotenuse of a right triangle splits it into two smaller right triangles, both similar to the original. If the altitude $h$ cuts the hypotenuse $c$ into $p$, next to leg $a$, and $q$, next to leg $b$, then $h^2 = pq$, $a^2 = pc$, and $b^2 = qc$, and comparing areas gives $h = \frac{ab}{c}$. So $h$ is the geometric mean of $p$ and $q$, and each leg is the geometric mean of the hypotenuse and the piece next to it. Given any two of these lengths, the relations recover all the others.`,
-          keywords: ["geometric mean", "altitude to hypotenuse", "similar triangles", "right triangle split"],
+          keywords: ["geometric mean", "altitude to hypotenuse", "similar triangles", "right triangle split", "1/h^2 = 1/a^2 + 1/b^2"],
           importance: "medium",
           tier: "AMC",
           level: ["MATHCOUNTS", "AMC10", "AMC12"]
@@ -188,7 +188,7 @@ window.MATH_SECTIONS.push({
           name: "Centroid Divides Medians 2:1",
           latex: String.raw`AG : GM = 2 : 1, \qquad G = \frac{A+B+C}{3}`,
           description: String.raw`The centroid $G$ of a triangle $ABC$ is the point where its three medians meet; a median joins a vertex, such as $A$, to the midpoint $M$ of the opposite side. The centroid sits two thirds of the way along each median from the vertex, and in coordinates or vectors it is the plain average of the three vertices. The three medians also cut the triangle into six small triangles of equal area, which makes the centroid the standard shortcut in area-subdivision problems.`,
-          keywords: ["median", "centroid", "center of mass", "two thirds", "equal areas"],
+          keywords: ["median", "centroid", "center of mass", "two thirds", "equal areas", "perpendicular medians", "a^2 + b^2 = 5c^2"],
           importance: "medium",
           tier: "AMC",
           level: ["AMC10", "AMC12"]
@@ -365,7 +365,7 @@ window.MATH_SECTIONS.push({
           name: "The Four Mean Segments of a Trapezoid",
           latex: String.raw`\text{midsegment} = \frac{a+b}{2}, \quad \text{through diagonals} = \frac{2ab}{a+b}, \quad \text{similar split} = \sqrt{ab}, \quad \text{equal areas} = \sqrt{\tfrac{a^2+b^2}{2}}`,
           description: String.raw`The four mean segments of a trapezoid with unequal bases $a \ne b$ are the segments parallel to its bases whose lengths are the four classical means of $a$ and $b$: the midsegment is the arithmetic mean $\frac{a + b}{2}$, the segment through the intersection of the diagonals is the harmonic mean $\frac{2ab}{a + b}$, the segment cutting it into two similar trapezoids is the geometric mean $\sqrt{ab}$, and the segment halving its area is the quadratic mean $\sqrt{\frac{a^2 + b^2}{2}}$. Recognizing which one a problem describes turns a similarity argument into a formula. They lie in the order HM $\lt$ GM $\lt$ AM $\lt$ QM, from the short base toward the long one. (With equal bases every parallel segment has the same length, so lengths cannot single these segments out.)`,
-          keywords: ["trapezoid segment", "harmonic mean segment", "through diagonal intersection", "parallel to bases", "equal area segment"],
+          keywords: ["trapezoid segment", "harmonic mean segment", "through diagonal intersection", "parallel to bases", "equal area segment", "crossing ladders", "ladders", "two poles and two strings", "ladders across an alley"],
           importance: "medium",
           tier: "AMC",
           level: ["AMC10", "AMC12", "AIME"]
@@ -451,7 +451,7 @@ window.MATH_SECTIONS.push({
           name: "Area of a Triangle Using Sine",
           latex: String.raw`A = \tfrac{1}{2} a b \sin C`,
           description: String.raw`The area $A$ of a triangle comes from two sides $a$ and $b$ and the angle $C$ between them: it is half their product times $\sin C$. It is the base-times-height formula with the height over side $a$ written as $b\sin C$, so two sides and the included angle are enough, with no height to find. The area is largest when $C = 90^\circ$, and it does not change when $C$ is replaced by its supplement, since $\sin C = \sin(180^\circ - C)$. That second fact makes it the engine behind area ratios for triangles that share an angle.`,
-          keywords: ["sine", "included angle", "SAS", "area", "area of a triangle using sine", "area with sine", "half ab sin C", "two sides and the included angle", "area from two sides and the included angle"],
+          keywords: ["sine", "included angle", "SAS", "area", "area of a triangle using sine", "area with sine", "half ab sin C", "two sides and the included angle", "area from two sides and the included angle", "area from one side and the angles"],
           importance: "high",
           tier: "AMC",
           level: ["AMC10", "AMC12", "AIME"]
@@ -1637,7 +1637,7 @@ window.MATH_SECTIONS.push({
           name: "Common Tangents Between Two Circles",
           latex: String.raw`t_{\text{ext}} = \sqrt{d^2 - (r_1 - r_2)^2}, \qquad t_{\text{int}} = \sqrt{d^2 - (r_1 + r_2)^2}, \qquad t = 2\sqrt{r_1 r_2} \;\;(\text{tangent circles})`,
           description: String.raw`A common tangent of two circles is a line tangent to both, and the length of its segment between the points of contact comes from one right triangle: $t = \sqrt{d^2 - (r_1 - r_2)^2}$ for an external tangent, which keeps both circles on one side, and $t = \sqrt{d^2 - (r_1 + r_2)^2}$ for an internal tangent, which passes between them. Here $d$ is the distance between the centers and $r_1$, $r_2$ are the radii. When the two circles touch, the external tangent segment is $2\sqrt{r_1r_2}$, the fact behind every chain of [[tangent-circles|tangent circles]].`,
-          keywords: ["external tangent", "internal tangent", "two circles", "distance between centers", "2 sqrt r1 r2", "tangent circle chain"],
+          keywords: ["external tangent", "internal tangent", "two circles", "distance between centers", "2 sqrt r1 r2", "tangent circle chain", "belt around circles", "band around pipes", "rubber band around equal circles"],
           importance: "medium",
           tier: "AMC",
           level: ["AMC12", "AIME"]
@@ -1733,7 +1733,7 @@ window.MATH_SECTIONS.push({
           name: "Pitot's Theorem",
           latex: String.raw`AB + CD = BC + AD`,
           description: String.raw`A quadrilateral is tangential (has an inscribed circle) if and only if the sums of opposite sides are equal.`,
-          keywords: ["tangential", "inscribed circle", "opposite sides equal", "pitot theorem", "tangential quadrilateral", "sums of opposite sides equal"],
+          keywords: ["tangential", "inscribed circle", "opposite sides equal", "pitot theorem", "tangential quadrilateral", "sums of opposite sides equal", "isosceles trapezoid with inscribed circle"],
           importance: "medium",
           tier: "AMC",
           level: ["AIME"]
@@ -1849,8 +1849,8 @@ window.MATH_SECTIONS.push({
           id: "picks-theorem",
           name: "Pick's Theorem",
           latex: String.raw`A = I + \frac{B}{2} - 1`,
-          description: String.raw`Pick's Theorem gives the area of a polygon with vertices at lattice points from two counts: $I$ lattice points inside it and $B$ on its boundary. A segment between lattice points $(0,0)$ and $(a,b)$ passes through $\gcd(a,b) - 1$ interior lattice points.`,
-          keywords: ["lattice points", "grid", "interior", "boundary", "gcd"],
+          description: String.raw`Pick's Theorem gives the area of a polygon with vertices at lattice points from two counts: $I$ lattice points inside it and $B$ on its boundary. A segment between lattice points $(0,0)$ and $(a,b)$ passes through $\gcd(a,b) - 1$ interior lattice points. With $h$ holes in the polygon the formula becomes $A = I + \frac B2 + h - 1$.`,
+          keywords: ["lattice points", "grid", "interior", "boundary", "gcd", "region with a hole", "euler characteristic", "lattice points in a diamond"],
           importance: "medium",
           tier: "AMC",
           level: ["AMC10", "AMC12", "AIME"]
@@ -1874,16 +1874,6 @@ window.MATH_SECTIONS.push({
           importance: "lowest",
           tier: "Olympiad",
           level: ["AIME", "Olympiad"]
-        },
-        {
-          id: "picks-with-holes",
-          name: "Pick's Theorem with Holes",
-          latex: String.raw`A = I + \frac{B}{2} + h - 1`,
-          description: String.raw`[[picks-theorem|Pick's Theorem]] extends to a lattice polygon with $h$ holes: each hole adds $1$ to the usual formula. Count $B$ over every boundary curve, the outer one and all the hole boundaries, and count $I$ only over points strictly inside the region; a point on a hole's edge is a boundary point, not an interior one. Equivalently $A = I + \frac{B}{2} - \chi$ where $\chi = 1 - h$ is the Euler characteristic, which is the form that keeps working as the region gets stranger.`,
-          keywords: ["holes", "lattice region with a hole punched out", "region with a hole removed", "euler characteristic", "multiply connected"],
-          importance: "low",
-          tier: "AIME Late",
-          level: ["AMC12", "AIME"]
         },
         {
           id: "point-line-distance",
@@ -2340,11 +2330,21 @@ window.MATH_SECTIONS.push({
           level: ["AMC10", "AMC12", "AIME"]
         },
         {
+          id: "prism-surface-area",
+          name: "Surface Area of Prisms and Cylinders",
+          latex: String.raw`SA_{\text{prism}} = 2B + Ph, \qquad SA_{\text{box}} = 2(\ell w + wh + h\ell), \qquad SA_{\text{cylinder}} = 2\pi r^2 + 2\pi rh`,
+          description: String.raw`The surface area of a solid is the total area of its outside. A right prism with base area $B$, base perimeter $P$ and height $h$ has two bases and a side that unrolls to a $P \times h$ rectangle, so its surface area is $2B + Ph$. A box with edges $\ell$, $w$, $h$ and a cylinder with radius $r$ and height $h$ are the two cases that come up most: $2(\ell w + wh + h\ell)$ and $2\pi r^2 + 2\pi rh$. Use it for paint, wrapping and cutting problems, and wherever a volume is compared with a surface.`,
+          keywords: ["surface area", "surface area of a box", "surface area of a cylinder", "surface area of a prism", "lateral area", "total surface area", "area of the faces", "net", "rectangular prism", "label around a can"],
+          importance: "medium",
+          tier: "AMC",
+          level: ["MATHCOUNTS", "AMC10", "AMC12"]
+        },
+        {
           id: "frustum-volume",
           name: "Volume of a Frustum",
           latex: String.raw`V = \frac{1}{3}h\left(A_1 + A_2 + \sqrt{A_1 A_2}\right)`,
           description: String.raw`A frustum is the part of a pyramid or cone between its base and a plane parallel to the base. With base areas $A_1$ and $A_2$ and height $h$ between them, its volume is $h$ times the average of $A_1$, $A_2$, and their geometric mean $\sqrt{A_1A_2}$.`,
-          keywords: ["frustum", "truncated cone", "truncated pyramid", "frustum volume formula", "truncated cone volume", "truncated pyramid volume", "cone with the top cut off"],
+          keywords: ["frustum", "truncated cone", "truncated pyramid", "frustum volume formula", "truncated cone volume", "truncated pyramid volume", "cone with the top cut off", "lateral area of a frustum", "frustum surface area"],
           importance: "medium",
           tier: "AMC",
           level: ["AMC12", "AIME"]
