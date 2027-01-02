@@ -97,7 +97,7 @@ Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 
 (A) $8$  (B) $12$  (C) $16$  (D) $24$  (E) $32$`, u: "https://live.poshenloh.com/past-contests/amc12/1997" },
 "1997-ahsme-28": { s: String.raw`How many ordered triples of integers $(a,b,c)$ satisfy$$\begin{aligned}|a+b|+c&=19, \\ ab+|c|&=97?\end{aligned}$$(A) $0$  (B) $4$  (C) $6$  (D) $10$  (E) $12$`, u: "https://live.poshenloh.com/past-contests/amc12/1997" },
-"1997-ahsme-29": { s: String.raw`Call a positive real number special if it has a decimal representation that consists entirely of digits $0$ and $7.$ For example, $\frac{700}{99}=7.07=7.070707\ldots$ and $77.007$ are special numbers. What is the smallest $n$ such that $1$ can be written as a sum of $n$ special numbers?
+"1997-ahsme-29": { s: String.raw`Call a positive real number special if it has a decimal representation that consists entirely of digits $0$ and $7.$ For example, $\frac{700}{99}=7.\overline{07}=7.070707\ldots$ and $77.007$ are special numbers. What is the smallest $n$ such that $1$ can be written as a sum of $n$ special numbers?
 
 (A) $7$
 (B) $8$

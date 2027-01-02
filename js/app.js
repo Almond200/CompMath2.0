@@ -470,9 +470,9 @@
   function storageFailed() {
     if (!storageWarned) {
       storageWarned = true;
-      try {
-        toast("This browser is blocking storage, so lists and settings will not be saved.", 6000);
-      } catch (e) { /* toast not ready yet; the return value still tells the caller */ }
+      const say = () => toast("This browser is blocking storage or has none left, so lists and settings will not be saved.", 6000);
+      try { say(); }
+      catch (e) { setTimeout(say, 0); }   // while the app is still starting, toast() isn't ready: say it right after
     }
     return false;
   }

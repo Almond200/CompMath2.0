@@ -3445,6 +3445,7 @@ html[data-density="spacious"] .page-tools { margin: -24px 0 -140px; padding-top:
   .content { max-width: none; margin: 0; }
   .problem-sol[hidden] { display: block !important; }
   .contest-refs .prob-extra { display: flex !important; }
+  .contest-refs [data-fam-extra][hidden] { display: block !important; }   /* the contests folded under Show more */
 }
 /* Angle-chasing puzzle (js/geo-interactive.js) */
 .ac-intro { font-size: var(--fs-ui); color: var(--text-dim); margin: 0 0 10px; line-height: 1.55; }

@@ -193887,7 +193887,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-columbus-state-tournament-31": {
     "practiceCard": "legendres-formula",
     "insight": "Count the factors 7 and 13.",
-    "check": "2018/7 = 288.2, 2018/49 = 41.1, 2018/343 = 5.8, 2018/13 = 155.2, 2018/169 = 11.9.",
+    "check": "2018/7 = 288.3, 2018/49 = 41.2, 2018/343 = 5.9, 2018/13 = 155.2, 2018/169 = 11.9, all rounded to one decimal place.",
     "diagnostic": {
       "question": "Which step in counting the prime factors needs practice?",
       "choices": {
@@ -485274,7 +485274,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2010-amc-8-7": {
     "practiceCard": "coins-and-prices",
     "insight": "Add a coin only when an amount can't be paid yet.",
-    "check": "3 · 25 + 2 · 10 + 5 + 4 = 99.",
+    "check": "4 pennies, 1 nickel, 2 dimes and 3 quarters are 10 coins. The first 7 pay every amount from 1 to 29 cents, and the quarters carry that past 99.",
     "diagnostic": {
       "question": "Which step in starting small needs practice?",
       "choices": {

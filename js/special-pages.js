@@ -177,7 +177,7 @@ window.AppSpecialPages = function (app) {
         if (!e) return { title: "What links here", body: `<p class="special-note">No card matches <b>${escapeAttr(arg || "")}</b>. Give a card's name or id, as in Special:WhatLinksHere/Ceva's Theorem.</p>` };
         const from = (getBacklinks()[e.formula.id] || []).map(id => BY_ID[id]);
         return { title: `What links to ${e.formula.name}`,
-          body: `<p class="special-note">${from.length} card${from.length === 1 ? "" : "s"} link to <a href="#/f/${e.formula.id}">${e.formula.name}</a> in their explanations.</p>` + (from.length ? cardLinks(from) : "") };
+          body: `<p class="special-note">${from.length} card${from.length === 1 ? " links" : "s link"} to <a href="#/f/${e.formula.id}">${e.formula.name}</a> in their explanations.</p>` + (from.length ? cardLinks(from) : "") };
       } },
     { name: "ProblemsUsing", arg: "card", example: "Special:ProblemsUsing/Power of a Point",
       desc: "Every practice problem tagged with a given card.",
