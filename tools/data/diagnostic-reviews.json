@@ -265295,5 +265295,21 @@
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
     "sources": []
+  },
+  "2015-aime-i-12": {
+    "subject": "combinatorics",
+    "verification": "Solved again by hand from the statement. By computer: the sum of all least elements equals C(2016, 1001), the sums of columns 1, 2, 3, 1015 and 1016 and of the bottom line are as written, the mean is 288/143, and the bijection was listed in full for the 3-element subsets of 1 to 5. The answer agrees with the key.",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not needed: from LIVE or official results",
+      "followup": "done",
+      "figure": "not needed: not geometry"
+    },
+    "sources": [
+      "https://live.poshenloh.com/past-contests/aime/2015I"
+    ]
   }
 }

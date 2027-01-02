@@ -23086,7 +23086,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-bmmt-individual-18": {
     "practiceCard": "bezouts-identity",
-    "insight": "What is the greatest common divisor of 20 and 13?",
+    "insight": "20 and 13 have no common factor, so 20n + 13k can be every integer.",
     "check": "1 = 20 times 2 - 13 times 3.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
@@ -218468,7 +218468,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-bmt-algebra-4": {
     "practiceCard": "useful-factorizations",
-    "insight": "What do the two moves do to a point on the x-axis?",
+    "insight": "Roots are points on the x-axis: the shift adds 4 to each, and the half turn changes the sign.",
     "check": "1 + 3.5 + 9 = 13.5.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -218498,7 +218498,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-bmt-algebra-5": {
     "practiceCard": "binomial-theorem",
-    "insight": "What is a^3 + b^3 + 3ab(a + b)?",
+    "insight": "a^3 + b^3 + 3ab(a + b) is (a + b)^3, so each equation gives the cube of a sum of two unknowns.",
     "check": "1 + 2 + 3 = 6 and 6/2 = 3; (1 + 2 times 1 - 3)/2 with the complex roots gives -3/2.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -218561,7 +218561,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-bmt-discrete-math-2": {
     "practiceCard": "reduce-divisibility-constant",
-    "insight": "What does n dividing n + 10 say about n?",
+    "insight": "If n divides n + 10, it divides the difference 10; likewise n + 10 divides 90.",
     "check": "15 is a multiple of 5, and 105 = 7 times 15.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -218679,7 +218679,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-bmt-discrete-math-7": {
     "practiceCard": "forced-entries",
-    "insight": "What happens if one person moves one seat to the right?",
+    "insight": "If one person moves on by one seat, either a neighbor swaps with them or the whole table rotates.",
     "check": "610 + 233 + 2 = 845.",
     "diagnostic": {
       "question": "Which step in counting the ways needs practice?",
@@ -218741,7 +218741,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-bmt-discrete-math-10": {
     "practiceCard": "squares-mod-small",
-    "insight": "Look at the powers of 3 first: when can the sum be a square?",
+    "insight": "Compare the powers of 3 first: p + q = 1 is impossible, and from p + q = 2 on a factor 9 can be taken out.",
     "check": "(0, 0, 5): 1 + 9 times 32 = 289 = 17^2.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -218773,7 +218773,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-bmt-geometry-1": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Which right triangle with integer sides has the hypotenuse 10?",
+    "insight": "The only right triangle with whole sides and hypotenuse 10 is 6, 8, 10, and the shared side isn't on the outside.",
     "check": "6 + 8 + 10 + 10 + 10 = 44.",
     "diagnostic": {
       "question": "Which step in finding the perimeter needs practice?",
@@ -218984,7 +218984,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-bmt-algebra-6": {
     "practiceCard": "linear-change-of-variables",
-    "insight": "What is (B + M)(B + T)?",
+    "insight": "Each equation has the form y + z = 2yz in the sums of two unknowns, so divide and work with reciprocals.",
     "check": "B + M = 2, B + T = 2/3, M + T = 2/5: B = 17/15, M = 13/15, T = -7/15.",
     "diagnostic": {
       "question": "Which step in finding 2B + 3M + 4T needs practice?",
@@ -219042,7 +219042,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-bmt-discrete-math-2": {
     "practiceCard": "permutations-combinations",
-    "insight": "How many steps does each of the first five colors cover?",
+    "insight": "Each of the first five colors covers 7 steps, so no color can be used twice among them.",
     "check": "20 times 1320 = 26400.",
     "diagnostic": {
       "question": "Which step in counting the ways needs practice?",
@@ -219129,7 +219129,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-bmt-discrete-math-6": {
     "practiceCard": "modular-basics",
-    "insight": "What are the powers of 6 modulo 43?",
+    "insight": "6^3 leaves the remainder 1 modulo 43, so digits three places apart count the same.",
     "check": "43 times 140 = 6020.",
     "diagnostic": {
       "question": "Which step in finding the greatest multiple needs practice?",
@@ -219336,7 +219336,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-bmt-discrete-math-1": {
     "practiceCard": "divisibility-rules",
-    "insight": "What can the last digit be?",
+    "insight": "Remainder 1 by 5 means that the last digit is 1 or 6, and the first digit is the same.",
     "check": "171 = 9 times 19 = 5 times 34 + 1.",
     "diagnostic": {
       "question": "Which step in finding the number needs practice?",
@@ -219363,7 +219363,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-bmt-discrete-math-2": {
     "practiceCard": "multiset-permutations",
-    "insight": "How often is each name written?",
+    "insight": "Each name is written twice, so the lists are the arrangements of PPSSJJ.",
     "check": "720/8 = 90.",
     "diagnostic": {
       "question": "Which step in counting the ways needs practice?",
@@ -219389,7 +219389,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-bmt-discrete-math-3": {
     "practiceCard": "counting-blocks",
-    "insight": "Which digit grows when 1 is added?",
+    "insight": "Adding 1 turns the nines at the end into zeros and raises the digit before them, which has to be a 3.",
     "check": "1000 + 100 + 10 + 1 = 1111.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
@@ -219568,7 +219568,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-bmt-geometry-5": {
     "practiceCard": "area-method",
-    "insight": "Where do the two circles touch BC?",
+    "insight": "Write all pieces of BC with r: from B to the first contact, between the contacts, and from the second contact to C.",
     "check": "15 = r + 4r + 16r = 21r, and 15/21 = 5/7.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
@@ -219626,7 +219626,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-bmt-algebra-5": {
     "practiceCard": "two-variable-identities",
-    "insight": "For a fixed T, what do you know about B and M?",
+    "insight": "For a fixed T the sum and the sum of squares of B and M are known, and 2(B^2 + M^2) ≥ (B + M)^2 limits T.",
     "check": "10 + 38 = 48, 38^2 + 2 times 289 = 1444 + 578 = 2022.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -219746,7 +219746,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-bmt-discrete-math-2": {
     "practiceCard": "number-of-divisors",
-    "insight": "Which divisors end in 0?",
+    "insight": "A divisor with both a 2 and a 5 ends in 0, so only pure powers of 2 or 5 can work.",
     "check": "6 + 5 = 11.",
     "diagnostic": {
       "question": "Which step in counting the divisors needs practice?",
@@ -219772,7 +219772,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-bmt-discrete-math-3": {
     "practiceCard": "conditional-probability",
-    "insight": "Which scores can Allie have?",
+    "insight": "Allie can only score 4, 8 or 16, so split into these three cases.",
     "check": "30/144 + 20/144 = 50/144.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -219896,7 +219896,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-bmt-discrete-math-10": {
     "practiceCard": "legendres-formula",
-    "insight": "Which divisors of 10! are sums of two squares?",
+    "insight": "A divisor is a sum of two squares only if the primes 3 and 7 occur in it with even exponents.",
     "check": "27 times 24 = 648.",
     "diagnostic": {
       "question": "Which step in counting the pairs needs practice?",
@@ -220076,7 +220076,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-bmt-algebra-7": {
     "practiceCard": "roots-of-unity",
-    "insight": "What is z^2020 for a root z?",
+    "insight": "The roots are 2021st roots of unity, so z^2020 is 1/z, and the terms for z and 1/z add up to 1.",
     "check": "For z^2 + z + 1: the sum of 1/(1 - z^2) over both roots is 1.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -220107,7 +220107,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-bmt-discrete-math-1": {
     "practiceCard": "permutations-combinations",
-    "insight": "Which sets are not allowed?",
+    "insight": "Only two of all sets of three are not allowed: all red and all black.",
     "check": "9 + 9 = 18.",
     "diagnostic": {
       "question": "Which step in counting the ways needs practice?",
@@ -220134,7 +220134,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-bmt-discrete-math-2": {
     "practiceCard": "crt",
-    "insight": "Which remainders do their numbers leave?",
+    "insight": "Alice's numbers leave 3 on division by 5 and Bob's leave 1 on division by 4, so common ones are 20 apart.",
     "check": "13 = 3 + 10 and 2021 - 13 = 2008 = 4 times 502.",
     "diagnostic": {
       "question": "Which step in counting the numbers needs practice?",
@@ -220195,7 +220195,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-bmt-discrete-math-4": {
     "practiceCard": "permutations-combinations",
-    "insight": "How many captains are there in all?",
+    "insight": "Once Derek is a captain, 15 captains are left for the other 63 players, and all of these are equally likely.",
     "check": "1/4 times 5/21 = 5/84.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -220487,7 +220487,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-bmt-discrete-math-2": {
     "practiceCard": "complementary-counting",
-    "insight": "When is a product not divisible by 4?",
+    "insight": "The product misses a factor 4 only if both numbers are odd, or one is odd and the other has a single factor 2.",
     "check": "1225 + 1250 = 2475 = 4950/2.",
     "diagnostic": {
       "question": "Which step in finding m + n needs practice?",
@@ -220514,7 +220514,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-bmt-discrete-math-3": {
     "practiceCard": "wilsons-theorem",
-    "insight": "What is 100! modulo 101?",
+    "insight": "By Wilson's theorem 100! is -1 modulo 101, and 99 and 100 are -2 and -1.",
     "check": "2 times 50 = 100, one less than 101.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -220659,7 +220659,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-bmt-algebra-2": {
     "practiceCard": "reflection-coordinates",
-    "insight": "What does the mirror line y = x do to the coordinates?",
+    "insight": "Reflecting in y = x swaps the coordinates, so p and p' are (t, 2t) and (2t, t).",
     "check": "(4, 8) and (8, 4): 16 + 16 = 32.",
     "diagnostic": {
       "question": "Which step in finding p needs practice?",
@@ -220744,7 +220744,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-bmt-algebra-5": {
     "practiceCard": "casework-method",
-    "insight": "When is a power equal to 1?",
+    "insight": "A power is 1 if the base is 1, if the exponent is 0, or if the base is -1 and the exponent is even.",
     "check": "10 - 5 + 10 = 15.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -220836,7 +220836,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-bmt-discrete-math-3": {
     "practiceCard": "handshake-lemma",
-    "insight": "How many people take part in one hug?",
+    "insight": "Every hug joins two people, so the count of 15 · 10 takes each hug twice.",
     "check": "75 times 2 = 150.",
     "diagnostic": {
       "question": "Which step in counting the hugs needs practice?",
@@ -220980,7 +220980,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-bmt-algebra-2": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "What does a cubic with only one solution look like?",
+    "insight": "A cubic with a single solution is 8(x - r)^3, and the x^2 term gives r.",
     "check": "(2x + 1)^3 has the x-term 3 times 2x = 6x.",
     "diagnostic": {
       "question": "Which step in finding k needs practice?",
@@ -221162,7 +221162,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-bmt-discrete-math-7": {
     "practiceCard": "permutations-combinations",
-    "insight": "In which two ways can two segments meet?",
+    "insight": "Two segments meet in a shared vertex or cross inside, and each set of four vertices gives one crossing.",
     "check": "3990 + 5985 = 9975, and 21945 = 11 times 1995.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -221193,7 +221193,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-bmt-discrete-math-8": {
     "practiceCard": "gamblers-ruin",
-    "insight": "Is every person equally likely to be the last one?",
+    "insight": "By a fair random walk every one of the nine friends is equally likely to be the last.",
     "check": "1 + 2 + 3 + 4 + 5 + 4 + 3 + 2 + 1 = 25.",
     "diagnostic": {
       "question": "Which step in finding the expected distance needs practice?",
@@ -221255,7 +221255,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-bmt-discrete-math-10": {
     "practiceCard": "tiling-a-board",
-    "insight": "Look at the first column: are its two cells equal?",
+    "insight": "The first column decides: equal cells take one vertical tile, and different cells force the second column to match the first.",
     "check": "1 - 8/32 - 1/32 = 23/32.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -221437,7 +221437,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-bmt-analysis-2": {
     "practiceCard": "generating-function-method",
-    "insight": "What does multiplying by 1 + x + x^2 + ... do to the coefficients?",
+    "insight": "Dividing by 1 - x replaces each coefficient by the sum of all coefficients up to it.",
     "check": "1008 times 2017 = 2033136.",
     "diagnostic": {
       "question": "Which step in finding the coefficient needs practice?",
@@ -221464,7 +221464,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-bmt-analysis-7": {
     "practiceCard": "binomial-theorem",
-    "insight": "Which complex number has these terms as the real part of a power?",
+    "insight": "The sum is the real part of (1 + i)^75, because even powers of i give the alternating signs.",
     "check": "For 3 in place of 75: 1 - 3 = -2, and (1 + i)^3 = -2 + 2i.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -221613,7 +221613,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-bmt-discrete-math-3": {
     "practiceCard": "counting-functions",
-    "insight": "How many different pile sizes can s steps empty?",
+    "insight": "With s steps a pile can lose at most 2^s different amounts, one for each choice of steps.",
     "check": "2^10 = 1024 is too small, 2^11 = 2048 is enough.",
     "diagnostic": {
       "question": "Which step in finding the smallest number of steps needs practice?",
@@ -221644,7 +221644,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-bmt-discrete-math-4": {
     "practiceCard": "first-order-recurrence",
-    "insight": "How does the distance from 2 change with each step?",
+    "insight": "2 is a fixed point of f1, and each step doubles the distance from 2.",
     "check": "2011 - 8 + 2 = 2005.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -221675,7 +221675,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-bmt-discrete-math-6": {
     "practiceCard": "basic-probability",
-    "insight": "What must the first 11 flips look like?",
+    "insight": "The last three flips are HTT, and the flips before must not contain HTT, which gives a recursion by their ending.",
     "check": "54 + 88 + 1 = 143.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -221706,7 +221706,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-bmt-discrete-math-7": {
     "practiceCard": "modular-basics",
-    "insight": "Which two numbers decide whether the whole set is contained?",
+    "insight": "Sums of members are members again, so it is enough that 18 and 32 lie in S(3, x).",
     "check": "32 = 3 times 8 + 8 and 32 = 3 times 4 + 20, for example.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -224064,7 +224064,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-ahsme-2": {
     "practiceCard": "triangle-similarity",
-    "insight": "Do all equilateral triangles have the same size?",
+    "insight": "Equal angles fix the shape of a triangle but not its size.",
     "check": "Sides 1 and 2 give different areas.",
     "diagnostic": {
       "question": "Which step in finding the false statement needs practice?",
@@ -224091,7 +224091,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-ahsme-4": {
     "practiceCard": "crt",
-    "insight": "Which last digits are possible for a number 1 less than a multiple of 5?",
+    "insight": "A number 1 less than a multiple of 5 ends in 4 or 9, and only 9 can end an odd prime here.",
     "check": "29 = 28 + 1 = 30 - 1, 89 = 88 + 1 = 90 - 1.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -224173,7 +224173,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-ahsme-8": {
     "practiceCard": "age-problems",
-    "insight": "How old was each of them at the end of 1994?",
+    "insight": "Name the two ages at the end of 1994 and write both birth years with them.",
     "check": "1944 + 1894 = 3838.",
     "diagnostic": {
       "question": "Which step in finding the age needs practice?",
@@ -224199,7 +224199,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-ahsme-10": {
     "practiceCard": "truth-tellers-logic",
-    "insight": "Which two statements can't both be true?",
+    "insight": "I and III can't both be true, so the one false statement is among these two.",
     "check": "Digit 1: only III is false. Digit 3: only I is false.",
     "diagnostic": {
       "question": "Which step in finding the certain statement needs practice?",
@@ -224225,7 +224225,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-ahsme-11": {
     "practiceCard": "digit-count",
-    "insight": "How many digits were used?",
+    "insight": "The cost gives the number of digits; then count digits by the length of the locker numbers.",
     "check": "9 + 180 + 2700 + 4008 = 6897.",
     "diagnostic": {
       "question": "Which step in finding the number of lockers needs practice?",
@@ -224368,7 +224368,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-ahsme-16": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "How far apart are two opposite sides?",
+    "insight": "The circle touches opposite sides, so its diameter is the distance between two parallel sides.",
     "check": "60/13 is about 4.6.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
@@ -224399,7 +224399,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-ahsme-17": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "Which values does the remainder have at 19 and at 99?",
+    "insight": "At 19 and at 99 the divisor is 0, so P and the remainder have the same values there.",
     "check": "-19 + 118 = 99 and -99 + 118 = 19.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -224429,7 +224429,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-ahsme-18": {
     "practiceCard": "log-substitution",
-    "insight": "Which values does log x take for x between 0 and 1?",
+    "insight": "As x goes from 1 down to 0, log x runs through all negative numbers.",
     "check": "The base of the logarithm doesn't matter: log x goes to minus infinity.",
     "diagnostic": {
       "question": "Which step in counting the zeros needs practice?",
@@ -224454,7 +224454,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-ahsme-21": {
     "practiceCard": "thales-theorem",
-    "insight": "What kind of triangle is it?",
+    "insight": "20, 21, 29 is a right triangle, so its longest side is a diameter and C is half of the disk.",
     "check": "400 + 441 = 841 and 20 times 21 / 2 = 210.",
     "diagnostic": {
       "question": "Which step in finding the relation needs practice?",
@@ -224485,7 +224485,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-ahsme-22": {
     "practiceCard": "abs-value-graphing",
-    "insight": "Both graphs are V shapes. On which arm does each point lie?",
+    "insight": "The line through the two points is less steep than the arms, so the points lie on different arms of each V.",
     "check": "a = 4: 5 = -2 + 7, 3 = -4 + 7; c = 6: 5 = 4 + 1, 3 = 2 + 1.",
     "diagnostic": {
       "question": "Which step in finding a + c needs practice?",
@@ -224546,7 +224546,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-ahsme-24": {
     "practiceCard": "permutations-combinations",
-    "insight": "How many sets of four chords are there?",
+    "insight": "Any four of the six points give exactly one convex quadrilateral; compare that with all sets of four chords.",
     "check": "1365 = 15 times 91.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -224825,7 +224825,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ahsme-8": {
     "practiceCard": "trapezoid-parallelogram-areas",
-    "insight": "What is the area of each piece?",
+    "insight": "Three equal pieces of a unit square each have the area 1/3.",
     "check": "(5/6 + 1/2)/4 = 1/3.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -224881,7 +224881,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ahsme-12": {
     "practiceCard": "log-rules",
-    "insight": "Which number has the logarithm 11 to the base 2?",
+    "insight": "Undo the logarithms from the outside in: N turns out to be a power of 7.",
     "check": "log to the base 7 of N is a power of 5, so it is a whole number.",
     "diagnostic": {
       "question": "Which step in counting the primes needs practice?",
@@ -224907,7 +224907,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ahsme-13": {
     "practiceCard": "casework-method",
-    "insight": "Which dice contain the factors 3?",
+    "insight": "The factor 9 in 144 needs two dice that show 3 or 6, which leaves three cases.",
     "check": "6 + 6 + 1 + 4 = 17, 6 + 6 + 2 + 2 = 16, 6 + 3 + 2 + 4 = 15, 3 + 3 + 4 + 4 = 14.",
     "diagnostic": {
       "question": "Which step in finding the impossible sum needs practice?",
@@ -224933,7 +224933,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ahsme-14": {
     "practiceCard": "vertex-form",
-    "insight": "In which direction does the parabola open?",
+    "insight": "The vertex is below the x-axis and the graph still meets the axis, so the parabola opens upward.",
     "check": "y = (x - 4)^2 - 5 doesn't have a negative intercept, but y = (x - 4)^2/5 - 5 has -1 and 9: a = 0.2, b = -1.6, c = -1.8.",
     "diagnostic": {
       "question": "Which step in finding the positive numbers needs practice?",
@@ -224990,7 +224990,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ahsme-18": {
     "practiceCard": "sphere-formulas",
-    "insight": "What is the common height?",
+    "insight": "The common height is the diameter 2r, so all three volumes can be written with r alone.",
     "check": "2/3 - 2 + 4/3 = 0.",
     "diagnostic": {
       "question": "Which step in finding the relation needs practice?",
@@ -225016,7 +225016,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ahsme-19": {
     "practiceCard": "triangle-area-standard",
-    "insight": "Where can the third corner be?",
+    "insight": "The base is fixed, so the area fixes the height: the third corner is where two horizontal lines cut the circle.",
     "check": "10 times 2 / 2 = 10.",
     "diagnostic": {
       "question": "Which step in counting the triangles needs practice?",
@@ -225190,7 +225190,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ahsme-25": {
     "practiceCard": "perpendicular-bisector-locus",
-    "insight": "Where is the fold line?",
+    "insight": "The fold line is the perpendicular bisector of the segment between two matched points.",
     "check": "0.6 + 6.2 = 6.8.",
     "diagnostic": {
       "question": "Which step in finding m + n needs practice?",
@@ -225366,7 +225366,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ahsme-3": {
     "practiceCard": "trivial-inequality",
-    "insight": "When is a sum of squares 0?",
+    "insight": "A sum of squares of real numbers is 0 only if every square is 0.",
     "check": "3 + 4 + 5 = 12.",
     "diagnostic": {
       "question": "Which step in finding x + y + z needs practice?",
@@ -225392,7 +225392,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ahsme-7": {
     "practiceCard": "bound-and-construct",
-    "insight": "Can all seven be larger than 13?",
+    "insight": "One very negative number can balance six large ones, but seven positive numbers can't have a negative sum.",
     "check": "6 times 14 = 84 and 84 - 85 = -1.",
     "diagnostic": {
       "question": "Which step in finding the maximum needs practice?",
@@ -225418,7 +225418,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ahsme-8": {
     "practiceCard": "casework-method",
-    "insight": "What do 25 and 49 books cost?",
+    "insight": "Only the first number of a cheaper price range, 25 or 49 books, can beat a smaller order.",
     "check": "22 books cost 264, 44 books cost 484: no gain.",
     "diagnostic": {
       "question": "Which step in counting the values needs practice?",
@@ -225479,7 +225479,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ahsme-10": {
     "practiceCard": "independent-events",
-    "insight": "How many odd numbers does each die have?",
+    "insight": "A sum is odd when exactly one number is odd, so count the odd faces of each changed die.",
     "check": "16 + 4 = 20 of 36.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -225505,7 +225505,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ahsme-11": {
     "practiceCard": "averages-to-totals",
-    "insight": "What is the average of the games six to nine?",
+    "insight": "Games six to nine average 17, so the first five must average less than 17.",
     "check": "84 + 68 + 29 = 181.",
     "diagnostic": {
       "question": "Which step in finding the smallest number of points needs practice?",
@@ -225535,7 +225535,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ahsme-12": {
     "practiceCard": "line-forms",
-    "insight": "What does mb > 0 say about the signs?",
+    "insight": "mb > 0 means that m and b have the same sign, so mx + b can't be 0 for a positive x.",
     "check": "(1997, 0) needs m = -b/1997.",
     "diagnostic": {
       "question": "Which step in finding the impossible point needs practice?",
@@ -225697,7 +225697,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ahsme-18": {
     "practiceCard": "mean-median-mode",
-    "insight": "How many numbers does the list have?",
+    "insight": "Adding 10 to one number raises the mean by 2, so the list has five numbers.",
     "check": "10 + 16 + 20 + 32 + 32 = 110 = 5 times 22.",
     "diagnostic": {
       "question": "Which step in finding m needs practice?",
@@ -225814,7 +225814,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ahsme-25": {
     "practiceCard": "vector-bash",
-    "insight": "Where are the midpoints of AC and BD?",
+    "insight": "The diagonals of a parallelogram share their midpoint, so M and N lie above the same point.",
     "check": "(10 + 18)/2 = 14 and (8 + 22)/2 = 15.",
     "diagnostic": {
       "question": "Which step in finding MN needs practice?",
@@ -225901,7 +225901,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ahsme-30": {
     "practiceCard": "permutations-combinations",
-    "insight": "What does a binary number with two changes look like?",
+    "insight": "A number with two changes is a block of ones, then zeros, then ones, so choose the two places of change.",
     "check": "1 + 3 + 6 + 10 + 6 = 26.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
@@ -225958,7 +225958,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ahsme-5": {
     "practiceCard": "bound-and-construct",
-    "insight": "When is a fraction with positive numbers large?",
+    "insight": "A positive fraction is largest with the largest numerator over the smallest denominator.",
     "check": "1, 2, 3, 4: 3/7, 5/5, 5/5, 6/4, 7/3.",
     "diagnostic": {
       "question": "Which step in finding the largest fraction needs practice?",
@@ -226010,7 +226010,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ahsme-7": {
     "practiceCard": "age-problems",
-    "insight": "How many years do the three children have together?",
+    "insight": "The price of the children gives the sum of their ages, and the twins contribute an even part of it.",
     "check": "4.95 + 10 times 0.45 = 9.45.",
     "diagnostic": {
       "question": "Which step in finding the age needs practice?",
@@ -226036,7 +226036,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ahsme-9": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Which angle do PA and AD form?",
+    "insight": "The planes are perpendicular, so AD is perpendicular to PA and triangle PAD has a right angle at A.",
     "check": "3^2 + 5^2 = 34.",
     "diagnostic": {
       "question": "Which step in finding PD needs practice?",
@@ -226062,7 +226062,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ahsme-10": {
     "practiceCard": "handshakes-diagonals",
-    "insight": "How many vertices does a cube have?",
+    "insight": "Every pair of the 8 vertices gives one segment, diagonals included.",
     "check": "12 edges + 12 diagonals of faces + 4 diagonals through the cube = 28.",
     "diagnostic": {
       "question": "Which step in counting the segments needs practice?",
@@ -226118,7 +226118,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ahsme-13": {
     "practiceCard": "relative-motion",
-    "insight": "How fast does the gap shrink?",
+    "insight": "The head start shrinks at the difference of the two speeds.",
     "check": "m = 2, h = 10: 20 meters, while Sunny runs 10.",
     "diagnostic": {
       "question": "Which step in finding the distance needs practice?",
@@ -226144,7 +226144,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ahsme-14": {
     "practiceCard": "digit-occurrences",
-    "insight": "How often does each digit appear?",
+    "insight": "Written from 00 to 99, the numbers use every digit equally often.",
     "check": "20 times 20 = 400.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -226196,7 +226196,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ahsme-17": {
     "practiceCard": "special-right-triangles",
-    "insight": "Which triangles have an angle of 30 degrees?",
+    "insight": "The trisected right angle makes 30-60-90 triangles at two sides of the rectangle.",
     "check": "6 root 3 = 10.39, 18 - 2 root 3 = 14.54, product 151.1.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -226226,7 +226226,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ahsme-19": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "How far are the corners of the small hexagon from the center?",
+    "insight": "Both hexagons are regular, so the areas compare as the squares of the distances from center to corner.",
     "check": "0.866^2 = 0.75.",
     "diagnostic": {
       "question": "Which step in finding the fraction needs practice?",
@@ -226305,7 +226305,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ahsme-24": {
     "practiceCard": "triangular-numbers",
-    "insight": "How many 1s are among the first 1234 terms?",
+    "insight": "Start as if all 1234 terms were 2, and subtract 1 for each 1 among them.",
     "check": "48 times 51 / 2 = 1224 and 2468 - 49 = 2419.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -226396,7 +226396,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ahsme-27": {
     "practiceCard": "distance-3d",
-    "insight": "For which z do the two balls overlap?",
+    "insight": "The balls overlap only in a thin layer, and z = 5 is the only whole height in it.",
     "check": "1 + 4 + 4 + 4 = 13.",
     "diagnostic": {
       "question": "Which step in counting the points needs practice?",
@@ -226484,7 +226484,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ahsme-2": {
     "practiceCard": "working-backwards",
-    "insight": "Which number has the square root 3?",
+    "insight": "Undo the roots one at a time by squaring, from the outside in.",
     "check": "The root of 49 is 7, 2 + 7 = 9, and the root of 9 is 3.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -226536,7 +226536,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ahsme-7": {
     "practiceCard": "circle-basics",
-    "insight": "How long is the way around Earth?",
+    "insight": "The flight is one circumference, about 6 times the radius.",
     "check": "25133/500 = 50.3.",
     "diagnostic": {
       "question": "Which step in finding the time needs practice?",
@@ -226562,7 +226562,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ahsme-8": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Which two triangles are similar?",
+    "insight": "Triangles BED and BCA share the angle at B and both have a right angle, so they are similar.",
     "check": "20/3 divided by 10 is 2/3 = 4/6.",
     "diagnostic": {
       "question": "Which step in finding BD needs practice?",
@@ -226615,7 +226615,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ahsme-10": {
     "practiceCard": "triangle-area-standard",
-    "insight": "Where do the lines meet?",
+    "insight": "The three points where the lines meet give a base on y = 6 and a height of 6.",
     "check": "12 times 6 / 2 = 36.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -226667,7 +226667,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ahsme-12": {
     "practiceCard": "line-forms",
-    "insight": "Can a line go up and then down?",
+    "insight": "A line can't rise and then fall, so this function is constant.",
     "check": "f(x) = 5 satisfies all conditions.",
     "diagnostic": {
       "question": "Which step in finding the true statement needs practice?",
@@ -226693,7 +226693,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ahsme-13": {
     "practiceCard": "cryptarithms",
-    "insight": "Which columns are right, and which one is wrong?",
+    "insight": "Check column by column: the digits in the columns that are right must stay as they are.",
     "check": "746586 + 869430 = 1616016.",
     "diagnostic": {
       "question": "Which step in finding d + e needs practice?",
@@ -226775,7 +226775,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ahsme-16": {
     "practiceCard": "rounding-ranges",
-    "insight": "In each sentence, 10% of which number is meant?",
+    "insight": "In Atlanta the 10% is of the estimate, but in Boston it is of the actual number.",
     "check": "0.9 times 66667 = 60000.",
     "diagnostic": {
       "question": "Which step in finding the largest difference needs practice?",
@@ -226889,7 +226889,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ahsme-20": {
     "practiceCard": "independent-events",
-    "insight": "When is ab + c even?",
+    "insight": "ab + c is even when ab and c are both odd or both even, and ab is odd only if a and b are.",
     "check": "27 + 32 = 59.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -227006,7 +227006,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ahsme-27": {
     "practiceCard": "first-order-recurrence",
-    "insight": "How does the sum of a row follow from the row above?",
+    "insight": "Every interior number is used twice in the next row, so each row sum is twice the last one plus 2.",
     "check": "0, 2, 6, 14, 30, 62.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -227227,7 +227227,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ahsme-7": {
     "practiceCard": "triangle-area-standard",
-    "insight": "What is the area of the overlap?",
+    "insight": "The corner G sits at the center of the other square, so the overlap is a quarter of a square.",
     "check": "200 - 25 = 175.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -227280,7 +227280,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ahsme-12": {
     "practiceCard": "complex-basics",
-    "insight": "What is 1/i?",
+    "insight": "Since i times -i is 1, the inverse of i is -i.",
     "check": "2i times (-i/2) = -i^2 = 1.",
     "diagnostic": {
       "question": "Which step in finding the value needs practice?",
@@ -227306,7 +227306,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ahsme-15": {
     "practiceCard": "modular-basics",
-    "insight": "Which numbers n^2 are left modulo 20?",
+    "insight": "The remainder of n^2 modulo 20 shows whether the tens digit is odd, and it depends only on the last digit of n.",
     "check": "4^2 = 16, 6^2 = 36, 14^2 = 196, 16^2 = 256.",
     "diagnostic": {
       "question": "Which step in counting the numbers needs practice?",
@@ -227332,7 +227332,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ahsme-17": {
     "practiceCard": "special-right-triangles",
-    "insight": "Which parts of the circle lie outside the rectangle?",
+    "insight": "The long sides cut two equal caps off the circle, and the rest of the disk is the common region.",
     "check": "6.283 + 4 = 10.283, less than 4 pi = 12.566.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -231117,7 +231117,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ahsme-19": {
     "practiceCard": "pigeonhole",
-    "insight": "What is the largest number of disks without ten of one label?",
+    "insight": "Take the worst case: all disks with the labels 1 to 9 and nine of every other label.",
     "check": "45 + 41 times 9 = 414.",
     "diagnostic": {
       "question": "Which step in finding the guaranteed number of draws needs practice?",
@@ -231173,7 +231173,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ahsme-22": {
     "practiceCard": "gap-method",
-    "insight": "Which chairs are impossible for a professor?",
+    "insight": "No professor can sit at an end or next to another professor, so choose three separated chairs from the middle seven.",
     "check": "Choosing the chairs 2, 4, 6 is one of the 10 choices.",
     "diagnostic": {
       "question": "Which step in counting the ways needs practice?",
@@ -231263,7 +231263,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ahsme-26": {
     "practiceCard": "polygon-angle-sums",
-    "insight": "Which angles meet at a corner of the 10-gon?",
+    "insight": "At each corner of the 10-gon its angle and two angles of the n-gons add up to 360°.",
     "check": "144 + 108 + 108 = 360.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -231459,7 +231459,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ahsme-5": {
     "practiceCard": "percent-change",
-    "insight": "How many dollars does each price go up?",
+    "insight": "Percents of different prices can't be added, so add the increases in dollars and compare with the old total.",
     "check": "12/200 = 6/100.",
     "diagnostic": {
       "question": "Which step in finding the percent increase needs practice?",
@@ -231545,7 +231545,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ahsme-8": {
     "practiceCard": "tangent-circles",
-    "insight": "How far can the center of the large circle be from each small center?",
+    "insight": "The large circle can touch a small one from outside or contain it, so its center is 4 or 2 away from each small center.",
     "check": "2 + 2 + 1 + 1 = 6.",
     "diagnostic": {
       "question": "Which step in counting the circles needs practice?",
@@ -231719,7 +231719,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ahsme-16": {
     "practiceCard": "triangular-numbers",
-    "insight": "At which place does the last number m stand?",
+    "insight": "The last copy of m stands at place 1 + 2 + ... + m.",
     "check": "62 times 63 / 2 = 1953 and 63 times 64 / 2 = 2016.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -231749,7 +231749,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ahsme-18": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "After how many days do both schedules repeat together?",
+    "insight": "Both schedules repeat together every 20 days, the least common multiple of 4 and 10.",
     "check": "1000/20 = 50 and 50 times 2 = 100.",
     "diagnostic": {
       "question": "Which step in counting the common rest-days needs practice?",
@@ -231841,7 +231841,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ahsme-22": {
     "practiceCard": "constructive-counting",
-    "insight": "How often does each bottom block count in the top number?",
+    "insight": "A bottom block counts once for each path down to it from the top, so the middle block counts most and gets the 1.",
     "check": "3 times 1 + 6 times 3 + 6 = 27 = 3^3.",
     "diagnostic": {
       "question": "Which step in finding the smallest top number needs practice?",
@@ -232048,7 +232048,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ahsme-4": {
     "practiceCard": "modular-basics",
-    "insight": "Is each part even or odd?",
+    "insight": "Look only at odd and even: 3^a is always odd, and b - 1 is even.",
     "check": "a = b = c = 1: 3 + 0 = 3 is odd.",
     "diagnostic": {
       "question": "Which step in deciding even or odd needs practice?",
@@ -232074,7 +232074,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ahsme-5": {
     "practiceCard": "exponent-laws",
-    "insight": "How many equal terms are there?",
+    "insight": "Six equal terms are 6 times one of them, which adds 1 to the exponent.",
     "check": "2^2 + 2^2 = 2^3 works in the same way.",
     "diagnostic": {
       "question": "Which step in writing the sum as one power needs practice?",
@@ -232212,7 +232212,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ahsme-12": {
     "practiceCard": "reflection-coordinates",
-    "insight": "What does the reflection do to y?",
+    "insight": "Reflecting in the x-axis replaces y by -y.",
     "check": "-1/3 - 11/3 = -4.",
     "diagnostic": {
       "question": "Which step in finding m + b needs practice?",
@@ -232238,7 +232238,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ahsme-14": {
     "practiceCard": "reading-graphs",
-    "insight": "What happens at x = -2 in each equation?",
+    "insight": "The equations agree everywhere except at x = -2, and there they say three different things.",
     "check": "At x = -2 the third equation reads 0 = 0.",
     "diagnostic": {
       "question": "Which step in comparing the graphs needs practice?",
@@ -232351,7 +232351,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ahsme-21": {
     "practiceCard": "averages-to-totals",
-    "insight": "What does the new first term do to every running total?",
+    "insight": "A new first term 1 adds 1 to every running total.",
     "check": "99100/100 = 991.",
     "diagnostic": {
       "question": "Which step in finding the new Cesàro sum needs practice?",
@@ -232381,7 +232381,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ahsme-22": {
     "practiceCard": "permutations-combinations",
-    "insight": "How many points on the axes does one crossing use?",
+    "insight": "Each crossing comes from two points on one axis and two on the other, and each such choice gives just one crossing.",
     "check": "45 times 10 = 450.",
     "diagnostic": {
       "question": "Which step in counting the crossings needs practice?",
@@ -232467,7 +232467,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ahsme-25": {
     "practiceCard": "concyclicity-tests",
-    "insight": "Two right angles over BD: which circle passes through A and C?",
+    "insight": "The right angles at A and C put both points on the circle with the diameter BD.",
     "check": "148/3 - 48/3 = 100/3.",
     "diagnostic": {
       "question": "Which step in finding CD needs practice?",
@@ -232723,7 +232723,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ahsme-11": {
     "practiceCard": "relative-motion",
-    "insight": "Where is Jill when Jack reaches the top?",
+    "insight": "Start the clock when Jack reaches the top: from then on they run toward each other.",
     "check": "5/9 times 7/3 = 35/27.",
     "diagnostic": {
       "question": "Which step in finding the distance from the top needs practice?",
@@ -232783,7 +232783,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ahsme-14": {
     "practiceCard": "number-of-divisors",
-    "insight": "What are the exponents in a cube?",
+    "insight": "The exponents in a cube are multiples of 3, so the number of divisors is 1 more than a multiple of 3.",
     "check": "202 = 3 times 67 + 1.",
     "diagnostic": {
       "question": "Which step in finding the possible number of divisors needs practice?",
@@ -232813,7 +232813,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ahsme-15": {
     "practiceCard": "pigeonhole",
-    "insight": "How many chairs does one person take care of?",
+    "insight": "Each person blocks at most three chairs: their own and the two beside it.",
     "check": "60/3 = 20.",
     "diagnostic": {
       "question": "Which step in finding the smallest number needs practice?",
@@ -232873,7 +232873,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ahsme-17": {
     "practiceCard": "palindromes",
-    "insight": "What is the only two-digit prime palindrome?",
+    "insight": "11 is the only two-digit prime palindrome, so divide the palindromes 1bb1 by 11.",
     "check": "11 times 101 = 1111 and 11 times 181 = 1991.",
     "diagnostic": {
       "question": "Which step in counting the years needs practice?",
@@ -233021,7 +233021,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ahsme-22": {
     "practiceCard": "homothety-monge",
-    "insight": "How do the radii compare if PB = 2 PA?",
+    "insight": "Enlarging from P takes A to B, so the large radius is twice the small one.",
     "check": "9 times 2 - 2 = 16.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -233083,7 +233083,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ahsme-24": {
     "practiceCard": "rotation-90",
-    "insight": "Where does the point (x, y) go under the rotation?",
+    "insight": "A quarter turn counterclockwise sends (x, y) to (-y, x).",
     "check": "(10, 1) goes to (-1, 10), and 10^1 = 10.",
     "diagnostic": {
       "question": "Which step in finding the equation needs practice?",
@@ -233206,7 +233206,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ahsme-28": {
     "practiceCard": "invariants-coloring",
-    "insight": "How does the number of white marbles change in each move?",
+    "insight": "The number of white marbles changes only by 0 or -2, so it stays even.",
     "check": "100 - 2 times 49 = 2.",
     "diagnostic": {
       "question": "Which step in finding the possible contents needs practice?",
@@ -233323,7 +233323,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ahsme-2": {
     "practiceCard": "exponent-laws",
-    "insight": "What does a negative exponent do to a fraction?",
+    "insight": "A negative exponent turns the fraction over.",
     "check": "The square root of 2 to the 4th power is 4.",
     "diagnostic": {
       "question": "Which step in finding the value needs practice?",
@@ -233375,7 +233375,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ahsme-6": {
     "practiceCard": "common-tangent-lengths",
-    "insight": "What does a line at the distance 2 from A have to do with a circle?",
+    "insight": "A line at distance 2 from A is a tangent of the circle around A with radius 2, so count common tangents.",
     "check": "2 + 3 = 5.",
     "diagnostic": {
       "question": "Which step in counting the lines needs practice?",
@@ -233405,7 +233405,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ahsme-7": {
     "practiceCard": "triangle-inequality",
-    "insight": "Which whole numbers can be the sides?",
+    "insight": "Each side is shorter than half the perimeter, which leaves only 2, 3, 3.",
     "check": "The height on the side 2 is sqrt(9 - 1) = 2 sqrt(2).",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -233540,7 +233540,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ahsme-13": {
     "practiceCard": "arithmetic-series",
-    "insight": "What are X and S after n rounds?",
+    "insight": "After n rounds X is 3 + 2n, and S is the sum of the n values that X has taken.",
     "check": "99 times 103 = 10197.",
     "diagnostic": {
       "question": "Which step in finding the printed value needs practice?",
@@ -233570,7 +233570,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ahsme-14": {
     "practiceCard": "two-tangents-angle",
-    "insight": "How large is the angle between a tangent and BC?",
+    "insight": "The angle between a tangent and a chord equals the inscribed angle over that chord, here angle A.",
     "check": "Angle D = 180/7 degrees and angle ABC = 360/7 degrees.",
     "diagnostic": {
       "question": "Which step in finding the angle x needs practice?",
@@ -233809,7 +233809,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ahsme-25": {
     "practiceCard": "space-diagonal",
-    "insight": "Where are the centers of a corner sphere and of the middle sphere?",
+    "insight": "Corner sphere and middle sphere both have their centers on the space diagonal, 2r apart.",
     "check": "r is about 0.232; sqrt(3) times 0.268 = 0.464 = 2r.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
@@ -233965,7 +233965,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ahsme-6": {
     "practiceCard": "triangle-area-standard",
-    "insight": "Where does the line meet the axes?",
+    "insight": "The two intercepts are the legs of the right triangle.",
     "check": "a = 1, b = 3: the legs are 6 and 2, and the area is 6.",
     "diagnostic": {
       "question": "Which step in finding ab needs practice?",
@@ -234022,7 +234022,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ahsme-9": {
     "practiceCard": "permutations-combinations",
-    "insight": "Which letter is the last one?",
+    "insight": "The last letter is Z, and the alphabet fixes the order of the other two, so only the choice of two letters counts.",
     "check": "25 times 24 / 2 = 300.",
     "diagnostic": {
       "question": "Which step in counting the monograms needs practice?",
@@ -234224,7 +234224,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ahsme-18": {
     "practiceCard": "rationalizing",
-    "insight": "What is the product of root + x and root - x?",
+    "insight": "(root + x)(root - x) = 1, so the fraction equals root - x and the roots cancel.",
     "check": "x = 3/4: 2 - 1/2 = 3/2.",
     "diagnostic": {
       "question": "Which step in finding the set needs practice?",
@@ -234375,7 +234375,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ahsme-28": {
     "practiceCard": "vietas-quadratic",
-    "insight": "What is the product of the two possible tangents?",
+    "insight": "The two tangents have the product 1, so they belong to angles that add up to 90°.",
     "check": "The angles are about 1.4588, 0.1120, 4.6004 and 3.2536, with the sum 9.4248 = 3 pi.",
     "diagnostic": {
       "question": "Which step in adding the roots needs practice?",
@@ -234492,7 +234492,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ahsme-2": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "Which sides belong together?",
+    "insight": "The order of the letters shows which sides belong together: AB with XY and BC with YZ.",
     "check": "5/3 = (20/3)/4.",
     "diagnostic": {
       "question": "Which step in finding YZ needs practice?",
@@ -234518,7 +234518,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ahsme-3": {
     "practiceCard": "area-by-pieces",
-    "insight": "Which parts are covered twice?",
+    "insight": "Add the four strips and subtract the four unit squares where two strips cross.",
     "check": "4 times 10 - 4 = 36.",
     "diagnostic": {
       "question": "Which step in finding the covered area needs practice?",
@@ -234570,7 +234570,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ahsme-6": {
     "practiceCard": "polygon-angle-sums",
-    "insight": "How large is each angle if all four are equal?",
+    "insight": "Four equal angles must be 90° each, because they add up to 360°.",
     "check": "360/4 = 90.",
     "diagnostic": {
       "question": "Which step in finding the right word needs practice?",
@@ -234626,7 +234626,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ahsme-12": {
     "practiceCard": "casework-method",
-    "insight": "How many pairs give the sum 10?",
+    "insight": "The sum 10 has more pairs than any other sum, and no other sum ends in 0.",
     "check": "9 + 9 times 8 = 81.",
     "diagnostic": {
       "question": "Which step in finding the most likely digit needs practice?",
@@ -234704,7 +234704,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ahsme-15": {
     "practiceCard": "polynomial-division",
-    "insight": "What does the other factor look like?",
+    "insight": "The first and last coefficients force the other factor to be ax - 1.",
     "check": "(x^2 - x - 1)(x - 1) = x^3 - 2x^2 + 1.",
     "diagnostic": {
       "question": "Which step in finding b needs practice?",
@@ -234731,7 +234731,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ahsme-17": {
     "practiceCard": "casework-method",
-    "insight": "Which signs can x and y have?",
+    "insight": "For x ≤ 0 the part |x| + x vanishes, and for y ≥ 0 so does |y| - y, so most sign cases fail at once.",
     "check": "32/5 + 32/5 - 14/5 = 10 and 32/5 + 14/5 + 14/5 = 12.",
     "diagnostic": {
       "question": "Which step in finding x + y needs practice?",
@@ -234761,7 +234761,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ahsme-18": {
     "practiceCard": "constructive-counting",
-    "insight": "How many games are there?",
+    "insight": "Each of the 4 games has two results, and different results give different orders of prizes.",
     "check": "2 times 2 times 2 times 2 = 16.",
     "diagnostic": {
       "question": "Which step in counting the orders needs practice?",
@@ -234787,7 +234787,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ahsme-19": {
     "practiceCard": "useful-factorizations",
-    "insight": "Which part do both brackets share?",
+    "insight": "Both brackets contain a^2x^2 + b^2y^2, so take that part out first.",
     "check": "a = b = x = y = 1: (4 + 4)/2 = 4 = (1 + 1)^2.",
     "diagnostic": {
       "question": "Which step in simplifying the fraction needs practice?",
@@ -235028,7 +235028,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ahsme-2": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "What kind of triangle is DBE?",
+    "insight": "Two equal sides with a 60° angle between them make triangle DBE equilateral.",
     "check": "9 - 2 + 1 = 8.",
     "diagnostic": {
       "question": "Which step in finding the perimeter needs practice?",
@@ -235217,7 +235217,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ahsme-12": {
     "practiceCard": "working-backwards",
-    "insight": "Which letters lie in the pile when letter 4 is typed?",
+    "insight": "Letters that wait in the pile come off with the largest number first.",
     "check": "In (B): 1, 2 come, 2 is typed; 3, 4 come, 4 and 3 are typed; 5 comes and is typed, then 1.",
     "diagnostic": {
       "question": "Which step in finding the impossible order needs practice?",
@@ -235243,7 +235243,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ahsme-13": {
     "practiceCard": "arithmetic-series",
-    "insight": "What is the average diameter of the circles?",
+    "insight": "Evenly spaced circles have the same total length as 600 circles of the average diameter.",
     "check": "600 times 6 = 3600, and 3600 cm = 36 m.",
     "diagnostic": {
       "question": "Which step in finding the length needs practice?",
@@ -235301,7 +235301,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ahsme-16": {
     "practiceCard": "cryptarithms",
-    "insight": "Where does the counting carry over?",
+    "insight": "When a second digit changes, the last digit has gone from 4 back to 0.",
     "check": "213, 214, 220 in base 5 follow each other.",
     "diagnostic": {
       "question": "Which step in finding the integer needs practice?",
@@ -235485,7 +235485,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ahsme-24": {
     "practiceCard": "comparing-coefficients",
-    "insight": "What do the conditions say about the degree?",
+    "insight": "Squaring doubles the degree and f(f(x)) squares it, so the degree must be 2.",
     "check": "For f(x) = x^2 all three expressions are x^4.",
     "diagnostic": {
       "question": "Which step in counting the functions needs practice?",
@@ -235546,7 +235546,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ahsme-26": {
     "practiceCard": "rounding-ranges",
-    "insight": "Where does the rounding of one of the numbers change?",
+    "insight": "The rounding changes only when one of the numbers passes a half, so cut the segment there and compare lengths.",
     "check": "0.5 + 0.5 = 1 and 1/2.5 = 2/5.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -235577,7 +235577,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ahsme-28": {
     "practiceCard": "complex-basics",
-    "insight": "What is the reciprocal of a number on the unit circle?",
+    "insight": "On the unit circle the reciprocal of a number is its conjugate.",
     "check": "For z^4 + 1 = 0 both sums are 0, and a = 0.",
     "diagnostic": {
       "question": "Which step in finding the sum of the reciprocals needs practice?",
@@ -235608,7 +235608,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ahsme-29": {
     "practiceCard": "working-backwards",
-    "insight": "Is n even or odd? Compare the value with 1.",
+    "insight": "Terms above 1 have an even index and terms below 1 an odd one, so the value shows each step back.",
     "check": "1 + 9 + 0 + 5 = 15.",
     "diagnostic": {
       "question": "Which step in finding the sum of the digits needs practice?",
@@ -235800,7 +235800,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ahsme-7": {
     "practiceCard": "floor-basics",
-    "insight": "What are the two numbers when x is not an integer?",
+    "insight": "If x is not an integer, the two numbers are neighbors, m and m + 1.",
     "check": "x = 2.4: 2 + 3 = 5. x = 2: 2 + 2 = 4.",
     "diagnostic": {
       "question": "Which step in finding the solution set needs practice?",
@@ -235857,7 +235857,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ahsme-10": {
     "practiceCard": "permutations-combinations",
-    "insight": "How many words start with each letter?",
+    "insight": "Each first letter starts 24 words and each second letter 6, so count off in blocks.",
     "check": "72 + 12 + 2 = 86.",
     "diagnostic": {
       "question": "Which step in finding the last letter needs practice?",
@@ -235974,7 +235974,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ahsme-15": {
     "practiceCard": "weighted-average",
-    "insight": "Which part of the result comes from z?",
+    "insight": "In the student's result z has the weight 1/2 and not 1/3, and z is the largest number.",
     "check": "1, 2, 6: the true average is 3 and the student gets 3.75.",
     "diagnostic": {
       "question": "Which step in comparing the two averages needs practice?",
@@ -236000,7 +236000,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ahsme-16": {
     "practiceCard": "triangle-similarity",
-    "insight": "Which sides belong together in the two triangles?",
+    "insight": "The order of the letters pairs the sides, and every ratio equals AB : CA = 4 : 3.",
     "check": "PC = 9, PA = 12, PB = 16: 12/9 = 16/12 = 8/6.",
     "diagnostic": {
       "question": "Which step in finding PC needs practice?",
@@ -236030,7 +236030,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ahsme-17": {
     "practiceCard": "pigeonhole",
-    "insight": "How many socks can be left without a partner?",
+    "insight": "At most one sock of each color has no partner, so at most four socks are left over.",
     "check": "19 + 1 + 1 + 1 = 22 socks give 9 pairs.",
     "diagnostic": {
       "question": "Which step in finding the smallest number needs practice?",
@@ -236060,7 +236060,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ahsme-19": {
     "practiceCard": "closing-polygon-vectors",
-    "insight": "How far does she walk along the third side?",
+    "insight": "Five km are two full sides and half of the third, so add three vectors that turn by 60° each time.",
     "check": "6.25 + 6.75 = 13.",
     "diagnostic": {
       "question": "Which step in finding the distance needs practice?",
@@ -236147,7 +236147,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ahsme-22": {
     "practiceCard": "permutations-combinations",
-    "insight": "Which numbers can be with the 3 in the set?",
+    "insight": "The second smallest is 3 when the set has the 3, one smaller number and four larger ones.",
     "check": "2 times 35 = 70 and 70/210 = 1/3.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -236177,7 +236177,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ahsme-23": {
     "practiceCard": "binomial-theorem",
-    "insight": "Which power has the coefficients 1, 5, 10, 10, 5, 1?",
+    "insight": "The coefficients 1, 5, 10, 10, 5, 1 are those of a fifth power, so N = (69 + 1)^5.",
     "check": "2 times 5 times 7 = 70.",
     "diagnostic": {
       "question": "Which step in counting the factors needs practice?",
@@ -236299,7 +236299,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ahsme-2": {
     "practiceCard": "circle-basics",
-    "insight": "Which part of the full circle is the arc?",
+    "insight": "The mouth takes one sixth of the circle away but adds two radii.",
     "check": "300/360 = 5/6.",
     "diagnostic": {
       "question": "Which step in finding the perimeter needs practice?",
@@ -236355,7 +236355,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ahsme-5": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "Which denominators have a small common multiple?",
+    "insight": "No other term can cancel the factor 5 in 1/10, so 1/10 has to go.",
     "check": "1/8 + 1/10 = 9/40 is what the full sum has above 1.",
     "diagnostic": {
       "question": "Which step in finding the two terms needs practice?",
@@ -236463,7 +236463,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ahsme-12": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "What must be true for the exponents of a cube?",
+    "insight": "In a perfect cube every exponent is a multiple of 3, so round each exponent up.",
     "check": "3, 3, 6 are at least 1, 2, 4.",
     "diagnostic": {
       "question": "Which step in finding the smallest cube needs practice?",
@@ -236549,7 +236549,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ahsme-18": {
     "practiceCard": "modular-basics",
-    "insight": "How do the marbles of both compare with those of George?",
+    "insight": "Together they take three times George's share, so the bag that stays has the same remainder by 3 as the total.",
     "check": "140 - 23 = 117 = 3 times 39.",
     "diagnostic": {
       "question": "Which step in counting the chipped marbles needs practice?",
@@ -236609,7 +236609,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ahsme-20": {
     "practiceCard": "painted-cubes",
-    "insight": "Where are the cubes with one black face?",
+    "insight": "One black face means inside a face, and no paint means inside the cube: 6(n - 2)^2 against (n - 2)^3.",
     "check": "n = 8: 6 times 36 = 216 = 6^3.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -236639,7 +236639,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ahsme-21": {
     "practiceCard": "casework-method",
-    "insight": "When is a power of integers equal to 1?",
+    "insight": "A power of integers is 1 for base 1, for exponent 0, or for base -1 with an even exponent.",
     "check": "1^4 = 1, 1^1 = 1, 5^0 = 1, (-1)^2 = 1.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
@@ -236881,7 +236881,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-ahsme-3": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "How many prime factors does n have at least?",
+    "insight": "A nonprime number has at least two prime factors, and here each is at least 11.",
     "check": "11 is the first prime after 10.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -236993,7 +236993,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-ahsme-7": {
     "practiceCard": "several-rates",
-    "insight": "How long is the way to school?",
+    "insight": "Both walk the same distance, so steps times length times minutes is equal for both.",
     "check": "90 times 75 times 16 = 108000 and 108000/6000 = 18.",
     "diagnostic": {
       "question": "Which step in finding the time needs practice?",
@@ -237049,7 +237049,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-ahsme-10": {
     "practiceCard": "complex-basics",
-    "insight": "Which two of the points are opposite corners?",
+    "insight": "The longest of the three distances is a diagonal, and both diagonals have the same midpoint.",
     "check": "The sides from 2 - i: to 1 + 2i the step is -1 + 3i with squared length 10.",
     "diagnostic": {
       "question": "Which step in finding the fourth number needs practice?",
@@ -237079,7 +237079,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-ahsme-11": {
     "practiceCard": "exponent-laws",
-    "insight": "What happens to the exponent in one round?",
+    "insight": "Squaring doubles the exponent and the reciprocal changes its sign, so each round multiplies it by -2.",
     "check": "x = 2, n = 2: 2, 4, 1/4, 1/16, 16 = 2^4.",
     "diagnostic": {
       "question": "Which step in finding y needs practice?",
@@ -237184,7 +237184,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-ahsme-16": {
     "practiceCard": "function-symmetry-equation",
-    "insight": "If r is a root, which other number is a root?",
+    "insight": "The graph is symmetric about x = 2, so the roots come in pairs r and 4 - r.",
     "check": "The roots 0, 1, 3, 4 have the sum 8.",
     "diagnostic": {
       "question": "Which step in adding the roots needs practice?",
@@ -237244,7 +237244,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-ahsme-18": {
     "practiceCard": "point-line-distance",
-    "insight": "What do equal distances to the two axes say?",
+    "insight": "Equal distances to the axes allow y = x and also y = -x, so more than one point can work.",
     "check": "x = y = 2 - 1.414 = 0.586: the line is (2 - 1.172)/1.414 = 0.586 away.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -237274,7 +237274,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-ahsme-19": {
     "practiceCard": "casework-method",
-    "insight": "How many odd balls can there be?",
+    "insight": "The sum is odd exactly when an odd number of odd balls is drawn: 1, 3 or 5.",
     "check": "236/462 = 118/231.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -237421,7 +237421,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-ahsme-24": {
     "practiceCard": "quadratic-formula",
-    "insight": "When does each equation have real roots?",
+    "insight": "Real roots need a discriminant that isn't negative, which gives a² ≥ 8b and b² ≥ a.",
     "check": "x^2 + 4x + 4 = 0 has the root -2 twice, and so has the other equation.",
     "diagnostic": {
       "question": "Which step in finding the smallest sum needs practice?",
@@ -237515,7 +237515,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-ahsme-29": {
     "practiceCard": "slope-to-a-point",
-    "insight": "What does y/x mean for the line from the origin to the point?",
+    "insight": "y/x is the slope of the line from the origin to the point, so look for the steepest line that still meets the circle.",
     "check": "3 + 2.828 = 5.828 and 5.828^2 - 6 times 5.828 + 1 = 0.",
     "diagnostic": {
       "question": "Which step in finding the largest value needs practice?",
@@ -237577,7 +237577,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-ahsme-3": {
     "practiceCard": "only-even-prime",
-    "insight": "Can all three primes be odd?",
+    "insight": "Odd plus odd is even, so one of the primes has to be 2.",
     "check": "2 + 3 = 5.",
     "diagnostic": {
       "question": "Which step in finding p needs practice?",
@@ -237741,7 +237741,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-ahsme-10": {
     "practiceCard": "thales-theorem",
-    "insight": "How large is the angle at E?",
+    "insight": "The angle at E stands over a diameter, so AE is an altitude of the equilateral triangle.",
     "check": "1 + 3 = 4 = 2^2.",
     "diagnostic": {
       "question": "Which step in finding AE needs practice?",
@@ -237850,7 +237850,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-ahsme-14": {
     "practiceCard": "last-digit-patterns",
-    "insight": "After how many steps do the last digits repeat?",
+    "insight": "The last digits of powers of 3 and 7 repeat every 4 steps, so only the exponent's remainder by 4 counts.",
     "check": "3 times 9 = 27 and 7 times 7 = 49.",
     "diagnostic": {
       "question": "Which step in finding the units digit needs practice?",
@@ -237907,7 +237907,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-ahsme-16": {
     "practiceCard": "digit-count",
-    "insight": "How many digits come before the number 100?",
+    "insight": "The numbers below 100 use 189 digits; count the rest in groups of three.",
     "check": "189 + 3 times 598 = 1983.",
     "diagnostic": {
       "question": "Which step in finding the digit needs practice?",
@@ -238175,7 +238175,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-ahsme-30": {
     "practiceCard": "concyclicity-tests",
-    "insight": "A and B see CP under the same angle. What does that say?",
+    "insight": "A and B see the segment CP under the same angle, so A, B, P and C lie on one circle.",
     "check": "40 + 120 + 20 = 180.",
     "diagnostic": {
       "question": "Which step in finding the arc BN needs practice?",
@@ -238206,7 +238206,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1982-ahsme-1": {
     "practiceCard": "polynomial-division",
-    "insight": "How often does x^2 go into x^3?",
+    "insight": "x^2 goes x times into x^3, and the rest after one step already has a smaller degree.",
     "check": "x = 2: 6 = 2 times 2 + 2, and 2 times 2 - 2 = 2.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -238348,7 +238348,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1982-ahsme-9": {
     "practiceCard": "area-by-pieces",
-    "insight": "What is the shape of the part to the right of the line?",
+    "insight": "The part to the right of the line is a right triangle whose legs both depend on 9 - x.",
     "check": "6 times (6/9) / 2 = 2.",
     "diagnostic": {
       "question": "Which step in finding the line needs practice?",
@@ -238378,7 +238378,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1982-ahsme-10": {
     "practiceCard": "isosceles-triangle",
-    "insight": "Why is triangle MBO isosceles?",
+    "insight": "The bisector and the parallel give equal angles, so MB = MO and NC = NO.",
     "check": "12 + 18 = 30.",
     "diagnostic": {
       "question": "Which step in finding the perimeter needs practice?",
@@ -238464,7 +238464,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1982-ahsme-15": {
     "practiceCard": "floor-equation",
-    "insight": "What is the floor of x - 2 compared with the floor of x?",
+    "insight": "Taking 2 away from x lowers its floor by exactly 2, so both equations contain the same whole number.",
     "check": "x = 4.5: 2 times 4 + 3 = 11 and 3 times 2 + 5 = 11.",
     "diagnostic": {
       "question": "Which step in finding the range of x + y needs practice?",
@@ -238524,7 +238524,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1982-ahsme-19": {
     "practiceCard": "absolute-value-rules",
-    "insight": "At which values does an absolute value change?",
+    "insight": "An absolute value changes its form where its inside is 0, so split the range at 3 and at 4.",
     "check": "f(3) = 1 + 1 - 0 = 2 and f(5) = 3 + 1 - 4 = 0.",
     "diagnostic": {
       "question": "Which step in adding the largest and the smallest value needs practice?",
@@ -238640,7 +238640,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1982-ahsme-25": {
     "practiceCard": "casework-method",
-    "insight": "When does he have no choice left?",
+    "insight": "The routes aren't equally likely, because at the eastern and southern edges there is no choice left.",
     "check": "8 + 12 + 12 + 10 = 42 and 42/64 = 21/32.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -238702,7 +238702,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1982-ahsme-28": {
     "practiceCard": "averages-before-after",
-    "insight": "Between which numbers must the average of the rest lie?",
+    "insight": "Erasing one number moves the average by at most 1/2, which leaves only two possible lengths of the list.",
     "check": "2415 - 2408 = 7.",
     "diagnostic": {
       "question": "Which step in finding the erased number needs practice?",
@@ -241102,7 +241102,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1981-ahsme-1": {
     "practiceCard": "substitute-repeated-block",
-    "insight": "What is x + 2?",
+    "insight": "The first equation already gives x + 2, so x itself isn't needed.",
     "check": "x = 2: the root of 4 is 2 and 4^2 = 16.",
     "diagnostic": {
       "question": "Which step in finding the square needs practice?",
@@ -241128,7 +241128,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1981-ahsme-3": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "Which denominator works for all three?",
+    "insight": "6x is a common denominator for all three fractions.",
     "check": "x = 1: 1 + 0.5 + 0.333 = 1.833 = 11/6.",
     "diagnostic": {
       "question": "Which step in adding the fractions needs practice?",
@@ -241206,7 +241206,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1981-ahsme-7": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "What is the smallest number that all four divide?",
+    "insight": "Divisible by all four means divisible by their least common multiple, 60.",
     "check": "60/2 = 30, 60/3 = 20, 60/4 = 15, 60/5 = 12.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
@@ -241259,7 +241259,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1981-ahsme-10": {
     "practiceCard": "reflection-coordinates",
-    "insight": "What does the reflection in y = x do to x and y?",
+    "insight": "Reflecting in y = x swaps x and y, so K is the graph of the inverse function.",
     "check": "y = 2x + 4: (1, 6) goes to (6, 1), and 6/2 - 4/2 = 1.",
     "diagnostic": {
       "question": "Which step in finding the equation of K needs practice?",
@@ -241346,7 +241346,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1981-ahsme-18": {
     "practiceCard": "piecewise-graph-counting",
-    "insight": "How far from 0 can a solution be?",
+    "insight": "The sine is at most 1, so every solution lies between -100 and 100, and the line crosses each arch there twice.",
     "check": "2 times 31 + 1 = 63.",
     "diagnostic": {
       "question": "Which step in counting the solutions needs practice?",
@@ -241561,7 +241561,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1980-ahsme-2": {
     "practiceCard": "exponent-laws",
-    "insight": "What is the degree of each power?",
+    "insight": "In a power the degree is multiplied, and in a product the degrees are added.",
     "check": "x^8 times x^9 = x^17.",
     "diagnostic": {
       "question": "Which step in finding the degree needs practice?",
@@ -241700,7 +241700,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1980-ahsme-9": {
     "practiceCard": "law-of-cosines",
-    "insight": "How large is the angle between the two parts of the walk?",
+    "insight": "A left turn of 150° leaves an angle of 30° between the two parts of the walk.",
     "check": "x = sqrt(3): 3 + 9 - 9 = 3. x = 2 sqrt(3): 12 + 9 - 18 = 3.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -241968,7 +241968,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1980-ahsme-20": {
     "practiceCard": "casework-method",
-    "insight": "How many dimes are needed?",
+    "insight": "Sort by the number of dimes: fewer than four dimes can't reach 50 cents.",
     "check": "1 + 36 + 90 = 127.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -241998,7 +241998,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1980-ahsme-22": {
     "practiceCard": "piecewise-graph-counting",
-    "insight": "Which of the three lines is lowest at each x?",
+    "insight": "The minimum rises along the two rising lines until it meets the falling one, and that meeting point is the top.",
     "check": "x = 2/3: the values are 11/3, 8/3, 8/3.",
     "diagnostic": {
       "question": "Which step in finding the largest value needs practice?",
@@ -242089,7 +242089,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1980-ahsme-25": {
     "practiceCard": "triangular-numbers",
-    "insight": "At which place does the last 2j - 1 stand?",
+    "insight": "Odd numbers add up to squares, so the last 2j - 1 stands at place j^2.",
     "check": "a_4 = 2 times 1 + 1 = 3 and a_5 = 2 times 2 + 1 = 5.",
     "diagnostic": {
       "question": "Which step in finding b + c + d needs practice?",
@@ -242328,7 +242328,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1979-ahsme-5": {
     "practiceCard": "palindromes",
-    "insight": "What do you know about the first and the last digit?",
+    "insight": "The first and the last digit are equal, and the last one is even.",
     "check": "8 + 9 + 8 = 25.",
     "diagnostic": {
       "question": "Which step in finding the sum of the digits needs practice?",
@@ -242380,7 +242380,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1979-ahsme-8": {
     "practiceCard": "circle-basics",
-    "insight": "At which angle do the two rays meet?",
+    "insight": "The two rays of y = |x| meet at a right angle, so they cut a quarter out of the disk.",
     "check": "4 pi / 4 = pi.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -242436,7 +242436,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1979-ahsme-10": {
     "practiceCard": "regular-hexagon-area",
-    "insight": "What do the six midpoints form?",
+    "insight": "The midpoints form a smaller regular hexagon, and the quadrilateral is half of it.",
     "check": "12 sqrt(3)/2 / 2 = 3 sqrt(3).",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -242544,7 +242544,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1979-ahsme-15": {
     "practiceCard": "weighted-average",
-    "insight": "How much alcohol and how much water is in each jar?",
+    "insight": "Equal jars hold different fractions of alcohol, p/(p + 1) and q/(q + 1), so add real amounts and not ratios.",
     "check": "p = 1, q = 3: alcohol 1/2 + 3/4 = 5/4, water 3/4, ratio 5/3 = 10/6.",
     "diagnostic": {
       "question": "Which step in finding the ratio in the mixture needs practice?",
@@ -242697,7 +242697,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1979-ahsme-25": {
     "practiceCard": "polynomial-division",
-    "insight": "What is the remainder on division by x - a?",
+    "insight": "The remainder on division by x - a is the value at a, and this works for the quotient too.",
     "check": "8 times (-1/2)^7 = -8/128 = -1/16.",
     "diagnostic": {
       "question": "Which step in finding the second remainder needs practice?",
@@ -242899,7 +242899,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1978-ahsme-4": {
     "practiceCard": "add-all-equations",
-    "insight": "How often does each letter occur?",
+    "insight": "Collect each letter first: it has three plus signs and one minus sign.",
     "check": "2 times 1111 = 2222.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -242925,7 +242925,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1978-ahsme-5": {
     "practiceCard": "linear-elimination",
-    "insight": "Which part of the whole price did each boy pay?",
+    "insight": "Paying half of what the others pay means paying a third of the whole price.",
     "check": "20 = 40/2, 15 = 45/3, 12 = 48/4.",
     "diagnostic": {
       "question": "Which step in finding the amount of the fourth boy needs practice?",
@@ -243012,7 +243012,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1978-ahsme-8": {
     "practiceCard": "arithmetic-series",
-    "insight": "How many steps are there from x to y in each sequence?",
+    "insight": "The same distance from x to y is cut into 3 steps in one sequence and 4 steps in the other.",
     "check": "x = 0, y = 12: steps 4 and 3.",
     "diagnostic": {
       "question": "Which step in finding the quotient needs practice?",
@@ -243064,7 +243064,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1978-ahsme-10": {
     "practiceCard": "circle-basics",
-    "insight": "Where is the closest point of a circle to a given point A?",
+    "insight": "The closest point of a circle to A lies on the ray from the center through A.",
     "check": "The center P has the same distance to all points of the circle.",
     "diagnostic": {
       "question": "Which step in finding the set needs practice?",
@@ -243151,7 +243151,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1978-ahsme-14": {
     "practiceCard": "base-conversion",
-    "insight": "What is 18 in base n?",
+    "insight": "In base n the number 18 is n + 8, and then b follows from putting n into the equation.",
     "check": "n = 10: 100 - 180 + 80 = 0.",
     "diagnostic": {
       "question": "Which step in writing b in base n needs practice?",
@@ -243326,7 +243326,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1978-ahsme-22": {
     "practiceCard": "truth-tellers-logic",
-    "insight": "How many of the statements can be true at the same time?",
+    "insight": "The four statements contradict each other, so at most one of them is true.",
     "check": "One true and three false: the third statement is true.",
     "diagnostic": {
       "question": "Which step in counting the false statements needs practice?",
@@ -243446,7 +243446,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1978-ahsme-30": {
     "practiceCard": "handshakes-diagonals",
-    "insight": "How many matches can the women win at most?",
+    "insight": "Women can win at most the matches in which a woman plays, and the number of wins must be whole.",
     "check": "n = 3: 36 matches, 21 for the women and 15 for the men, and 21 = 3 + 18.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -243476,7 +243476,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1977-ahsme-3": {
     "practiceCard": "coins-and-prices",
-    "insight": "What are five coins, one of each kind, worth?",
+    "insight": "Group the coins in sets with one of each kind; such a set is worth 91 cents.",
     "check": "3 times 91 = 273.",
     "diagnostic": {
       "question": "Which step in counting the coins needs practice?",
@@ -243621,7 +243621,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1977-ahsme-10": {
     "practiceCard": "coefficient-extraction",
-    "insight": "Which x makes every power of x equal to 1?",
+    "insight": "Putting in x = 1 turns every power of x into 1 and leaves the sum of the coefficients.",
     "check": "For the power 1: 3x - 1 has the sum 2.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -243760,7 +243760,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1977-ahsme-16": {
     "practiceCard": "cycle-hunting",
-    "insight": "After how many terms do both factors repeat?",
+    "insight": "The powers of i and the cosines both repeat after four terms, so the products do too.",
     "check": "21 + 20 = 41 terms from 0 to 40.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -243791,7 +243791,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1977-ahsme-17": {
     "practiceCard": "basic-probability",
-    "insight": "Which three numbers follow each other on a die?",
+    "insight": "Only four sets of three neighboring numbers fit on a die, and each can fall in 6 orders.",
     "check": "4 times 6 = 24.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -244045,7 +244045,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1976-ahsme-2": {
     "practiceCard": "trivial-inequality",
-    "insight": "Can the number under the root be positive?",
+    "insight": "A negative square under the root is allowed only when it is 0.",
     "check": "x = -1: the root of 0 is 0.",
     "diagnostic": {
       "question": "Which step in counting the real numbers needs practice?",
@@ -244183,7 +244183,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1976-ahsme-9": {
     "practiceCard": "same-base-area-ratio",
-    "insight": "Which part of AB is AE?",
+    "insight": "AE is three quarters of AB, and triangles with the same height compare like their bases.",
     "check": "3/4 times 48 = 36.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -244243,7 +244243,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1976-ahsme-12": {
     "practiceCard": "pigeonhole",
-    "insight": "How many different numbers of apples are possible?",
+    "insight": "There are only 25 possible numbers of apples for 128 crates, so use the pigeonhole principle.",
     "check": "25 times 5 = 125 < 128.",
     "diagnostic": {
       "question": "Which step in finding the largest n needs practice?",
@@ -244273,7 +244273,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1976-ahsme-13": {
     "practiceCard": "work-rates",
-    "insight": "How many cow-days does one can cost?",
+    "insight": "Measure the work in cow-days and find how many of them one can costs.",
     "check": "x = 1: 1 cow gives 2 cans in 3 days, so 4 cows give 6 cans in 9/4 days: 1 times 3 times 6 / (2 times 4) = 9/4.",
     "diagnostic": {
       "question": "Which step in finding the number of days needs practice?",
@@ -244303,7 +244303,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1976-ahsme-14": {
     "practiceCard": "arithmetic-series",
-    "insight": "What is the average of the angles?",
+    "insight": "Evenly spaced angles have the average of the smallest and the largest one, here 120°.",
     "check": "100, 108, 116, 124, 132, 140 have the sum 720.",
     "diagnostic": {
       "question": "Which step in finding the number of sides needs practice?",
@@ -244421,7 +244421,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1976-ahsme-19": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "What form does the remainder have?",
+    "insight": "The remainder is a line, and it agrees with p(x) at x = 1 and x = 3.",
     "check": "1 + 2 = 3 and 3 + 2 = 5.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -244542,7 +244542,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1976-ahsme-25": {
     "practiceCard": "finite-differences",
-    "insight": "What happens to the degree when you take differences?",
+    "insight": "Each time you take differences, the degree of a polynomial falls by 1.",
     "check": "2, 10, 30, 68, 130: 8, 20, 38, 62: 12, 18, 24: 6, 6: 0.",
     "diagnostic": {
       "question": "Which step in finding k needs practice?",
@@ -244824,7 +244824,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1975-ahsme-8": {
     "practiceCard": "if-then-statements",
-    "insight": "What does it take to make the statement false?",
+    "insight": "One shirt that is not on sale is enough to make \"all\" false.",
     "check": "One shirt that is not on sale is enough.",
     "diagnostic": {
       "question": "Which step in finding the true statements needs practice?",
@@ -244850,7 +244850,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1975-ahsme-9": {
     "practiceCard": "arithmetic-series",
-    "insight": "What kind of sequence do the sums form?",
+    "insight": "Adding two arithmetic sequences term by term gives another arithmetic sequence.",
     "check": "25 + 75 = 100.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -244967,7 +244967,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1975-ahsme-13": {
     "practiceCard": "descartes-rule-signs",
-    "insight": "Which signs do the terms have for negative x?",
+    "insight": "For negative x no term is negative and the 8 is positive, so there can't be a negative root.",
     "check": "x = 1: 1 - 3 - 6 - 1 + 8 = -1.",
     "diagnostic": {
       "question": "Which step in finding the kind of roots needs practice?",
@@ -245054,7 +245054,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1975-ahsme-17": {
     "practiceCard": "linear-elimination",
-    "insight": "Which three kinds of days are possible?",
+    "insight": "Train both ways never happens, so only three kinds of days are left.",
     "check": "a = 8, b = 1, c = 7: 8, 15 and 9.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -245235,7 +245235,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1975-ahsme-25": {
     "practiceCard": "truth-tellers-logic",
-    "insight": "Which two pairs could be twins?",
+    "insight": "The worst player, the twin and the best player are three people of the same age, so the twins can't be mother and uncle.",
     "check": "Worst: the son. Twin: the daughter. Best: the brother.",
     "diagnostic": {
       "question": "Which step in finding the worst player needs practice?",
@@ -245470,7 +245470,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1974-ahsme-3": {
     "practiceCard": "multinomial-theorem",
-    "insight": "From how many brackets must you take the term with x^2?",
+    "insight": "x^7 is one less than the highest power, so take -x^2 from three brackets and 2x from one.",
     "check": "4 times 2 times (-1) = -8.",
     "diagnostic": {
       "question": "Which step in finding the coefficient needs practice?",
@@ -245496,7 +245496,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1974-ahsme-4": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "Which value of x makes x + 1 equal to 0?",
+    "insight": "By the remainder theorem, put in x = -1.",
     "check": "x + 51 divided by x + 1 has the remainder 50.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -245574,7 +245574,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1974-ahsme-8": {
     "practiceCard": "only-even-prime",
-    "insight": "Are the two powers even or odd?",
+    "insight": "Powers of odd numbers are odd, and the sum of two odd numbers is even.",
     "check": "3 + 5 = 8 is even.",
     "diagnostic": {
       "question": "Which step in finding the smallest prime needs practice?",
@@ -245656,7 +245656,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1974-ahsme-12": {
     "practiceCard": "functional-substitution",
-    "insight": "For which x is g(x) = 1/2?",
+    "insight": "f is known only through g, so find the x with g(x) = 1/2 and put it into the formula.",
     "check": "1 - 1/2 = 1/2.",
     "diagnostic": {
       "question": "Which step in finding f(1/2) needs practice?",
@@ -245904,7 +245904,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1974-ahsme-23": {
     "practiceCard": "tangent-facts",
-    "insight": "How long is PQ?",
+    "insight": "Tangents from one point are equally long, so PQ is 4 + 9, the hypotenuse of a right triangle with the leg 2r.",
     "check": "5, 12, 13.",
     "diagnostic": {
       "question": "Which step in finding r needs practice?",
@@ -245934,7 +245934,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1974-ahsme-24": {
     "practiceCard": "binomial-probability",
-    "insight": "What is the probability of a 5 or a 6 in one roll?",
+    "insight": "A roll of 5 or 6 has the probability 1/3, and \"at least five times\" means exactly five or six times.",
     "check": "3^6 = 729 and 6 times 2 + 1 = 13.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -246047,7 +246047,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1974-ahsme-28": {
     "practiceCard": "geometric-series",
-    "insight": "What are the digits of x in base 3?",
+    "insight": "x is the base 3 number 0.a1a2... without the digit 1, so its first digit decides the third it lies in.",
     "check": "2/9 + 2/27 + ... is less than 1/3.",
     "diagnostic": {
       "question": "Which step in finding the range of x needs practice?",
@@ -246078,7 +246078,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1973-ahsme-1": {
     "practiceCard": "chord-length",
-    "insight": "How far is the chord from the center?",
+    "insight": "The chord is half a radius away from the center, so half the chord is a leg of a right triangle.",
     "check": "36 + 108 = 144.",
     "diagnostic": {
       "question": "Which step in finding the length of the chord needs practice?",
@@ -246156,7 +246156,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1973-ahsme-4": {
     "practiceCard": "special-right-triangles",
-    "insight": "Which angles does the common triangle have?",
+    "insight": "The common triangle has two 30° angles on the shared hypotenuse, so it is isosceles.",
     "check": "6 times 3.4641 = 20.78 = 12 times 1.7321.",
     "diagnostic": {
       "question": "Which step in finding the common area needs practice?",
@@ -246300,7 +246300,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1973-ahsme-12": {
     "practiceCard": "weighted-average",
-    "insight": "How far is 40 from 35 and from 50?",
+    "insight": "An average lies closer to the larger group: the distances 5 and 10 give the numbers in reverse order.",
     "check": "(2 times 35 + 50)/3 = 40.",
     "diagnostic": {
       "question": "Which step in finding the ratio needs practice?",
@@ -246352,7 +246352,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1973-ahsme-14": {
     "practiceCard": "work-rates",
-    "insight": "Which part of the tank is filled in one hour?",
+    "insight": "Times can't be added, but the parts of the tank filled in one hour can.",
     "check": "1/2 + 1/3 + 1/6 = 1.",
     "diagnostic": {
       "question": "Which step in finding the time needs practice?",
@@ -246382,7 +246382,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1973-ahsme-15": {
     "practiceCard": "half-angle",
-    "insight": "Which three points of the sector lie on the circle?",
+    "insight": "The circle passes through the center and the two ends of the arc, and by symmetry its own center lies on the bisector.",
     "check": "For a very small angle the radius is close to 3.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
@@ -246444,7 +246444,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1973-ahsme-19": {
     "practiceCard": "factor-out-factorial",
-    "insight": "How many factors does each number have?",
+    "insight": "Every factor of the first product is a multiple of 8 and every factor of the second a multiple of 2, nine in each.",
     "check": "72/8 = 9 and 18/2 = 9.",
     "diagnostic": {
       "question": "Which step in finding the quotient needs practice?",
@@ -246713,7 +246713,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1973-ahsme-32": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "Above which point of the base is the top?",
+    "insight": "Equal side edges put the top right above the center of the base.",
     "check": "12 + 3 = 15.",
     "diagnostic": {
       "question": "Which step in finding the volume needs practice?",
@@ -246800,7 +246800,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1972-ahsme-4": {
     "practiceCard": "constructive-counting",
-    "insight": "Which numbers must be in X?",
+    "insight": "1 and 2 are fixed in X, and each of 3, 4, 5 is free to be in or out.",
     "check": "2 times 2 times 2 = 8.",
     "diagnostic": {
       "question": "Which step in counting the sets needs practice?",
@@ -246886,7 +246886,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1972-ahsme-7": {
     "practiceCard": "setting-up-proportions",
-    "insight": "What does yz : zx say about x and y?",
+    "insight": "In yz : zx the z cancels, which gives y : x.",
     "check": "x = 6, y = 3, z = 2: 6 : 12 : 18 and 6/6 : 3/12 = 4.",
     "diagnostic": {
       "question": "Which step in finding the ratio needs practice?",
@@ -247020,7 +247020,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1972-ahsme-15": {
     "practiceCard": "work-rates",
-    "insight": "How many bricks does each man lay in one hour?",
+    "insight": "Work with bricks per hour: one man lays n/9, the other n/10, and together they lose 10.",
     "check": "100 + 90 - 10 = 180 and 5 times 180 = 900.",
     "diagnostic": {
       "question": "Which step in counting the bricks needs practice?",
@@ -247103,7 +247103,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1972-ahsme-19": {
     "practiceCard": "geometric-series",
-    "insight": "What is each term as a power of 2 minus 1?",
+    "insight": "Each term is a power of 2 minus 1, so the sum splits into a geometric series and n ones.",
     "check": "n = 3: 1 + 3 + 7 = 11 = 16 - 5.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -247190,7 +247190,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1972-ahsme-22": {
     "practiceCard": "conjugate-root-theorems",
-    "insight": "What is the sum of all three roots?",
+    "insight": "There is no x^2 term, so the three roots add up to 0 and the third root is -2a.",
     "check": "Roots 1 + i, 1 - i, -2: (x^2 - 2x + 2)(x + 2) = x^3 - 2x + 4 and 1 - 3 = -2.",
     "diagnostic": {
       "question": "Which step in finding q needs practice?",
@@ -247408,7 +247408,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1972-ahsme-33": {
     "practiceCard": "placing-digits-extremes",
-    "insight": "Where should the large digits go?",
+    "insight": "To keep the quotient small, put the large digits in the places of small weight.",
     "check": "189/18 = 10.5.",
     "diagnostic": {
       "question": "Which step in finding the smallest quotient needs practice?",
@@ -247499,7 +247499,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1971-ahsme-5": {
     "practiceCard": "angle-chord-secant",
-    "insight": "Which arcs belong to angle P, and which to angle Q?",
+    "insight": "P is half the difference of two arcs and Q is half of the smaller one, so that arc cancels in the sum.",
     "check": "(80 - 30)/2 + 15 = 40.",
     "diagnostic": {
       "question": "Which step in finding the sum of the angles needs practice?",
@@ -247633,7 +247633,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1971-ahsme-10": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "How many girls are blonde?",
+    "insight": "Cut the group into four pieces by hair and eyes; the number of blondes opens the count.",
     "check": "14 + 5 + 18 + 13 = 50.",
     "diagnostic": {
       "question": "Which step in counting the brown-eyed brunettes needs practice?",
@@ -247775,7 +247775,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1971-ahsme-16": {
     "practiceCard": "averages-before-after",
-    "insight": "What happens when you add the average to the list?",
+    "insight": "Adding the average itself to a list doesn't move the average.",
     "check": "1, 3 with the average 2: 1, 2, 3 has the average 2, too.",
     "diagnostic": {
       "question": "Which step in finding the ratio needs practice?",
@@ -247883,7 +247883,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1971-ahsme-22": {
     "practiceCard": "roots-of-unity",
-    "insight": "What is 1 + w + w^2?",
+    "insight": "1 + w + w^2 = 0 turns each factor into a single term.",
     "check": "4 times w^3 = 4.",
     "diagnostic": {
       "question": "Which step in finding the product needs practice?",
@@ -247913,7 +247913,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1971-ahsme-23": {
     "practiceCard": "casework-method",
-    "insight": "After how many games can A win the series?",
+    "insight": "A can win after two, three or four games, and A always wins the last one.",
     "check": "11/16 + 5/16 = 1.",
     "diagnostic": {
       "question": "Which step in finding the odds needs practice?",
@@ -249811,7 +249811,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1971-ahsme-34": {
     "practiceCard": "clock-angle",
-    "insight": "How many true minutes pass between two meetings of the hands on a correct clock?",
+    "insight": "On a correct clock the hands meet every 720/11 minutes, and comparing that with 69 gives the slowness of this clock.",
     "check": "480 times 69/65.4545 = 506.",
     "diagnostic": {
       "question": "Which step in finding the extra pay needs practice?",
@@ -249867,7 +249867,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1970-ahsme-3": {
     "practiceCard": "exponent-laws",
-    "insight": "What is 2^p in terms of x?",
+    "insight": "2^p is x - 1, and 2^(-p) is its reciprocal.",
     "check": "p = 1: x = 3, y = 3/2 = 3/(3 - 1).",
     "diagnostic": {
       "question": "Which step in writing y with x needs practice?",
@@ -249923,7 +249923,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1970-ahsme-5": {
     "practiceCard": "complex-basics",
-    "insight": "What are i^2 and i^4?",
+    "insight": "i^2 = -1 and i^4 = 1, so the numerator vanishes.",
     "check": "1 - 1 = 0.",
     "diagnostic": {
       "question": "Which step in finding f(i) needs practice?",
@@ -250001,7 +250001,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1970-ahsme-11": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "What do the factors say about the roots?",
+    "insight": "Each factor gives a root, and each root gives an equation for h and k.",
     "check": "2x^3 - 6x + 4: at 1 it is 0, at -2 it is -16 + 12 + 4 = 0.",
     "diagnostic": {
       "question": "Which step in finding |2h - 3k| needs practice?",
@@ -250133,7 +250133,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1970-ahsme-17": {
     "practiceCard": "settle-with-an-example",
-    "insight": "What does the condition say about p and q alone?",
+    "insight": "Dividing by the positive r leaves only p > q; the signs of p and q stay unknown.",
     "check": "p = 1, q = -2 is allowed, and 1 > 2 is false.",
     "diagnostic": {
       "question": "Which step in testing the statements needs practice?",
@@ -250215,7 +250215,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1970-ahsme-20": {
     "practiceCard": "coordinate-bash",
-    "insight": "Where is M in relation to H and K?",
+    "insight": "M lies halfway between the two perpendiculars, so it is on the perpendicular bisector of HK.",
     "check": "H = (0, 0), K = (2, 0), B = (0, 1), C = (2, 3): M = (1, 2), both distances are root 5.",
     "diagnostic": {
       "question": "Which step in finding the true statement needs practice?",
@@ -250242,7 +250242,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1970-ahsme-21": {
     "practiceCard": "setting-up-proportions",
-    "insight": "What does the instrument really count?",
+    "insight": "The instrument counts turns of the wheel, so reading times radius is the same for both trips.",
     "check": "440 times 15.341 = 6750 = 450 times 15.",
     "diagnostic": {
       "question": "Which step in finding the increase needs practice?",
@@ -250294,7 +250294,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1970-ahsme-23": {
     "practiceCard": "p-adic-valuation",
-    "insight": "Which primes make up 12, and how often?",
+    "insight": "12 is 2 · 2 · 3, so every zero needs two factors 2 and one factor 3.",
     "check": "12^4 = 20736 and 3628800/20736 = 175.",
     "diagnostic": {
       "question": "Which step in finding the number of zeros needs practice?",
@@ -250461,7 +250461,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1970-ahsme-31": {
     "practiceCard": "stars-and-bars",
-    "insight": "How far is 43 from the largest possible digit sum?",
+    "insight": "The digit sum is only 2 below the largest possible 45, so very few numbers qualify.",
     "check": "97999 = 11 times 8909, 99979 = 11 times 9089, 98989 = 11 times 8999.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -250649,7 +250649,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1969-ahsme-8": {
     "practiceCard": "inscribed-angle-theorem",
-    "insight": "What is the sum of the three arcs?",
+    "insight": "The three arcs add up to 360°, and each angle of the triangle is half of its arc.",
     "check": "122 + 119 + 119 = 360.",
     "diagnostic": {
       "question": "Which step in finding one angle needs practice?",
@@ -250675,7 +250675,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1969-ahsme-11": {
     "practiceCard": "reflect-across-the-line",
-    "insight": "On which line does R lie?",
+    "insight": "P and Q lie on opposite sides of x = 1, so the shortest way through R is the straight line PQ.",
     "check": "From (-1, -2) two steps right and 1.6 up: -0.4.",
     "diagnostic": {
       "question": "Which step in finding m needs practice?",
@@ -250894,7 +250894,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1969-ahsme-24": {
     "practiceCard": "modular-basics",
-    "insight": "Can you replace a factor by its remainder?",
+    "insight": "In a product each factor may be replaced by its remainder without changing the remainder of the product.",
     "check": "D = 5: 7 times 6 = 42 and 2 times 1 = 2 both leave 2.",
     "diagnostic": {
       "question": "Which step in comparing the remainders needs practice?",
@@ -250920,7 +250920,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1969-ahsme-25": {
     "practiceCard": "log-rules",
-    "insight": "What does the condition say about the product ab?",
+    "insight": "The condition says ab ≥ 64, and for a fixed product the sum is smallest when both numbers are equal.",
     "check": "8 times 8 = 64 and 8 + 8 = 16.",
     "diagnostic": {
       "question": "Which step in finding the least value needs practice?",
@@ -251055,7 +251055,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1969-ahsme-32": {
     "practiceCard": "telescoping",
-    "insight": "What is a polynomial for n = 1?",
+    "insight": "The sum of the coefficients of a polynomial is its value at n = 1.",
     "check": "2 - 3 + 6 = 5.",
     "diagnostic": {
       "question": "Which step in finding the sum of the coefficients needs practice?",
@@ -251246,7 +251246,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1968-ahsme-7": {
     "practiceCard": "centroid-division",
-    "insight": "Which median does each piece belong to?",
+    "insight": "OQ is a third of one median and OP a third of the other, and nothing links the two medians.",
     "check": "OC = 6 and OQ = 3 stay the same while A and B move apart.",
     "diagnostic": {
       "question": "Which step in finding OP needs practice?",
@@ -251511,7 +251511,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1968-ahsme-21": {
     "practiceCard": "trailing-zeros",
-    "insight": "Which factorials end in 0?",
+    "insight": "From 5! on every factorial ends in 0, so only the first four count.",
     "check": "1 + 2 + 6 + 24 = 33.",
     "diagnostic": {
       "question": "Which step in finding the units digit needs practice?",
@@ -251537,7 +251537,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1968-ahsme-23": {
     "practiceCard": "log-rules",
-    "insight": "For which x do all three logarithms exist?",
+    "insight": "All three logarithms exist only for x > 3, so test the solution of the equation against that.",
     "check": "x = 0: log(-1) does not exist.",
     "diagnostic": {
       "question": "Which step in finding the solutions needs practice?",
@@ -251718,7 +251718,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1967-ahsme-1": {
     "practiceCard": "divisibility-rules",
-    "insight": "Which digit sum makes a number divisible by 9?",
+    "insight": "A number is divisible by 9 when its digit sum is, and that fixes b.",
     "check": "223 + 326 = 549 = 9 times 61.",
     "diagnostic": {
       "question": "Which step in finding a + b needs practice?",
@@ -251910,7 +251910,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1967-ahsme-12": {
     "practiceCard": "trapezoid-parallelogram-areas",
-    "insight": "Which figure is it, and which sides are parallel?",
+    "insight": "The lines x = 1 and x = 4 are the parallel sides of a trapezoid whose height is 3.",
     "check": "(10/3 + 4/3)/2 times 3 = 7.",
     "diagnostic": {
       "question": "Which step in finding m needs practice?",
@@ -251936,7 +251936,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1967-ahsme-13": {
     "practiceCard": "special-trig-values",
-    "insight": "Are the three given parts independent?",
+    "insight": "The altitude from C is already fixed by a and B, so it is no independent condition.",
     "check": "a = 2, B = 30 degrees: the altitude must be 1, wherever A is.",
     "diagnostic": {
       "question": "Which step in counting the solutions needs practice?",
@@ -252052,7 +252052,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1967-ahsme-17": {
     "practiceCard": "vietas-quadratic",
-    "insight": "What do you know about the sum and the product?",
+    "insight": "Different real roots need p^2 > 32, and p is the sum of the roots up to its sign.",
     "check": "Roots 2 and 4: 6 is greater than 5.66.",
     "diagnostic": {
       "question": "Which step in finding the true statement needs practice?",
@@ -252104,7 +252104,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1967-ahsme-20": {
     "practiceCard": "circle-basics",
-    "insight": "How does the area change from one circle to the next?",
+    "insight": "Each new square has half the area of the one before, so the circles halve as well.",
     "check": "1/4 + 1/8 + 1/16 + ... = 1/2.",
     "diagnostic": {
       "question": "Which step in finding the sum of the areas needs practice?",
@@ -252165,7 +252165,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1967-ahsme-24": {
     "practiceCard": "bounded-diophantine-count",
-    "insight": "Which of the two unknowns must be a multiple of 3?",
+    "insight": "3x and 501 are multiples of 3, so y must be one too.",
     "check": "k = 33: y = 99, x = 2 and 6 + 495 = 501.",
     "diagnostic": {
       "question": "Which step in counting the pairs needs practice?",
@@ -252243,7 +252243,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1967-ahsme-29": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "Which angle do AC and BD make on the circle?",
+    "insight": "AC and BD meet at a right angle on the circle, which makes triangles DAB and ABC similar.",
     "check": "AB = 2, a = 1, b = 4: slopes of BD and AC are -1/2 and 2, so they are perpendicular.",
     "diagnostic": {
       "question": "Which step in finding the diameter needs practice?",
@@ -252507,7 +252507,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1966-ahsme-5": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "For which x is the left side defined?",
+    "insight": "The fraction is 2 wherever it is defined, and x = 0 and x = 5 are excluded.",
     "check": "x = 5 makes the denominator 25 - 25 = 0.",
     "diagnostic": {
       "question": "Which step in counting the solutions needs practice?",
@@ -252537,7 +252537,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1966-ahsme-6": {
     "practiceCard": "thales-theorem",
-    "insight": "Which angles does triangle ABC have?",
+    "insight": "A diameter gives a right angle at C, and the angle at A is half of the central angle.",
     "check": "BC = 2.5 and 25 - 6.25 = 18.75 = 25 times 3/4.",
     "diagnostic": {
       "question": "Which step in finding AC needs practice?",
@@ -252590,7 +252590,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1966-ahsme-8": {
     "practiceCard": "common-chord-length",
-    "insight": "Where does the line of centers cut the chord?",
+    "insight": "The line of centers is the perpendicular bisector of the chord, so each distance comes from a right triangle.",
     "check": "6, 8, 10 and 8, 15, 17.",
     "diagnostic": {
       "question": "Which step in finding the distance needs practice?",
@@ -252670,7 +252670,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1966-ahsme-11": {
     "practiceCard": "angle-bisector-theorem",
-    "insight": "In which ratio does the bisector cut AC?",
+    "insight": "An angle bisector cuts the opposite side in the ratio of the other two sides, here 3 : 4.",
     "check": "30/7 + 40/7 = 10.",
     "diagnostic": {
       "question": "Which step in finding the longer segment needs practice?",
@@ -252722,7 +252722,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1966-ahsme-13": {
     "practiceCard": "settle-with-an-example",
-    "insight": "Must the coordinates be integers?",
+    "insight": "The coordinates only have to be rational, and there are infinitely many rational numbers in any interval.",
     "check": "(1/2, 1), (1/3, 1), (1/4, 1) and so on.",
     "diagnostic": {
       "question": "Which step in counting the points needs practice?",
@@ -252857,7 +252857,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1966-ahsme-18": {
     "practiceCard": "arithmetic-series",
-    "insight": "What is the average of the terms?",
+    "insight": "The average of an arithmetic sequence is halfway between its ends, and sum divided by average gives the number of terms.",
     "check": "2, 5, 8, ..., 29: ten terms with the sum 155.",
     "diagnostic": {
       "question": "Which step in finding the difference needs practice?",
@@ -253345,7 +253345,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1965-ahsme-4": {
     "practiceCard": "perpendicular-bisector-locus",
-    "insight": "Where are the points with equal distance to the two parallel lines?",
+    "insight": "Points equally far from the two parallel lines lie on the middle line; points at a given distance from l2 lie on two lines.",
     "check": "One point on each side of the crossing line.",
     "diagnostic": {
       "question": "Which step in counting the points needs practice?",
@@ -253423,7 +253423,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1965-ahsme-8": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "Which part of the area does the small triangle have?",
+    "insight": "The trapezoid takes a third of the area, so the small triangle has 2/3 of it, and lengths scale with the square root.",
     "check": "(14.697/18)^2 = 0.6667.",
     "diagnostic": {
       "question": "Which step in finding the length needs practice?",
@@ -253580,7 +253580,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1965-ahsme-14": {
     "practiceCard": "coefficient-extraction",
-    "insight": "For which x and y does every power equal 1?",
+    "insight": "The sum of the coefficients is the value at x = y = 1.",
     "check": "Exponent 1: 1 - 2 + 1 = 0.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -253632,7 +253632,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1965-ahsme-16": {
     "practiceCard": "centroid-division",
-    "insight": "What are AD and EB in triangle ACE?",
+    "insight": "AD and EB are medians of triangle ACE, and the medians cut a triangle into six equal areas.",
     "check": "30 times 30/2/6 = 75.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -253711,7 +253711,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1965-ahsme-19": {
     "practiceCard": "polynomial-division",
-    "insight": "What does the quotient look like?",
+    "insight": "Degree 4 by degree 3 with leading coefficients 1 leaves the quotient x + u, and u follows from the x^3 terms.",
     "check": "x = 1: 16 times 2 = 32 = 1 + 4 + 12 + 12 + 3.",
     "diagnostic": {
       "question": "Which step in finding the value needs practice?",
@@ -253742,7 +253742,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1965-ahsme-20": {
     "practiceCard": "arithmetic-series",
-    "insight": "How do you get one term from the sums?",
+    "insight": "One term is the difference of two neighboring sums, S_r - S_(r-1).",
     "check": "5, 11, 17: 5 + 11 = 16 = 4 + 12.",
     "diagnostic": {
       "question": "Which step in finding the rth term needs practice?",
@@ -253859,7 +253859,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1965-ahsme-27": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "Which value of the polynomial is each remainder?",
+    "insight": "The two remainders are the values of the polynomial at 1 and at -1.",
     "check": "m = 0: y^2 + 2 is 3 at both 1 and -1.",
     "diagnostic": {
       "question": "Which step in finding m needs practice?",
@@ -253885,7 +253885,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1965-ahsme-28": {
     "practiceCard": "relative-motion",
-    "insight": "How long is each boy on the escalator?",
+    "insight": "The steps a boy takes and the steps the escalator moves meanwhile add up to n, so compare the two times.",
     "check": "27 + 27 = 54 and 18 + 36 = 54.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -253982,7 +253982,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1965-ahsme-32": {
     "practiceCard": "percent-change",
-    "insight": "Of which price are the percents taken?",
+    "insight": "Both percents are taken of a selling price: first of 100 dollars, then of S'.",
     "check": "110, sold for 100, then for 111.11: 11.11 is 10% of 111.11.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -254012,7 +254012,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1965-ahsme-33": {
     "practiceCard": "legendres-formula",
-    "insight": "Which primes does one zero need in each base?",
+    "insight": "A zero in base 12 needs two factors 2 and one 3, and a zero in base 10 needs one 2 and one 5.",
     "check": "15! = 1307674368000 ends in three zeros, and 15!/12^5 = 5255250 is not divisible by 12.",
     "diagnostic": {
       "question": "Which step in finding k + h needs practice?",
@@ -254273,7 +254273,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1964-ahsme-7": {
     "practiceCard": "quadratic-formula",
-    "insight": "When does a quadratic equation have equal roots?",
+    "insight": "A quadratic has equal roots exactly when its discriminant is 0.",
     "check": "x^2 = 0 and x^2 - 4x + 4 = 0.",
     "diagnostic": {
       "question": "Which step in counting the values of p needs practice?",
@@ -254299,7 +254299,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1964-ahsme-8": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "Which factor do both terms have?",
+    "insight": "Both terms contain x - 3/4, so take it out instead of multiplying out.",
     "check": "x = 5/8: (-1/8)(-1/8) + (-1/8)(1/8) = 0.",
     "diagnostic": {
       "question": "Which step in finding the smaller root needs practice?",
@@ -254351,7 +254351,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1964-ahsme-13": {
     "practiceCard": "incircle-tangent-lengths",
-    "insight": "Which tangent lengths are equal?",
+    "insight": "The two tangent pieces at each corner are equal, so three unknown lengths give the three sides.",
     "check": "2 + 6 = 8, 2 + 11 = 13, 6 + 11 = 17.",
     "diagnostic": {
       "question": "Which step in finding the ratio needs practice?",
@@ -254377,7 +254377,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1964-ahsme-15": {
     "practiceCard": "triangle-area-standard",
-    "insight": "How long are the legs of the triangle?",
+    "insight": "The triangle has its right angle at the origin, so T = ah/2 gives the intercept h on the y-axis.",
     "check": "a = 1, T = 1: h = 2 and y = 2x + 2.",
     "diagnostic": {
       "question": "Which step in finding the equation needs practice?",
@@ -254464,7 +254464,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1964-ahsme-18": {
     "practiceCard": "setting-up-proportions",
-    "insight": "When do two equations describe the same line?",
+    "insight": "Two equations describe the same line when one is a multiple of the other.",
     "check": "3x - y + 6 = 0 and 6x - 2y + 12 = 0.",
     "diagnostic": {
       "question": "Which step in counting the pairs needs practice?",
@@ -254606,7 +254606,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1964-ahsme-26": {
     "practiceCard": "setting-up-proportions",
-    "insight": "Where are the others when First finishes?",
+    "insight": "At constant speeds the ratio of the distances stays the same, here 8 to 6 for Second and Third.",
     "check": "10 times 3/4 = 7.5.",
     "diagnostic": {
       "question": "Which step in finding the distance needs practice?",
@@ -254716,7 +254716,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1964-ahsme-30": {
     "practiceCard": "quadratic-formula",
-    "insight": "What is the square of 2 + root 3?",
+    "insight": "7 + 4√3 is the square of 2 + √3, so one substitution makes the equation simple.",
     "check": "x = 0.268 and x = -0.536: the difference is 0.804 = 6 - 5.196.",
     "diagnostic": {
       "question": "Which step in finding the difference needs practice?",
@@ -254929,7 +254929,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1964-ahsme-40": {
     "practiceCard": "clock-angle",
-    "insight": "How much does the watch lose for each minute that it shows?",
+    "insight": "The correction is proportional to the time the watch shows, not to the true time.",
     "check": "8400/575 = 14.6087 and 14/23 = 0.6087.",
     "diagnostic": {
       "question": "Which step in finding the correction needs practice?",
@@ -254959,7 +254959,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1963-ahsme-1": {
     "practiceCard": "reading-graphs",
-    "insight": "For which x is there no y?",
+    "insight": "The graph has no point where the denominator x + 1 is 0.",
     "check": "x = -2: -2/-1 = 2 fits.",
     "diagnostic": {
       "question": "Which step in finding the point needs practice?",
@@ -255089,7 +255089,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1963-ahsme-9": {
     "practiceCard": "binomial-theorem",
-    "insight": "Which power of a does each term have?",
+    "insight": "Taking the second part k times gives the power 7 - 3k/2 of a, and this fixes k.",
     "check": "a^2 times a^(-5/2) = a^(-1/2).",
     "diagnostic": {
       "question": "Which step in finding the coefficient needs practice?",
@@ -255145,7 +255145,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1963-ahsme-12": {
     "practiceCard": "parallelogram-vertices",
-    "insight": "Which side is parallel to QP?",
+    "insight": "Opposite sides of a parallelogram are the same step, so go from R as you go from Q to P.",
     "check": "The middle of PR is (3, -1/2), and so is the middle of QS.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -255171,7 +255171,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1963-ahsme-14": {
     "practiceCard": "vietas-quadratic",
-    "insight": "What are the sums of the roots?",
+    "insight": "The roots add up to -k in one equation and to k in the other, and both roots grow by 5.",
     "check": "3 and 2 have the sum 5 and the product 6.",
     "diagnostic": {
       "question": "Which step in finding k needs practice?",
@@ -255258,7 +255258,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1963-ahsme-18": {
     "practiceCard": "thales-theorem",
-    "insight": "Which chord is a diameter?",
+    "insight": "The perpendicular bisector of a chord passes through the center, so EF is a diameter and EAF a right angle.",
     "check": "E stays, U goes to F, M goes to A.",
     "diagnostic": {
       "question": "Which step in finding the similar triangle needs practice?",
@@ -255315,7 +255315,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1963-ahsme-21": {
     "practiceCard": "useful-factorizations",
-    "insight": "Which three terms make a square?",
+    "insight": "The terms -y^2 + 2yz - z^2 make -(y - z)^2, which leads to a difference of squares.",
     "check": "x = 1, y = 1, z = 0: 1 - 1 + 1 + 1 = 2 = 2 times 1.",
     "diagnostic": {
       "question": "Which step in finding the factor needs practice?",
@@ -255376,7 +255376,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1963-ahsme-24": {
     "practiceCard": "quadratic-formula",
-    "insight": "When does the equation have real roots?",
+    "insight": "Real roots need b^2 ≥ 4c, so count the allowed c for each b.",
     "check": "b = 3, c = 2: 9 - 8 = 1, the roots are -1 and -2.",
     "diagnostic": {
       "question": "Which step in counting the equations needs practice?",
@@ -255430,7 +255430,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1963-ahsme-29": {
     "practiceCard": "vertex-form",
-    "insight": "When is the particle on the ground?",
+    "insight": "The path is symmetric, so the highest point lies halfway between the two times at height 0.",
     "check": "t = 5: 800 - 400 = 400.",
     "diagnostic": {
       "question": "Which step in finding the highest elevation needs practice?",
@@ -255456,7 +255456,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1963-ahsme-31": {
     "practiceCard": "bounded-diophantine-count",
-    "insight": "Must y be even or odd?",
+    "insight": "763 is odd and 2x is even, so y must be odd.",
     "check": "y = 253: 763 - 759 = 4 and x = 2.",
     "diagnostic": {
       "question": "Which step in counting the solutions needs practice?",
@@ -255517,7 +255517,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1963-ahsme-33": {
     "practiceCard": "parallel-lines-distance",
-    "insight": "How do the vertical distance and the real distance belong together?",
+    "insight": "With the slope 3/4, the real distance of the lines is 4/5 of their vertical distance.",
     "check": "3x - 4y + 24 = 0 and 3x - 4y + 4 = 0: 20/5 = 4.",
     "diagnostic": {
       "question": "Which step in finding the line L needs practice?",
@@ -255661,7 +255661,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1962-ahsme-7": {
     "practiceCard": "angle-chasing",
-    "insight": "How large are the angles of triangle BDC at B and C?",
+    "insight": "The angles at B and C in triangle BDC are half of the exterior angles, and the three angles add up to 180°.",
     "check": "A = 60: exterior angles 120 and 120, halves 60, so D = 60.",
     "diagnostic": {
       "question": "Which step in finding the angle BDC needs practice?",
@@ -255691,7 +255691,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1962-ahsme-8": {
     "practiceCard": "averages-to-totals",
-    "insight": "What is the sum of all numbers?",
+    "insight": "Only one number is not 1, so the sum is just 1/n below n.",
     "check": "n = 2: 1/2 and 1 have the mean 3/4 = 1 - 1/4.",
     "diagnostic": {
       "question": "Which step in finding the mean needs practice?",
@@ -255773,7 +255773,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1962-ahsme-12": {
     "practiceCard": "binomial-theorem",
-    "insight": "Which three terms are the last ones?",
+    "insight": "The last three terms are those with the fourth, fifth and sixth power of -1/a.",
     "check": "15 - 6 + 1 = 10.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -255799,7 +255799,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1962-ahsme-14": {
     "practiceCard": "geometric-series",
-    "insight": "What is the ratio of two neighbors?",
+    "insight": "Neighbors have the ratio -2/3, which is small enough for the sum formula of a geometric series.",
     "check": "4 - 2.667 + 1.778 - 1.185 + 0.790 = 2.716, then 2.189, and so on around 2.4.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -255825,7 +255825,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1962-ahsme-15": {
     "practiceCard": "centroid-division",
-    "insight": "Which point on the median does not move?",
+    "insight": "The midpoint of AB never moves, and the centroid is always a third of the way from it to C.",
     "check": "M = (0, 0), C = (t, 6): G = (t/3, 2).",
     "diagnostic": {
       "question": "Which step in finding the path needs practice?",
@@ -258512,7 +258512,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1962-ahsme-21": {
     "practiceCard": "conjugate-root-theorems",
-    "insight": "What is the second root?",
+    "insight": "With real coefficients the conjugate 3 - 2i is the other root, and the product of the roots is s/2.",
     "check": "2x^2 - 12x + 26 = 2((x - 3)^2 + 4).",
     "diagnostic": {
       "question": "Which step in finding s needs practice?",
@@ -258565,7 +258565,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1962-ahsme-24": {
     "practiceCard": "work-rates",
-    "insight": "Which part of the job does R do?",
+    "insight": "R alone needs 2x hours, so in x hours R does half the job and P and Q do the other half.",
     "check": "3/20 + 3/5 + 3/4 = 3/2.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -258595,7 +258595,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1962-ahsme-25": {
     "practiceCard": "tangent-facts",
-    "insight": "Where is the center of the circle?",
+    "insight": "The center lies on the middle line of the square, r from BC and 8 - r from AD.",
     "check": "3, 4, 5: 8 - 5 = 3.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
@@ -258760,7 +258760,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1962-ahsme-35": {
     "practiceCard": "clock-angle",
-    "insight": "Where is the minute hand compared with the hour hand at the two times?",
+    "insight": "The minute hand is first 110° behind and later 110° ahead, so it gains 220°.",
     "check": "220/5.5 = 40.",
     "diagnostic": {
       "question": "Which step in finding the time needs practice?",
@@ -258961,7 +258961,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1961-ahsme-5": {
     "practiceCard": "binomial-theorem",
-    "insight": "Where have you seen the numbers 1, 4, 6, 4, 1?",
+    "insight": "1, 4, 6, 4, 1 are the coefficients of a fourth power, with a = x - 1 and b = 1.",
     "check": "x = 2: 1 + 4 + 6 + 4 + 1 = 16.",
     "diagnostic": {
       "question": "Which step in simplifying S needs practice?",
@@ -258987,7 +258987,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1961-ahsme-7": {
     "practiceCard": "binomial-theorem",
-    "insight": "Which k belongs to the third term?",
+    "insight": "In the third term the second part is taken twice, because the count starts at 0.",
     "check": "a = 1, x = 4: (1/2 - 2)^6 has the third term 15 times 1/16 times 4 = 15/4.",
     "diagnostic": {
       "question": "Which step in finding the third term needs practice?",
@@ -259039,7 +259039,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1961-ahsme-11": {
     "practiceCard": "tangent-facts",
-    "insight": "Which tangent pieces are equal?",
+    "insight": "Tangent pieces from one point are equal, so the third side folds out onto AB and AC.",
     "check": "20 + 20 = 40.",
     "diagnostic": {
       "question": "Which step in finding the perimeter needs practice?",
@@ -259197,7 +259197,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1961-ahsme-20": {
     "practiceCard": "line-forms",
-    "insight": "Where do the two lines meet?",
+    "insight": "The region lies above both lines, so its lowest possible height is where the lines meet.",
     "check": "(0, 5) and (2, 5) are in the region.",
     "diagnostic": {
       "question": "Which step in finding the quadrants needs practice?",
@@ -259258,7 +259258,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1961-ahsme-22": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "What is the value at x = 3?",
+    "insight": "Divisible by x - 3 means that the value at x = 3 is 0, which gives k.",
     "check": "3x^3 + 4x - 9x^2 - 12.",
     "diagnostic": {
       "question": "Which step in finding the other factor needs practice?",
@@ -259337,7 +259337,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1961-ahsme-27": {
     "practiceCard": "polygon-angle-sums",
-    "insight": "Which angles are possible in an equiangular polygon?",
+    "insight": "The angles start with 60°, 90°, 108° and stay below 180°, so only 60° has a multiple among them.",
     "check": "60 and 120: a triangle and a hexagon.",
     "diagnostic": {
       "question": "Which step in counting the pairs needs practice?",
@@ -259599,7 +259599,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1961-ahsme-38": {
     "practiceCard": "thales-theorem",
-    "insight": "What do you know about AC^2 + BC^2?",
+    "insight": "The right angle at C fixes AC^2 + BC^2, and the sum is largest when the two legs are equal.",
     "check": "r = 5, sides 6 and 8: 196 is less than 200.",
     "diagnostic": {
       "question": "Which step in comparing s^2 needs practice?",
@@ -259656,7 +259656,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1961-ahsme-40": {
     "practiceCard": "point-line-distance",
-    "insight": "What does the root measure?",
+    "insight": "The root is the distance from the origin to a point of the line, and the shortest one is perpendicular to the line.",
     "check": "60/13 = 4.6, a little less than 5.",
     "diagnostic": {
       "question": "Which step in finding the minimum needs practice?",
@@ -259708,7 +259708,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1960-ahsme-4": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "What is the third angle?",
+    "insight": "Two angles of 60° leave 60° for the third, so the triangle is equilateral.",
     "check": "4 times 3.4641/2 = 6.93 = 4 times 1.732.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -259816,7 +259816,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1960-ahsme-10": {
     "practiceCard": "if-then-statements",
-    "insight": "When is a statement about all men false?",
+    "insight": "One exception is enough to make a statement about all men false.",
     "check": "One bad driver is enough.",
     "diagnostic": {
       "question": "Which step in finding the negation needs practice?",
@@ -259842,7 +259842,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1960-ahsme-11": {
     "practiceCard": "vietas-quadratic",
-    "insight": "What is the product of the roots?",
+    "insight": "The product of the roots gives k^2, and then the discriminant tells what kind of roots they are.",
     "check": "k = 2: x^2 - 6x + 7 = 0 has the roots 3 + root 2 and 3 - root 2.",
     "diagnostic": {
       "question": "Which step in finding the kind of roots needs practice?",
@@ -259894,7 +259894,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1960-ahsme-16": {
     "practiceCard": "base-conversion",
-    "insight": "Which powers of 5 fit into 69?",
+    "insight": "Write 69 with the powers 25, 5 and 1, largest first.",
     "check": "50 + 15 + 4 = 69.",
     "diagnostic": {
       "question": "Which step in describing the number needs practice?",
@@ -259972,7 +259972,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1960-ahsme-20": {
     "practiceCard": "binomial-theorem",
-    "insight": "Which power of x does each term have?",
+    "insight": "Taking the second part k times gives the power 16 - 3k of x, and this fixes k.",
     "check": "56 times 1/32 times -8 = -14.",
     "diagnostic": {
       "question": "Which step in finding the coefficient needs practice?",
@@ -260141,7 +260141,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1960-ahsme-30": {
     "practiceCard": "point-line-distance",
-    "insight": "Which points are equally far from both axes?",
+    "insight": "Points equally far from both axes lie on y = x or on y = -x.",
     "check": "3 times (-7.5) + 5 times 7.5 = 15.",
     "diagnostic": {
       "question": "Which step in finding the quadrants needs practice?",
@@ -260167,7 +260167,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1960-ahsme-31": {
     "practiceCard": "polynomial-division",
-    "insight": "What does the other factor look like?",
+    "insight": "The other factor is x^2 + ux + w, and the missing x^3 and x terms fix u and w.",
     "check": "(x^2 + 5)^2 - 4x^2 = x^4 + 6x^2 + 25.",
     "diagnostic": {
       "question": "Which step in finding p and q needs practice?",
@@ -260198,7 +260198,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1960-ahsme-33": {
     "practiceCard": "factor-out-factorial",
-    "insight": "Which primes divide n?",
+    "insight": "Every n from 2 to 59 has a prime factor that is also in P, so it divides P + n.",
     "check": "P + 2 is even, P + 3 is a multiple of 3.",
     "diagnostic": {
       "question": "Which step in counting the primes needs practice?",
@@ -260250,7 +260250,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1959-ahsme-2": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "Which part of the area does the small triangle have?",
+    "insight": "The small triangle has half the area, so its height is the whole height divided by √2.",
     "check": "0.7071^2 = 0.5 and 1 - 0.7071 = 0.2929.",
     "diagnostic": {
       "question": "Which step in finding the distance needs practice?",
@@ -260354,7 +260354,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1959-ahsme-7": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Which side is the hypotenuse?",
+    "insight": "a + 2d is the longest side, so it is the hypotenuse in the Pythagorean Theorem.",
     "check": "3, 4, 5.",
     "diagnostic": {
       "question": "Which step in finding the ratio needs practice?",
@@ -260406,7 +260406,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1959-ahsme-9": {
     "practiceCard": "setting-up-proportions",
-    "insight": "Which part of the herd is left for the fourth son?",
+    "insight": "The fourth son gets the rest of the herd, and that fraction equals 7 cows.",
     "check": "70 + 35 + 28 + 7 = 140.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -260432,7 +260432,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1959-ahsme-10": {
     "practiceCard": "shared-angle-area-ratio",
-    "insight": "Which angle do both triangles share?",
+    "insight": "Both triangles share the angle at A, so equal areas mean AD · AE = AB · AC.",
     "check": "1.2 times 10.8 = 12.96 = 3.6 times 3.6.",
     "diagnostic": {
       "question": "Which step in finding AE needs practice?",
@@ -260588,7 +260588,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1959-ahsme-19": {
     "practiceCard": "base-conversion",
-    "insight": "What can each weight do?",
+    "insight": "Each weight can help, work against the object or stay off, so it counts as +, - or 0.",
     "check": "5 = 9 - 3 - 1 and 11 = 9 + 3 - 1.",
     "diagnostic": {
       "question": "Which step in counting the weights needs practice?",
@@ -260618,7 +260618,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1959-ahsme-21": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "How do the side and the radius belong together?",
+    "insight": "In an equilateral triangle the side is √3 times the radius of the circle through its corners.",
     "check": "p = 9: side 3, R = root 3, area 3 pi = 81 pi/27.",
     "diagnostic": {
       "question": "Which step in finding the area of the circle needs practice?",
@@ -260679,7 +260679,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1959-ahsme-23": {
     "practiceCard": "log-rules",
-    "insight": "Which number has the logarithm 2?",
+    "insight": "The logarithm is 2 when the number inside is 100, which leaves a quadratic.",
     "check": "400 - 300 = 100 and 25 + 75 = 100.",
     "diagnostic": {
       "question": "Which step in finding the solutions needs practice?",
@@ -260793,7 +260793,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1959-ahsme-28": {
     "practiceCard": "angle-bisector-theorem",
-    "insight": "Which ratio does each bisector give?",
+    "insight": "Each bisector cuts the opposite side in the ratio of the two sides next to the angle.",
     "check": "a = 6, b = 4, c = 3: 4/6 divided by 4/3 = 1/2 = 3/6.",
     "diagnostic": {
       "question": "Which step in finding k needs practice?",
@@ -261074,7 +261074,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1959-ahsme-44": {
     "practiceCard": "vietas-quadratic",
-    "insight": "For which x is s the value of the polynomial?",
+    "insight": "s is the value of the polynomial at x = 1, and in factored form it is (1 - r)(1 - t).",
     "check": "Roots 2 and 3: 1 - 5 + 6 = 2 = 1 times 2.",
     "diagnostic": {
       "question": "Which step in finding the sign of s needs practice?",
@@ -261100,7 +261100,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1959-ahsme-46": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "Can it rain twice on one day?",
+    "insight": "It never rains twice on one day, so each day has a wet morning, a wet afternoon or no rain.",
     "check": "3 mornings, 4 afternoons and 2 dry days: 9.",
     "diagnostic": {
       "question": "Which step in finding d needs practice?",
@@ -261469,7 +261469,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1958-ahsme-15": {
     "practiceCard": "inscribed-angle-theorem",
-    "insight": "On which arc does each of the four angles stand?",
+    "insight": "Each of the four angles stands on the whole circle without the arc of its own side.",
     "check": "A square: each angle is 135, and 4 times 135 = 540.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -261652,7 +261652,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1958-ahsme-28": {
     "practiceCard": "exponent-laws",
-    "insight": "Which part of the water is left after one step?",
+    "insight": "Each step leaves 3/4 of the water, and no water comes back.",
     "check": "16, 12, 9, 6.75, 5.0625 quarts, and 5.0625/16 = 81/256.",
     "diagnostic": {
       "question": "Which step in finding the fraction of water needs practice?",
@@ -261735,7 +261735,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1958-ahsme-32": {
     "practiceCard": "bounded-diophantine-count",
-    "insight": "Which numbers are multiples of 25?",
+    "insight": "1000 and 25s are multiples of 25, so 26c and then c must be one too.",
     "check": "350 + 650 = 1000.",
     "diagnostic": {
       "question": "Which step in finding the solutions needs practice?",
@@ -261813,7 +261813,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1958-ahsme-35": {
     "practiceCard": "shoelace-formula",
-    "insight": "Which formula gives the area from the coordinates?",
+    "insight": "The coordinate formula gives half of a whole number for the area.",
     "check": "(0, 0), (1, 0), (0, 1): 1/2.",
     "diagnostic": {
       "question": "Which step in finding the kind of number needs practice?",
@@ -261840,7 +261840,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1958-ahsme-37": {
     "practiceCard": "arithmetic-series",
-    "insight": "Which term is the middle one?",
+    "insight": "The sum is the number of terms times the middle term, k^2 + k + 1.",
     "check": "k = 1: 2 + 3 + 4 = 9 = 1 + 8.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -261870,7 +261870,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1958-ahsme-38": {
     "practiceCard": "pythagorean-identities",
-    "insight": "What is s^2 + c^2?",
+    "insight": "s^2 + c^2 = 1, so the difference depends on s^2 alone, which runs from 0 to 1.",
     "check": "(3, 4): 0.64 - 0.36 = 0.28.",
     "diagnostic": {
       "question": "Which step in finding the range needs practice?",
@@ -261948,7 +261948,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1958-ahsme-41": {
     "practiceCard": "vietas-quadratic",
-    "insight": "What is -p in terms of r and s?",
+    "insight": "-p is the sum r^2 + s^2, and that is (r + s)^2 - 2rs.",
     "check": "x^2 - 3x + 2: roots 1 and 4, p = -5 = 4 - 9.",
     "diagnostic": {
       "question": "Which step in finding p needs practice?",
@@ -262031,7 +262031,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1958-ahsme-49": {
     "practiceCard": "stars-and-bars",
-    "insight": "What does each term look like?",
+    "insight": "Each term is a choice of three exponents with the sum 10, which stars and bars counts.",
     "check": "11 + 10 + ... + 1 = 66.",
     "diagnostic": {
       "question": "Which step in counting the terms needs practice?",
@@ -262057,7 +262057,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1957-ahsme-1": {
     "practiceCard": "isosceles-triangle",
-    "insight": "How many lines are there if none of them coincide?",
+    "insight": "Nine lines are possible, but the three from the vertex between the equal sides are one and the same.",
     "check": "9 - 2 = 7.",
     "diagnostic": {
       "question": "Which step in counting the lines needs practice?",
@@ -262139,7 +262139,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1957-ahsme-4": {
     "practiceCard": "transforming-equations",
-    "insight": "Which bracket is a in the given form?",
+    "insight": "In a(b + c) the factor a stays whole, and here that is 3x + 2.",
     "check": "3x + 2 is a, x is b and -5 is c.",
     "diagnostic": {
       "question": "Which step in finding the first step needs practice?",
@@ -262165,7 +262165,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1957-ahsme-6": {
     "practiceCard": "prism-pyramid-volumes",
-    "insight": "What are the three edges of the box?",
+    "insight": "Each cut takes 2x off both sides of the sheet, and x becomes the height.",
     "check": "x = 1: 12 times 8 = 96 = 140 - 48 + 4.",
     "diagnostic": {
       "question": "Which step in finding the volume needs practice?",
@@ -262322,7 +262322,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1957-ahsme-14": {
     "practiceCard": "absolute-value-rules",
-    "insight": "What stands under each root?",
+    "insight": "Under each root stands a perfect square, and the root of a square is an absolute value.",
     "check": "x = 0: 1 + 1 = 2.",
     "diagnostic": {
       "question": "Which step in simplifying y needs practice?",
@@ -262348,7 +262348,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1957-ahsme-16": {
     "practiceCard": "reading-graphs",
-    "insight": "Can you buy half a fish?",
+    "insight": "Goldfish come in whole numbers, so the graph has only separate points.",
     "check": "(1, 15), (2, 30), up to (12, 180).",
     "diagnostic": {
       "question": "Which step in describing the graph needs practice?",
@@ -262374,7 +262374,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1957-ahsme-17": {
     "practiceCard": "eulerian-paths",
-    "insight": "How many new vertices can the fly reach?",
+    "insight": "Only 7 new vertices can be reached after the start, and one more edge ends the walk.",
     "check": "8 times 3 = 24.",
     "diagnostic": {
       "question": "Which step in finding the greatest distance needs practice?",
@@ -262431,7 +262431,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1957-ahsme-19": {
     "practiceCard": "base-conversion",
-    "insight": "Which powers of 2 belong to the digits?",
+    "insight": "From the right the binary digits stand for 1, 2, 4, 8 and 16.",
     "check": "16 + 3 = 19.",
     "diagnostic": {
       "question": "Which step in finding the number needs practice?",
@@ -262596,7 +262596,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1957-ahsme-26": {
     "practiceCard": "centroid-division",
-    "insight": "How high is the point over each side?",
+    "insight": "Equal areas put the point a third of the way up over each side, and only one point does that.",
     "check": "Each height is a third, so each area is a third.",
     "diagnostic": {
       "question": "Which step in finding the point needs practice?",
@@ -262652,7 +262652,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1957-ahsme-29": {
     "practiceCard": "sign-chart",
-    "insight": "What can you say about the sign of x^2?",
+    "insight": "x^2 is never negative, so only the sign of x^2 - 1 counts, except at x = 0, where the product is 0.",
     "check": "x = 0: 0. x = 1/2: -3/16. x = 2: 12.",
     "diagnostic": {
       "question": "Which step in solving the inequality needs practice?",
@@ -262704,7 +262704,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1957-ahsme-32": {
     "practiceCard": "consecutive-product-factorial",
-    "insight": "What is the second number of the sequence?",
+    "insight": "The second number is 30, so the answer divides 30; then show that 30 always works.",
     "check": "3^5 - 3 = 240 = 8 times 30.",
     "diagnostic": {
       "question": "Which step in finding the largest divisor needs practice?",
@@ -262761,7 +262761,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1957-ahsme-34": {
     "practiceCard": "point-line-distance",
-    "insight": "Which figure does each condition describe?",
+    "insight": "The equation is a line and the inequality the inside of a circle, so the set is an open piece of the line.",
     "check": "(4, -3) and (-3, 4) are the end-points: 16 + 9 = 25.",
     "diagnostic": {
       "question": "Which step in describing the set needs practice?",
@@ -262927,7 +262927,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1957-ahsme-42": {
     "practiceCard": "complex-basics",
-    "insight": "How do the powers of i repeat?",
+    "insight": "The powers of i repeat after four steps, so four values of n show everything.",
     "check": "1 + 1, i - i, -1 - 1, -i + i.",
     "diagnostic": {
       "question": "Which step in counting the values needs practice?",
@@ -263041,7 +263041,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1957-ahsme-46": {
     "practiceCard": "chord-length",
-    "insight": "Where are the midpoints of the chords?",
+    "insight": "The center lies above the midpoint of each chord, so its distance from one chord is read off on the other.",
     "check": "3.5^2 + 2^2 = 16.25, too, and 3 times 4 = 6 times 2.",
     "diagnostic": {
       "question": "Which step in finding the diameter needs practice?",
@@ -263185,7 +263185,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1956-ahsme-7": {
     "practiceCard": "vietas-quadratic",
-    "insight": "What is the product of two reciprocal numbers?",
+    "insight": "Two reciprocal numbers have the product 1, and the product of the roots is c/a.",
     "check": "2x^2 - 5x + 2: the roots are 2 and 1/2.",
     "diagnostic": {
       "question": "Which step in finding the condition needs practice?",
@@ -263211,7 +263211,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1956-ahsme-8": {
     "practiceCard": "exponent-laws",
-    "insight": "What is the right side for y = -8?",
+    "insight": "For y = -8 the right side is 5^0 = 1, so the left side must be 2^0.",
     "check": "8 times 1/8 = 1.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -263263,7 +263263,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1956-ahsme-10": {
     "practiceCard": "circle-basics",
-    "insight": "Which angle at the center belongs to the arc AB?",
+    "insight": "C is the center, so the angle at D is half of the central angle of 60°.",
     "check": "60/2 = 30.",
     "diagnostic": {
       "question": "Which step in finding the angle ADB needs practice?",
@@ -263341,7 +263341,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1956-ahsme-14": {
     "practiceCard": "power-of-a-point",
-    "insight": "Which products from P are equal?",
+    "insight": "The square of the tangent equals the product of the two pieces of the secant: PA^2 = PB · PC.",
     "check": "10 times 30 = 300 = (10 root 3)^2.",
     "diagnostic": {
       "question": "Which step in finding PB needs practice?",
@@ -263419,7 +263419,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1956-ahsme-19": {
     "practiceCard": "work-rates",
-    "insight": "Which part of each candle is left after t hours?",
+    "insight": "After t hours the fractions t/4 and t/3 are burnt, so the heights are 1 - t/4 and 1 - t/3.",
     "check": "t = 2.4: 0.4 and 0.2.",
     "diagnostic": {
       "question": "Which step in finding the time needs practice?",
@@ -263445,7 +263445,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1956-ahsme-21": {
     "practiceCard": "hyperbola-properties",
-    "insight": "In how many points can one line meet a hyperbola?",
+    "insight": "A line that is no tangent meets a hyperbola in two points, or in only one if it is parallel to an asymptote.",
     "check": "x^2 - y^2 = 1 with y = x - 1/2: x = 5/4, one point.",
     "diagnostic": {
       "question": "Which step in finding the possible numbers needs practice?",
@@ -263497,7 +263497,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1956-ahsme-23": {
     "practiceCard": "quadratic-formula",
-    "insight": "What does a discriminant of zero say?",
+    "insight": "A discriminant of zero gives one double real root, but a may be rational or irrational.",
     "check": "a = 1, c = 2: x = root 2 twice.",
     "diagnostic": {
       "question": "Which step in finding the kind of roots needs practice?",
@@ -263554,7 +263554,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1956-ahsme-26": {
     "practiceCard": "triangle-congruence",
-    "insight": "Which parts say nothing about the size?",
+    "insight": "Angles alone fix the shape of a triangle and never its size.",
     "check": "Triangles with sides 1, 1, 1 and 2, 2, 2 have the same angles.",
     "diagnostic": {
       "question": "Which step in finding the parts that are not enough needs practice?",
@@ -263658,7 +263658,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1956-ahsme-33": {
     "practiceCard": "repeating-decimals",
-    "insight": "Is root 2 a fraction?",
+    "insight": "√2 is no fraction, while every decimal that ends or repeats is one.",
     "check": "1.41421356..., and no block repeats.",
     "diagnostic": {
       "question": "Which step in finding the kind of number needs practice?",
@@ -263989,7 +263989,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1955-ahsme-3": {
     "practiceCard": "averages-to-totals",
-    "insight": "How much does the sum change?",
+    "insight": "The sum grows by ten times 20, and the mean is a tenth of the sum.",
     "check": "1 and 3 with 20 added: 21 and 23, the mean goes from 2 to 22.",
     "diagnostic": {
       "question": "Which step in finding the change of the mean needs practice?",
@@ -264041,7 +264041,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1955-ahsme-12": {
     "practiceCard": "working-backwards",
-    "insight": "Which x are allowed under both roots?",
+    "insight": "The second root needs x ≥ 1, and after squaring the root has to equal 1 - x.",
     "check": "x = 1: 2 + 0 = 2.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -264097,7 +264097,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1955-ahsme-16": {
     "practiceCard": "reading-graphs",
-    "insight": "What is the denominator?",
+    "insight": "For these values the denominator is 0, and dividing by 0 has no meaning.",
     "check": "4 - 4 = 0.",
     "diagnostic": {
       "question": "Which step in finding the value needs practice?",
@@ -264175,7 +264175,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1955-ahsme-20": {
     "practiceCard": "working-backwards",
-    "insight": "What would the root have to be?",
+    "insight": "The root would have to be -5, but the root sign never means a negative number.",
     "check": "t = 0: 5 + 5 = 10.",
     "diagnostic": {
       "question": "Which step in finding t needs practice?",
@@ -264310,7 +264310,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1955-ahsme-27": {
     "practiceCard": "vietas-quadratic",
-    "insight": "What are the sum and the product of the roots?",
+    "insight": "r^2 + s^2 = (r + s)^2 - 2rs, and the coefficients give the sum and the product of the roots.",
     "check": "x^2 - 3x + 2: 1 + 4 = 5 = 9 - 4.",
     "diagnostic": {
       "question": "Which step in writing r^2 + s^2 needs practice?",
@@ -264530,7 +264530,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1955-ahsme-40": {
     "practiceCard": "transforming-equations",
-    "insight": "When are the two fractions equal?",
+    "insight": "Cross-multiplying shows that the fractions are equal only when x = 0 or ad = bc.",
     "check": "a = c = 1, x = 1, b = 1, d = 2: 2/3 and 1/2.",
     "diagnostic": {
       "question": "Which step in finding the condition needs practice?",
@@ -264643,7 +264643,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1955-ahsme-46": {
     "practiceCard": "linear-elimination",
-    "insight": "Where do the first two lines meet?",
+    "insight": "The first two lines meet at (2, 2/3), and the other two lines pass through that very point.",
     "check": "4 + 2 = 6 and 8 - 2 = 6.",
     "diagnostic": {
       "question": "Which step in counting the points needs practice?",
@@ -264695,7 +264695,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1955-ahsme-49": {
     "practiceCard": "reading-graphs",
-    "insight": "For which x is the fraction not defined?",
+    "insight": "The fraction equals x + 2 everywhere except at x = 2, where it isn't defined.",
     "check": "x = 2: 0/0.",
     "diagnostic": {
       "question": "Which step in counting the common points needs practice?",
@@ -264721,7 +264721,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1954-ahsme-2": {
     "practiceCard": "transforming-equations",
-    "insight": "Which x are not allowed in the first equation?",
+    "insight": "x = 1 makes a denominator 0, so a root of the new equation must be tested in the first one.",
     "check": "32 - 15 - 20 = -3.",
     "diagnostic": {
       "question": "Which step in finding the roots needs practice?",
@@ -267941,7 +267941,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1954-ahsme-13": {
     "practiceCard": "inscribed-angle-theorem",
-    "insight": "On which arc does each angle stand?",
+    "insight": "An angle with its vertex on one arc stands on the rest of the circle.",
     "check": "Square: each angle is half of 270, so 135, and 4 times 135 = 540.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -268097,7 +268097,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1954-ahsme-20": {
     "practiceCard": "rational-root-theorem",
-    "insight": "Can a positive x make the sum zero?",
+    "insight": "All coefficients are positive, so a positive x can never make the sum 0.",
     "check": "(x + 1)(x + 2)(x + 3) = x^3 + 6x^2 + 11x + 6.",
     "diagnostic": {
       "question": "Which step in finding the signs of the roots needs practice?",
@@ -268603,7 +268603,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1954-ahsme-48": {
     "practiceCard": "time-per-leg",
-    "insight": "How much time is lost at three quarters of the rate?",
+    "insight": "At three quarters of the rate a stretch takes four thirds of the time, so a third of the usual time is lost.",
     "check": "60 miles, then 540 miles at 45 mph take 12 hours. 1 + 1/2 + 12 = 13 1/2, which is 3 1/2 more than 10.",
     "diagnostic": {
       "question": "Which step in finding the length of the trip needs practice?",
@@ -268949,7 +268949,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1953-ahsme-31": {
     "practiceCard": "setting-up-proportions",
-    "insight": "How many clicks are there in one hour?",
+    "insight": "Count the clicks in one hour as a multiple of v, and ask for the time that gives just v of them.",
     "check": "60 mph = 88 feet per second. In 20.5 seconds that is 1804 feet, about 60 rails.",
     "diagnostic": {
       "question": "Which step in finding the time needs practice?",
@@ -268975,7 +268975,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1953-ahsme-32": {
     "practiceCard": "isosceles-triangle",
-    "insight": "Which triangles stand on the four sides?",
+    "insight": "Each side carries an isosceles triangle with 30° angles, and its top lies on a symmetry line of the rectangle.",
     "check": "Sides 6 and 4: K and M are 1.73 inside the long sides, so KM = 4 - 3.46 = 0.54. LN = 6 - 2.31 = 3.69.",
     "diagnostic": {
       "question": "Which step in finding the shape needs practice?",
@@ -269143,7 +269143,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1953-ahsme-40": {
     "practiceCard": "if-then-statements",
-    "insight": "When exactly is the statement false?",
+    "insight": "\"All\" is already false when there is one exception.",
     "check": "One dishonest man makes \"all\" false, but not \"all men are dishonest\" true.",
     "diagnostic": {
       "question": "Which step in finding the negation needs practice?",
@@ -269251,7 +269251,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1953-ahsme-44": {
     "practiceCard": "vietas-quadratic",
-    "insight": "Which mistake changes the sum and which the product?",
+    "insight": "The constant term gives the product of the roots and the middle coefficient their sum, so each student got one of them right.",
     "check": "1 + 9 = 10 and 1 times 9 = 9.",
     "diagnostic": {
       "question": "Which step in finding the equation needs practice?",
@@ -269575,7 +269575,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1952-ahsme-11": {
     "practiceCard": "functional-substitution",
-    "insight": "For which x is there no value?",
+    "insight": "At x = 1 the denominator is 0, so f has no value there.",
     "check": "x = 4: y = 6/3 = 2 and f(2) = 4/1 = 4.",
     "diagnostic": {
       "question": "Which step in finding the wrong statement needs practice?",
@@ -270397,7 +270397,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1951-ahsme-16": {
     "practiceCard": "quadratic-formula",
-    "insight": "What does the condition say about the discriminant?",
+    "insight": "The condition makes the discriminant 0, so the quadratic is a times a perfect square.",
     "check": "a = 1, b = 2, c = 1: (x + 1)^2 touches the axis at x = -1.",
     "diagnostic": {
       "question": "Which step in describing the graph needs practice?",
@@ -270505,7 +270505,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1951-ahsme-21": {
     "practiceCard": "settle-with-an-example",
-    "insight": "Which numbers can be negative here?",
+    "insight": "z can be negative but z^2 can't, and multiplying by a negative number turns an inequality around.",
     "check": "x = 2, y = 1, z = -1: -2 is less than -1.",
     "diagnostic": {
       "question": "Which step in finding the wrong inequality needs practice?",
@@ -270751,7 +270751,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1951-ahsme-32": {
     "practiceCard": "thales-theorem",
-    "insight": "What is the angle at C?",
+    "insight": "The angle at C is a right angle, so AC^2 + BC^2 is fixed and the sum is largest for equal legs.",
     "check": "AB = 5, legs 3 and 4: 7 is less than 7.07.",
     "diagnostic": {
       "question": "Which step in comparing the sum with AB needs practice?",
@@ -271140,7 +271140,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1950-ahsme-5": {
     "practiceCard": "exponent-laws",
-    "insight": "How many steps lead from 8 to 5832?",
+    "insight": "Six equal factors lead from 8 to 5832, and the fifth term is four of them away from 8.",
     "check": "8, 24, 72, 216, 648, 1944, 5832.",
     "diagnostic": {
       "question": "Which step in finding the fifth term needs practice?",
@@ -271196,7 +271196,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1950-ahsme-7": {
     "practiceCard": "numeral-as-polynomial",
-    "insight": "What happens to the value of the old digits?",
+    "insight": "A digit placed at the end makes every old digit worth ten times as much.",
     "check": "37 becomes 371 = 300 + 70 + 1.",
     "diagnostic": {
       "question": "Which step in writing the new number needs practice?",
@@ -271222,7 +271222,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1950-ahsme-9": {
     "practiceCard": "triangle-area-standard",
-    "insight": "How wide and how high can a triangle be here?",
+    "insight": "A triangle in the half circle is at most 2r wide and r high.",
     "check": "Base 2r and height r: half of 2r^2 is r^2.",
     "diagnostic": {
       "question": "Which step in finding the largest area needs practice?",
@@ -271411,7 +271411,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1950-ahsme-19": {
     "practiceCard": "work-rates",
-    "insight": "How many days of one man does the job need?",
+    "insight": "The job always needs the same number of man-days, md.",
     "check": "4 men, 6 days: 6 men need 24/6 = 4 days.",
     "diagnostic": {
       "question": "Which step in finding the days needs practice?",
@@ -271489,7 +271489,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1950-ahsme-28": {
     "practiceCard": "relative-motion",
-    "insight": "How far has each boy ridden when they meet?",
+    "insight": "When they meet, A has gone 48 miles and B 72, and equal times make these the ratio of the speeds.",
     "check": "48/8 = 6 hours and 72/12 = 6 hours.",
     "diagnostic": {
       "question": "Which step in finding the rate of A needs practice?",
@@ -303009,7 +303009,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-arml-individual-4": {
     "practiceCard": "triple-angle",
-    "insight": "Where is D? Then the whole angle at B is three times the small one.",
+    "insight": "D lies beyond C, so the whole angle at B is three times angle CBA.",
     "check": "theta = 11.31 degrees, 3 theta = 33.93 and 5 tan 33.93 = 3.364.",
     "diagnostic": {
       "question": "Which step in finding AD needs practice?",
@@ -303433,7 +303433,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-arml-local-individual-7": {
     "practiceCard": "casework-method",
-    "insight": "Where can the 7 stand?",
+    "insight": "The 7 is larger than its neighbors, so it stands at one of the two peaks.",
     "check": "15 times 3 + 15 times 3 = 90.",
     "diagnostic": {
       "question": "Which step in counting the ways needs practice?",
@@ -303670,7 +303670,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-arml-local-individual-7": {
     "practiceCard": "infinite-nest",
-    "insight": "What does \"nothing changes\" say about N?",
+    "insight": "When nothing changes, N is its own next value: N^4 = 2010N.",
     "check": "12.62^3 = 2010 and 2010 times 12.62 = 25366 = 12.62^4.",
     "diagnostic": {
       "question": "Which step in finding the floor of N needs practice?",
@@ -303844,7 +303844,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-arml-local-individual-6": {
     "practiceCard": "binomial-theorem",
-    "insight": "How often must 2/x be taken?",
+    "insight": "Each 2/x lowers the power by 3 compared with 3x^2, so the constant term needs four of them.",
     "check": "x^4 divided by x^4 is 1: two factors 3x^2 and four factors 2/x.",
     "diagnostic": {
       "question": "Which step in finding the constant term needs practice?",
@@ -304469,7 +304469,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-bmmt-individual-8": {
     "practiceCard": "casework-method",
-    "insight": "Where is Luke after the first step?",
+    "insight": "Split by the lily pad he reaches first, which is 2, 3 or 4.",
     "check": "1/12 + 1/8 + 1/4 = 2/24 + 3/24 + 6/24 = 11/24.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -304558,7 +304558,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-bmmt-individual-12": {
     "practiceCard": "terminating-decimals",
-    "insight": "Reduce the fraction. How many fives stay in the denominator?",
+    "insight": "In lowest terms the larger exponent of 2 and 5 in the denominator gives the number of decimals, so one 5 must cancel.",
     "check": "5/250 = 0.02 and 15/250 = 0.06 fit. 25/250 = 0.1 does not.",
     "diagnostic": {
       "question": "Which step in counting the numbers needs practice?",
@@ -304848,7 +304848,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-bmmt-individual-16": {
     "practiceCard": "number-of-divisors",
-    "insight": "How many divisors has n^k if n is a product of m primes?",
+    "insight": "If n has m different primes, each to the first power, then n^k has (k + 1)^m divisors.",
     "check": "k = 3: (4)^3 = 64, for example n = 30.",
     "diagnostic": {
       "question": "Which step in finding the sum of all k needs practice?",
@@ -304934,7 +304934,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-bmmt-individual-3": {
     "practiceCard": "bounding-diophantine",
-    "insight": "How large can a be?",
+    "insight": "The fraction b/c is positive, so a is less than 11/6 and must be 1.",
     "check": "1 + 5/6 = 11/6.",
     "diagnostic": {
       "question": "Which step in finding the minimum needs practice?",
@@ -305051,7 +305051,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-bmmt-individual-11": {
     "practiceCard": "clock-angle",
-    "insight": "Which hand is ahead at the start?",
+    "insight": "Before noon the hour hand is ahead, and the minute hand gains 5.5° on it each minute.",
     "check": "The start is 27/5.5 = 4.9 minutes before 12. After 20 minutes it is 15.1 minutes past 12: 15.1 times 5.5 = 83.",
     "diagnostic": {
       "question": "Which step in finding the angle needs practice?",
@@ -305141,7 +305141,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-bmmt-individual-18": {
     "practiceCard": "complementary-counting",
-    "insight": "Which face can reach 7, and how often must it be rolled?",
+    "insight": "A face reaches 7 only if the 6 comes up once, the 5 twice or the 4 three times.",
     "check": "91 + 12 + 1 + 1 = 105 of 216.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -305283,7 +305283,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-bmmt-individual-10": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "How large are the three equal parts of the angle?",
+    "insight": "Two of the three equal parts make the 60° angle BAD, so each part is 30° and A is a right angle.",
     "check": "AB = 1 unit: BC = 2 and AC = sqrt 3, so D is the midpoint of BC.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -305867,7 +305867,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-bmmt-individual-10": {
     "practiceCard": "last-digit-patterns",
-    "insight": "Which last digits keep their place when you square?",
+    "insight": "Only numbers ending in 0, 1, 5 or 6 keep their last digit when squared.",
     "check": "5, 11, 31, 41.",
     "diagnostic": {
       "question": "Which step in counting the values needs practice?",
@@ -305893,7 +305893,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-bmmt-individual-11": {
     "practiceCard": "modular-basics",
-    "insight": "What can the jumps do with multiples of 3?",
+    "insight": "Neither jump can turn a number that isn't a multiple of 3 into one.",
     "check": "1, 2, 4, 8, 16, 7, 14, 5, 10, ...: no multiple of 3.",
     "diagnostic": {
       "question": "Which step in finding the smallest number needs practice?",
@@ -305985,7 +305985,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-bmmt-individual-17": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Which part of the rectangle lies double at the end?",
+    "insight": "After the last fold a triangle lies double, so subtract its area once from the rectangle.",
     "check": "x = 5/4: (3/4)^2 + 1 = 25/16 = (5/4)^2.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -306015,7 +306015,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-bmmt-individual-18": {
     "practiceCard": "grid-paths",
-    "insight": "Where does she leave each column?",
+    "insight": "A route is fixed by the height at which she leaves each of the first four columns.",
     "check": "5 choices in each of the columns 0, 1, 2, 3.",
     "diagnostic": {
       "question": "Which step in counting the ways needs practice?",
@@ -306100,7 +306100,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-bmmt-individual-8": {
     "practiceCard": "number-of-divisors",
-    "insight": "Which form has a number with 3 divisors?",
+    "insight": "Only the square of a prime has exactly 3 divisors.",
     "check": "49 has the divisors 1, 7, 49.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
@@ -306126,7 +306126,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-bmmt-individual-10": {
     "practiceCard": "casework-method",
-    "insight": "Which numbers of heads and tails are possible?",
+    "insight": "In three flips, equal numbers mean no head and no tail, or one of each with one flip on the side.",
     "check": "1/1000 + 6 times 0.02025 = 0.1225.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -306806,7 +306806,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-bmmt-individual-18": {
     "practiceCard": "invariants-coloring",
-    "insight": "How many pieces does one break add?",
+    "insight": "Every break adds exactly one piece, so only the final number of pieces matters.",
     "check": "64 pieces of 5 squares: 320.",
     "diagnostic": {
       "question": "Which step in finding the minimum needs practice?",
@@ -306918,7 +306918,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-bmmt-individual-7": {
     "practiceCard": "divisibility-rules",
-    "insight": "What does the digit sum 15 say about divisibility?",
+    "insight": "The digit sum 15 makes the number a multiple of 3 as well, so it is a multiple of 105.",
     "check": "735 = 21 times 35 and 7 + 3 + 5 = 15.",
     "diagnostic": {
       "question": "Which step in finding the number needs practice?",
@@ -306944,7 +306944,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-bmmt-individual-9": {
     "practiceCard": "distance-midpoint",
-    "insight": "Which two sides are equal?",
+    "insight": "The given side is shorter than 4, the least distance to the x-axis, so the other two sides must be the equal ones.",
     "check": "(7, 0): 36 + 16 = 52 and 16 + 36 = 52.",
     "diagnostic": {
       "question": "Which step in finding the x-coordinate needs practice?",
@@ -307143,7 +307143,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-bmmt-individual-15": {
     "practiceCard": "complementary-counting",
-    "insight": "Is there a pizza or not?",
+    "insight": "Everyone can eat the pizza, so split the menus into those with it and those without.",
     "check": "32 - 7 = 25: seven sets of dishes leave someone without food.",
     "diagnostic": {
       "question": "Which step in counting the options needs practice?",
@@ -307341,7 +307341,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-bmmt-individual-14": {
     "practiceCard": "triangle-similarity",
-    "insight": "How long is the shadow of the flagpole?",
+    "insight": "The shadows end at different places: the pole's shadow is the 20 feet to the man plus the 9 feet of overlap.",
     "check": "70/14 = 5 and 145/29 = 5.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
@@ -437340,6 +437340,41 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "What would the area be if both sides were shortened by 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-aime-i-12": {
+    "practiceCard": "double-summation",
+    "insight": "Write i times a number as a row of i equal numbers; the rows form a triangle whose columns are easy to add.",
+    "check": "For the 3-element subsets of 1 to 5, the least elements add up to 15, which is C(6, 4).",
+    "diagnostic": {
+      "question": "Which step in adding up the least elements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "How often is i the least",
+          "task": "How many 3-element subsets of 1 to 5 have the least element 2?"
+        },
+        "recognition": {
+          "label": "Rows into columns",
+          "task": "Write 1a + 2b + 3c as a triangle with the rows a; b, b; c, c, c. What does each column add up to?",
+          "card": "double-summation"
+        },
+        "concept": {
+          "label": "Adding a column",
+          "task": "Write C(2, 2) + C(3, 2) + C(4, 2) + C(5, 2) as one binomial coefficient.",
+          "card": "hockey-stick"
+        },
+        "carelessness": {
+          "label": "The last quotient",
+          "task": "Simplify C(6, 4) / C(5, 3) without finding either number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Match each subset and a number up to its least element to one subset that is larger by one element. Try it for the 2-element subsets of 1 to 4."
         },
         "none": {
           "label": "None of these describes my difficulty."
