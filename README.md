@@ -219,6 +219,7 @@ js/data/built-in-lists.js      curated study lists: routes, configurations, curi
 js/data/connected.js           the Connected formulas rows on broad cards
 docs/history/                  records of finished work: old plans, changelogs, who did what, audits and settled questions
 docs/ODD-RATINGS.md            ratings that look way off, listed and not changed
+docs/PUBLISHED-RESULTS.md      which contests published how many students solved each problem
 archive/old-textbooks/         the thirteen earlier textbooks, kept but not loaded by the app
 lab/                           the experimental Formula Web + its data loader
 tools/build-search-index.py    offline: rebuilds the embeddings and glossary
@@ -265,7 +266,7 @@ tools/practice-gaps.js         cards under two practice problems (--check is a g
 tools/check-problems.sh        the thirteen quick checks for problem data, and that textbook math fits a phone; run it before merging problem data
 tools/import-live-ratings.py   takes LIVE's ratings for AMC, AIME and AHSME problems
 tools/hmmt-results.py          rates HMMT problems from the official solve counts
-tools/pumac-results.py         the same for PUMaC Division A, 2016 to 2018 (--undo puts the old ratings back)
+tools/pumac-results.py         the same for PUMaC, 2015 to 2025 (--undo puts the old ratings back)
 tools/rescale-ratings.py       the one-time move of ten contests' estimates to the AMC scale (--undo puts them back)
 tools/fetch-live-statements.py fetches AMC and AIME statements and figures (with choice_layout.py and manual_statements.py)
 tools/fetch-answer-keys.py     imports the AMC and AIME answer keys, after matching the statements
