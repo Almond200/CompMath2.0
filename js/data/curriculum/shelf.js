@@ -4436,6 +4436,37 @@ window.MATH_CURRICULUM_SHELF = {
        "title": "How Many Solutions?"
       }
      ]
+    },
+    {
+     "id": "K1.5",
+     "title": "Exponentials, Logarithms and Trigonometry",
+     "status": "core",
+     "sections": [
+      {
+       "id": "K1.5.1",
+       "title": "What \"Gets Closer and Closer\" Means"
+      },
+      {
+       "id": "K1.5.2",
+       "title": "Roots and the Chain Rule"
+      },
+      {
+       "id": "K1.5.3",
+       "title": "The Number e and the Logarithm"
+      },
+      {
+       "id": "K1.5.4",
+       "title": "Comparing Powers"
+      },
+      {
+       "id": "K1.5.5",
+       "title": "Sine and Cosine"
+      },
+      {
+       "id": "K1.5.6",
+       "title": "Inverse Functions and Logarithmic Differentiation"
+      }
+     ]
     }
    ]
   }
@@ -4582,6 +4613,7 @@ window.MATH_CURRICULUM_SHELF = {
   "calculus/K1.1",
   "calculus/K1.2",
   "calculus/K1.3",
-  "calculus/K1.4"
+  "calculus/K1.4",
+  "calculus/K1.5"
  ]
 };

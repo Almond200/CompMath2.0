@@ -833,5 +833,11 @@
   "K1.4.1": {"cards":["intermediate-value-theorem"],"topics":["alg.poly.higher","alg.fn.graph.intersect"],"needs":["K1.1.2","K1.2.1"],"needCards":["factor-remainder-theorem","descartes-rule-signs"]},
   "K1.4.2": {"cards":["rise-and-fall-counting"],"topics":["alg.fn.graph.intersect","alg.poly.higher"],"needs":["K1.4.1","K1.1.3"],"needCards":["exponent-laws","odd-even-functions","descartes-rule-signs"]},
   "K1.4.3": {"cards":["rise-and-fall-counting"],"topics":["alg.fn.graph","alg.poly.higher"],"needs":["K1.4.2","K1.1.6"],"needCards":["derivative-rules"]},
-  "K1.4.4": {"cards":["rise-and-fall-counting"],"topics":["alg.fn.graph.intersect","alg.poly.higher"],"needs":["K1.4.2","K1.4.3"],"needCards":["intermediate-value-theorem","vietas-general","piecewise-graph-counting"]}
+  "K1.4.4": {"cards":["rise-and-fall-counting"],"topics":["alg.fn.graph.intersect","alg.poly.higher"],"needs":["K1.4.2","K1.4.3"],"needCards":["intermediate-value-theorem","vietas-general","piecewise-graph-counting"]},
+  "K1.5.1": {"cards":["derivative-rules"],"topics":["alg.fn.graph","alg.exp.rules"],"needs":["K1.1.1","K1.1.3"],"needCards":["difference-of-squares"]},
+  "K1.5.2": {"cards":["derivative-rules"],"topics":["alg.fn.basic.compose","alg.eq.radical"],"needs":["K1.5.1","K1.1.2"],"needCards":["difference-of-squares"]},
+  "K1.5.3": {"cards":["derivative-rules"],"related":["take-logs-linearize"],"topics":["alg.exp.rules","alg.exp.log"],"needs":["K1.5.2","K1.4.3","A2.3.3"],"needCards":["log-rules","change-of-base","rise-and-fall-counting"]},
+  "K1.5.4": {"cards":["comparing-ab-ba","take-logs-linearize"],"topics":["alg.exp.rules.compare","alg.exp.rules.eq"],"needs":["K1.5.3","K1.4.4","A2.2.6"],"needCards":["exponent-laws","log-rules"]},
+  "K1.5.5": {"cards":["derivative-rules"],"related":["piecewise-graph-counting"],"topics":["alg.trig.eq.solve","alg.fn.graph.intersect"],"needs":["K1.5.2","K1.4.3","A2.13.1","A2.14.2"],"needCards":["angle-addition","intermediate-value-theorem","tangency-condition"]},
+  "K1.5.6": {"cards":["logarithmic-derivative"],"related":["inverse-function-properties"],"topics":["alg.fn.basic.inverse","alg.fn.graph"],"needs":["K1.5.3","K1.5.5","K1.3.1"],"needCards":["inverse-function-properties","log-rules"]}
 }
