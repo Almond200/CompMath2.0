@@ -10,14 +10,14 @@
 
 How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand over". A finished entry moves to [PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md), so that this file stays about two pages.
 
-## Current state (updated 2027-01-01)
+## Current state (updated 2027-01-02)
 
 The app is complete in its main parts, and everything on `main` is live. What this section says about the cards, the books and the problems was counted from the app's data on 2027-01-01. Special:Statistics in the app shows the current counts.
 
 - **The cards** are all written. No card rewriting is planned.
 - **The twelve textbooks** are written, audited, approved by the owner (Volumes I and III "for now", 2026-12-23) and live in Learn: 138 chapters. The thirteen books they replaced are in [archive/old-textbooks/](archive/old-textbooks/README.md), not loaded or linked.
 - **The problems** are all rated, and all but the calculus and physics questions of mixed rounds are filed in the topic tree. Every problem that isn't voided has a brief solution on its own page, the linked contests included (MATHCOUNTS, UKMT, Math Prize for Girls). All but a few dozen are graded automatically; those are left to self-check.
-- **Mark your mistake and the key idea:** every problem that isn't voided has both, except most of the AMC 8, AMC 10, AMC 12 and AIME ("Open" below).
+- **Mark your mistake and the key idea:** every problem that isn't voided has both (since 2027-01-02).
 - **Quizzes and Flashcards** on Learn are final (owner, 2026-12-26). Start nothing more on them, new sets included, unless asked.
 - **Practice, Arena, the search and the rest of the app** work. Every audit of December 2026 is worked through, and nothing from them is open.
 - **GitHub's checks** were all green on `main` at pull request #1072 (2027-01-01).
@@ -30,7 +30,7 @@ The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WH
 
 **Two official MBMT solutions to read: 2024 Upper Geometry 5 and 7** (owner, 2027-01-01). They are what is left of the 14 problems that were to be compared with the official papers; the other 12 are done (CHANGELOG). MBMT's site, mbmt.mbhs.edu, answered only with an error on 2027-01-01. Our answers, 4π/3 + √3/2 and 500, are right for the questions in the app. Read the official solutions to make the notes beside them exact: the paper prints AB in Problem 7 where the app has PA.
 
-**Four jobs, one after the other** (owner, 2027-01-02; they go on after every usage limit, and the work stops when they are done):
+**Four jobs, all done** (owner, 2027-01-02):
 1. The odd ratings: done.
 2. The 2026 papers that were not posted on 2026-12-25 (PUMaC, SMT, Calgary Junior, MATHCOUNTS National): looked for again on 2027-01-02, and none is posted. PUMaC and SMT show only results.
 3. Mark your mistake and key ideas for the AMC and AIME: 3,971 of 4,059 problems done (copies count once), newest years first. Each problem is solved again.
@@ -48,10 +48,9 @@ The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WH
 
 ### Open, when the owner asks
 
-1. **Mark your mistake and key ideas for the AMC and AIME.** About 4,670 problems have neither: nearly all of the AMC 8 (with the AJHSME), AMC 10, AMC 12 and AIME. This is what is left of the problem reviews ("diagnostics"), which are paused ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
-2. **The 2026 papers that were not posted on 2026-12-25:** PUMaC, SMT, Calgary Junior and MATHCOUNTS National. The 2026 BMT, BmMT and MMATHS are in the app, but had no official solutions yet.
-3. **The card search index.** It was last rebuilt on 2026-12-26 and covers every card. The entry of the newest card was computed without the model, and a few cards were corrected a day later; the next rebuild takes care of both (CONVENTIONS §7 and §13).
-4. **Full written solutions** are deferred (owner, 2026-10-16).
+1. **The 2026 papers that were not posted on 2026-12-25:** PUMaC, SMT, Calgary Junior and MATHCOUNTS National. None was posted on 2027-01-02 either. The 2026 BMT, BmMT and MMATHS are in the app, but had no official solutions yet.
+2. **The card search index.** It was last rebuilt on 2026-12-26 and covers every card. The entry of the newest card was computed without the model, and a few cards were corrected a day later; the next rebuild takes care of both (CONVENTIONS §7 and §13).
+3. **Full written solutions** are deferred (owner, 2026-10-16).
 
 **Not tried:** the app on a real phone, and in Safari itself. GitHub's checks open it at phone sizes and in Safari's engine.
 
