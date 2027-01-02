@@ -19,7 +19,7 @@ The app is complete in its main parts, and everything on `main` is live. What th
 - **The problems** are all rated, and all but the calculus and physics questions of mixed rounds are filed in the topic tree. Every problem that isn't voided has a brief solution on its own page, the linked contests included (MATHCOUNTS, UKMT, Math Prize for Girls). All but a few dozen are graded automatically; those are left to self-check.
 - **Mark your mistake and the key idea:** every problem that isn't voided has both (since 2027-01-02).
 - **Quizzes and Flashcards** on Learn are final (owner, 2026-12-26). Start nothing more on them, new sets included, unless asked.
-- **The polish audit of 2027-01-02** is built, all 14 suggestions (CHANGELOG). Two things in it were not tried on a real device: the app's Home Screen icon and the phone layout of the main formulas.
+- **The polish audit of 2027-01-02** is built (CHANGELOG). Two things in it were not tried on a real device: the app's Home Screen icon and the phone layout of the main formulas.
 - **Practice, Arena, the search and the rest of the app** work. Every audit of December 2026 is worked through, and so is the technical audit of 2027-01-02 ([the record](docs/history/audits/app.md)); nothing from them is open.
 - **GitHub's checks** were all green on `main` at pull request #1134 (2027-01-02).
 
@@ -61,6 +61,7 @@ The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WH
 - A study history page, and links for sharing lists: Finished sets, Arena's contest history and a list's Export already do the job (2026-12-25).
 - Separate screen reader descriptions for the figures in contest statements (2026-12-25).
 - Proof-based contests, rankings and accounts.
+- A button on a finished practice set that makes a new set of the missed problems: built and removed on 2027-01-02.
 - A chapter on limits, continuity and convergence, planned as A2.22 (2026-12-25). What else the books leave out is in [WRITE-LATER.md](curriculum/history/WRITE-LATER.md).
 - Changes to the textbook sections named in the scan of 2026-12-26: every section stays as it is.
 

@@ -1193,7 +1193,6 @@ Exceptions that stand with their own subject: the covers' gradients ("The look")
   - MOCK-CONTESTS.md has the source window, the formats, the HMMT exception, the durations and the scoring.
 - **Answer this problem** (owner, 2027-01-02) is the main button on a problem's own page, beside the soft button to its source, and stands under the problem of the day. It opens a set of that one problem (`#/practice/retry/<slug>`), and an unfinished set of it is opened again instead of a second one. A problem that can't be graded or checked by the student has no such button.
 - **Results and review:**
-  - Practice the N you missed, beside Review problems, makes a new set, without a clock, of the problems answered wrong or left blank (owner, 2027-01-02). It shows only when there are some.
   - A finished set opens a results overview: score, counts of outcomes, and a link to the review of each problem. Results tint Correct green and Incorrect red. Score and time stand only there.
   - A problem's review has "← Back to Results overview" above it. No second button does the same.
   - The review separates the statement from the result and the explanation. The choice labels of the paper stay visible with the submitted choice, and a typed answer is typeset. The grade word is **Incorrect**.

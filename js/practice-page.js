@@ -1062,11 +1062,11 @@ window.AppPracticePage = function (app) {
   function practiceResultRow({href, index, number, problem, summary, result}) {
     return `<a class="practice-result-row" href="${href}" data-result-index="${index}"><span><strong>Problem ${number}${problem ? ' · ' + escapeAttr(refShort(problem.ref)) : ''}</strong>${summary ? '<small>' + summary + '</small>' : ''}</span><span class="practice-result-badge" data-result="${result}">${result}</span></a>`;
   }
-  function practiceResultsHtml({back, title, subtitle, intro = "", meta = "", stats, insights, reviewUrl, rows, missed = 0, arena = false}) {
+  function practiceResultsHtml({back, title, subtitle, intro = "", meta = "", stats, insights, reviewUrl, rows, arena = false}) {
     return `<div class="space-home practice-session practice-results${arena ? ' arena arena-play' : ' practice-play'}">${back}
       <section class="sh-section"><h1>${title}</h1><p class="practice-results-subtitle">${subtitle}</p>${intro}
         <div class="practice-results-stats">${stats.map(([value,label]) => `<div><strong>${value}</strong><span>${label}</span></div>`).join('')}</div>
-        ${meta}${insights}<div class="prob-actions"><a class="hp-btn${arena ? ' arena-primary' : ''}" href="${reviewUrl}">Review problems</a>${missed ? `<button type="button" class="hp-btn hp-btn-soft practice-missed" data-practice-missed>${missed === 1 ? 'Practice the one you missed' : `Practice the ${missed} you missed`}</button>` : ''}</div>
+        ${meta}${insights}<a class="hp-btn${arena ? ' arena-primary' : ''}" href="${reviewUrl}">Review problems</a>
       </section>
       <section class="sh-section"><h3>Your results</h3><div class="practice-results-list">${rows}</div></section></div>`;
   }
@@ -1112,21 +1112,11 @@ window.AppPracticePage = function (app) {
       counts.Voided ? counts.Voided + ' voided' + (score ? ' · Full credit awarded' : '') : '',
       oldNamesNote(set.slugs)
     ].filter(Boolean).map(value => `<p class="practice-results-meta">${value}</p>`).join('');
-    const missed = outcomes.filter(([, result]) => result === 'Incorrect' || result === 'Unanswered')
-      .map(([slug]) => app.PROBLEM_BY_SLUG[slug]).filter(p => p && practiceEligible(p));
     $content.innerHTML = practiceResultsHtml({
       back:`<a class="back-link" href="#/practice">${uiIcon("arrow-left")} Back to Practice</a>`,
       title:mock ? 'Mock finished' : 'Practice finished',
       subtitle:`${escapeAttr(practiceSetLabel(set))} · ${total} problem${total === 1 ? '' : 's'}${mock ? (set.mock.mode==='paper' ? ' · Past paper' : '') : ' · '+escapeAttr(levelText(set))}`,
-      intro:'<p id="practice-save-status" role="status"></p>', meta, stats, insights:practiceInsightsHtml(set,outcomes,counts,detailUrl), reviewUrl, rows, missed:missed.length
-    });
-    // A new set, without a clock, of the problems answered wrong or left blank.
-    $content.querySelector('[data-practice-missed]')?.addEventListener('click', () => {
-      const label = practiceSetLabel(set), again = 'Missed: ';
-      app.topicPracticeSet = practiceSessions.create(label.startsWith(again) ? label : again + label, 'Any', missed.map(p => p.slug));
-      markPaperProblems(app.topicPracticeSet, missed);
-      savePractice();
-      location.hash = '#/practice/set/' + app.topicPracticeSet.id;
+      intro:'<p id="practice-save-status" role="status"></p>', meta, stats, insights:practiceInsightsHtml(set,outcomes,counts,detailUrl), reviewUrl, rows
     });
     renderMath($content);
     showSaveStatus();
