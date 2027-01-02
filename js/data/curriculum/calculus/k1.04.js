@@ -22,13 +22,13 @@ Two values of the function did all the work. This chapter makes the argument exa
 - Repeated roots (K1.2.1).
 - Graphs of functions, and the idea that solutions of $f(x)=k$ are crossings with the line $y=k$ (A1.6.4).` },
   sections: {
-    "K1.4.1": { body: String.raw`We start with a fact that you have surely used. A polynomial graph has no gaps, so it cannot get from below the axis to above it without crossing.
+    "K1.4.1": { body: String.raw`We start with a fact that you have surely used. A polynomial graph has no gaps, so it cannot get from below the axis to above it without crossing. A function whose graph has no gaps and no jumps is called __continuous__. All polynomials are continuous.
 
 :::theorem thm-ivt | Intermediate value theorem | intermediate value theorem; sign change
 If $P$ is a polynomial and $P(a)$ and $P(b)$ have opposite signs, then $P$ has a root between $a$ and $b$. More generally, $P$ takes every height between $P(a)$ and $P(b)$ somewhere between $a$ and $b$.
 :::
 
-This rests on the completeness of the real numbers, and we do not prove it here. It holds for every function whose graph has no gap between $a$ and $b$. It shows that roots __exist__. Now we want the opposite, a limit on how many there can be.
+This rests on the completeness of the real numbers, and we do not prove it here. It holds for every function that is continuous between $a$ and $b$. It shows that roots __exist__. Now we want the opposite, a limit on how many there can be.
 
 :::theorem thm-rolle | A root of P′ between two roots of P | Rolle's theorem
 Let $a\lt b$ be two neighboring real roots of a polynomial $P$. Then $P'$ has a root strictly between $a$ and $b$.
@@ -73,7 +73,7 @@ If a car covers $120$ miles in two hours, then at some moment its speed was exac
 {{item:p-trin}}
 
 {{item:p-theme}}` },
-    "K1.4.2": { body: String.raw`We say that a function __rises__ on an interval if a larger $x$ always gives a larger value, and that it __falls__ if a larger $x$ always gives a smaller value. The mean value theorem connects this with the derivative.
+    "K1.4.2": { body: String.raw`We say that a function __rises__ on an interval if a larger $x$ always gives a larger value, and that it __falls__ if a larger $x$ always gives a smaller value. Many books say __increasing__ and __decreasing__ instead. The mean value theorem connects this with the derivative.
 
 :::theorem thm-rise | The sign of the derivative | increasing function; rising and falling
 Let $f$ have a derivative on an interval.

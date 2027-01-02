@@ -23,7 +23,7 @@ Two values of a polynomial replaced a page of algebra. Section K1.3.1 makes this
 
 - The derivative rules, above all the product rule for several factors (K1.1.2).
 - Vieta's formulas for any degree (A2.13.1).
-- Partial fractions with two linear factors (A2.14.2).
+- Partial fractions with two linear factors (A2.14.3).
 - Complex numbers, conjugates and roots of unity (A2.20.4).` },
   sections: {
     "K1.3.1": { body: String.raw`The calculation in the opening works for every polynomial. If $P(x)=c(x-r_1)(x-r_2)\cdots(x-r_n)$, the product rule gives $n$ terms, and each lacks one factor.

@@ -19,8 +19,8 @@ The chords from $0$ to $h$ have slopes that settle down near $0.693$ as $h$ gets
 ### What you need
 
 - The rules for derivatives (K1.1.2 and K1.1.3), and rising and falling (K1.4.2 and K1.4.3).
-- Rules for powers and logarithms (A2.2.6 and A2.3.3).
-- Sine and cosine in radians, and the addition formulas (A2.13.1 and A2.14.2).` },
+- Rules for powers and logarithms (A2.2.4 and A2.3.3).
+- Angles in radians (A2.16.1), sine and cosine of any angle (A2.16.2), and the addition formulas (A2.16.4 and A2.16.5).` },
   sections: {
     "K1.5.1": { body: String.raw`Look at the fraction
 $$q(h)=\frac{\sqrt{9+h}-3}h$$
@@ -72,7 +72,7 @@ if this limit exists.
 
 For a polynomial this agrees with the old definition, because there the fraction is $P'(a)+hR(h)$. The table and the calculation at the start of this section say that the function $\sqrt x$ has the derivative $\tfrac16$ at $9$.
 
-If $f$ has a derivative at $a$, then the graph has no gap there, since $f(a+h)-f(a)=h\cdot\tfrac{f(a+h)-f(a)}h$ goes to $0\cdot f'(a)=0$.
+If $f$ has a derivative at $a$, then the graph has no gap there, and $f$ is continuous at $a$, since $f(a+h)-f(a)=h\cdot\tfrac{f(a+h)-f(a)}h$ goes to $0\cdot f'(a)=0$.
 
 The rules for sums, products and quotients hold for all functions that have derivatives. For the product, split the change into two steps:
 $$\begin{aligned}&f(a+h)g(a+h)-f(a)g(a)\\&\quad=f(a+h)\bigl(g(a+h)-g(a)\bigr)\\&\qquad+g(a)\bigl(f(a+h)-f(a)\bigr).\end{aligned}$$

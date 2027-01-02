@@ -25,7 +25,7 @@ That is the basic method. The rest of the chapter is about what can get in the w
     "K1.6.1": { body: String.raw`Where can the largest value of a function on an interval be? If $f'(x)>0$ at a point inside the interval, then the function is a little larger just to the right. If $f'(x)\lt0$, it is a little larger just to the left. So a point inside with $f'(x)\ne0$ cannot be the place of the largest value, and not of the smallest either. Few candidates remain.
 
 :::theorem thm-candidates | Candidates for the largest and smallest value | extreme values on an interval; critical points
-Let $f$ be a function without gaps in its graph for $a\le x\le b$. Then $f$ has a largest and a smallest value there, and each of them occurs
+Let $f$ be continuous for $a\le x\le b$, so its graph has no gaps there. Then $f$ has a largest and a smallest value there, and each of them occurs
 - at an end, $x=a$ or $x=b$, or
 - at a point inside where $f'(x)=0$, or
 - at a point inside where $f'(x)$ does not exist, such as a corner.
