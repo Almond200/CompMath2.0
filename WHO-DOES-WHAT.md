@@ -26,6 +26,7 @@ This month's work. Earlier work, and the earlier arrangements between Claude and
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Second technical audit: the cards' tools, Safari's and Firefox's engines, printing, larger text and every calculation ([the record](docs/history/audits/app.md)) | CHANGELOG | 2027-01-02 |
 | Claude | All 14 suggestions of the polish audit: app changes, missing key forms, two new cards (P90, P91), two merges, searches | CHANGELOG | 2027-01-02 |
 | Claude | Technical audit of the app: bugs found, confirmed and repaired, with 1,450 key ideas that stated no idea ([the record](docs/history/audits/app.md)) | [#1134](https://github.com/Almond200/CompMath2.0/pull/1134), CHANGELOG | 2027-01-02 |
 | Claude | Odd ratings, the missing 2026 papers (none posted), and Mark your mistake and key ideas for all 4,059 AMC and AIME problems (PLAN.md, "Asked for") | CHANGELOG | 2027-01-02 |

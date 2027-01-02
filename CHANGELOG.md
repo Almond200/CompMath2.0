@@ -2,6 +2,17 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Second technical audit (Claude, 2027-01-02; asked for by the owner).** It looked where the first one hadn't: the cards' tools, Safari's and Firefox's engines, printing, larger text, a browser without storage, and every calculation in the texts. The findings are in [the app's audits](docs/history/audits/app.md). Repaired:
+- *Formulas cut off on phones.* A formula on a line of its own in a card's explanation ran past the edge of the screen on about one card in six, and its end could not be reached. It is now set a little smaller, and if it is still too wide it scrolls on its own with a fade at its edge. With larger text, the tables of a card, a topic and a contest paper lost their last column; their headings now break over two lines.
+- *Ten draggable figures could say something false.* When corners were dragged past each other, Ptolemy's theorem said 11.34 = 37.25, and opposite angles of 20° and 121° were "supplementary". Ptolemy, Brahmagupta, the cyclic quadrilateral, Ceva, the isogonal conjugate and the butterfly now stay in the case they are about; Pick's theorem says when its polygon crosses itself; the tangent and chord figure measures the right one of its two angles; the Fermat point moves to the vertex when an angle is 120° or more; and the angle of two chords or secants uses the right arcs (a third of the positions gave a wrong angle).
+- *The butterfly figure* opened with its two points far off the picture. It now opens as a butterfly, with its points named.
+- *Three typed-in tools misread what was typed.* The absolute value tool took -x^2 for (-x)^2 and |2|x|-3| for 6x; the function grapher took sin(x)^2 for sin(x^2), sin 2x for sin(2)·x and 1.2.3 for 1.2.
+- *Two tools stated a wrong result:* the reflection principle counted -9 good paths when the end lies beyond the barrier, and called every path good when the bad ones are very rare; Fermat's little theorem and the modular inverse showed a negative number without its brackets.
+- *The warning that nothing can be saved* never appeared to a new visitor whose browser blocks storage.
+- *Printing.* The charts of a topic or contest page came out empty, and so did the colored squares beside contest names. From the dark theme the text printed pale gray; a print is now always in the light theme, and the reader's theme comes back afterwards. A printed card left out the contests folded under "Show more", though it gave their number.
+- *An exported file* carried tomorrow's date on an American evening.
+- *Three slips in the texts:* the lost bar in 1997 AHSME 29 (7.07 repeating), a wrong sum in the check of 2010 AMC 8 7, and roundings in 2018 Columbus State 31. "1 card link to" is "1 card links to".
+
 **All 14 suggestions of the polish audit (Claude, 2027-01-02; asked for by the owner).** The audit looked for small things that would make the app nicer to use, and for formulas that were missing.
 - *Answer a problem where you read it.* A problem's page and the Problem of the day have an "Answer this problem" button, which opens the problem in Practice. An unfinished one is opened again instead of a second copy.
 - *Built and removed the same day:* a button on a finished set that made a new set of the missed problems. The owner found that it doesn't do much (2027-01-02).

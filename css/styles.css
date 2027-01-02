@@ -3456,6 +3456,9 @@ html[data-density="spacious"] .page-tools { margin: -24px 0 -140px; padding-top:
   .toast, #mq-toast, .space-ref-menu, .book-search, .set-find-list, .nav-backdrop, .bk-mnav, .pv-nav, .lp-drawer,
   .star-btn, .addlist-btn, .copy-btn, .more-hint, .chain-toggle, .pl-new-btn, .toc-tool, .skip-link,
   .qf-options, .qf-start, .qf-turner, .qf-tip, .qf-rate, .qf-steps, .qf-on, .qf-actions, .qf-list header .hp-btn { display: none !important; }
+  /* A browser leaves backgrounds off paper. The bars of a chart, its key and the colored squares
+     beside contest names are nothing but background, so they must be printed. */
+  :is(i, b, span):empty, .pf-meter { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .layout, .detail-with-tools { display: block; }
   .content { max-width: none; margin: 0; }
   .problem-sol[hidden] { display: block !important; }
