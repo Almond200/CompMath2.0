@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**A list of calculus cards (Claude, 2027-01-02; asked for by the owner).** "Calculus Techniques", under Configurations on the study lists page, holds 24 cards that use calculus on ordinary contest problems: the seven new ones and 17 that were already there. Its five sections go by what the derivative or the area does.
+
 **Calculus techniques for contest problems (Claude, 2027-01-02; asked for by the owner).** An audit looked for the places where a derivative or an area solves an ordinary contest problem. There is still no Calculus area and no calculus test; the cards sit in the algebra topics they serve.
 - *Seven new cards* (P92 to P98), each with proofs, a figure or a worked formula, and practice: Derivative Rules & Tangent Lines, Repeated Roots & the Derivative, Logarithmic Derivative: Sums over the Roots, Counting Solutions from Rise and Fall, Lagrange Multipliers, Area Under a Curve, and Comparing $a^b$ and $b^a$. The first one links to the others, and the AMC algebra list has a short section for them.
 - *Six cards improved.* Products over the Roots is about products only, and sums of reciprocals have their own card. Using a Derivative to Find an Extremum no longer says that the library has no calculus cards, and its short illustration isn't its worked example again. Partial Fractions, the arithmetico-geometric series, the Binomial Theorem and Estimating to Choose an Answer each got the one fact that calculus adds. Seven more cards link to the new ones.

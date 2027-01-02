@@ -880,6 +880,25 @@ window.MATH_BUILTIN_LISTS = [
         note: "Seeing the whole function at once.",
         ids: ["abs-value-graphing", "vertex-form", "slope-to-a-point"] }
     ] },
+  { id: "config-calculus", name: "Calculus Techniques", kind: "configuration", subject: "Algebra",
+    blurb: "The cards that use calculus to solve ordinary contest problems, grouped by what the derivative or the area does for you. 24 cards across 5 sections. Start with the derivative rules, since most of the others use them. No AMC or AIME problem requires calculus, but it is often the shorter way.",
+    sections: [
+      { title: "Derivatives & Graphs",
+        note: "The slope of a curve, and what it says about where a function rises, falls, and takes a value.",
+        ids: ["derivative-rules", "rise-and-fall-counting", "intermediate-value-theorem", "comparing-ab-ba"] },
+      { title: "Polynomials & Their Roots",
+        note: "The derivative detects repeated roots, adds reciprocals over the roots, and finds remainders and coefficients.",
+        ids: ["repeated-root-derivative", "logarithmic-derivative", "partial-fractions", "polynomial-crt", "resultant-discriminant", "hensel-lifting", "gauss-lucas"] },
+      { title: "Largest & Smallest Values",
+        note: "Finding a maximum or minimum, and proving an inequality from the way a graph bends.",
+        ids: ["derivative-extremum", "lagrange-multipliers", "tangent-line-trick", "jensens-inequality"] },
+      { title: "Differentiating a Sum",
+        note: "Differentiate a known series and multiply by x, and every term gains a factor of its exponent.",
+        ids: ["arithmetico-geometric", "weighted-binomial-sums", "probability-generating-functions"] },
+      { title: "Areas, Volumes & Averages",
+        note: "An area under a curve, and the results that let you skip the integral.",
+        ids: ["area-under-curve", "product-of-uniforms", "parabolic-segment-area", "cavalieris-principle", "pappus-centroid", "estimating-answers"] }
+    ] },
   { id: "set-inequalities", name: "Inequalities Ladder", kind: "thinking", subject: "Algebra",
     blurb: "The inequalities of the library in the order to learn them: each rung is used to prove the next, and a hard problem is usually solved one rung up from where you first tried.",
     sections: [

@@ -26,7 +26,7 @@ This month's work. Earlier work, and the earlier arrangements between Claude and
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
-| Claude | Calculus techniques for contest problems: the audit, seven cards (P92 to P98), six improved cards, 70 problems | CHANGELOG | 2027-01-02 |
+| Claude | Calculus techniques for contest problems: the audit, seven cards (P92 to P98), six improved cards, 70 problems, and a list of 24 cards | [#1141](https://github.com/Almond200/CompMath2.0/pull/1141), CHANGELOG | 2027-01-02 |
 | Claude | Second technical audit: the cards' tools, Safari's and Firefox's engines, printing, larger text and every calculation ([the record](docs/history/audits/app.md)) | [#1139](https://github.com/Almond200/CompMath2.0/pull/1139), CHANGELOG | 2027-01-02 |
 | Claude | All 14 suggestions of the polish audit: app changes, missing key forms, two new cards (P90, P91), two merges, searches | CHANGELOG | 2027-01-02 |
 | Claude | Technical audit of the app: bugs found, confirmed and repaired, with 1,450 key ideas that stated no idea ([the record](docs/history/audits/app.md)) | [#1134](https://github.com/Almond200/CompMath2.0/pull/1134), CHANGELOG | 2027-01-02 |
