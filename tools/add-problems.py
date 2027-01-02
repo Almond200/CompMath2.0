@@ -29,8 +29,8 @@ src: https://...                     sources for the register, if not the paper 
 it copies cards, tree, rating, answer and solution, and adds the alias.
 
 What a problem needs is the table in CONVENTIONS §11, "Finishing a problem". The register's `steps` get one answer for each
-step: done, not done, or not needed and why. With --followups-only, `kept: cards tree` says that these were compared with
-the solution; what a block doesn't say is recorded as not done.
+step: done, not done, or not needed and why. With --followups-only, `kept: cards tree solution` says that the cards and the
+topic were compared with the solution, and that the solution was checked; what a block doesn't say is recorded as not done.
 
 --finish completes problems that are already in the archive: `s:` becomes their brief solution, and `cards:`, `main:`,
 `alt:`/`as:`, `tree:`, `elo:`, `ans:` and `note:` replace what is there when given (left out, they stay). The follow-up is
@@ -373,8 +373,8 @@ def main():
             if not re.match(r'\d+ ; .', b['elo']): err(b, 'elo needs a number and a reason')
         if 'same' in b: continue
         kept = b.get('kept', '').split(); full = not a.followups_only; asked = lambda k: 'done' if full or k in kept else 'not done'
-        if set(kept) - {'cards', 'tree'}: err(b, 'kept: names cards or tree')
-        b['answers'] = {'solved': 'done', 'solution': asked('s'), 'cards': asked('cards'), 'topic': asked('tree'), 'rating': asked('elo'), 'followup': 'done',
+        if set(kept) - {'cards', 'tree', 'solution'}: err(b, 'kept: names cards, tree or solution')
+        b['answers'] = {'solved': 'done', 'solution': asked('solution'), 'cards': asked('cards'), 'topic': asked('tree'), 'rating': asked('elo'), 'followup': 'done',
                         'figure': figure_step(b, slug(b['ref']), b['nodes'], drawn, printed, err) if full or 'figure' in b else 'not done'}
         for k in 'icqDv':
             if k not in b: err(b, 'missing ' + k)
