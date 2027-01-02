@@ -4700,6 +4700,31 @@
      ],
      "basis": "Proposed",
      "status": "core"
+    },
+    {
+     "id": "K1.3",
+     "title": "Sums over the Roots",
+     "file": "curriculum/books/calculus/K1.03-sums-over-the-roots.md",
+     "sections": [
+      {
+       "id": "K1.3.1",
+       "title": "The Sum of 1/(x − r)"
+      },
+      {
+       "id": "K1.3.2",
+       "title": "Denominators Such as r² + 1"
+      },
+      {
+       "id": "K1.3.3",
+       "title": "Squares and Pairs"
+      },
+      {
+       "id": "K1.3.4",
+       "title": "The Derivative at the Roots"
+      }
+     ],
+     "basis": "Proposed",
+     "status": "core"
     }
    ]
   }

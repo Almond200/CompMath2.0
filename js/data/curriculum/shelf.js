@@ -4390,6 +4390,29 @@ window.MATH_CURRICULUM_SHELF = {
        "title": "Finding Repeated Factors"
       }
      ]
+    },
+    {
+     "id": "K1.3",
+     "title": "Sums over the Roots",
+     "status": "core",
+     "sections": [
+      {
+       "id": "K1.3.1",
+       "title": "The Sum of 1/(x − r)"
+      },
+      {
+       "id": "K1.3.2",
+       "title": "Denominators Such as r² + 1"
+      },
+      {
+       "id": "K1.3.3",
+       "title": "Squares and Pairs"
+      },
+      {
+       "id": "K1.3.4",
+       "title": "The Derivative at the Roots"
+      }
+     ]
     }
    ]
   }
@@ -4534,6 +4557,7 @@ window.MATH_CURRICULUM_SHELF = {
   "combinatorics-3/C3.10",
   "combinatorics-3/C3.11",
   "calculus/K1.1",
-  "calculus/K1.2"
+  "calculus/K1.2",
+  "calculus/K1.3"
  ]
 };
