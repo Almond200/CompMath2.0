@@ -265311,5 +265311,537 @@
     "sources": [
       "https://live.poshenloh.com/past-contests/aime/2015I"
     ]
+  },
+  "2021-fall-amc-10a-3": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-4": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-5": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-6": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-7": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-8": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-9": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-10": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-11": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-12": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-13": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-14": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-15": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-16": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-17": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-18": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-19": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-20": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-21": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-22": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-23": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10a-25": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-1": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-2": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-3": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-4": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-5": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-6": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-7": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-8": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-9": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-10": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-11": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-12": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-13": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-14": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-15": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "2021-fall-amc-10b-16": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
   }
 }
