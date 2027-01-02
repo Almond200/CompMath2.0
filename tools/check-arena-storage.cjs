@@ -127,11 +127,14 @@ async function check(browser) {
   const concept = marker.locator('[data-mistake-reason="concept"]');
   const starting = marker.locator('[data-mistake-reason="starting"]');
   const nextSteps = page.locator('.review-next');
-  const resources = await nextSteps.innerText();
+  // A problem with a follow-up adds advice for the chosen labels in a block of its own; the rest of Next steps stays.
+  const fixedSteps = () => nextSteps.evaluate(el => [...el.querySelectorAll('*')]
+    .filter(node => !node.children.length && !node.closest('[data-review-guidance]')).map(node => node.textContent).join('\n'));
+  const resources = await fixedSteps();
   await concept.click();
   await starting.click();
   await marker.locator('summary').filter({hasText:'2 selected'}).waitFor();
-  assert.equal(await nextSteps.innerText(),resources,'labels only affect study evidence');
+  assert.equal(await fixedSteps(),resources,'labels only affect study evidence');
   const oldMark = await page.evaluate(async () => (await StudyStorage.readActivity('mistake'))[0]);
   await page.reload();
   await marker.locator('summary').filter({hasText:'2 selected'}).click();
