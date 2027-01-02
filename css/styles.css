@@ -3040,7 +3040,7 @@ html[data-text="large"] .card-lead p { font-size: 15px; }
 }
 @media print, (min-width: 641px) and (max-width: 1100px) { .pf-table:not(.pf-topics) tbody th { min-width: 8em; } }   /* the bar gives way first */
 /* The largest text on a narrow phone: the table alone stays a step smaller, so that it fits. */
-@media (max-width: 400px) {
+@media (max-width: 500px) {
   html[data-text="larger"] .pf-table { font-size: 0.8em; }
   html[data-text="larger"] .pf-table thead th { font-size: var(--fs-sm); }
   html[data-text="larger"] .pf-table :is(th, td) { padding-left: 10px; }
