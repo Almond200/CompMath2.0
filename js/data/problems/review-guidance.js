@@ -21482,7 +21482,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mbmt-lower-number-theory-8": {
     "practiceCard": "digit-sum-carries",
-    "insight": "What does the units digit of n do to n - S(n)?",
+    "insight": "The units digit of n cancels in n − S(n), so only the number in front of it matters, and different ones give different values.",
     "check": "n = 10: 10 - 1 = 9. n = 1000: 1000 - 1 = 999.",
     "diagnostic": {
       "question": "Which step in counting the integers k needs practice?",
@@ -221954,7 +221954,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-pumac-division-a-combinatorics-1": {
     "practiceCard": "recursive-counting",
-    "insight": "What can come after each symbol?",
+    "insight": "Only the last symbol decides what may come next, so count the strings by their last symbol.",
     "check": "Length 3 gives 2 + 3 = 5, as the problem says.",
     "diagnostic": {
       "question": "Which step in setting up the count by the last symbol needs practice?",
@@ -222145,7 +222145,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-pumac-division-a-geometry-1": {
     "practiceCard": "thales-theorem",
-    "insight": "What does the right angle at X say about AY and BY?",
+    "insight": "An inscribed right angle stands on a diameter, so AY and BY are diameters of the two circles.",
     "check": "The base 6 and the height √7 give the area 3√7, about 7.9.",
     "diagnostic": {
       "question": "Which step in finding the sides AY and BY needs practice?",
@@ -222730,7 +222730,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-pumac-division-a-combinatorics-3": {
     "practiceCard": "expected-value",
-    "insight": "How many larger numbers are in the row of 23?",
+    "insight": "The column of 23 is 5 minus the larger numbers in its row, and only 24 and 25 are larger.",
     "check": "14/3 = 4.67, between column 3 and column 5.",
     "diagnostic": {
       "question": "Which step in finding the column from the larger numbers needs practice?",
@@ -223260,7 +223260,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-pumac-division-a-algebra-8": {
     "practiceCard": "binomial-theorem",
-    "insight": "What does f do when it is used twice?",
+    "insight": "Using f t times puts the factor t^(n-k) into each term of the binomial sum, so 2022 steps are done at once.",
     "check": "One application: b₂ = a₀ + 2a₁ + a₂ = 0 + 2 + 1 = 3.",
     "diagnostic": {
       "question": "Which step in finding a formula for many applications needs practice?",
@@ -223291,7 +223291,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-pumac-division-a-combinatorics-1": {
     "practiceCard": "handshake-lemma",
-    "insight": "How many roads are there in all?",
+    "insight": "Seven roads that connect eight settlements form a tree, and without the villages the cities form a path.",
     "check": "Degrees 3 + 3 + 3 + 5 = 14, so 7 roads.",
     "diagnostic": {
       "question": "Which step in finding the shape of the network needs practice?",
@@ -223326,7 +223326,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-pumac-division-a-combinatorics-2": {
     "practiceCard": "casework-method",
-    "insight": "How far to the right does each side of the square go?",
+    "insight": "The corners lie on the lines a, a + p, a + q and a + p + q, so count the choices of a, p and q.",
     "check": "The set 1, 2, 3, 4 has p = 1 and q = 2.",
     "diagnostic": {
       "question": "Which step in describing the four lines of a square needs practice?",
@@ -223356,7 +223356,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-pumac-division-a-combinatorics-3": {
     "practiceCard": "permutation-cycle-structure",
-    "insight": "How often do you have to repeat a permutation with cycles of length 2 and 3?",
+    "insight": "The order of a permutation is the least common multiple of its cycle lengths, which add up to 29.",
     "check": "5 + 7 + 8 + 9 = 29.",
     "diagnostic": {
       "question": "Which step in finding the best cycle lengths needs practice?",
@@ -223522,7 +223522,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-pumac-division-a-geometry-1": {
     "practiceCard": "orthogonal-circles",
-    "insight": "What does the right angle say about the radii to P?",
+    "insight": "Where circles cross at a right angle, their radii are perpendicular too, so O, P and the center of Ω form a right triangle.",
     "check": "1348 = 2 · 2022/3.",
     "diagnostic": {
       "question": "Which step in finding the center of Ω needs practice?",
@@ -227690,7 +227690,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-pumac-division-a-combinatorics-5": {
     "practiceCard": "geometric-distribution",
-    "insight": "How likely is it that Alice plays k times and Bob 2k times?",
+    "insight": "Given the condition, k plays for Alice have a chance in proportion to (q³)^k, which is again a waiting time.",
     "check": "1000000/29701 = 33.7, about a third of 100.",
     "diagnostic": {
       "question": "Which step in finding the ratio of the probabilities needs practice?",
@@ -228266,7 +228266,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-pumac-division-a-geometry-1": {
     "practiceCard": "common-tangent-lengths",
-    "insight": "What kind of quadrilateral is ODEP?",
+    "insight": "Both radii are perpendicular to the tangent, so ODEP is a trapezoid whose height comes from a right triangle.",
     "check": "DE = 16 and (1 + 64)/2 · 16 = 520.",
     "diagnostic": {
       "question": "Which step in finding the length DE needs practice?",
@@ -228713,7 +228713,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-pumac-division-a-algebra-3": {
     "practiceCard": "vietas-general",
-    "insight": "How do the roots of Q(Q(x)) come from the roots of Q?",
+    "insight": "Each root r of the polynomial before gives two roots with the same sum 2h, so the sum doubles in every step.",
     "check": "n = 1: the sum is 2h = S.",
     "diagnostic": {
       "question": "Which step in finding how the sum of the roots grows needs practice?",
@@ -229095,7 +229095,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-pumac-division-a-algebra-1": {
     "practiceCard": "geometric-series",
-    "insight": "At which places does each number have a 1?",
+    "insight": "Each number has a 1 at the places k and 2k, so add all the first ones and all the second ones separately.",
     "check": "4/33 = 0.121212…",
     "diagnostic": {
       "question": "Which step in adding the numbers place by place needs practice?",
@@ -229264,7 +229264,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-pumac-division-a-combinatorics-1": {
     "practiceCard": "recursive-counting",
-    "insight": "Does the new dot have the same color as the one before?",
+    "insight": "It only matters whether the last two dots have the same color, so count both kinds of colorings dot by dot.",
     "check": "Three dots: 20 + 100 = 120 = 125 − 5.",
     "diagnostic": {
       "question": "Which step in setting up the count from left to right needs practice?",
@@ -229919,7 +229919,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-pumac-division-a-algebra-5": {
     "practiceCard": "function-symmetry-equation",
-    "insight": "What is h(x) + h(1 − x) for h(x) = x²(3 − 2x)?",
+    "insight": "h(x) = x²(3 − 2x) satisfies h(x) + h(1 − x) = 1, and this symmetry passes on to every f_n.",
     "check": "h(1/4) = 5/32 and h(3/4) = 27/32.",
     "diagnostic": {
       "question": "Which step in comparing fₙ(a) and fₙ(1 − a) needs practice?",
@@ -229980,7 +229980,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-pumac-division-a-algebra-8": {
     "practiceCard": "arithmetico-geometric",
-    "insight": "What do the steps 2 − 1/x and 3 − 2/x have in common?",
+    "insight": "Both steps, 2 − 1/x and 3 − 2/x, keep the number 1 fixed, so 1/(x − 1) changes in a simple linear way.",
     "check": "2017 · 5 + 6 = 10091.",
     "diagnostic": {
       "question": "Which step in finding a letter that makes both steps simple needs practice?",
@@ -231021,7 +231021,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-pumac-division-a-algebra-8": {
     "practiceCard": "primitive-roots",
-    "insight": "Which powers of ω come up in the sum?",
+    "insight": "The exponents run over all nonzero residues modulo 73, so adding P(1) picks out the coefficients at multiples of 73.",
     "check": "73 · 28 = 2044 and 2044 − 28 = 2016.",
     "diagnostic": {
       "question": "Which step in turning the condition into coefficients needs practice?",
@@ -238868,7 +238868,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-pumac-division-a-combinatorics-7": {
     "practiceCard": "permutations-combinations",
-    "insight": "Which pairs of rows does a column use up?",
+    "insight": "Each column uses up pairs of rows in a color, and no pair may be used twice in the same color.",
     "check": "360 + 96 + 96 + 288 = 840.",
     "diagnostic": {
       "question": "Which step in listing the possible columns needs practice?",
@@ -239500,7 +239500,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-pumac-division-a-algebra-3": {
     "practiceCard": "angle-addition",
-    "insight": "Which function has this addition formula?",
+    "insight": "The rule is the addition formula of the tangent, so f(n) = tan nθ, and no value may be negative.",
     "check": "tan 15° · tan 75° = 1 and (2 − √3)² + (2 + √3)² = 14.",
     "diagnostic": {
       "question": "Which step in recognizing the tangent needs practice?",
@@ -239705,7 +239705,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-pumac-division-a-combinatorics-2": {
     "practiceCard": "plane-regions",
-    "insight": "How many finite pieces does one more line add?",
+    "insight": "Line number k is cut by the earlier ones into k − 2 segments, and each segment adds one finite piece.",
     "check": "3 lines make 1 finite piece, and 4 lines make 3.",
     "diagnostic": {
       "question": "Which step in counting the new pieces for one line needs practice?",
@@ -239775,7 +239775,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-pumac-division-a-combinatorics-4": {
     "practiceCard": "tiling-a-board",
-    "insight": "Can a tile lie in both rows?",
+    "insight": "No tile reaches into both rows, so the two rows are covered separately and the numbers are multiplied.",
     "check": "For a 2 × 2 grid: 2 ways in each row, 4 in all.",
     "diagnostic": {
       "question": "Which step in covering one row needs practice?",
@@ -240505,7 +240505,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-pumac-division-a-combinatorics-4": {
     "practiceCard": "conditional-probability",
-    "insight": "Which outcomes have 5 as the highest number?",
+    "insight": "The highest number is 5 when all dice show at most 5 but not all at most 4, so subtract one cube from the other.",
     "check": "645/61 = 10.6, a little less than 15.",
     "diagnostic": {
       "question": "Which step in finding the outcomes with the highest number 5 needs practice?",
@@ -248468,7 +248468,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-pumac-division-a-combinatorics-2": {
     "practiceCard": "casework-method",
-    "insight": "Which permutations can stand next to 123?",
+    "insight": "The permutations split into two groups of three, and two share an entry exactly when they are from different groups.",
     "check": "72 of all 6! = 720 orders.",
     "diagnostic": {
       "question": "Which step in finding which permutations fit next to each other needs practice?",
@@ -248600,7 +248600,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-pumac-division-a-combinatorics-6": {
     "practiceCard": "burnsides-lemma",
-    "insight": "Which rotations take the solid to itself?",
+    "insight": "The solid has ten rotations, so average the numbers of colorings that each of them leaves unchanged.",
     "check": "1200 is a multiple of 10, as it must be.",
     "diagnostic": {
       "question": "Which step in finding the rotations and what they do needs practice?",
@@ -249280,7 +249280,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-pumac-division-a-combinatorics-3": {
     "practiceCard": "circle-basics",
-    "insight": "Where is the second side, seen from the first?",
+    "insight": "The second point is on the same, the opposite or a neighboring side, and only the neighboring side needs an area.",
     "check": "0.75 − 0.393 = 0.357.",
     "diagnostic": {
       "question": "Which step in finding the chance for neighboring sides needs practice?",
@@ -255957,7 +255957,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-pumac-division-a-algebra-1": {
     "practiceCard": "coefficient-extraction",
-    "insight": "What does a polynomial give for x = 1?",
+    "insight": "At x = 1 every power of x is 1, so the value there is the sum of the coefficients.",
     "check": "For (x + 1)² = x² + 2x + 1 the sum is 4 = 2².",
     "diagnostic": {
       "question": "Which step in finding the sum without expanding needs practice?",
@@ -256256,7 +256256,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-pumac-division-a-combinatorics-3": {
     "practiceCard": "plane-regions",
-    "insight": "How many regions does one more circle add?",
+    "insight": "The new circle meets each old one in at most two points, and each arc between them adds one region.",
     "check": "6² − 6 + 2 = 32.",
     "diagnostic": {
       "question": "Which step in counting the regions that a new circle adds needs practice?",
@@ -256880,7 +256880,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-pumac-division-a-algebra-4": {
     "practiceCard": "cycle-hunting",
-    "insight": "Which angle only jumps between two values when you double it?",
+    "insight": "Doubling sends 120° to 240° and back, and any smaller angle drifts away from it twice as far each time.",
     "check": "119° → 238° → 116° → 232° → 104° → 208° → 56°, and cos 56° is positive.",
     "diagnostic": {
       "question": "Which step in seeing why smaller angles fail needs practice?",
@@ -256915,7 +256915,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-pumac-division-a-algebra-5": {
     "practiceCard": "pythagorean-identities",
-    "insight": "For which x is the sum smallest?",
+    "insight": "For even n the sum is smallest when both squares are equal, at 45°, by the Power Mean Inequality.",
     "check": "n = 8, x = 45°: 2 · (1/2)⁴ = 1/8.",
     "diagnostic": {
       "question": "Which step in finding the smallest value of the sum needs practice?",
@@ -257116,7 +257116,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-pumac-division-a-combinatorics-1": {
     "practiceCard": "recursive-counting",
-    "insight": "Is the number 7 in the subset?",
+    "insight": "If the largest number is in the subset, its neighbor is not, so the counts add like Fibonacci numbers.",
     "check": "For {1, 2, 3}: the empty set, 1, 2, 3 and {1, 3} make 5.",
     "diagnostic": {
       "question": "Which step in finding the rule from one n to the next needs practice?",
@@ -257151,7 +257151,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-pumac-division-a-combinatorics-2": {
     "practiceCard": "pigeonhole-argument",
-    "insight": "In how many ways can one weight be used?",
+    "insight": "Each weight can be left, right or unused, so k weights give at most (3^k − 1)/2 masses, and powers of 3 reach them all.",
     "check": "5 = 9 − 3 − 1.",
     "diagnostic": {
       "question": "Which step in counting the placements of the weights needs practice?",
@@ -257217,7 +257217,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-pumac-division-a-combinatorics-5": {
     "practiceCard": "handshake-lemma",
-    "insight": "How many matches do you lose when you leave out two players?",
+    "insight": "Every pair of players takes away the same number of matches, which forces everybody to have played everybody.",
     "check": "n = 4: 1 match between 2 players. n = 5: 3 matches between 3 players.",
     "diagnostic": {
       "question": "Which step in showing that all matches have been played needs practice?",
@@ -257257,7 +257257,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-pumac-division-a-combinatorics-8": {
     "practiceCard": "burnsides-lemma",
-    "insight": "Which movements take the ring to itself?",
+    "insight": "The ring has 14 rotations and flips, so average the numbers of colorings that each of them leaves unchanged.",
     "check": "14 · 198 = 2772.",
     "diagnostic": {
       "question": "Which step in counting the colorings that a movement keeps needs practice?",
@@ -257913,7 +257913,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-pumac-division-a-combinatorics-1": {
     "practiceCard": "casework-method",
-    "insight": "Where can the 7 stand?",
+    "insight": "Sort by the place of the single 7, because the first digit has one more restriction: it cannot be 0.",
     "check": "81 + 72 + 72 = 225.",
     "diagnostic": {
       "question": "Which step in counting the other two digits needs practice?",
@@ -257943,7 +257943,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-pumac-division-a-combinatorics-3": {
     "practiceCard": "binomial-row-sums",
-    "insight": "What does the product of the two binomial coefficients count?",
+    "insight": "The product chooses a group and a smaller group inside it, so each person has three possibilities.",
     "check": "For 2 in place of 2009: 1 + 2 · 2 + 1 · 4 = 9 = 3².",
     "diagnostic": {
       "question": "Which step in finding a story for the sum needs practice?",
@@ -258008,7 +258008,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-pumac-division-a-combinatorics-10": {
     "practiceCard": "catalan-numbers",
-    "insight": "Which lists of commands are possible?",
+    "insight": "There may never be more POPs than PUSHes, so the lists are balanced brackets, counted by the Catalan numbers.",
     "check": "For 3 cows there are 5 orders: all 6 except 3, 1, 2.",
     "diagnostic": {
       "question": "Which step in counting the possible lists of commands needs practice?",
@@ -283931,7 +283931,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-pascal-contest-18": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "How long does each arrow need for a full turn?",
+    "insight": "The arrows point at each other only when both have made full turns, so find a common multiple of the two turning times.",
     "check": "After 90 seconds: 1800° = 5 turns and 720° = 2 turns.",
     "diagnostic": {
       "question": "Which step in finding the time for both arrows needs practice?",
@@ -283988,7 +283988,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2025-pascal-contest-21": {
-    "insight": "Which sums of the two sides are possible?",
+    "insight": "The sum of the sides must be a multiple of 7, so test the sums 7, 14 and so on for a product divisible by 9.",
     "check": "9 + 5 = 14 and 9 · 5 = 45.",
     "diagnostic": {
       "question": "Which step in testing the possible sums needs practice?",
@@ -284042,7 +284042,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2024-pascal-contest-12": {
-    "insight": "Who must have the number 16?",
+    "insight": "Start with the strictest clues: 16 is the only square, and 11 and 13 are the only primes.",
     "check": "16, 11, 13, 12, 14 and 15 are all six numbers.",
     "diagnostic": {
       "question": "Which step in using the conditions in a good order needs practice?",
@@ -284071,7 +284071,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-pascal-contest-13": {
     "practiceCard": "handshakes-diagonals",
-    "insight": "How many pairs of lines are there?",
+    "insight": "Each pair of lines meets in at most one point, so count the pairs and check that all points can be different.",
     "check": "1 + 2 + 3 = 6.",
     "diagnostic": {
       "question": "Which step in counting the pairs of lines needs practice?",
@@ -284100,7 +284100,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2024-pascal-contest-16": {
-    "insight": "For which x is x² less than x?",
+    "insight": "x is positive, so dividing both inequalities by x leaves simple bounds for x.",
     "check": "x = 3/4: 3/8 < 9/16 < 3/4.",
     "diagnostic": {
       "question": "Which step in solving the two inequalities needs practice?",
@@ -284157,7 +284157,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-pascal-contest-22": {
     "practiceCard": "painted-cubes",
-    "insight": "How many faces of each small cube can you see?",
+    "insight": "A small cube shows 0, 1, 2 or 3 faces depending on its place, so put the red cubes where they show the least.",
     "check": "1 + 6 + 12 + 8 = 27.",
     "diagnostic": {
       "question": "Which step in sorting the small cubes needs practice?",
@@ -284186,7 +284186,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2024-pascal-contest-23": {
-    "insight": "Where can a 4 be?",
+    "insight": "A 4 can only be the first or the third digit, so sort the codes by where the 4s stand.",
     "check": "4247 and 4742 are the two codes with two 4s.",
     "diagnostic": {
       "question": "Which step in sorting by the places of the 4s needs practice?",
@@ -284269,7 +284269,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-pascal-contest-9": {
     "practiceCard": "periodic-sequences",
-    "insight": "How long is the block that repeats?",
+    "insight": "The digits repeat in blocks of 6, so only the remainder of 100 on division by 6 matters.",
     "check": "The digits 97 to 102 are again 1, 4, 2, 8, 5, 7.",
     "diagnostic": {
       "question": "Which step in finding the place in the block needs practice?",
@@ -284355,7 +284355,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-pascal-contest-17": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "How many students like at least one of the two?",
+    "insight": "94 students like at least one of the two, and adding 68 and 53 counts those who like both twice.",
     "check": "41 + 27 + 26 = 94.",
     "diagnostic": {
       "question": "Which step in seeing who is counted twice needs practice?",
@@ -284414,7 +284414,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2023-pascal-contest-19": {
-    "insight": "What is the new probability?",
+    "insight": "The new probability is 1/2, so half of the clips that are left are red, and there are at most 4 red ones.",
     "check": "2 red of 4 clips: 1/2.",
     "diagnostic": {
       "question": "Which step in finding how many clips can be left needs practice?",
@@ -284526,7 +284526,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2022-pascal-contest-14": {
-    "insight": "Who is older than Bev?",
+    "insight": "It is enough to find the person with exactly two older ones; the order of those two doesn't matter.",
     "check": "The order is Dhruv and Cao (in some order), Bev, Andy, Elcim.",
     "diagnostic": {
       "question": "Which step in putting the people in order needs practice?",
@@ -284582,7 +284582,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2022-pascal-contest-21": {
-    "insight": "How many holes are in one row of the large board?",
+    "insight": "The large board has 9 holes in each row, and since 9 is odd, its two diagonals share the center hole.",
     "check": "17 + 64 = 81.",
     "diagnostic": {
       "question": "Which step in counting the holes and the pegs needs practice?",
@@ -284644,7 +284644,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2022-pascal-contest-24": {
-    "insight": "Which squares and which cubes are possible?",
+    "insight": "The last digit of the square must equal the last digit of the cube, so count both by their last digits.",
     "check": "3 + 5 + 4 + 2 + 4 + 4 = 22 squares, from 10² to 31².",
     "diagnostic": {
       "question": "Which step in sorting by the last digit needs practice?",
@@ -284756,7 +284756,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-pascal-contest-16": {
-    "insight": "What must the exponents of a cube be?",
+    "insight": "In a cube every exponent is a multiple of 3, so raise each exponent to the next multiple of 3.",
     "check": "2⁶ · 3³ · 5⁶ is the cube of 4 · 3 · 25 = 300.",
     "diagnostic": {
       "question": "Which step in finding the missing factors needs practice?",
@@ -284784,7 +284784,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-pascal-contest-18": {
-    "insight": "How many minutes are between the times?",
+    "insight": "The waiting time x must divide every gap between two arrival times.",
     "check": "45 = 5 · 9 and 63 = 7 · 9.",
     "diagnostic": {
       "question": "Which step in finding the times between the trains needs practice?",
@@ -284869,7 +284869,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-pascal-contest-9": {
     "practiceCard": "angle-chasing",
-    "insight": "How large are the angles that are not marked?",
+    "insight": "Opposite angles are equal, so all six angles around the point are equal.",
     "check": "Three angles of 60° make a straight line.",
     "diagnostic": {
       "question": "Which step in using opposite angles needs practice?",
@@ -284998,7 +284998,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2020-pascal-contest-19": {
-    "insight": "Which cards could break the rule?",
+    "insight": "Only a lower case letter with an even number breaks the rule, so turn only the cards that could be of this kind.",
     "check": "1 lower case letter and 2 even numbers.",
     "diagnostic": {
       "question": "Which step in seeing which cards matter needs practice?",
@@ -285118,7 +285118,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2019-pascal-contest-5": {
-    "insight": "What is half of 9?",
+    "insight": "The fraction is greater than 1/2 exactly when its numerator is greater than half of 9.",
     "check": "5/9 = 0.555… and 4/9 = 0.444…",
     "diagnostic": {
       "question": "Which step in comparing with one half needs practice?",
@@ -285166,7 +285166,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2019-pascal-contest-10": {
-    "insight": "How many faces does each cube in the row show?",
+    "insight": "Every cube shows its top, front and back, and the two ends of the row add one face each.",
     "check": "3 · 3 + 2 = 11.",
     "diagnostic": {
       "question": "Which step in finding the rule for a row needs practice?",
@@ -285224,7 +285224,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2019-pascal-contest-19": {
-    "insight": "How many colours can each place have?",
+    "insight": "Each place is red or green, and only the pattern with four green balls is impossible.",
     "check": "1 + 4 + 6 + 4 = 15 patterns with 0, 1, 2 or 3 green balls.",
     "diagnostic": {
       "question": "Which step in counting the patterns needs practice?",
@@ -285458,7 +285458,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2018-pascal-contest-24": {
-    "insight": "How many short students can be among four, and among seven?",
+    "insight": "The averages allow at most one short student among any four and need at least two among any seven.",
     "check": "6.02 > 6 and 10.44 < 10.5.",
     "diagnostic": {
       "question": "Which step in finding the rules for short students needs practice?",
@@ -285495,7 +285495,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-pascal-contest-25": {
     "practiceCard": "euclidean-algorithm",
-    "insight": "What does t = 0 mean for s and r?",
+    "insight": "t = 0 means that s divides r, and then s also divides n and 500, which leaves few cases.",
     "check": "n = 62: 500 = 8 · 62 + 4, 62 = 15 · 4 + 2 and 4 = 2 · 2.",
     "diagnostic": {
       "question": "Which step in seeing that s divides 500 needs practice?",
@@ -285556,7 +285556,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2017-pascal-contest-8": {
-    "insight": "Which number has the factor 5?",
+    "insight": "Only 20 has the factor 5, so it must be one of the three numbers.",
     "check": "1 · 4 · 20 = 80.",
     "diagnostic": {
       "question": "Which step in seeing that 20 must be there needs practice?",
@@ -285584,7 +285584,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2017-pascal-contest-10": {
-    "insight": "Which part is always even?",
+    "insight": "2n is even for every integer n, so adding it to an odd number always gives an odd number.",
     "check": "n = 1: 2019, and n = 2: 2021.",
     "diagnostic": {
       "question": "Which step in using even and odd needs practice?",
@@ -285642,7 +285642,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2017-pascal-contest-23": {
-    "insight": "Which last digits are possible?",
+    "insight": "The last digits of k² depend only on the last digits of k, so build the numbers digit by digit from the right.",
     "check": "76² = 5776 and 376² = 141376.",
     "diagnostic": {
       "question": "Which step in finding the next digit needs practice?",
@@ -285776,7 +285776,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2016-pascal-contest-15": {
-    "insight": "Which numbers divide 75?",
+    "insight": "p can be any divisor of 75, because q is then the matching divisor.",
     "check": "1 · 75, 3 · 25 and 5 · 15.",
     "diagnostic": {
       "question": "Which step in listing all divisors needs practice?",
@@ -285860,7 +285860,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2016-pascal-contest-18": {
-    "insight": "Which numbers can be next to 1?",
+    "insight": "1 can only stand between 2 and 3, and from there the even numbers follow on one side and the odd ones on the other.",
     "check": "The circle: 1, 3, 5, 7, 9, 11, 12, 10, 8, 6, 4, 2.",
     "diagnostic": {
       "question": "Which step in finding the order around the circle needs practice?",
@@ -285922,7 +285922,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2016-pascal-contest-21": {
-    "insight": "Where can she take the step down?",
+    "insight": "The single step down starts at one of five points on the top's edges, so count the ways to each of these points.",
     "check": "1 + 3 + 6 + 3 + 1 = 14.",
     "diagnostic": {
       "question": "Which step in sorting by the place of the step down needs practice?",
@@ -286022,7 +286022,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2015-pascal-contest-7": {
-    "insight": "Which product has an even factor?",
+    "insight": "A product with an even factor is even, whatever the other factor is.",
     "check": "8 · 7 = 56.",
     "diagnostic": {
       "question": "Which step in using even and odd needs practice?",
@@ -286047,7 +286047,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-pascal-contest-12": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "Is a multiple of 9 also a multiple of 3?",
+    "insight": "Every multiple of 9 is a multiple of 3, so only 5, 7 and 9 matter, and they share no factor.",
     "check": "315 : 3 = 105, 315 : 5 = 63, 315 : 7 = 45 and 315 : 9 = 35.",
     "diagnostic": {
       "question": "Which step in seeing which factors are needed needs practice?",
@@ -286096,7 +286096,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2015-pascal-contest-23": {
-    "insight": "What does 6ab = c² say about c?",
+    "insight": "c² is a multiple of 6, so c is a multiple of 6 itself, and only five values of c are left.",
     "check": "6 · 10 · 15 = 900 = 30².",
     "diagnostic": {
       "question": "Which step in finding the possible values of c needs practice?",
@@ -286259,7 +286259,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-pascal-contest-11": {
     "practiceCard": "periodic-sequences",
-    "insight": "How many hearts are in one block of four symbols?",
+    "insight": "Every block of four symbols has two hearts, and 53 symbols are 13 blocks and one heart.",
     "check": "13 · 2 + 1 = 27.",
     "diagnostic": {
       "question": "Which step in counting blocks and the rest needs practice?",
@@ -286288,7 +286288,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2013-pascal-contest-16": {
-    "insight": "Is x even or odd?",
+    "insight": "If 3x + 1 is even, then x must be odd, and that decides the parity of every choice.",
     "check": "x = 1: 4, −2, 2, 11 and 8.",
     "diagnostic": {
       "question": "Which step in finding out whether x is odd needs practice?",
@@ -286402,7 +286402,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2013-pascal-contest-23": {
-    "insight": "Which variable gets the largest number?",
+    "insight": "t must get the largest number, r may get any other, and then s must get the largest that is left.",
     "check": "4 · 2 = 8.",
     "diagnostic": {
       "question": "Which step in finding the order of the conditions needs practice?",
@@ -286460,7 +286460,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2012-pascal-contest-3": {
-    "insight": "Which number does not divide 60?",
+    "insight": "The fraction is a whole number exactly when the denominator divides 60.",
     "check": "7 · 8 = 56 and 8 · 8 = 64.",
     "diagnostic": {
       "question": "Which step in dividing 60 needs practice?",
@@ -286508,7 +286508,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2012-pascal-contest-7": {
-    "insight": "How far does she walk in one minute?",
+    "insight": "At a constant rate the distance grows with the time, so find the distance for one minute first.",
     "check": "In 2 minutes 300 m, and 600 + 300 = 900.",
     "diagnostic": {
       "question": "Which step in finding the distance for one minute needs practice?",
@@ -286532,7 +286532,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2012-pascal-contest-12": {
-    "insight": "What if all paid 3.71 dollars?",
+    "insight": "Let everybody pay the smaller amount first; each missing cent belongs to one student who paid more.",
     "check": "4 · 3.71 + 3 · 3.72 = 14.84 + 11.16 = 26.00.",
     "diagnostic": {
       "question": "Which step in comparing with equal payments needs practice?",
@@ -286671,7 +286671,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2011-pascal-contest-3": {
-    "insight": "Is the square root larger or smaller than 2011?",
+    "insight": "For a number greater than 1 the square root is smaller and the square is larger than the number.",
     "check": "√2011 is about 45, and 2011² is about 4 000 000.",
     "diagnostic": {
       "question": "Which step in comparing a number with its root and its square needs practice?",
@@ -286695,7 +286695,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2011-pascal-contest-6": {
-    "insight": "How much oil is there at the end?",
+    "insight": "The vinegar stays the same, so compare all the oil at the end with the whole mixture.",
     "check": "Vinegar: 15/60 = 25%.",
     "diagnostic": {
       "question": "Which step in finding the amounts at the end needs practice?",
@@ -286776,7 +286776,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-pascal-contest-16": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "Which numbers are multiples of both?",
+    "insight": "The multiples of 6 are in both lists, so they must be subtracted only once.",
     "check": "The remaining numbers: 1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47, 49.",
     "diagnostic": {
       "question": "Which step in counting the multiples of 6 only once needs practice?",
@@ -286837,7 +286837,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2011-pascal-contest-22": {
-    "insight": "What do the pairs of outer numbers have in common?",
+    "insight": "The three outer pairs have equal sums, so 28 minus the center number must be a multiple of 3.",
     "check": "c = 1: pairs with the sum 9. c = 4: 8. c = 7: 7.",
     "diagnostic": {
       "question": "Which step in finding the condition for the centre needs practice?",
@@ -286945,7 +286945,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2010-pascal-contest-9": {
-    "insight": "How many lines are inside the 4 by 4 grid?",
+    "insight": "The interior points lie only on the inner lines, and there is one fewer of them than squares in a row.",
     "check": "4 by 4: 3 · 3 = 9.",
     "diagnostic": {
       "question": "Which step in counting the inner lines needs practice?",
@@ -287066,7 +287066,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2010-pascal-contest-23": {
-    "insight": "Which factor of 2010² is the hardest to get?",
+    "insight": "67² is the hardest factor to get: only 4489 and 8978 contain it, so look for the other factors near them.",
     "check": "8978 = 2 · 4489 and 8975 = 359 · 25.",
     "diagnostic": {
       "question": "Which step in finding the multiples of 67² and 25 needs practice?",
@@ -287248,7 +287248,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2009-pascal-contest-18": {
-    "insight": "How many times did it double?",
+    "insight": "20 years are five periods of 4 years, and going back, each period halves the population.",
     "check": "108 · 32 = 3456.",
     "diagnostic": {
       "question": "Which step in counting the doublings needs practice?",
@@ -287272,7 +287272,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2009-pascal-contest-20": {
-    "insight": "What is the product of two opposite numbers?",
+    "insight": "Two opposite numbers have the product 72, and the sum of such a pair grows when its numbers are farther apart.",
     "check": "1 + 72 + 2 + 36 + 3 + 24 + 4 + 18 = 160.",
     "diagnostic": {
       "question": "Which step in finding the product of opposite numbers needs practice?",
@@ -287359,7 +287359,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-pascal-contest-25": {
     "practiceCard": "euclidean-algorithm",
-    "insight": "What stays the same in every machine?",
+    "insight": "None of the machines changes the greatest common divisor, so every pair must have the gcd 1.",
     "check": "2009 = 7 · 287 and 1008 = 7 · 144.",
     "diagnostic": {
       "question": "Which step in finding what stays the same needs practice?",
@@ -287548,7 +287548,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2008-pascal-contest-21": {
-    "insight": "When is a fraction large?",
+    "insight": "A positive fraction is largest for the largest top and the smallest bottom, and smallest the other way around.",
     "check": "0.8333 − 0.1429 = 0.6905 and 29/42 = 0.6905.",
     "diagnostic": {
       "question": "Which step in choosing p and q needs practice?",
@@ -287612,7 +287612,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-pascal-contest-12": {
     "practiceCard": "isosceles-triangle",
-    "insight": "Which sides are marked as equal?",
+    "insight": "The marks show two isosceles triangles, and the vertical angles at P carry the 48° from one to the other.",
     "check": "66° + 66° + 48° = 180°.",
     "diagnostic": {
       "question": "Which step in using the equal sides needs practice?",
@@ -287806,7 +287806,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2006-pascal-contest-16": {
-    "insight": "Which different numbers are on the die?",
+    "insight": "Repeated faces give no new sums, so only the different numbers 2, 3, 5 and 8 matter.",
     "check": "4 + 3 + 2 + 1 = 10 pairs, and one sum appears twice.",
     "diagnostic": {
       "question": "Which step in listing the sums without missing one needs practice?",
@@ -287864,7 +287864,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-pascal-contest-4": {
-    "insight": "Which of the numbers are primes?",
+    "insight": "All balls are equally likely, so count the primes among the six numbers.",
     "check": "4 and 6 are not primes.",
     "diagnostic": {
       "question": "Which step in finding the primes needs practice?",
@@ -287888,7 +287888,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-pascal-contest-8": {
-    "insight": "For which numbers is the square smaller?",
+    "insight": "Only numbers between 0 and 1 are larger than their square.",
     "check": "3/5 = 0.6 and its square is 0.36.",
     "diagnostic": {
       "question": "Which step in comparing each number with its square needs practice?",
@@ -287916,7 +287916,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-pascal-contest-14": {
-    "insight": "What do the first and the last digit look like?",
+    "insight": "The first digit is 2, so the last one is 2 as well, and only the equal middle digits are free.",
     "check": "2112, 2222, 2332, 2442, 2552, 2662, 2772, 2882, 2992.",
     "diagnostic": {
       "question": "Which step in finding the form of the palindromes needs practice?",
@@ -287972,7 +287972,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-pascal-contest-16": {
-    "insight": "Which digits can be at the end?",
+    "insight": "The last digit must be 2 or 6, and the other digits are placed from the front by size.",
     "check": "12596 + 83916 = 96512.",
     "diagnostic": {
       "question": "Which step in finding the largest and the smallest number needs practice?",
@@ -288004,7 +288004,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-pascal-contest-19": {
-    "insight": "Which digits can appear?",
+    "insight": "The digits are three different ones from 0 to 4, and each choice can stand in only one decreasing order.",
     "check": "210, 310, 320, 321, 410, 420, 421, 430, 431, 432.",
     "diagnostic": {
       "question": "Which step in connecting numbers with sets of digits needs practice?",
@@ -288195,7 +288195,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-pascal-contest-16": {
-    "insight": "Is a a multiple of 3?",
+    "insight": "a² is 33 minus a multiple of 3, so a itself must be a multiple of 3.",
     "check": "9 + 24 = 33.",
     "diagnostic": {
       "question": "Which step in finding a needs practice?",
@@ -288251,7 +288251,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-pascal-contest-19": {
-    "insight": "How many new branches come each week?",
+    "insight": "Every branch that was there two weeks ago produces a new one, so each number is the sum of the two before it.",
     "check": "5 + 8 = 13 and 8 + 13 = 21.",
     "diagnostic": {
       "question": "Which step in finding the rule for the next week needs practice?",
@@ -288410,7 +288410,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-pascal-contest-20": {
     "practiceCard": "base-conversion",
-    "insight": "How many digits do Evenlanders have?",
+    "insight": "Evenlanders have only five digits, so they count in base 5 and write each digit doubled.",
     "check": "6 is 11 in base 5, and doubled 22, as given.",
     "diagnostic": {
       "question": "Which step in seeing the base 5 needs practice?",
@@ -288497,7 +288497,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-pascal-contest-20": {
-    "insight": "Which x are possible at all?",
+    "insight": "The number under the root may not be negative, so only x from −5 to 5 must be tested.",
     "check": "3² + 4² = 5².",
     "diagnostic": {
       "question": "Which step in testing the values of x needs practice?",
@@ -288555,7 +288555,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2001-pascal-contest-7": {
-    "insight": "Which integers divide 24?",
+    "insight": "x − 4 must be a divisor of 24, and the least divisor is negative.",
     "check": "24/(−20 − 4) = −1.",
     "diagnostic": {
       "question": "Which step in thinking of negative divisors needs practice?",
@@ -288583,7 +288583,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2001-pascal-contest-11": {
-    "insight": "What does the graph do while he rests?",
+    "insight": "A constant rate gives a straight rising line, and during the rest the distance stays the same.",
     "check": "At 20 minutes the distance is the same as at 10 minutes.",
     "diagnostic": {
       "question": "Which step in describing the two parts of the graph needs practice?",
@@ -288607,7 +288607,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2001-pascal-contest-12": {
-    "insight": "What is the worst case?",
+    "insight": "In the worst case the two larger flavors are eaten completely before the second chocolate candy comes.",
     "check": "10 + 6 + 1 = 17.",
     "diagnostic": {
       "question": "Which step in finding the worst case needs practice?",
@@ -288905,7 +288905,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2000-pascal-contest-10": {
-    "insight": "Between which integers are the two roots?",
+    "insight": "Place both roots between neighboring integers, and then count the integers between them, 0 included.",
     "check": "2² = 4 < 8 < 9 and 25 < 32 < 36.",
     "diagnostic": {
       "question": "Which step in finding the first and the last integer needs practice?",
@@ -288989,7 +288989,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2000-pascal-contest-23": {
-    "insight": "Which digit can follow each digit?",
+    "insight": "Each digit allows only a few next digits, so the number runs in a circle of five digits or soon stops.",
     "check": "34692 34692 … 34692 and … 34685.",
     "diagnostic": {
       "question": "Which step in following the possible digits needs practice?",
@@ -289022,7 +289022,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-pascal-contest-24": {
     "practiceCard": "permutations-combinations",
-    "insight": "Which three points do not form a triangle?",
+    "insight": "Any three points form a triangle unless all three lie on the line with four points.",
     "check": "35 − 4 = 31.",
     "diagnostic": {
       "question": "Which step in finding the choices without a triangle needs practice?",
@@ -289051,7 +289051,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1999-pascal-contest-13": {
-    "insight": "What do the circles around a digit mean?",
+    "insight": "The number of circles around a digit shows its place value, and a missing place is a zero.",
     "check": "3 · 10000 + 1 · 100 + 5 = 30105.",
     "diagnostic": {
       "question": "Which step in reading the circles as places needs practice?",
@@ -289109,7 +289109,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1999-pascal-contest-21": {
-    "insight": "How far apart are the square and the prime?",
+    "insight": "The square and the prime are exactly 2 apart, so look two steps away from each odd square.",
     "check": "10, 24, 48, 80 and 82.",
     "diagnostic": {
       "question": "Which step in testing the odd squares needs practice?",
@@ -289168,7 +289168,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-pascal-contest-5": {
     "practiceCard": "exponent-laws",
-    "insight": "What is the exponent of the single 5?",
+    "insight": "The single 5 counts as 5¹, so add the exponents on top and subtract the one below.",
     "check": "6 + 9 + 1 − 3 = 13.",
     "diagnostic": {
       "question": "Which step in adding and subtracting exponents needs practice?",
@@ -289193,7 +289193,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1998-pascal-contest-6": {
-    "insight": "Which expression has a factor 2?",
+    "insight": "Only an expression with the factor 2 is sure to be even, and the others can be tested with x = 3.",
     "check": "2 · (9 + 9) = 36.",
     "diagnostic": {
       "question": "Which step in calculating the five values needs practice?",
@@ -289217,7 +289217,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1998-pascal-contest-14": {
-    "insight": "What can the first digit be?",
+    "insight": "The digit sum 2 comes from a single 2 or from two 1s, and the first digit cannot be 0.",
     "check": "20000, 11000, 10100, 10010, 10001.",
     "diagnostic": {
       "question": "Which step in finding all ways to make the sum 2 needs practice?",
@@ -289274,7 +289274,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-pascal-contest-22": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "How many times is a card turned if it is red again?",
+    "insight": "A card shows red again if it was turned twice or not at all, so count the multiples of 6 and those of neither.",
     "check": "Turned once: 34 + 17 = 51, and 100 − 51 = 49.",
     "diagnostic": {
       "question": "Which step in finding which cards are red again needs practice?",
@@ -289304,7 +289304,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-pascal-contest-24": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "How often is each part of the floor counted?",
+    "insight": "Adding the rug areas counts double layers once too often and triple layers twice too often.",
     "check": "One layer: 140 − 24 − 18 = 98, and 98 + 48 + 54 = 200.",
     "diagnostic": {
       "question": "Which step in counting the layers needs practice?",
@@ -314863,7 +314863,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mbmt-lower-number-theory-6": {
     "practiceCard": "number-of-divisors",
-    "insight": "How many primes can the two semiprimes share?",
+    "insight": "The two semiprimes can share no prime, one prime or both, and each case gives one number of divisors.",
     "check": "6 times 35 = 210: 16 factors. 6 times 10 = 60: 12. 6 times 6 = 36: 9.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -314889,7 +314889,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mbmt-lower-number-theory-7": {
     "practiceCard": "number-of-divisors",
-    "insight": "Which numbers have an odd number of divisors?",
+    "insight": "A number has an odd number of divisors exactly when it is a square, so count the square divisors.",
     "check": "27 times 14 = 378.",
     "diagnostic": {
       "question": "Which step in counting the divisors needs practice?",
@@ -315032,7 +315032,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mbmt-upper-number-theory-7": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "When does the next number bring something new?",
+    "insight": "The least common multiple changes only when n + 1 is a power of a prime, so count the numbers that are not.",
     "check": "25 + 10 = 35 powers of a prime from 2 to 100, and 99 - 35 = 64.",
     "diagnostic": {
       "question": "Which step in counting the integers n needs practice?",
@@ -315433,7 +315433,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mbmt-lower-number-theory-2": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "What is the smallest common multiple?",
+    "insight": "The common multiples of 4 and 6 are exactly the multiples of their least common multiple, 12.",
     "check": "24 = 6 times 4 = 4 times 6.",
     "diagnostic": {
       "question": "Which step in finding the second common multiple needs practice?",
@@ -315597,7 +315597,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mbmt-upper-geometry-7": {
     "practiceCard": "inscribed-angle-theorem",
-    "insight": "What does the bisector do on the circle?",
+    "insight": "The angle bisector meets the circle at the middle of the arc BC, so PB = PC and Y is the midpoint of BC.",
     "check": "15^2 + 8^2 = 225 + 64 = 289 = 17^2.",
     "diagnostic": {
       "question": "Which step in finding the perimeter needs practice?",
@@ -315713,7 +315713,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mbmt-upper-number-theory-7": {
     "practiceCard": "crt",
-    "insight": "What can a prime leave modulo 6?",
+    "insight": "Twin primes greater than 3 are 6k − 1 and 6k + 1, so their product is 36k² − 1.",
     "check": "11 times 13 = 143 = 3 times 36 + 35.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -316177,7 +316177,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mbmt-lower-number-theory-2": {
     "practiceCard": "round-up-whole-items",
-    "insight": "How many people are there?",
+    "insight": "Teachers and students both need seats, so divide all 225 people among the buses.",
     "check": "5 times 45 = 225.",
     "diagnostic": {
       "question": "Which step in finding the number of buses needs practice?",
@@ -316203,7 +316203,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mbmt-lower-number-theory-3": {
     "practiceCard": "only-even-prime",
-    "insight": "Is the sum even or odd?",
+    "insight": "An odd sum needs one even number, and 2 is the only even prime.",
     "check": "2 + 29 = 31.",
     "diagnostic": {
       "question": "Which step in finding the larger prime needs practice?",
@@ -316229,7 +316229,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mbmt-lower-number-theory-4": {
     "practiceCard": "eulers-totient",
-    "insight": "What kind of number is 23?",
+    "insight": "23 is prime, so no smaller positive integer shares a factor with it.",
     "check": "1, 2, 3, ..., 22: none is a multiple of 23.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
@@ -316281,7 +316281,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mbmt-lower-number-theory-6": {
     "practiceCard": "bounding-diophantine",
-    "insight": "How large can y be?",
+    "insight": "Already y = 1 makes the left side at least 3, so y must be 0.",
     "check": "x = 1, y = 0: 0 + 1 + 0 = 1.",
     "diagnostic": {
       "question": "Which step in finding x + y needs practice?",
@@ -316307,7 +316307,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mbmt-lower-number-theory-8": {
     "practiceCard": "only-even-prime",
-    "insight": "What can the third smallest factor be?",
+    "insight": "After 1 and the smallest prime p, the third factor can only be p² or another prime.",
     "check": "2^2 + 2 = 6, 3^2 + 3 = 12: the sum 11 is skipped.",
     "diagnostic": {
       "question": "Which step in counting the inspirational numbers needs practice?",
@@ -316522,7 +316522,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mbmt-upper-counting-7": {
     "practiceCard": "basic-probability",
-    "insight": "How many pairs have the sum 24?",
+    "insight": "A larger x first gives more good pairs, but after 23 no new pair comes and only the number of outcomes grows.",
     "check": "x = 23: 20/460 = 1/23. x = 22: 19/440, a little less.",
     "diagnostic": {
       "question": "Which step in finding the best x needs practice?",
@@ -316612,7 +316612,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mbmt-upper-number-theory-6": {
     "practiceCard": "base-conversion",
-    "insight": "Which digits are allowed in base 3?",
+    "insight": "In base 3 only the digits 0 and 1 are allowed, and each place has a 1 in half of these numbers.",
     "check": "The largest is 1111 in base 3 = 40, and 16 numbers have the average 20.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -316952,7 +316952,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-mbmt-lower-number-theory-1": {
     "practiceCard": "round-up-whole-items",
-    "insight": "How many people share the apples?",
+    "insight": "Bob shares too, so the number of apples must be a multiple of 3.",
     "check": "6/3 = 2 apples each.",
     "diagnostic": {
       "question": "Which step in finding the number of apples needs practice?",
@@ -316978,7 +316978,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-mbmt-lower-number-theory-3": {
     "practiceCard": "last-digit-patterns",
-    "insight": "Which last digits give a square that ends in 9?",
+    "insight": "A square ends in 9 exactly when the number ends in 3 or 7.",
     "check": "7^2 = 49. 2022, 2021, 2020, 2019, 2018 end in 2, 1, 0, 9, 8.",
     "diagnostic": {
       "question": "Which step in finding the largest integer needs practice?",
@@ -317030,7 +317030,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-mbmt-lower-number-theory-6": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "Which primes can b have?",
+    "insight": "a contains both 2 and 5, so the prime 3 is the only one left for b.",
     "check": "3 times 4000 = 12000, and gcd(2000, 3) = 1.",
     "diagnostic": {
       "question": "Which step in finding c needs practice?",
@@ -317546,7 +317546,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-mbmt-lower-number-theory-5": {
     "practiceCard": "divisibility-rules",
-    "insight": "Is the first number even or odd?",
+    "insight": "Three even numbers and two multiples of 3 fix where the list may start, and then it must just reach 11.",
     "check": "8 + 9 + 10 + 11 + 12 = 50.",
     "diagnostic": {
       "question": "Which step in finding the smallest sum needs practice?",
@@ -317576,7 +317576,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-mbmt-lower-number-theory-6": {
     "practiceCard": "legendres-formula",
-    "insight": "How many zeros has each number?",
+    "insight": "Every term except 5! = 120 ends in at least two zeros, so 120 alone decides the last two digits.",
     "check": "120 + 3628800 = 3628920.",
     "diagnostic": {
       "question": "Which step in counting the zeros needs practice?",
@@ -317696,7 +317696,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-mbmt-upper-geometry-7": {
     "practiceCard": "tangent-chord-angle",
-    "insight": "Where does the circle touch AB?",
+    "insight": "The circle touches AB at D itself, so OD is perpendicular to AB, and the parallel line gives the other angle at D.",
     "check": "50 + 50 + 80 = 180.",
     "diagnostic": {
       "question": "Which step in finding the angle DOE needs practice?",
@@ -317752,7 +317752,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-mbmt-upper-counting-7": {
     "practiceCard": "states-recursion-prob",
-    "insight": "How many of the six numbers win, whatever the sum is?",
+    "insight": "Whatever the sum is, exactly two of the six numbers lead to a multiple of 3, so every roll wins with chance 1/3.",
     "check": "3/5 + 2/5 = 1 and 3/5 times 2/3 = 2/5.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -317782,7 +317782,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-mbmt-upper-counting-8": {
     "practiceCard": "truth-tellers-logic",
-    "insight": "When does somebody say \"Knight\"?",
+    "insight": "\"Knight\" is said exactly when both people are of the same kind, and \"Knave\" when the kind changes.",
     "check": "2 times 20 = 40.",
     "diagnostic": {
       "question": "Which step in counting the orderings needs practice?",
@@ -317842,7 +317842,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-mbmt-upper-number-theory-6": {
     "practiceCard": "last-digit-patterns",
-    "insight": "Which factors give an odd last digit that is not 5?",
+    "insight": "An odd last digit other than 5 needs two factors that are odd and not 5, so these digits are the rarest.",
     "check": "The digit 1 comes from 1 times 1, 3 times 7, 7 times 3, 9 times 9.",
     "diagnostic": {
       "question": "Which step in finding the least number needs practice?",
@@ -318182,7 +318182,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-mbmt-lower-number-theory-2": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "Which numbers of hours fit both?",
+    "insight": "The time must be a multiple of 3 hours and of 10 hours, so take the least common multiple.",
     "check": "30 = 10 times 3 = 3 times 10.",
     "diagnostic": {
       "question": "Which step in finding the number of hours needs practice?",
@@ -318234,7 +318234,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-mbmt-lower-number-theory-6": {
     "practiceCard": "number-of-divisors",
-    "insight": "What other prime can the number have?",
+    "insight": "A multiple of 4 with another prime factor already has six divisors, so only powers of 2 are left.",
     "check": "16: 1, 2, 4, 8, 16 are five factors. 32 has six.",
     "diagnostic": {
       "question": "Which step in finding the largest number needs practice?",
@@ -318260,7 +318260,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-mbmt-lower-number-theory-7": {
     "practiceCard": "repeating-decimals",
-    "insight": "What does 9 do to a repeating digit?",
+    "insight": "Multiplying by 9 turns a repeating digit into a terminating decimal, and 1/9 shows that fewer multiples are not enough.",
     "check": "9 times 0.111... = 1.",
     "diagnostic": {
       "question": "Which step in finding the smallest n needs practice?",
@@ -318742,7 +318742,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-mbmt-lower-number-theory-7": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "When do two rhythms meet at some time?",
+    "insight": "Two rhythms without a common factor always meet at some time, so k must share a factor with 91.",
     "check": "91 = 13 times 7: with k = 7 the days leave remainders 0 and 1 modulo 7, never the same.",
     "diagnostic": {
       "question": "Which step in finding the minimum k needs practice?",
@@ -318798,7 +318798,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-mbmt-upper-algebra-7": {
     "practiceCard": "floor-basics",
-    "insight": "Between which integers is x?",
+    "insight": "Comparing sizes puts x between 3 and 4, and then only one rounded factor is still open.",
     "check": "3.25 times 10 times 4 = 130.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -318828,7 +318828,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-mbmt-upper-algebra-8": {
     "practiceCard": "am-gm",
-    "insight": "Put t for a + 8/a. Which values can t have?",
+    "insight": "With t = a + 8/a the expression is t + 8/t, but t is never below 4√2, and from there on it only grows.",
     "check": "a = 2.828: t = 5.657 and 5.657 + 1.414 = 7.071.",
     "diagnostic": {
       "question": "Which step in finding the minimum needs practice?",
@@ -319255,7 +319255,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-mbmt-lower-number-theory-3": {
     "practiceCard": "floor-multiples",
-    "insight": "How often does 4 fit into 100?",
+    "insight": "The multiples of 4 are 4 · 1, 4 · 2 and so on, so count how often 4 fits into 100.",
     "check": "100/4 = 25.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
@@ -319359,7 +319359,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-mbmt-lower-number-theory-7": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "How far apart are two days with both?",
+    "insight": "Days with both orders are exactly 12 days apart, so start the period on such a day.",
     "check": "Day 1, day 13 and day 25.",
     "diagnostic": {
       "question": "Which step in finding the greatest number of days needs practice?",
@@ -319449,7 +319449,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-mbmt-upper-algebra-5": {
     "practiceCard": "sfft",
-    "insight": "How many muffins are left?",
+    "insight": "An array of a − 1 by b − 1 muffins is left, and the equation for half of them can be factored.",
     "check": "2 times 3 = 6 are left of 12.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -319599,7 +319599,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-mbmt-upper-number-theory-7": {
     "practiceCard": "stars-and-bars",
-    "insight": "How small must one of the numbers be?",
+    "insight": "The sum is only a little more than 1, so the smallest number must be 1 or 2.",
     "check": "1/2 + 1/2 + 1/2017 = 2018/2017, and 1 + 1/4034 + 1/4034 = 2018/2017.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -319633,7 +319633,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-mbmt-upper-number-theory-8": {
     "practiceCard": "base-conversion",
-    "insight": "Which digits have the sums in base 26?",
+    "insight": "In base 26 the sums are exactly the numbers with the digits 0, 1 and 2, so they are ordered like numbers in base 3.",
     "check": "2202201 in base 3 = 1458 + 486 + 54 + 18 + 1 = 2017.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -320165,7 +320165,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-lower-number-theory-5": {
     "practiceCard": "crt",
-    "insight": "Which last digit has n?",
+    "insight": "11 fits both conditions, and all other solutions differ from it by multiples of 90.",
     "check": "101 = 11 times 9 + 2 = 10 times 10 + 1.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -320273,7 +320273,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-upper-algebra-3": {
     "practiceCard": "vietas-general",
-    "insight": "How do the roots of f(x + 2) compare to the roots of f?",
+    "insight": "Each root of f(x + 2) is 2 less than a root of f, so the sum falls by 2 for each of the three roots.",
     "check": "-1729 - 2 - 2 - 2 = -1735.",
     "diagnostic": {
       "question": "Which step in finding the sum of the roots needs practice?",
@@ -320389,7 +320389,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-upper-geometry-6": {
     "practiceCard": "geometric-probability",
-    "insight": "Where may the center of the disk be?",
+    "insight": "The disk contains a lattice point exactly when its center lies within 1/2 of one, so compare areas in a unit square.",
     "check": "In a computer trial with 200000 disks the share was 0.7856, and pi/4 = 0.7854.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -320475,7 +320475,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-upper-counting-6": {
     "practiceCard": "complementary-counting",
-    "insight": "What is the opposite?",
+    "insight": "If no type occurs three times, each of the three types occurs exactly twice, and that case is easy to count.",
     "check": "90/1024 = 0.088, and 1 - 0.088 = 0.912 = 467/512.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -320505,7 +320505,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-upper-counting-7": {
     "practiceCard": "symmetry-probability",
-    "insight": "Which cards matter?",
+    "insight": "Only the 16 aces and face cards matter, and the aces must take the first four places among them.",
     "check": "4/16 times 3/15 times 2/14 times 1/13 = 1/1820.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -320531,7 +320531,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-upper-number-theory-2": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "Which exponents of 2016 are odd?",
+    "insight": "2016 has the primes 2 and 7 with odd exponents, so n must be 14 times a square.",
     "check": "2016 times 14 = 28224 = 168^2.",
     "diagnostic": {
       "question": "Which step in counting the integers n needs practice?",
@@ -320591,7 +320591,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-upper-number-theory-5": {
     "practiceCard": "pigeonhole",
-    "insight": "What is the smallest prime factor of a composite number up to 2016?",
+    "insight": "A composite number up to 2016 has a prime factor below 45, and no two elements may share one.",
     "check": "43^2 = 1849 and 47^2 = 2209.",
     "diagnostic": {
       "question": "Which step in finding the largest size needs practice?",
@@ -320621,7 +320621,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-upper-number-theory-6": {
     "practiceCard": "sophie-germain",
-    "insight": "Which square is it?",
+    "insight": "The number is the square of 2⁹ + 1, because its middle term is 2 · 2⁹.",
     "check": "262144 + 1024 + 1 = 263169 = 513^2.",
     "diagnostic": {
       "question": "Which step in counting the divisors needs practice?",
@@ -320651,7 +320651,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-upper-number-theory-7": {
     "practiceCard": "an-minus-bn",
-    "insight": "What does 10^k leave modulo 10^k + 1?",
+    "insight": "Modulo 10^k + 1 the power 10^k is −1, so k must divide 100 with an odd quotient.",
     "check": "k = 20: 10^100 + 1 = (10^20)^5 + 1, and x^5 + 1 has the factor x + 1.",
     "diagnostic": {
       "question": "Which step in finding the sum of all k needs practice?",
@@ -320711,7 +320711,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-mbmt-upper-counting-5": {
     "practiceCard": "counting-functions",
-    "insight": "How many ways are there to choose some of the mints?",
+    "insight": "Each candy is taken or not, so the difference M − L is a difference of two powers of 2.",
     "check": "4096 - 256 = 3840 and 12 + 8 = 20.",
     "diagnostic": {
       "question": "Which step in finding N needs practice?",
