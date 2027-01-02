@@ -1,6 +1,6 @@
 # Topic tree
 
-**Status (2027-01-01): finished and in use.** The tree has 457 nodes in 28 areas, 314 of them leaves. Every problem of the archive is filed in it except 75 outside it on purpose (calculus and physics questions of mixed rounds). 764 of the 802 cards have a home node; the other 38 are general methods. Practice, the problem pages, the topic pages and the contest profiles all use it.
+**Status (2027-01-01): finished and in use.** The tree has 457 nodes in 28 areas, 314 of them leaves. Every problem of the archive is filed in it except 87 outside it on purpose (calculus and physics questions of mixed rounds, and the 12 HMMT Calculus questions that the textbook Calculus uses). 764 of the 802 cards have a home node; the other 38 are general methods. Practice, the problem pages, the topic pages and the contest profiles all use it.
 
 - *How a problem is filed:* "How problems get their nodes" below.
 - *No Calculus area and no calculus tests* (owner, 2026-11-17). Calculus techniques that solve ordinary contest problems, such as the derivative or the area under a curve, have cards, and each has its home in the topic it serves (owner, 2027-01-02). A question that is about calculus itself, in a mixed round, stays outside the tree (CONVENTIONS §15).

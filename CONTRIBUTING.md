@@ -66,7 +66,7 @@ All the steps of an added or edited problem are in CONVENTIONS §11, "Finishing 
 
 ### Adding a contest, or a follow-up for an edited problem
 
-Whether a contest is added is the owner's decision. Only individual rounds with short answers or choices are taken: no team, guts or proof rounds, and no calculus tests. A calculus question inside a mixed round stays, outside the tree (CONVENTIONS §15). A new contest or a new year comes in with everything that goes with it (owner, 2026-12-24):
+Whether a contest is added is the owner's decision. Only individual rounds with short answers or choices are taken: no team, guts or proof rounds, and no calculus tests (12 single questions of old HMMT Calculus rounds are in for the textbook Calculus: CONVENTIONS §15). A calculus question inside a mixed round stays, outside the tree (CONVENTIONS §15). A new contest or a new year comes in with everything that goes with it (owner, 2026-12-24):
 
 1. **Read the official paper and its solutions,** from the organizer's own archive. Where a PDF's text comes out garbled, read the page images.
 2. **A contest that the app doesn't know** gets its row in `js/contest-facts.js` (the opening comment lists the fields), a color for each theme in `css/styles.css`, its credits paragraph in `js/settings-page.js`, and the addresses of its papers in `js/contest-sources.js`.

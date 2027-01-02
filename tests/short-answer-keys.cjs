@@ -86,7 +86,7 @@ for (const [slug, reason] of Object.entries(voided)) {
 assert.match(voided['2015-mmaths-individual-7'], /^Practice ruling\..*4\/7.*degree-ten.*impractical/);
 
 const hmmt2010 = Object.keys(window.MATH_STATEMENTS).filter(slug => /^2010-hmmt-february-/.test(slug));
-assert.equal(hmmt2010.length, 30);
+assert.equal(hmmt2010.length, 32);   // 30, and 2 of its Calculus round for the textbook Calculus
 const hmmt2010Voids = ['2010-hmmt-february-algebra-7', '2010-hmmt-february-combinatorics-8'];
 assert.deepEqual(hmmt2010.filter(slug => !practice.exactKey(slug)), hmmt2010Voids);
 assert(hmmt2010Voids.every(slug => voided[slug]));

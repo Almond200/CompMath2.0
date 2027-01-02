@@ -90,9 +90,10 @@ const amc8=problems.filter(p=>/AMC 8|AJHSME/.test(p.ref));
 const aime=problems.filter(p=>/AIME/.test(p.ref));
 const top8=D.filter(amc8,'very-hard'),topAime=D.filter(aime,'very-hard');
 assert.ok(Math.max(...top8.map(p=>p.elo)) < Math.min(...topAime.map(p=>p.elo)), 'contest-relative hard ranges differ');
-// HMMT February: whole rounds of ten, every problem rated; one round uses equal-width Elo intervals.
+// HMMT February: whole rounds of ten (but for the 12 calculus questions of the book Calculus), every problem rated; one round uses equal-width Elo intervals.
 const hmmt=problems.filter(p=>/HMMT February/.test(p.ref));
-assert.ok(hmmt.length>=30&&hmmt.length%10===0);assert.ok(hmmt.every(p=>Number.isFinite(p.elo)));
+const hmmtCalc=hmmt.filter(p=>/HMMT February Calculus,/.test(p.ref));assert.equal(hmmtCalc.length,12);
+assert.ok(hmmt.length>=30&&(hmmt.length-hmmtCalc.length)%10===0);assert.ok(hmmt.every(p=>Number.isFinite(p.elo)));
 const hmmtGeo=hmmt.filter(p=>/^2019 HMMT February Geometry,/.test(p.ref));assert.equal(hmmtGeo.length,10);
 assert.equal(D.levels.slice(1).flatMap(l=>D.filter(hmmtGeo,l.id)).length,10);
 const geoWidths=D.ranges(hmmtGeo).map(r=>r.high-r.low+1);assert.ok(Math.max(...geoWidths)-Math.min(...geoWidths)<=1);

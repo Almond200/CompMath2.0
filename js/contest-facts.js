@@ -159,6 +159,9 @@
   // A piece of a regular expression that matches any of these contests' names, the longest first
   // ("ARML Local" before "ARML").
   const nameRe = test => contestNames(test).sort((a, b) => b.length - a.length).join("|");
-  const api = { GROUPS, CONTESTS, contest, contestNames, oldNames, nameRe };
+  // A paper of which the app holds only single questions: HMMT's Calculus rounds, for the textbook Calculus
+  // (CONVENTIONS §15). It is no mock, and its page makes no comparisons.
+  const partial = label => /HMMT February Calculus$/.test(label);
+  const api = { GROUPS, CONTESTS, contest, contestNames, oldNames, nameRe, partial };
   if (typeof module !== "undefined") module.exports = api; else root.ContestFacts = api;
 })(typeof window !== "undefined" ? window : globalThis);
