@@ -714,7 +714,7 @@
   }
 
   // ---------- generated back matter ----------
-  const letterOf = t => (plain(t).replace(/^[^A-Za-z0-9]+/, "")[0] || "#").toUpperCase();
+  const letterOf = t => (plain(t).replace(/^[^\p{L}0-9]+/u, "")[0] || "#").toUpperCase();
   const byName = (a, c) => plain(a).toLowerCase().localeCompare(plain(c).toLowerCase());
   function lettered(entries, row) {
     const groups = [];
@@ -1576,6 +1576,7 @@
       else if (label && w.length >= 5 && kindTypo(w)) kinds.add(SEARCH_KIND[kindTypo(w)]);
       else if (SEARCH_STOP.has(w)) soft.push(w);
       // "p20", "no 20" and "#20" all mean problem 20.
+      else if (w === "no" && label) return;
       else ws.push(/^(?:p|no)\d+$/.test(w) ? w.replace(/^\D+/, "") : w);
     });
     if (code && ws.length > 1) ws = ws.filter(w => w !== code);

@@ -72951,7 +72951,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1954-ahsme-34": {
-    "insight": "99999999 is 10⁸ - 1.",
+    "insight": "The decimal is a third of 0.99999999, which is just 1/10⁸ short of 1.",
     "check": "The number has eight digits after the point.",
     "diagnostic": {
       "question": "Which step in comparing the numbers needs practice?",
@@ -195963,7 +195963,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-8-24": {
     "practiceCard": "working-backwards",
-    "insight": "Go backward from 200.",
+    "insight": "Go backward from 200: halve when the number is even and take off 1 when it is odd.",
     "check": "1, 2, 3, 6, 12, 24, 25, 50, 100, 200 has 9 steps.",
     "diagnostic": {
       "question": "Which step in going backward from 200 needs practice?",
@@ -210792,7 +210792,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-amc-12a-25": {
     "practiceCard": "piecewise-graph-counting",
-    "insight": "Draw f first.",
+    "insight": "The graph of f is a row of V shapes, so count in each unit strip how often the wave crosses the line x/n.",
     "check": "For n = 1 the equation has 2 solutions, for n = 2 it has 8.",
     "diagnostic": {
       "question": "Which step in counting the crossings between k and k + 1 needs practice?",
@@ -210826,7 +210826,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-amc-12b-23": {
     "practiceCard": "abs-triangle-inequality",
-    "insight": "Multiply P(z) by z − 1.",
+    "insight": "Multiplying by z - 1 turns the falling coefficients into differences that are not negative and add to 4.",
     "check": "a = 4, b = c = d = 0 gives 4z⁴ + 4z³, which has the root −1.",
     "diagnostic": {
       "question": "Which step in finding which coefficients can go together needs practice?",
@@ -217552,7 +217552,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-9": {
     "practiceCard": "crt",
-    "insight": "Split 1000 into 8 and 125.",
+    "insight": "Look at the remainders by 8 and by 125 separately and join the two conditions.",
     "check": "192³ = 7,077,888.",
     "diagnostic": {
       "question": "Which step in going from modulo 25 to modulo 125 needs practice?",
@@ -218480,7 +218480,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-aime-ii-15": {
     "practiceCard": "modular-basics",
-    "insight": "Replace 1, 2, 3 by 1, −1, 0.",
+    "insight": "Only remainders by 3 matter, so the values 1, 2, 3 can be replaced by 1, -1, 0.",
     "check": "Positions 1 and 2 are together only in the triple 124.",
     "diagnostic": {
       "question": "Which step in counting the cases with one or two zeros needs practice?",
@@ -244077,7 +244077,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1977-ahsme-29": {
     "practiceCard": "cauchy-schwarz",
-    "insight": "Test x = y = z = 1.",
+    "insight": "Equal numbers give the value that n must reach, and squares of differences show that no larger n is needed.",
     "check": "x = 1, y = 1, z = 0: 4 is at most 3 times 2.",
     "diagnostic": {
       "question": "Which step in finding the smallest n needs practice?",
@@ -246767,7 +246767,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1973-ahsme-31": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "Factor 111.",
+    "insight": "TTT is 111 times T, and 111 has the prime factor 37, which must divide one of the two numbers.",
     "check": "27 times 37 = 999.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -253914,7 +253914,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1965-ahsme-23": {
     "practiceCard": "absolute-value-rules",
-    "insight": "Factor x^2 - 4.",
+    "insight": "The left side factors as |x - 2| · |x + 2|, and near 2 the second factor is just over 4 at most.",
     "check": "2.01^2 - 4 = 0.0401.",
     "diagnostic": {
       "question": "Which step in finding the smallest N needs practice?",
@@ -254493,7 +254493,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1964-ahsme-16": {
     "practiceCard": "modular-basics",
-    "insight": "Factor f(s).",
+    "insight": "f(s) is the product (s + 1)(s + 2), two neighbors, so it is always even and only the factor 3 must be checked.",
     "check": "s = 1: 6. s = 2: 12. s = 3: 20.",
     "diagnostic": {
       "question": "Which step in counting the members needs practice?",
@@ -255148,7 +255148,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1963-ahsme-8": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "Factor 1260.",
+    "insight": "In a cube every prime has an exponent divisible by 3, so look at the primes of 1260.",
     "check": "1260 times 7350 = 9261000 = 210^3.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -267948,7 +267948,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1954-ahsme-10": {
     "practiceCard": "coefficient-extraction",
-    "insight": "Put a = b = 1.",
+    "insight": "The expansion holds for all numbers, and with a = b = 1 each term is just its coefficient.",
     "check": "1 + 6 + 15 + 20 + 15 + 6 + 1 = 64.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -426700,7 +426700,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-amc-10b-2": {
     "practiceCard": "factor-out-factorial",
-    "insight": "10! is 720 · 7!, and 720 is 6!.",
+    "insight": "The factors above 7 in 10! multiply to 720, which is 6!, so both terms are the same.",
     "check": "3628800 = 5040 · 720.",
     "diagnostic": {
       "question": "Which step in taking out 7! needs practice?",
@@ -464625,7 +464625,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2015-amc-10a-1": {
-    "insight": "Work out the bracket: 25.",
+    "insight": "Work out the bracket first; the power -1 then turns it over.",
     "check": "1 - 1 + 25 = 25.",
     "diagnostic": {
       "question": "Which step in working out the bracket needs practice?",
@@ -464802,7 +464802,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-amc-10a-7": {
     "practiceCard": "arithmetic-series",
-    "insight": "Steps plus one.",
+    "insight": "Count the steps of 3 between the ends and add one for the first term.",
     "check": "13 + 20 · 3 = 73.",
     "diagnostic": {
       "question": "Which step in counting the steps needs practice?",
@@ -465418,7 +465418,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-amc-10b-1": {
     "practiceCard": "exponent-laws",
-    "insight": "The power -2 of -2 is 1/4.",
+    "insight": "A negative exponent turns the number over, and the even power removes the minus sign.",
     "check": "2 - 1/4 = 7/4.",
     "diagnostic": {
       "question": "Which step in computing the power needs practice?",
@@ -465849,7 +465849,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-amc-10b-15": {
     "practiceCard": "chicken-mcnugget",
-    "insight": "All together is 13h + 5c.",
+    "insight": "Every horse brings 13 heads and every cow 5, so the total is made of 13s and 5s.",
     "check": "47, 34, 21, 8: none is a multiple of 5.",
     "diagnostic": {
       "question": "Which step in writing the total needs practice?",
@@ -472890,7 +472890,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-amc-8-12": {
     "practiceCard": "percent-change",
-    "insight": "Add the savings: 20 and 25.",
+    "insight": "Add the savings on the second and the third pair and compare them with three regular prices.",
     "check": "45/150 = 0.3.",
     "diagnostic": {
       "question": "Which step in finding the savings needs practice?",
@@ -473599,7 +473599,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2013-amc-10a-10": {
-    "insight": "Take 100 flowers.",
+    "insight": "With percents of percents, take 100 flowers and count each kind.",
     "check": "40 + 30 = 70.",
     "diagnostic": {
       "question": "Which step in counting with 100 flowers needs practice?",
@@ -477724,7 +477724,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-amc-10a-10": {
     "practiceCard": "arithmetic-series",
-    "insight": "The sum gives 2a + 11d = 60.",
+    "insight": "The angles add to 360, which ties the smallest angle to the difference; try the largest difference.",
     "check": "8, 12, ..., 52: 12 · 30 = 360.",
     "diagnostic": {
       "question": "Which step in writing the sum needs practice?",
@@ -478268,7 +478268,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2012-amc-10b-1": {
-    "insight": "16 more in each room.",
+    "insight": "Find the difference in one classroom and take it four times.",
     "check": "72 - 8 = 64.",
     "diagnostic": {
       "question": "Which step in finding the difference for a room needs practice?",
@@ -479492,7 +479492,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-amc-12b-4": {
     "practiceCard": "setting-up-proportions",
-    "insight": "400 euros are 520 dollars.",
+    "insight": "Bring both amounts into the same money, then compare the difference with Diana's amount.",
     "check": "20/500 = 0.04.",
     "diagnostic": {
       "question": "Which step in changing euros to dollars needs practice?",
@@ -481375,7 +481375,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-amc-8-17": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "Factor 588.",
+    "insight": "Break 588 into prime factors; each exponent is then one of the letters.",
     "check": "4 · 3 · 49 = 588.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -481686,7 +481686,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-amc-10a-2": {
     "practiceCard": "round-up-whole-items",
-    "insight": "Round up 500/35.",
+    "insight": "The bottles must hold at least 500, so divide and round up.",
     "check": "14 · 35 = 490, 10 are missing.",
     "diagnostic": {
       "question": "Which step in dividing needs practice?",
@@ -481777,7 +481777,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-amc-10a-5": {
     "practiceCard": "weighted-average",
-    "insight": "Use 4, 2 and 1 students.",
+    "insight": "The grades have different sizes, so weight each average with its number of students.",
     "check": "(48 + 30 + 10)/7.",
     "diagnostic": {
       "question": "Which step in choosing numbers needs practice?",
@@ -481896,7 +481896,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2011-amc-10a-9": {
-    "insight": "Width c + d, height a + b.",
+    "insight": "The lines lie on both sides of the axes, so width and height are sums and not differences.",
     "check": "With all equal 1: 2 · 2 = 4.",
     "diagnostic": {
       "question": "Which step in finding width and height needs practice?",
@@ -481925,7 +481925,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-amc-10a-10": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "1771 is 7 · 11 · 23, and 23 students bought.",
+    "insight": "The total is a product of three whole numbers, so its prime factors can be dealt out.",
     "check": "23 · 7 · 11 = 1771.",
     "diagnostic": {
       "question": "Which step in factoring the cost needs practice?",
@@ -481955,7 +481955,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-amc-10a-11": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Side 8 with parts 7 and 1.",
+    "insight": "Give the side a handy length; the corner triangle then yields the inner square's side.",
     "check": "64 - 4 · 3.5 = 50.",
     "diagnostic": {
       "question": "Which step in choosing the side needs practice?",
@@ -482974,7 +482974,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-amc-10b-19": {
     "practiceCard": "absolute-value-rules",
-    "insight": "Put t = |x|: only t = 8 is possible.",
+    "insight": "The equation only contains |x|, so solve for it first; each positive value gives two roots.",
     "check": "root 48 = root 48.",
     "diagnostic": {
       "question": "Which step in solving for t needs practice?",
@@ -483547,7 +483547,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-amc-12a-23": {
     "practiceCard": "eigenvalues-characteristic",
-    "insight": "Compose twice; either b = -1 or b^2 = -1 - 2a.",
+    "insight": "Applying f four times must change nothing, which puts conditions on a and b.",
     "check": "|1 + 2a| goes from 1 to 3.",
     "diagnostic": {
       "question": "Which step in composing f with itself needs practice?",
@@ -483847,7 +483847,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-amc-12b-17": {
     "practiceCard": "first-order-recurrence",
-    "insight": "h1 is 10x - 1: the numbers are 9, 89, 889.",
+    "insight": "The log undoes the power, so each step takes 10x - 1, and the digits follow a pattern.",
     "check": "n = 2: 89 has the sum 17 = 8 + 9.",
     "diagnostic": {
       "question": "Which step in simplifying h1 needs practice?",
@@ -485479,7 +485479,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-8-14": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "Factor 2010.",
+    "insight": "Break 2010 into prime factors and add them.",
     "check": "2 · 3 · 5 · 67.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -485732,7 +485732,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-8-22": {
     "practiceCard": "digit-manipulation",
-    "insight": "The difference is 99 times 2.",
+    "insight": "Turning the number around changes it by 99 times the difference of the outer digits.",
     "check": "301 - 103 = 198.",
     "diagnostic": {
       "question": "Which step in trying a number needs practice?",
@@ -485973,7 +485973,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-10a-5": {
     "practiceCard": "circle-basics",
-    "insight": "Radius 12.",
+    "insight": "The circumference gives the radius, and the radius gives the area.",
     "check": "24 and 144.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
@@ -486422,7 +486422,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-10a-19": {
     "practiceCard": "law-of-cosines",
-    "insight": "Triangle r^2 + r + 1, hexagon r^2 + 4r + 1.",
+    "insight": "The triangle and the three corners that it leaves all have a 120 degree angle, so every area comes from r.",
     "check": "5.828 + 0.172 = 6.",
     "diagnostic": {
       "question": "Which step in finding both areas needs practice?",
@@ -486496,7 +486496,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-10a-21": {
     "practiceCard": "vietas-general",
-    "insight": "67 stays alone; 30 is 5 · 6.",
+    "insight": "Three whole numbers with a fixed product have the smallest sum when they are as close as the prime factors allow.",
     "check": "67 · 5 · 6 = 2010.",
     "diagnostic": {
       "question": "Which step in using the zeros needs practice?",
@@ -486628,7 +486628,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2010-amc-10b-1": {
-    "insight": "The 10000 cancels: -300 + 3.",
+    "insight": "Expand first; the large products cancel, and the minus sign also changes the sign of the last 3.",
     "check": "9700 - 9997.",
     "diagnostic": {
       "question": "Which step in expanding needs practice?",
@@ -486656,7 +486656,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2010-amc-10b-2": {
-    "insight": "135 of 540 minutes.",
+    "insight": "Turn the work day into minutes and compare the time of both meetings with it.",
     "check": "4 · 135 = 540.",
     "diagnostic": {
       "question": "Which step in finding the minutes needs practice?",
@@ -486809,7 +486809,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-10b-7": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Height 8, area 48, other side 12.",
+    "insight": "The height to the base comes from half the triangle, and the equal area then gives the other side.",
     "check": "4 · 12 = 48.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
@@ -486868,7 +486868,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2010-amc-10b-9": {
-    "insight": "Right: -2 - e. Larry: -8 + e.",
+    "insight": "Write the value with e in both ways, with and without the brackets, and set the two equal.",
     "check": "Both give -5.",
     "diagnostic": {
       "question": "Which step in opening the brackets needs practice?",
@@ -487024,7 +487024,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-10b-14": {
     "practiceCard": "arithmetic-series",
-    "insight": "4950 + x = 10000x.",
+    "insight": "Add the 99 numbers first, then set the total of all hundred numbers equal to 100 times their average.",
     "check": "4950/9999 = 50/101.",
     "diagnostic": {
       "question": "Which step in writing the sum needs practice?",
@@ -487055,7 +487055,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-10b-15": {
     "practiceCard": "scoring-rules",
-    "insight": "5c - 99 is at most 50.",
+    "insight": "The score fixes the wrong answers from the right ones, and both together must fit into 50.",
     "check": "116 - 17 = 99; 46 questions.",
     "diagnostic": {
       "question": "Which step in writing the score needs practice?",
@@ -487357,7 +487357,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-10b-25": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "-2a is divisible by 15, 9 and 105.",
+    "insight": "P(x) - a has the four odd zeros, so -2a must be a multiple of the products at 2, 4, 6 and 8.",
     "check": "2 · 315 = 630 = 42 · 15 = 70 · 9 = 6 · 105.",
     "diagnostic": {
       "question": "Which step in using the zeros needs practice?",
@@ -487541,7 +487541,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-12a-10": {
     "practiceCard": "arithmetic-series",
-    "insight": "The step is 2q; p = 5, q = 2.",
+    "insight": "The last two terms give the common difference, and the first ones then give p and q.",
     "check": "5, 9, 13, 17.",
     "diagnostic": {
       "question": "Which step in finding the step needs practice?",
@@ -487575,7 +487575,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-12a-11": {
     "practiceCard": "log-rules",
-    "insight": "Divide by 7^x: (8/7)^x = 7^7.",
+    "insight": "Dividing by 7^x gathers both powers of x into a single power.",
     "check": "x = 102.0: 109 · 1.9459 = 212.1 = 102 · 2.0794.",
     "diagnostic": {
       "question": "Which step in collecting the powers needs practice?",
@@ -487640,7 +487640,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-12a-15": {
     "practiceCard": "binomial-probability",
-    "insight": "p(1 - p) = 1/6.",
+    "insight": "The chance of two heads and two tails depends only on the product p(1 - p), so solve for that product first.",
     "check": "0.2113 · 0.7887 = 0.1667.",
     "diagnostic": {
       "question": "Which step in writing the chance needs practice?",
@@ -487947,7 +487947,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-12b-13": {
     "practiceCard": "special-right-triangles",
-    "insight": "Both values must be 1.",
+    "insight": "Sine and cosine never exceed 1, so a sum of 2 forces both to be 1.",
     "check": "30, 60, 90.",
     "diagnostic": {
       "question": "Which step in using the largest values needs practice?",
@@ -488085,7 +488085,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-amc-12b-20": {
     "practiceCard": "geometric-series",
-    "insight": "cos^3 = sin^2 makes the fourth term 1.",
+    "insight": "The middle term squared is the product of its neighbors, and that makes the fourth term 1.",
     "check": "cos x = 0.7549: a8 = 1/0.5698 = 1.7549.",
     "diagnostic": {
       "question": "Which step in using the three terms needs practice?",
@@ -488272,7 +488272,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-aime-i-1": {
     "practiceCard": "number-of-divisors",
-    "insight": "81 divisors, 16 of them squares.",
+    "insight": "Divisors are choices of exponents, and a square needs only even ones.",
     "check": "16 · 65/3240 = 26/81.",
     "diagnostic": {
       "question": "Which step in counting the divisors needs practice?",
@@ -488411,7 +488411,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-aime-i-5": {
     "practiceCard": "difference-of-squares",
-    "insight": "Both differences must be 1.",
+    "insight": "Factor both differences; they are at least as large as the sums, so each difference is 1.",
     "check": "a = 1004: 1004, 1003, 2, 1.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -488555,7 +488555,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-aime-i-9": {
     "practiceCard": "substitute-repeated-block",
-    "insight": "Call xyz p: p^3 = (p + 2)(p + 6)(p + 20).",
+    "insight": "The product xyz is in all three equations, so give it a name and multiply the three cubes.",
     "check": "p = -15/7: -1/7 · 27/7 · 125/7 = -3375/343.",
     "diagnostic": {
       "question": "Which step in using one letter needs practice?",
@@ -488880,7 +488880,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-aime-ii-3": {
     "practiceCard": "legendres-formula",
-    "insight": "The difference d comes 20 - d times.",
+    "insight": "The difference d comes from 20 - d pairs, so count the factors 2 with that weight.",
     "check": "Multiples of 2, 4, 8, 16: 90 + 40 + 16 + 4 = 150.",
     "diagnostic": {
       "question": "Which step in counting the differences needs practice?",
@@ -489020,7 +489020,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-aime-ii-7": {
     "practiceCard": "vietas-general",
-    "insight": "The imaginary parts cancel: w = 4 - 3i.",
+    "insight": "Real coefficients make the sum of the roots real, which fixes the imaginary part of w.",
     "check": "(1 - 4)(9 + 36) = -135.",
     "diagnostic": {
       "question": "Which step in using the sum of zeros needs practice?",
@@ -489204,7 +489204,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-aime-ii-12": {
     "practiceCard": "herons-formula",
-    "insight": "Equal areas give 15s = 338x.",
+    "insight": "With bases 16x and 14x and the same half perimeter, Heron's formula makes the two areas comparable.",
     "check": "120 · 182 = 105 · 208 = 21840.",
     "diagnostic": {
       "question": "Which step in writing with one letter needs practice?",
@@ -489414,7 +489414,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-8-3": {
     "practiceCard": "reading-graphs",
-    "insight": "One mile in 5 minutes.",
+    "insight": "Read the time for one mile from the graph and see how often it fits into half an hour.",
     "check": "6 · 5 = 30.",
     "diagnostic": {
       "question": "Which step in reading the graph needs practice?",
@@ -489562,7 +489562,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-8-8": {
     "practiceCard": "percent-change",
-    "insight": "Multiply 1.1 by 0.9.",
+    "insight": "Percent changes multiply, so up 10 and down 10 percent don't cancel.",
     "check": "11 · 9 = 99.",
     "diagnostic": {
       "question": "Which step in choosing numbers needs practice?",
@@ -490084,7 +490084,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10a-1": {
     "practiceCard": "round-up-whole-items",
-    "insight": "Round up 128/12.",
+    "insight": "The cans must hold at least 128 ounces, so divide and round up.",
     "check": "120 and 132.",
     "diagnostic": {
       "question": "Which step in dividing needs practice?",
@@ -490207,7 +490207,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10a-5": {
     "practiceCard": "base10-curiosities",
-    "insight": "12345678987654321.",
+    "insight": "The square of a number made of nine 1s has digits that climb from 1 to 9 and fall back to 1.",
     "check": "9 · 9 = 81.",
     "diagnostic": {
       "question": "Which step in trying smaller ones needs practice?",
@@ -490296,7 +490296,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2009-amc-10a-8": {
-    "insight": "Full price 8, child 4, senior 6.",
+    "insight": "The senior's price gives the full price, and the full price gives the child's.",
     "check": "12 + 16 + 8.",
     "diagnostic": {
       "question": "Which step in finding the full price needs practice?",
@@ -490325,7 +490325,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10a-9": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "The ratio squared divides 2009: 7.",
+    "insight": "2009 is a times the square of the ratio, so look for a square factor of 2009.",
     "check": "41, 287, 2009.",
     "diagnostic": {
       "question": "Which step in factoring 2009 needs practice?",
@@ -490355,7 +490355,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10a-10": {
     "practiceCard": "right-triangle-altitude",
-    "insight": "The height squared is 3 · 4.",
+    "insight": "The height to the hypotenuse is the geometric mean of the two parts.",
     "check": "7 · 3.464/2 = 12.12.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
@@ -490385,7 +490385,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10a-11": {
     "practiceCard": "difference-of-squares",
-    "insight": "The volume drops by x.",
+    "insight": "One up and one down gives (x + 1)(x - 1), so the volume falls by exactly x.",
     "check": "6 · 4 · 5 = 120.",
     "diagnostic": {
       "question": "Which step in writing the volume needs practice?",
@@ -490415,7 +490415,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10a-12": {
     "practiceCard": "triangle-inequality",
-    "insight": "Between 12 and 14.",
+    "insight": "BD lies in two triangles; one bounds it from below and the other from above.",
     "check": "5, 17, 13 and 5, 9, 13.",
     "diagnostic": {
       "question": "Which step in using both triangles needs practice?",
@@ -490445,7 +490445,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10a-13": {
     "practiceCard": "exponent-laws",
-    "insight": "12 is 2 · 2 · 3.",
+    "insight": "12 is 2 · 2 · 3, so the power splits into powers of 2 and of 3.",
     "check": "m = n = 1: 4 · 3 = 12.",
     "diagnostic": {
       "question": "Which step in splitting 12 needs practice?",
@@ -490475,7 +490475,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10a-14": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "x + y is twice x - y.",
+    "insight": "Areas in the ratio 4 mean sides in the ratio 2, and the sides are x + y and x - y.",
     "check": "3 + 1 = 4, 3 - 1 = 2.",
     "diagnostic": {
       "question": "Which step in writing both sides needs practice?",
@@ -490535,7 +490535,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10a-16": {
     "practiceCard": "casework-method",
-    "insight": "Signs of 2, 3 and 4: 9, 5, 3, 1.",
+    "insight": "The differences add along the line, each with a plus or a minus, so try the signs.",
     "check": "2+3+4, -2+3+4, 2-3+4, 2+3-4.",
     "diagnostic": {
       "question": "Which step in adding the steps needs practice?",
@@ -490565,7 +490565,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10a-17": {
     "practiceCard": "right-triangle-altitude",
-    "insight": "BE is 5 · 4/3 and BF 5 · 3/4.",
+    "insight": "EF is perpendicular to DB, so the triangles on both sides are similar to half of the rectangle.",
     "check": "6.667 + 3.75 = 10.417.",
     "diagnostic": {
       "question": "Which step in finding the similar triangles needs practice?",
@@ -490633,7 +490633,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10a-19": {
     "practiceCard": "rolling-without-slipping",
-    "insight": "r must divide 100.",
+    "insight": "B ends on the same point when the way around A is a whole number of its own turns.",
     "check": "1, 2, 4, 5, 10, 20, 25, 50.",
     "diagnostic": {
       "question": "Which step in comparing the lengths needs practice?",
@@ -490861,7 +490861,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10b-1": {
     "practiceCard": "modular-basics",
-    "insight": "Two bagels: 1.50, three muffins: 1.50.",
+    "insight": "Five items at 50 cents make 2.50, and each bagel adds a quarter.",
     "check": "3 dollars.",
     "diagnostic": {
       "question": "Which step in writing the cost needs practice?",
@@ -490890,7 +490890,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2009-amc-10b-2": {
-    "insight": "1/12 over 1/6.",
+    "insight": "Work out the top and the bottom as single fractions, then divide.",
     "check": "1/2.",
     "diagnostic": {
       "question": "Which step in subtracting needs practice?",
@@ -490919,7 +490919,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10b-3": {
     "practiceCard": "setting-up-proportions",
-    "insight": "3 cans paint 5 rooms.",
+    "insight": "The lost cans stand for the rooms that can't be painted, which gives the rooms per can.",
     "check": "15 + 3 = 18 cans for 30.",
     "diagnostic": {
       "question": "Which step in comparing the rooms needs practice?",
@@ -490949,7 +490949,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10b-4": {
     "practiceCard": "special-right-triangles",
-    "insight": "Each triangle has legs 5.",
+    "insight": "The difference of the parallel sides is shared by the two triangles, and their legs are equal.",
     "check": "25/125.",
     "diagnostic": {
       "question": "Which step in finding the legs needs practice?",
@@ -491107,7 +491107,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10b-9": {
     "practiceCard": "angle-chasing",
-    "insight": "Triangle ABC has 75, 75, 30.",
+    "insight": "Equal sides give equal angles, and the crossing at C carries the angle from one triangle to the other.",
     "check": "75 + 52.5 + 52.5.",
     "diagnostic": {
       "question": "Which step in finding the angles at C needs practice?",
@@ -491141,7 +491141,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10b-10": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "x^2 + 1 = (5 - x)^2.",
+    "insight": "The standing part, the ground and the broken part form a right triangle whose hypotenuse is the broken part.",
     "check": "2.4^2 + 1 = 6.76 = 2.6^2.",
     "diagnostic": {
       "question": "Which step in drawing the triangle needs practice?",
@@ -491232,7 +491232,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10b-13": {
     "practiceCard": "rolling-without-slipping",
-    "insight": "One round is 23; 2009 leaves 8.",
+    "insight": "One full roll covers the perimeter, so only the remainder of 2009 by 23 matters.",
     "check": "23 · 87 = 2001.",
     "diagnostic": {
       "question": "Which step in finding one round needs practice?",
@@ -491435,7 +491435,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10b-19": {
     "practiceCard": "complementary-counting",
-    "insight": "Hours 2 to 9, minutes without 1.",
+    "insight": "The display is right when neither the hour nor the minutes contain a 1, and the two are independent.",
     "check": "8 · 45 = 360 of 720.",
     "diagnostic": {
       "question": "Which step in counting the good hours needs practice?",
@@ -491465,7 +491465,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10b-20": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "2 is split 1 to root 5.",
+    "insight": "The bisector divides the far side in the ratio of the two near sides.",
     "check": "2/3.236 = 0.618.",
     "diagnostic": {
       "question": "Which step in using the bisector needs practice?",
@@ -491500,7 +491500,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10b-21": {
     "practiceCard": "modular-basics",
-    "insight": "Pairs 1 + 3 give 4; 1005 pairs.",
+    "insight": "The powers of 3 leave 1 and 3 in turn when divided by 8, so add them in pairs.",
     "check": "1005 · 4 = 4020 = 8 · 502 + 4.",
     "diagnostic": {
       "question": "Which step in finding the remainders needs practice?",
@@ -491599,7 +491599,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-10b-24": {
     "practiceCard": "isosceles-trapezoid",
-    "insight": "Nine parts of 20 degrees.",
+    "insight": "The slanted sides all meet in one center, and the nine pieces share the half turn there.",
     "check": "80 + 100.",
     "diagnostic": {
       "question": "Which step in extending the sides needs practice?",
@@ -491667,7 +491667,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2009-amc-12a-1": {
-    "insight": "2 hours and 44 minutes.",
+    "insight": "Go in whole hours first, then count the minutes that are left.",
     "check": "10:34 + 2:44 = 13:18.",
     "diagnostic": {
       "question": "Which step in going to noon needs practice?",
@@ -491695,7 +491695,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2009-amc-12a-3": {
-    "insight": "Add a third of 1/2 to 1/4.",
+    "insight": "Go a third of the distance between the two numbers on from the first.",
     "check": "3/12 + 2/12.",
     "diagnostic": {
       "question": "Which step in finding the gap needs practice?",
@@ -491758,7 +491758,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-12a-9": {
     "practiceCard": "coefficient-extraction",
-    "insight": "a + b + c is f(1): put x = -2.",
+    "insight": "The sum a + b + c is f(1), so only the x that makes the input 1 is needed.",
     "check": "12 - 14 + 4.",
     "diagnostic": {
       "question": "Which step in seeing what is asked needs practice?",
@@ -491788,7 +491788,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-12a-12": {
     "practiceCard": "digit-manipulation",
-    "insight": "94a + 4b = 5c leaves a = 0.",
+    "insight": "With place values the condition is 94a + 4b = 5c, and the right side is too small for a hundreds digit.",
     "check": "54 = 6 · 9.",
     "diagnostic": {
       "question": "Which step in writing the number needs practice?",
@@ -491822,7 +491822,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-12a-13": {
     "practiceCard": "law-of-cosines",
-    "insight": "AC^2 = 500 + 400 cos of the turn.",
+    "insight": "The turn gives the angle at B, and the law of cosines gives the range of AC squared.",
     "check": "60: 700; 45: 782.8.",
     "diagnostic": {
       "question": "Which step in finding the angle at B needs practice?",
@@ -491921,7 +491921,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-12a-16": {
     "practiceCard": "tangent-circles",
-    "insight": "Centers r + 1 apart: r^2 - 8r + 8 = 0.",
+    "insight": "The center is (r, r), and touching from outside makes the distance of the centers r + 1.",
     "check": "6.83 + 1.17.",
     "diagnostic": {
       "question": "Which step in placing the center needs practice?",
@@ -491956,7 +491956,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-12a-17": {
     "practiceCard": "geometric-series",
-    "insight": "Both ratios solve r^2 - r + a = 0.",
+    "insight": "Setting a series equal to its ratio gives one quadratic, and both ratios are its roots.",
     "check": "a = 3/16: 1/4 and 3/4.",
     "diagnostic": {
       "question": "Which step in writing the sum needs practice?",
@@ -492055,7 +492055,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-12a-22": {
     "practiceCard": "plane-cross-section",
-    "insight": "A regular hexagon with side 1/2.",
+    "insight": "The plane halves the six edges between the two faces, so the cut is a regular hexagon.",
     "check": "2.598/4 = 0.65.",
     "diagnostic": {
       "question": "Which step in seeing the cut needs practice?",
@@ -492233,7 +492233,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-12b-12": {
     "practiceCard": "geometric-series",
-    "insight": "8!/7! = 8 is the ratio cubed.",
+    "insight": "From the fifth to the eighth term the ratio is multiplied three times.",
     "check": "315 · 16 = 5040.",
     "diagnostic": {
       "question": "Which step in finding the ratio needs practice?",
@@ -492263,7 +492263,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-12b-13": {
     "practiceCard": "pythagorean-triples",
-    "insight": "9 + 5 or 9 - 5.",
+    "insight": "The height can fall inside or outside the base, so its two pieces are added or subtracted.",
     "check": "14 + 4.",
     "diagnostic": {
       "question": "Which step in drawing the height needs practice?",
@@ -492456,7 +492456,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-amc-12b-22": {
     "practiceCard": "determinant-geometric",
-    "insight": "b · d · (k - 1) is a million.",
+    "insight": "The area is the product of b, d and k - 1, so count the ways to write a million as three factors.",
     "check": "28 · 28.",
     "diagnostic": {
       "question": "Which step in writing the area needs practice?",
@@ -492625,7 +492625,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-aime-i-3": {
     "practiceCard": "binomial-probability",
-    "insight": "Cancel: p = 5(1 - p).",
+    "insight": "Both probabilities share most of their factors, and after canceling only a simple ratio of p and 1 - p is left.",
     "check": "(5/6)^2 = 25 · (1/6)^2.",
     "diagnostic": {
       "question": "Which step in writing both chances needs practice?",
@@ -492693,7 +492693,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-aime-i-5": {
     "practiceCard": "parallelogram-vertices",
-    "insight": "AMCP is a parallelogram: CP = 180.",
+    "insight": "K halves both AC and PM, so AMCP is a parallelogram and CP is as long as AM.",
     "check": "72 : 180 = 2 : 5.",
     "diagnostic": {
       "question": "Which step in seeing the parallelogram needs practice?",
@@ -492803,7 +492803,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-aime-i-8": {
     "practiceCard": "arithmetico-geometric",
-    "insight": "2^x is counted with 2x - 10.",
+    "insight": "Count how often each power is added and how often it is subtracted over all the pairs.",
     "check": "16398.",
     "diagnostic": {
       "question": "Which step in counting one power needs practice?",
@@ -492838,7 +492838,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-aime-i-9": {
     "practiceCard": "multiset-permutations",
-    "insight": "35 strings, 12 ways to cut.",
+    "insight": "Write the three prices as one string of seven digits; then count the strings and the places to cut them.",
     "check": "15 - 3 = 12.",
     "diagnostic": {
       "question": "Which step in writing one string needs practice?",
@@ -493023,7 +493023,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-aime-i-14": {
     "practiceCard": "bounding-diophantine",
-    "insight": "Two equations leave 5y + 21z = 195.",
+    "insight": "Only the counts of the four values matter, and the given sums are linear equations for them.",
     "check": "215 + 112 + 18 + 5 = 350.",
     "diagnostic": {
       "question": "Which step in counting each value needs practice?",
@@ -493057,7 +493057,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-aime-i-15": {
     "practiceCard": "law-of-cosines",
-    "insight": "Angle BPC is always 150.",
+    "insight": "The angle BPC doesn't depend on D, so P runs along a fixed arc over BC.",
     "check": "7 · 0.268 · 7 = 13.13 = 98 - 84.87.",
     "diagnostic": {
       "question": "Which step in finding the angle at A needs practice?",
@@ -493450,7 +493450,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-aime-ii-11": {
     "practiceCard": "log-rules",
-    "insight": "k lies between m/n and mn.",
+    "insight": "The logs turn the condition into k lying strictly between m/n and mn.",
     "check": "68 - 17 - 1 = 50; 57 - 6 - 1 = 50.",
     "diagnostic": {
       "question": "Which step in removing the logs needs practice?",
@@ -493595,7 +493595,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-aime-ii-15": {
     "practiceCard": "angle-bisector-theorem",
-    "insight": "1/d = 4k + 7 + 3/k with k = CN/CM.",
+    "insight": "The bisector from C cuts MN in the ratio of the legs, so everything depends on that single ratio.",
     "check": "1/13.93 = 0.0718.",
     "diagnostic": {
       "question": "Which step in finding both points needs practice?",
@@ -493636,7 +493636,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2008-amc-8-1": {
-    "insight": "12 and 24 are spent.",
+    "insight": "The rides cost twice the food, so the food's price is spent three times in all.",
     "check": "36 + 14 = 50.",
     "diagnostic": {
       "question": "Which step in adding what was spent needs practice?",
@@ -493723,7 +493723,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-8-4": {
     "practiceCard": "area-by-pieces",
-    "insight": "15 for three.",
+    "insight": "The three equal trapezoids share what is left of the large triangle without the small one.",
     "check": "3 · 5 + 1 = 16.",
     "diagnostic": {
       "question": "Which step in subtracting the inner one needs practice?",
@@ -493753,7 +493753,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-8-5": {
     "practiceCard": "average-speed",
-    "insight": "220 miles in 10 hours.",
+    "insight": "Speed is the miles between the two readings over the hours of both days.",
     "check": "22 · 10.",
     "diagnostic": {
       "question": "Which step in finding miles and hours needs practice?",
@@ -493811,7 +493811,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-8-7": {
     "practiceCard": "setting-up-proportions",
-    "insight": "45 is 9 times 5; 60 is 20 times 3.",
+    "insight": "Both fractions are 3/5 widened, so find the factor for the bottom and for the top.",
     "check": "27 + 100.",
     "diagnostic": {
       "question": "Which step in finding both factors needs practice?",
@@ -493872,7 +493872,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-8-9": {
     "practiceCard": "percent-change",
-    "insight": "0.85 times 1.2.",
+    "insight": "A loss of 15% and a gain of 20% are factors, so multiply 0.85 by 1.2.",
     "check": "85 + 17 = 102.",
     "diagnostic": {
       "question": "Which step in following 100 dollars needs practice?",
@@ -493902,7 +493902,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-8-10": {
     "practiceCard": "weighted-average",
-    "insight": "340 years for 10 people.",
+    "insight": "The groups have different sizes, so add all ages before dividing.",
     "check": "240 + 100.",
     "diagnostic": {
       "question": "Which step in finding the totals needs practice?",
@@ -493932,7 +493932,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-8-11": {
     "practiceCard": "pie",
-    "insight": "46 is 7 more than 39.",
+    "insight": "Adding both groups counts the students with two pets twice, and the surplus over 39 is their number.",
     "check": "13 + 7 + 19 = 39.",
     "diagnostic": {
       "question": "Which step in adding both groups needs practice?",
@@ -494057,7 +494057,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-8-15": {
     "practiceCard": "averages-to-totals",
-    "insight": "37 goes to 45, then to 50.",
+    "insight": "After nine games the total is a multiple of 9 and after ten a multiple of 10, with each new score below 10.",
     "check": "45/9 = 5, 50/10 = 5.",
     "diagnostic": {
       "question": "Which step in adding the first eight needs practice?",
@@ -494121,7 +494121,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-8-17": {
     "practiceCard": "max-product-fixed-sum",
-    "insight": "Sides add to 25: 12 · 13 and 1 · 24.",
+    "insight": "With a fixed perimeter the area is largest for nearly equal sides and smallest for the thinnest shape.",
     "check": "156 - 24.",
     "diagnostic": {
       "question": "Which step in finding the sum of sides needs practice?",
@@ -494155,7 +494155,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-8-18": {
     "practiceCard": "circle-basics",
-    "insight": "Arcs 10, 5, 5 times pi; straight 10, 20, 10.",
+    "insight": "Cut the path into arcs and straight pieces; each arc is a quarter of its circle.",
     "check": "62.8 + 40.",
     "diagnostic": {
       "question": "Which step in splitting the path needs practice?",
@@ -494185,7 +494185,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-8-19": {
     "practiceCard": "basic-probability",
-    "insight": "8 neighboring pairs of 28.",
+    "insight": "On the border every point has its next neighbor one unit away, so good pairs are as many as points.",
     "check": "8 · 7/2 = 28.",
     "diagnostic": {
       "question": "Which step in counting pairs needs practice?",
@@ -494275,7 +494275,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-8-22": {
     "practiceCard": "floor-multiples",
-    "insight": "Multiples of 3 from 300 to 333.",
+    "insight": "n/3 with three digits bounds n from below, and 3n with three digits bounds it from above.",
     "check": "100 to 111: 12 numbers.",
     "diagnostic": {
       "question": "Which step in finding both limits needs practice?",
@@ -494373,7 +494373,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-8-25": {
     "practiceCard": "circle-basics",
-    "insight": "Areas 4, 20, 36 of 144.",
+    "insight": "Each ring's area is the difference of two circles; compare the shaded ones with the largest circle.",
     "check": "60/144 = 0.4167.",
     "diagnostic": {
       "question": "Which step in finding the shaded rings needs practice?",
@@ -494436,7 +494436,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2008-amc-10a-2": {
-    "insight": "Square 1, rectangle 2 by 4.",
+    "insight": "Give the square the side 1 and find the rectangle's sides from the two ratios.",
     "check": "1/8.",
     "diagnostic": {
       "question": "Which step in choosing side 1 needs practice?",
@@ -494465,7 +494465,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10a-3": {
     "practiceCard": "defined-operation",
-    "insight": "6 gives 6 again.",
+    "insight": "6 is a perfect number, so the operation never changes it.",
     "check": "1 + 2 + 3.",
     "diagnostic": {
       "question": "Which step in using the rule needs practice?",
@@ -494496,7 +494496,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10a-4": {
     "practiceCard": "setting-up-proportions",
-    "insight": "2.5 bananas are 3/8 of 20/3 bananas.",
+    "insight": "Find the worth of one banana in oranges, then multiply by the bananas in question.",
     "check": "2.5 · 1.2 = 3.",
     "diagnostic": {
       "question": "Which step in finding the value of one needs practice?",
@@ -494526,7 +494526,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10a-5": {
     "practiceCard": "telescoping",
-    "insight": "Everything cancels but 2008 over 4.",
+    "insight": "Each top cancels the bottom of the next fraction, so only the last top and the first bottom stay.",
     "check": "First two: 12/4 = 3.",
     "diagnostic": {
       "question": "Which step in canceling needs practice?",
@@ -494556,7 +494556,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10a-6": {
     "practiceCard": "time-per-leg",
-    "insight": "Each leg 60 km: 20 + 3 + 6 hours.",
+    "insight": "Average speed is the whole way over the whole time, so choose a handy length for the three equal legs.",
     "check": "180/29 = 6.2.",
     "diagnostic": {
       "question": "Which step in choosing a length needs practice?",
@@ -494650,7 +494650,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2008-amc-10a-9": {
-    "insight": "The value is x/2.",
+    "insight": "Put the fractions over one bottom; the whole expression is just half of x.",
     "check": "x = 2: 1; x = -2: -1.",
     "diagnostic": {
       "question": "Which step in simplifying needs practice?",
@@ -494710,7 +494710,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10a-11": {
     "practiceCard": "work-rates",
-    "insight": "15 minutes, 2 gallons net.",
+    "insight": "Find the time to the shore; in that time only 30 gallons may stay in the boat.",
     "check": "15 · (10 - 8) = 30.",
     "diagnostic": {
       "question": "Which step in finding the time needs practice?",
@@ -494740,7 +494740,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10a-12": {
     "practiceCard": "percent-change",
-    "insight": "Blue 4, red 5, green 8.",
+    "insight": "Blue has to be found from red by dividing by 1.25, not by taking 25 percent off.",
     "check": "17/5 = 3.4.",
     "diagnostic": {
       "question": "Which step in choosing numbers needs practice?",
@@ -494770,7 +494770,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10a-13": {
     "practiceCard": "work-rates",
-    "insight": "They work t - 1 hours.",
+    "insight": "The lunch hour counts in t but not as work, so they paint for t - 1 hours.",
     "check": "1/5 + 1/7 = 12/35: t = 47/12.",
     "diagnostic": {
       "question": "Which step in finding the working time needs practice?",
@@ -494800,7 +494800,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10a-14": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Screen 21.6 by 16.2, movie 10.8 high.",
+    "insight": "The 4 to 3 screen makes a 3-4-5 triangle with its diagonal, and the movie fills the full width.",
     "check": "2.7 · 2 + 10.8 = 16.2.",
     "diagnostic": {
       "question": "Which step in finding the screen needs practice?",
@@ -494868,7 +494868,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10a-16": {
     "practiceCard": "special-right-triangles",
-    "insight": "The center is 2r from O: R = 3r.",
+    "insight": "The small center lies on the bisector, where 30 degrees make its distance from O twice its radius.",
     "check": "1/9.",
     "diagnostic": {
       "question": "Which step in drawing the half angle needs practice?",
@@ -494930,7 +494930,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10a-18": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "(32 - c)^2 = c^2 + 80.",
+    "insight": "The sum and the product of the legs are known, so squaring the sum gives an equation in the hypotenuse alone.",
     "check": "17.25^2 = 297.56 = 217.56 + 80.",
     "diagnostic": {
       "question": "Which step in writing three facts needs practice?",
@@ -495000,7 +495000,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10a-20": {
     "practiceCard": "parallel-line-similarity",
-    "insight": "18, 24, 24, 32.",
+    "insight": "The diagonals cut the trapezoid into four triangles, and the ratio of the bases gives every area from the known one.",
     "check": "18 · 32 = 24 · 24.",
     "diagnostic": {
       "question": "Which step in using similar triangles needs practice?",
@@ -495069,7 +495069,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10a-22": {
     "practiceCard": "casework-method",
-    "insight": "Follow all eight ways.",
+    "insight": "Three coin flips give only eight equally likely sequences, so follow them all.",
     "check": "41, 8, 5, -1, -1.",
     "diagnostic": {
       "question": "Which step in drawing the tree needs practice?",
@@ -495205,7 +495205,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2008-amc-10b-1": {
-    "insight": "From 10 to 15.",
+    "insight": "Each basket of 3 instead of 2 adds one point, so the totals run without a gap.",
     "check": "15 - 10 + 1.",
     "diagnostic": {
       "question": "Which step in finding both ends needs practice?",
@@ -495233,7 +495233,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2008-amc-10b-2": {
-    "insight": "50 and 54.",
+    "insight": "Write out the new square and add both diagonals; only the two reversed rows change.",
     "check": "Before: both 52.",
     "diagnostic": {
       "question": "Which step in writing the new rows needs practice?",
@@ -495262,7 +495262,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10b-3": {
     "practiceCard": "exponent-laws",
-    "insight": "x^(3/2), then a third of it.",
+    "insight": "Write the roots as fractional exponents: add them inside, then divide by 3.",
     "check": "x = 64: 512, root 8.",
     "diagnostic": {
       "question": "Which step in adding exponents needs practice?",
@@ -495320,7 +495320,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10b-5": {
     "practiceCard": "defined-operation",
-    "insight": "Both squares are equal.",
+    "insight": "x - y and y - x have the same square, so the operation takes equal numbers from each other.",
     "check": "x = 3, y = 1: 4 and 4.",
     "diagnostic": {
       "question": "Which step in comparing both needs practice?",
@@ -495408,7 +495408,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10b-8": {
     "practiceCard": "coins-and-prices",
-    "insight": "Roses even, 0 to 16.",
+    "insight": "50 and the carnations are even, so the number of roses must be even too.",
     "check": "0, 2, ..., 16: 9.",
     "diagnostic": {
       "question": "Which step in using even numbers needs practice?",
@@ -495438,7 +495438,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10b-9": {
     "practiceCard": "vietas-quadratic",
-    "insight": "The solutions add to 2.",
+    "insight": "The average of the solutions is half their sum, which the coefficients give at once.",
     "check": "x^2 - 2x: 0 and 2.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -495503,7 +495503,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10b-11": {
     "practiceCard": "linear-recurrence",
-    "insight": "With u4 = x: u6 is 5x + 18.",
+    "insight": "Name the unknown term in between, and the rule gives the next two terms with it.",
     "check": "9, 22, 53, 128.",
     "diagnostic": {
       "question": "Which step in naming u4 needs practice?",
@@ -495533,7 +495533,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10b-12": {
     "practiceCard": "estimating-answers",
-    "insight": "4450000 steps.",
+    "insight": "Each flip of the counter stands for 100000 steps, so find all the steps first and then the miles.",
     "check": "2472 · 1800 = 4449600.",
     "diagnostic": {
       "question": "Which step in finding the steps needs practice?",
@@ -495597,7 +495597,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10b-14": {
     "practiceCard": "special-right-triangles",
-    "insight": "A is (5, 2.887); the turn gives (-2.887, 5).",
+    "insight": "A quarter turn to the left sends (x, y) to (-y, x).",
     "check": "5/1.732 = 2.887 = 5 · 1.732/3.",
     "diagnostic": {
       "question": "Which step in finding A needs practice?",
@@ -495727,7 +495727,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10b-18": {
     "practiceCard": "work-rates",
-    "insight": "5 hours: 5/9 + 5/10 of it less 50.",
+    "insight": "Add what both lay in an hour and take off the 10 bricks; five such hours make the whole chimney.",
     "check": "100 + 90 - 10 = 180 an hour.",
     "diagnostic": {
       "question": "Which step in writing the hourly work needs practice?",
@@ -495864,7 +495864,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-10b-23": {
     "practiceCard": "sfft",
-    "insight": "(a - 4)(b - 4) = 8.",
+    "insight": "The painted part is half the floor, and that equation factors after a constant is added.",
     "check": "3 · 10 = 30 of 60; 4 · 6 = 24 of 48.",
     "diagnostic": {
       "question": "Which step in writing the areas needs practice?",
@@ -495966,7 +495966,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2008-amc-12a-2": {
-    "insight": "The sum is 7/6.",
+    "insight": "Add the fractions first, and only then turn the result over.",
     "check": "7/6 · 6/7 = 1.",
     "diagnostic": {
       "question": "Which step in adding needs practice?",
@@ -495995,7 +495995,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-12a-8": {
     "practiceCard": "cube",
-    "insight": "Edge root 2.",
+    "insight": "Twice the surface means twice each face, so the edge grows only by the root of 2.",
     "check": "1.414^3 = 2.828.",
     "diagnostic": {
       "question": "Which step in finding the edge needs practice?",
@@ -496062,7 +496062,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2008-amc-12a-12": {
-    "insight": "x + 1 from 0 to 2; 1 - f from 0 to 1.",
+    "insight": "The shift by 1 moves only the domain, and 1 - f turns only the range around.",
     "check": "x = -1 and x = 1 work.",
     "diagnostic": {
       "question": "Which step in finding the domain needs practice?",
@@ -496091,7 +496091,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-12a-14": {
     "practiceCard": "abs-value-relations",
-    "insight": "Diagonals 2 and 3.",
+    "insight": "The absolute values describe a rhombus, and each diagonal follows by making the other part zero.",
     "check": "2 · 3/2.",
     "diagnostic": {
       "question": "Which step in finding the corners needs practice?",
@@ -496126,7 +496126,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-12a-16": {
     "practiceCard": "log-rules",
-    "insight": "A = 2B: 13B, 22B, 31B.",
+    "insight": "Write the three logs with log a and log b; the equal differences then give log a in terms of log b.",
     "check": "13 + 99.",
     "diagnostic": {
       "question": "Which step in writing with A and B needs practice?",
@@ -496161,7 +496161,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-12a-17": {
     "practiceCard": "casework-method",
-    "insight": "Only 3 mod 4 works.",
+    "insight": "The next three terms depend only on the remainder by 4, so check the four cases.",
     "check": "3, 7, ..., 2007: 502.",
     "diagnostic": {
       "question": "Which step in splitting even and odd needs practice?",
@@ -496196,7 +496196,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-12a-18": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "The squares are 19, 6 and 30.",
+    "insight": "Each side is the hypotenuse of a right triangle at the origin, which gives the sums of two squares each.",
     "check": "19 + 6 = 25, 6 + 30 = 36, 30 + 19 = 49.",
     "diagnostic": {
       "question": "Which step in writing three equations needs practice?",
@@ -496341,7 +496341,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-12a-23": {
     "practiceCard": "binomial-theorem",
-    "insight": "It is (z + i)^4 = 1 + i: a square.",
+    "insight": "The coefficients 1, 4, 6, 4 show a fourth power of z + i, whose roots form a square.",
     "check": "2 · 1.1892 = 2.378.",
     "diagnostic": {
       "question": "Which step in seeing the fourth power needs practice?",
@@ -496450,7 +496450,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-12b-4": {
     "practiceCard": "circle-basics",
-    "insight": "105 of 360.",
+    "insight": "The angle of the sector is what the two given angles leave of the straight line.",
     "check": "30 + 105 + 45 = 180.",
     "diagnostic": {
       "question": "Which step in finding the angle needs practice?",
@@ -496544,7 +496544,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-12b-14": {
     "practiceCard": "circle-basics",
-    "insight": "4 log b = 4 pi log a.",
+    "insight": "Circumference is 2π times radius, and the exponents come out of the logs as factors.",
     "check": "a = 10: radius 2, b = 10^pi.",
     "diagnostic": {
       "question": "Which step in writing the circumference needs practice?",
@@ -496652,7 +496652,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-12b-18": {
     "practiceCard": "triangle-13-14-15",
-    "insight": "Cut through E: a triangle 13, 14, 15.",
+    "insight": "Cut through E straight across the base: the section is a triangle whose three sides are known.",
     "check": "196 · 12/3.",
     "diagnostic": {
       "question": "Which step in finding both face heights needs practice?",
@@ -496790,7 +496790,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-12b-23": {
     "practiceCard": "product-of-divisors",
-    "insight": "Divisors pair up to 10^n.",
+    "insight": "The divisors pair up with the product 10^n, so the logs of each pair add to n.",
     "check": "11 · 144/2 = 792.",
     "diagnostic": {
       "question": "Which step in pairing the divisors needs practice?",
@@ -496826,7 +496826,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-amc-12b-24": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "Sides 2/3, 4/3, 6/3, ...",
+    "insight": "Each apex lies on the curve, which ties a triangle's side to the sides before it, and the sides grow evenly.",
     "check": "17 · 18/3 = 102; 16 · 17/3 = 90.7.",
     "diagnostic": {
       "question": "Which step in finding the first side needs practice?",
@@ -496896,7 +496896,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-aime-i-1": {
     "practiceCard": "setting-up-proportions",
-    "insight": "60 of 100 become 58 percent.",
+    "insight": "The number of girls doesn't change, so their new percent gives the new total.",
     "check": "348 of 600; 232 + 20.",
     "diagnostic": {
       "question": "Which step in writing the counts needs practice?",
@@ -497076,7 +497076,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-aime-i-6": {
     "practiceCard": "modular-basics",
-    "insight": "Row n has the entries 2^(n-1)(n + 2k - 2).",
+    "insight": "Each entry is a power of 2 times an odd or even factor that grows evenly, so only that factor can hold 67.",
     "check": "Odd rows 1, 3, ..., 33.",
     "diagnostic": {
       "question": "Which step in finding the pattern needs practice?",
@@ -497372,7 +497372,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-aime-i-14": {
     "practiceCard": "triangle-similarity",
-    "insight": "With s = 9/OC: BP^2 = 405 + 162s - 243s^2.",
+    "insight": "The right triangles at P and T are similar, so BP depends on OC alone and becomes a quadratic.",
     "check": "s = 1/3: 405 + 54 - 27.",
     "diagnostic": {
       "question": "Which step in choosing one unknown needs practice?",
@@ -497690,7 +497690,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-aime-ii-8": {
     "practiceCard": "product-sum",
-    "insight": "It is sin(n(n + 1)a): 1004 must divide n(n + 1).",
+    "insight": "Each term splits into a difference of two sines, and the sum telescopes to a single sine.",
     "check": "251 · 252 = 1004 · 63.",
     "diagnostic": {
       "question": "Which step in using the product rule needs practice?",
@@ -497957,7 +497957,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-1": {
     "practiceCard": "averages-to-totals",
-    "insight": "60 hours are needed.",
+    "insight": "The average fixes the total number of hours, so the last week fills up what is missing.",
     "check": "48 + 12.",
     "diagnostic": {
       "question": "Which step in finding the total needs practice?",
@@ -497987,7 +497987,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-2": {
     "practiceCard": "reading-graphs",
-    "insight": "250 to 100.",
+    "insight": "Read the two bars and put them in the order in which the question names them.",
     "check": "2.5.",
     "diagnostic": {
       "question": "Which step in reading both bars needs practice?",
@@ -498017,7 +498017,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-3": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "250 = 2 · 5^3.",
+    "insight": "Break 250 into prime factors; the two smallest different primes are then in plain sight.",
     "check": "2 + 5.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -498047,7 +498047,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-4": {
     "practiceCard": "constructive-counting",
-    "insight": "6 in, 5 out.",
+    "insight": "The way out must differ from the way in, so there is one choice less.",
     "check": "30.",
     "diagnostic": {
       "question": "Which step in counting the ways in needs practice?",
@@ -498076,7 +498076,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2007-amc-8-5": {
-    "insight": "400 are missing, 16 a week.",
+    "insight": "Take the gifts off the price first, then divide by what one week brings.",
     "check": "25 · 16.",
     "diagnostic": {
       "question": "Which step in adding the gifts needs practice?",
@@ -498105,7 +498105,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-6": {
     "practiceCard": "percent-change",
-    "insight": "34 of 41.",
+    "insight": "The percent of a decrease compares the drop with the old price.",
     "check": "41 · 0.8 = 32.8.",
     "diagnostic": {
       "question": "Which step in finding the drop needs practice?",
@@ -498135,7 +498135,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-7": {
     "practiceCard": "averages-to-totals",
-    "insight": "150 - 18 = 132 for four.",
+    "insight": "Work with the sum of the ages; the one who leaves takes only their own age away.",
     "check": "4 · 33.",
     "diagnostic": {
       "question": "Which step in finding the total needs practice?",
@@ -498165,7 +498165,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-8": {
     "practiceCard": "triangle-area-standard",
-    "insight": "BE = 3 and EC = 3.",
+    "insight": "BE cuts the trapezoid into a square and a right triangle, so EC is what the square leaves of DC.",
     "check": "9 + 4.5 = 13.5 = 9 · 3/2.",
     "diagnostic": {
       "question": "Which step in finding EC needs practice?",
@@ -498233,7 +498233,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-10": {
     "practiceCard": "sum-of-divisors",
-    "insight": "11 gives 12, and 12 gives 28.",
+    "insight": "Work from the inside: the first result goes into the box again.",
     "check": "1 + 2 + 3 + 4 + 6 + 12.",
     "diagnostic": {
       "question": "Which step in finding the first value needs practice?",
@@ -498328,7 +498328,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-13": {
     "practiceCard": "pie",
-    "insight": "Both together are 2007 + 1001.",
+    "insight": "The two sets together count the shared elements twice, so add them once to the union and halve.",
     "check": "503 + 1001 + 503 = 2007.",
     "diagnostic": {
       "question": "Which step in writing the union needs practice?",
@@ -498358,7 +498358,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-14": {
     "practiceCard": "triangle-area-standard",
-    "insight": "Height 5, half base 12.",
+    "insight": "The height to the base cuts it in half and makes two equal right triangles.",
     "check": "5, 12, 13.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
@@ -498452,7 +498452,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-17": {
     "practiceCard": "weighted-average",
-    "insight": "14 of 35 liters.",
+    "insight": "The added liters raise both the yellow part and the whole.",
     "check": "9 + 5 = 14.",
     "diagnostic": {
       "question": "Which step in finding the yellow needs practice?",
@@ -498545,7 +498545,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2007-amc-8-20": {
-    "insight": "40 before, 48 in all.",
+    "insight": "The wins before and after are tied by the percents, so write both with the number of earlier games.",
     "check": "18 + 6 = 24 of 48.",
     "diagnostic": {
       "question": "Which step in writing the wins needs practice?",
@@ -498574,7 +498574,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-21": {
     "practiceCard": "drawing-without-replacement",
-    "insight": "Fix a card: 3 + 1 of 7 win.",
+    "insight": "Fix the first card and count which of the other seven match its color or its letter.",
     "check": "16/28.",
     "diagnostic": {
       "question": "Which step in fixing the first card needs practice?",
@@ -498637,7 +498637,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-23": {
     "practiceCard": "shoelace-formula",
-    "insight": "Four blades of 1.5.",
+    "insight": "The four blades are equal, so find one of them from its grid points.",
     "check": "4 · 1.5.",
     "diagnostic": {
       "question": "Which step in finding one blade needs practice?",
@@ -498702,7 +498702,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-8-25": {
     "practiceCard": "geometric-probability",
-    "insight": "Value 1: 7/12, value 2: 5/12.",
+    "insight": "An odd sum needs one odd and one even value, in either order; the areas give their chances.",
     "check": "2 · 35/144.",
     "diagnostic": {
       "question": "Which step in finding the areas needs practice?",
@@ -498737,7 +498737,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-1": {
     "practiceCard": "percent-change",
-    "insight": "60 and 70.",
+    "insight": "A discount of 25% leaves 75% to pay, so find each bill with the part that is paid.",
     "check": "70 - 60.",
     "diagnostic": {
       "question": "Which step in finding both costs needs practice?",
@@ -498767,7 +498767,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-2": {
     "practiceCard": "defined-operation",
-    "insight": "8 over -16.",
+    "insight": "Work out the top and the bottom separately, each with its own rule.",
     "check": "-1/2.",
     "diagnostic": {
       "question": "Which step in using both rules needs practice?",
@@ -498797,7 +498797,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-3": {
     "practiceCard": "prism-pyramid-volumes",
-    "insight": "8000 over the whole base 4000.",
+    "insight": "The water rises by the brick's volume spread over the whole base.",
     "check": "2 · 4000.",
     "diagnostic": {
       "question": "Which step in finding the brick needs practice?",
@@ -498826,7 +498826,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2007-amc-10a-4": {
-    "insight": "1 and 3.",
+    "insight": "The next odd number is 2 more, and it is also 3 times the smaller one.",
     "check": "3 = 3 · 1.",
     "diagnostic": {
       "question": "Which step in writing both needs practice?",
@@ -498855,7 +498855,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-5": {
     "practiceCard": "linear-elimination",
-    "insight": "Pencil 9, notebook 44.",
+    "insight": "Two purchases give two equations, and eliminating one price finds the other.",
     "check": "63 + 352 = 415; 45 + 132 = 177.",
     "diagnostic": {
       "question": "Which step in removing one unknown needs practice?",
@@ -498889,7 +498889,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-6": {
     "practiceCard": "percent-change",
-    "insight": "Only 6 of 60 is 10 percent.",
+    "insight": "The percent compares the growth with the year before, so divide each increase by the earlier number.",
     "check": "7/78 = 0.0897.",
     "diagnostic": {
       "question": "Which step in finding the increases needs practice?",
@@ -498919,7 +498919,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-7": {
     "practiceCard": "percent-change",
-    "insight": "28 percent in all.",
+    "insight": "The second tax is taken from the money left after the first one, so add the two parts of the whole.",
     "check": "7500 + 3000.",
     "diagnostic": {
       "question": "Which step in following 100 needs practice?",
@@ -498949,7 +498949,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-8": {
     "practiceCard": "angle-chasing",
-    "insight": "70 minus 20.",
+    "insight": "The angle at A is the difference of the base angles of the two isosceles triangles.",
     "check": "50 + 20 = 70.",
     "diagnostic": {
       "question": "Which step in finding the base angles needs practice?",
@@ -498979,7 +498979,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-9": {
     "practiceCard": "exponent-laws",
-    "insight": "Exponents: a = 4b + 8 and a = 3b + 3.",
+    "insight": "Write both sides of each equation with the same base and compare the exponents.",
     "check": "4(-5) + 8 = -12 = 3(-5) + 3.",
     "diagnostic": {
       "question": "Which step in using the same base needs practice?",
@@ -499073,7 +499073,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-12": {
     "practiceCard": "complementary-counting",
-    "insight": "64 minus 2.",
+    "insight": "Each tourist chooses one of two guides; remove the two choices that leave a guide alone.",
     "check": "6 + 15 + 20 + 15 + 6.",
     "diagnostic": {
       "question": "Which step in counting the choices needs practice?",
@@ -499137,7 +499137,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-14": {
     "practiceCard": "thales-theorem",
-    "insight": "The long side is 6.",
+    "insight": "A 3-4-5 triangle has a right angle, so its longest side is the diameter.",
     "check": "3.6 · 4.8/2 = 8.64.",
     "diagnostic": {
       "question": "Which step in finding the long side needs practice?",
@@ -499241,7 +499241,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-17": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "75 needs 9 · 5 more.",
+    "insight": "In a cube every prime has an exponent divisible by 3, so fill up the exponents of 75.",
     "check": "3375 = 15^3.",
     "diagnostic": {
       "question": "Which step in factoring 75 needs practice?",
@@ -499275,7 +499275,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-18": {
     "practiceCard": "shoelace-formula",
-    "insight": "M is (6.4, 4.8).",
+    "insight": "Put the figure on coordinates; M is the crossing of two lines, and the corners give the area.",
     "check": "8 + 9.6 = 17.6.",
     "diagnostic": {
       "question": "Which step in placing the figure needs practice?",
@@ -499343,7 +499343,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-20": {
     "practiceCard": "reciprocal-power-sums",
-    "insight": "4, 14, 194.",
+    "insight": "Squaring a + 1/a gives a^2 + 1/a^2 plus 2, so squaring twice reaches the fourth powers.",
     "check": "a = 3.732: 193.99 + 0.005.",
     "diagnostic": {
       "question": "Which step in squaring needs practice?",
@@ -499441,7 +499441,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-23": {
     "practiceCard": "difference-of-squares",
-    "insight": "Both factors even: 4 pairs.",
+    "insight": "The two factors m - n and m + n are both even or both odd, and here they must be even.",
     "check": "25^2 - 23^2, 14^2 - 10^2, 11^2 - 5^2, 10^2 - 2^2.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -499507,7 +499507,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10a-25": {
     "practiceCard": "digit-sum-carries",
-    "insight": "Multiples of 3 near 2007.",
+    "insight": "A number and its digit sum leave the same remainder by 9, so n must be a multiple of 3 close to 2007.",
     "check": "1977 + 24 + 6; 1980 + 18 + 9; 1983 + 21 + 3; 2001 + 3 + 3.",
     "diagnostic": {
       "question": "Which step in limiting n needs practice?",
@@ -499541,7 +499541,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2007-amc-10b-1": {
-    "insight": "292 each.",
+    "insight": "Find the wall area of one room, take off the openings, and multiply by the number of rooms.",
     "check": "352 - 60.",
     "diagnostic": {
       "question": "Which step in finding one room needs practice?",
@@ -499574,7 +499574,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10b-2": {
     "practiceCard": "defined-operation",
-    "insight": "40 - 24.",
+    "insight": "The operation isn't symmetric, so work out each bracket with the second number as the multiplier.",
     "check": "16.",
     "diagnostic": {
       "question": "Which step in using the rule needs practice?",
@@ -499604,7 +499604,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10b-3": {
     "practiceCard": "average-speed",
-    "insight": "10 gallons for 240 miles.",
+    "insight": "Averages of miles per gallon need all the miles over all the gallons.",
     "check": "4 + 6.",
     "diagnostic": {
       "question": "Which step in finding the gallons needs practice?",
@@ -499694,7 +499694,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10b-6": {
     "practiceCard": "scoring-rules",
-    "insight": "95.5 are left for 6 each.",
+    "insight": "Take the points for the blanks off the goal, and the rest must come from right answers at 6 points.",
     "check": "96 + 4.5 = 100.5.",
     "diagnostic": {
       "question": "Which step in counting the blanks needs practice?",
@@ -499848,7 +499848,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10b-11": {
     "practiceCard": "circumradius-area",
-    "insight": "Radius 9 over 4 root 2.",
+    "insight": "The height gives the area, and the area with the three sides gives the radius of the circle.",
     "check": "1.591^2 = 2.531 = 81/32.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
@@ -499882,7 +499882,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10b-12": {
     "practiceCard": "age-problems",
-    "insight": "The children lose 3N, Tom N.",
+    "insight": "Going back N years takes N from Tom but 3N from the three children together.",
     "check": "T = 5, N = 1: 4 = 2 · 2.",
     "diagnostic": {
       "question": "Which step in going back N years needs practice?",
@@ -499976,7 +499976,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10b-15": {
     "practiceCard": "polygon-angle-sums",
-    "insight": "A, A/2, A/3, A/4 add to 25/12 of A.",
+    "insight": "Write all four angles as parts of A; together they make 360 degrees.",
     "check": "172.8 + 86.4 + 57.6 + 43.2 = 360.",
     "diagnostic": {
       "question": "Which step in writing all with A needs practice?",
@@ -500071,7 +500071,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10b-18": {
     "practiceCard": "tangent-circles",
-    "insight": "Diagonal 2 + 2r is r times 2 root 2.",
+    "insight": "The large centers form a square whose diagonal runs through the small circle.",
     "check": "r = 2.414: 3.414 · 1.414 = 4.828.",
     "diagnostic": {
       "question": "Which step in drawing the centers needs practice?",
@@ -500106,7 +500106,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10b-19": {
     "practiceCard": "modular-basics",
-    "insight": "Each column twice, rows 1, 2, 1, 2, 3, 4.",
+    "insight": "Only the remainders count, so find how often the wheel gives each column and each row.",
     "check": "18 of 36.",
     "diagnostic": {
       "question": "Which step in finding the remainders needs practice?",
@@ -500204,7 +500204,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10b-22": {
     "practiceCard": "expected-value",
-    "insight": "6, 1 and 9 of 16.",
+    "insight": "Find the chance of no, one and two hits, then weigh each payment with its chance.",
     "check": "6 + 2 - 9 = -1.",
     "diagnostic": {
       "question": "Which step in counting the 16 results needs practice?",
@@ -500298,7 +500298,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-10b-25": {
     "practiceCard": "divisibility-rules",
-    "insight": "b = 3 and a divides 14.",
+    "insight": "Since a and b share no factor, a must divide 14 and b must divide 9.",
     "check": "1/3 + 14/3 = 5.",
     "diagnostic": {
       "question": "Which step in writing one fraction needs practice?",
@@ -500332,7 +500332,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-12a-4": {
     "practiceCard": "time-per-leg",
-    "insight": "14 miles in 2 hours.",
+    "insight": "Average speed is all the miles over all the time, not the mean of the two speeds.",
     "check": "8 + 6.",
     "diagnostic": {
       "question": "Which step in finding both distances needs practice?",
@@ -500460,7 +500460,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-12a-14": {
     "practiceCard": "factor-pair-counting",
-    "insight": "The factors are 1, -1, 3, -3, 5.",
+    "insight": "Five different whole numbers with the product 45 leave only one choice of factors.",
     "check": "5, 7, 3, 9, 1 add to 25.",
     "diagnostic": {
       "question": "Which step in finding five factors needs practice?",
@@ -500494,7 +500494,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-12a-15": {
     "practiceCard": "mean-median-mode",
-    "insight": "The middle is 6, n or 9.",
+    "insight": "The median depends on where n falls, so treat the three cases apart.",
     "check": "2, 7, 17: averages 6, 7, 9.",
     "diagnostic": {
       "question": "Which step in splitting by n needs practice?",
@@ -500563,7 +500563,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-12a-17": {
     "practiceCard": "square-and-add",
-    "insight": "2 + 2 cos(a - b) = 8/3.",
+    "insight": "Square both equations and add them; the squares give 2 and the mixed terms give 2 cos(a - b).",
     "check": "2 · (4/3).",
     "diagnostic": {
       "question": "Which step in squaring needs practice?",
@@ -500599,7 +500599,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-12a-18": {
     "practiceCard": "conjugate-root-theorems",
-    "insight": "f(1) - 1 with (x^2 + 4)(x^2 - 4x + 5).",
+    "insight": "Real coefficients bring the conjugate roots too, and the coefficients add to f(1).",
     "check": "5 · 2 - 1.",
     "diagnostic": {
       "question": "Which step in finding the other zeros needs practice?",
@@ -500668,7 +500668,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-12a-20": {
     "practiceCard": "regular-octagon",
-    "insight": "The cut edges are 1 - 0.7071.",
+    "insight": "The octagon's side and two cut legs make the edge of 1, and each corner is a small pyramid with those legs.",
     "check": "8/6 · 0.0251 = 0.0335.",
     "diagnostic": {
       "question": "Which step in finding the cut edge needs practice?",
@@ -500738,7 +500738,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-12a-23": {
     "practiceCard": "log-rules",
-    "insight": "Side 6: t = 3 and log of 3 is 6.",
+    "insight": "The side is parallel to the x-axis, so A and B have equal heights, which makes one x the square of the other.",
     "check": "a = 1.2009: a^6 = 3.",
     "diagnostic": {
       "question": "Which step in placing B needs practice?",
@@ -500814,7 +500814,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-12a-25": {
     "practiceCard": "recursive-counting",
-    "insight": "s(n) = s(n - 1) + s(n - 3).",
+    "insight": "Split the sets by whether they contain the largest number; if they do, the next two are left out.",
     "check": "60 + 28 = 88, 88 + 41 = 129.",
     "diagnostic": {
       "question": "Which step in looking at the last number needs practice?",
@@ -500848,7 +500848,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-12b-4": {
     "practiceCard": "setting-up-proportions",
-    "insight": "18 bananas, 12 apples, 8 oranges.",
+    "insight": "Go from bananas to apples and from apples to oranges, one exchange at a time.",
     "check": "6 · 2 and 2 · 4.",
     "diagnostic": {
       "question": "Which step in changing to apples needs practice?",
@@ -500877,7 +500877,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2007-amc-12b-6": {
-    "insight": "Each crawls 9.",
+    "insight": "Equal speeds mean that each bug has gone half of the perimeter when they meet.",
     "check": "5 + 4 = 7 + 2.",
     "diagnostic": {
       "question": "Which step in finding half the way around needs practice?",
@@ -500906,7 +500906,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-12b-9": {
     "practiceCard": "functional-substitution",
-    "insight": "Use x = 2.",
+    "insight": "Find the x for which 3x - 1 is 5, and use it on the right side.",
     "check": "4 + 2 + 1.",
     "diagnostic": {
       "question": "Which step in finding the right x needs practice?",
@@ -501103,7 +501103,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-12b-19": {
     "practiceCard": "prism-pyramid-volumes",
-    "insight": "Rim 6, height 6 sin B.",
+    "insight": "The sides that are not taped become the rims, and the rhombus's height becomes the cylinder's height.",
     "check": "9/pi · 6 · pi/9 = 6.",
     "diagnostic": {
       "question": "Which step in finding rim and height needs practice?",
@@ -501137,7 +501137,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-12b-20": {
     "practiceCard": "parallelogram-area",
-    "insight": "The ratio 4 gives d = 3c; then 2c^2 = 9|a - b|.",
+    "insight": "Each area is the squared gap of the lines over the difference of the slopes, so their ratio compares the gaps.",
     "check": "36/2 = 18, 144/2 = 72.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -501244,7 +501244,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-amc-12b-23": {
     "practiceCard": "sfft",
-    "insight": "(a - 12)(b - 12) = 72.",
+    "insight": "Set the area equal to 3 times the perimeter, remove the hypotenuse, and factor what is left in the two legs.",
     "check": "18, 24, 30: area 216 = 3 · 72.",
     "diagnostic": {
       "question": "Which step in writing the equation needs practice?",
@@ -501385,7 +501385,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-aime-i-3": {
     "practiceCard": "complex-basics",
-    "insight": "18b = 243b - b^3.",
+    "insight": "Expand both powers and compare only their imaginary parts.",
     "check": "270 = 3645 - 3375.",
     "diagnostic": {
       "question": "Which step in expanding needs practice?",
@@ -501750,7 +501750,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-aime-i-15": {
     "practiceCard": "triangle-similarity",
-    "insight": "Similar corner triangles give y(x - y) = 10.",
+    "insight": "The 60 degrees at E, A and C make two similar triangles in the corners.",
     "check": "231^2 - 20 · 2223 = 8901 = 9 · 989.",
     "diagnostic": {
       "question": "Which step in seeing the similar triangles needs practice?",
@@ -501823,7 +501823,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-aime-ii-2": {
     "practiceCard": "number-of-divisors",
-    "insight": "Take a out: a(1 + x + y) = 100.",
+    "insight": "Since a divides all three numbers, take it out and let it run through the divisors of 100.",
     "check": "2 + 3 + 8 + 18 + 23 + 48 + 98 = 200.",
     "diagnostic": {
       "question": "Which step in taking out the factor needs practice?",
@@ -501928,7 +501928,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-aime-ii-7": {
     "practiceCard": "floor-basics",
-    "insight": "There are 3k + 4 multiples, so k = 22.",
+    "insight": "The cube root has the whole part k from k^3 up to the next cube; count the multiples of k there.",
     "check": "484 + 66 + 3 = 553.",
     "diagnostic": {
       "question": "Which step in counting multiples in the block needs practice?",
@@ -502181,7 +502181,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-aime-ii-14": {
     "practiceCard": "functional-substitution",
-    "insight": "f(x) = (x^2 + 1)^2.",
+    "insight": "Each root of f leads to another root, which forces all roots to be i or -i, so f is a power of x^2 + 1.",
     "check": "25 + 100 = 125.",
     "diagnostic": {
       "question": "Which step in finding a polynomial that fits needs practice?",
@@ -502259,7 +502259,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-8-1": {
     "practiceCard": "estimating-answers",
-    "insight": "2, 5 and 10 dollars.",
+    "insight": "Each price is close to a whole dollar, so round first and then add.",
     "check": "1.98 + 5.04 + 9.89 = 16.91.",
     "diagnostic": {
       "question": "Which step in rounding first needs practice?",
@@ -502312,7 +502312,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2006-amc-8-3": {
-    "insight": "2.5 minutes, then 2.",
+    "insight": "Compare the minutes for a single lap, before and now.",
     "check": "25/10 - 24/12.",
     "diagnostic": {
       "question": "Which step in finding the time for one lap needs practice?",
@@ -502429,7 +502429,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-8-7": {
     "practiceCard": "circle-basics",
-    "insight": "Radii 3.14, 4, 3.",
+    "insight": "Turn each given measure into a radius before comparing.",
     "check": "2 · 4 · pi and 3^2 · pi.",
     "diagnostic": {
       "question": "Which step in finding each radius needs practice?",
@@ -502459,7 +502459,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-8-8": {
     "practiceCard": "reading-graphs",
-    "insight": "78 of 104 males.",
+    "insight": "Fill in the row of the males from the totals; the percent is taken of males only.",
     "check": "78/104 = 3/4.",
     "diagnostic": {
       "question": "Which step in filling in the table needs practice?",
@@ -502489,7 +502489,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-8-9": {
     "practiceCard": "telescoping",
-    "insight": "All cancels except 2006 and 2.",
+    "insight": "Each top cancels the bottom of the next fraction, so only the ends stay.",
     "check": "2006/2.",
     "diagnostic": {
       "question": "Which step in seeing what cancels needs practice?",
@@ -502549,7 +502549,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-8-11": {
     "practiceCard": "casework-method",
-    "insight": "Sums 1, 4, 9 and 16.",
+    "insight": "Two digits add to at most 18, so only a few squares are possible; list the numbers for each.",
     "check": "1 + 4 + 9 + 3.",
     "diagnostic": {
       "question": "Which step in listing the sums needs practice?",
@@ -502579,7 +502579,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-8-12": {
     "practiceCard": "weighted-average",
-    "insight": "50 of 60 problems.",
+    "insight": "Percents of tests with different lengths can't be averaged, so count the right answers.",
     "check": "7 + 16 + 27 = 50.",
     "diagnostic": {
       "question": "Which step in counting right answers needs practice?",
@@ -502609,7 +502609,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-8-13": {
     "practiceCard": "relative-motion",
-    "insight": "56 miles at 28 per hour.",
+    "insight": "First take off Cassie's head start; then the two speeds add.",
     "check": "2.5 · 12 + 2 · 16 = 62.",
     "diagnostic": {
       "question": "Which step in finding the distance at 9 needs practice?",
@@ -502815,7 +502815,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-8-20": {
     "practiceCard": "round-robin-tournaments",
-    "insight": "15 games, 15 wins.",
+    "insight": "Every game gives exactly one win, so all wins together equal the number of games.",
     "check": "4 + 3 + 2 + 2 + 2 + 2 = 15.",
     "diagnostic": {
       "question": "Which step in counting the games needs practice?",
@@ -502845,7 +502845,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-8-21": {
     "practiceCard": "prism-pyramid-volumes",
-    "insight": "1000 over 4000.",
+    "insight": "The water rises by the rock's volume spread over the base.",
     "check": "0.25 · 4000 = 1000.",
     "diagnostic": {
       "question": "Which step in seeing the extra layer needs practice?",
@@ -502909,7 +502909,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-8-23": {
     "practiceCard": "crt",
-    "insight": "28 is two short of 30.",
+    "insight": "List the numbers that leave 4 by 6 until one leaves 3 by 5.",
     "check": "28 = 4 · 6 + 4 = 5 · 5 + 3.",
     "diagnostic": {
       "question": "Which step in finding the number needs practice?",
@@ -503003,7 +503003,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2006-amc-10a-1": {
-    "insight": "15 and 16.",
+    "insight": "Find the cost of the sandwiches and of the sodas separately, then add.",
     "check": "31.",
     "diagnostic": {
       "question": "Which step in matching the prices needs practice?",
@@ -503028,7 +503028,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10a-2": {
     "practiceCard": "defined-operation",
-    "insight": "h^3 minus h^3 - h leaves h.",
+    "insight": "Work from the inside; the cubes cancel in the second step.",
     "check": "h = 2: 2 and 6 give 8 - 6 = 2.",
     "diagnostic": {
       "question": "Which step in working from the inside needs practice?",
@@ -503058,7 +503058,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10a-3": {
     "practiceCard": "setting-up-proportions",
-    "insight": "One part is 6 years.",
+    "insight": "Alice's 30 years are five equal parts, and Mary has three of them.",
     "check": "18 : 30 = 3 : 5.",
     "diagnostic": {
       "question": "Which step in finding one part needs practice?",
@@ -503088,7 +503088,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10a-4": {
     "practiceCard": "placing-digits-extremes",
-    "insight": "9:59.",
+    "insight": "The hour and the minutes can be made large separately, and a one-digit hour can beat a two-digit one.",
     "check": "9 + 5 + 9.",
     "diagnostic": {
       "question": "Which step in treating hours and minutes alone needs practice?",
@@ -503117,7 +503117,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2006-amc-10a-5": {
-    "insight": "Dave pays 7, Doug 3.",
+    "insight": "Find the price of a plain slice and of an anchovy slice, then add what each one ate.",
     "check": "7 + 3 = 10.",
     "diagnostic": {
       "question": "Which step in finding who ate what needs practice?",
@@ -503146,7 +503146,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10a-6": {
     "practiceCard": "exponent-laws",
-    "insight": "Take the seventh root: 49 x^2 = 14x.",
+    "insight": "Both exponents are multiples of 7, so take the seventh root of both sides.",
     "check": "14/49.",
     "diagnostic": {
       "question": "Which step in seeing the powers needs practice?",
@@ -503204,7 +503204,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10a-8": {
     "practiceCard": "vertex-form",
-    "insight": "The axis is x = 3: y = (x - 3)^2 + 2.",
+    "insight": "Equal heights at 2 and 4 put the axis in the middle, at 3.",
     "check": "4 - 12 + 11 = 3.",
     "diagnostic": {
       "question": "Which step in using the equal heights needs practice?",
@@ -503234,7 +503234,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10a-9": {
     "practiceCard": "arithmetic-series",
-    "insight": "Runs of 2, 3 and 5 numbers.",
+    "insight": "An odd number of terms has its middle as the mean, so look how 15 splits for each length.",
     "check": "7 + 8, 4 + 5 + 6, 1 + 2 + 3 + 4 + 5.",
     "diagnostic": {
       "question": "Which step in trying each length needs practice?",
@@ -503291,7 +503291,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2006-amc-10a-11": {
-    "insight": "2xy = 0: both axes.",
+    "insight": "Multiplying out leaves only 2xy = 0, so one of the two numbers must be zero.",
     "check": "(0, 5) and (5, 0) fit.",
     "diagnostic": {
       "question": "Which step in expanding needs practice?",
@@ -503351,7 +503351,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10a-13": {
     "practiceCard": "expected-value",
-    "insight": "Win 1 time in 12.",
+    "insight": "In a fair game the chance to win times the prize equals the stake.",
     "check": "60/12 = 5.",
     "diagnostic": {
       "question": "Which step in finding the chance to win needs practice?",
@@ -503441,7 +503441,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10a-16": {
     "practiceCard": "circle-in-angle",
-    "insight": "Centers 3 and 6 from A, height 8.",
+    "insight": "The centers and A lie on one line, and the radii 1 and 2 put the large center twice as far from A.",
     "check": "8 · 2.828 = 22.6.",
     "diagnostic": {
       "question": "Which step in drawing the axis needs practice?",
@@ -503476,7 +503476,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10a-17": {
     "practiceCard": "shoelace-formula",
-    "insight": "A tilted square with diagonals 1.",
+    "insight": "The four lines all have slopes 1 and -1, so they cut out a tilted square.",
     "check": "1 · 1/2.",
     "diagnostic": {
       "question": "Which step in placing the rectangle needs practice?",
@@ -503600,7 +503600,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10a-21": {
     "practiceCard": "complementary-counting",
-    "insight": "3584 have neither.",
+    "insight": "Count the numbers with neither digit and take them from all.",
     "check": "7 · 512.",
     "diagnostic": {
       "question": "Which step in counting the opposite needs practice?",
@@ -503630,7 +503630,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10a-22": {
     "practiceCard": "bezouts-identity",
-    "insight": "The greatest common divisor, 30.",
+    "insight": "All payments are multiples of the greatest common divisor, and that number itself can be paid with change.",
     "check": "10a + 7b = 1 has a = 5, b = -7.",
     "diagnostic": {
       "question": "Which step in seeing what can be reached needs practice?",
@@ -503726,7 +503726,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10a-25": {
     "practiceCard": "casework-method",
-    "insight": "18 good walks of 2187.",
+    "insight": "By symmetry the first two moves don't matter; count the ways to finish from there without a repeat.",
     "check": "3 · 2 · 3 = 18.",
     "diagnostic": {
       "question": "Which step in counting the walks needs practice?",
@@ -503760,7 +503760,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-1": {
     "practiceCard": "alternating-sum-grouping",
-    "insight": "Pairs of -1 and 1.",
+    "insight": "Neighboring terms cancel in pairs, and the number of terms is even.",
     "check": "1003 pairs.",
     "diagnostic": {
       "question": "Which step in pairing the terms needs practice?",
@@ -503790,7 +503790,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-2": {
     "practiceCard": "defined-operation",
-    "insight": "9 - 81.",
+    "insight": "Work out the inner operation first; each one is a difference of two squares.",
     "check": "(3 - 9)(3 + 9) = -72.",
     "diagnostic": {
       "question": "Which step in working from the inside needs practice?",
@@ -503821,7 +503821,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-3": {
     "practiceCard": "linear-elimination",
-    "insight": "(34 - 14)/2.",
+    "insight": "Take the winning margin off the total, and what remains splits equally.",
     "check": "10 + 24 = 34.",
     "diagnostic": {
       "question": "Which step in writing both facts needs practice?",
@@ -503851,7 +503851,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-4": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "9 - 1 to 1.",
+    "insight": "Three times the diameter means nine times the area, and red is one of those nine parts.",
     "check": "9 pi/4 - pi/4 = 2 pi.",
     "diagnostic": {
       "question": "Which step in comparing the circles needs practice?",
@@ -503880,7 +503880,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2006-amc-10b-5": {
-    "insight": "Side 5 is needed: 2 + 3.",
+    "insight": "The rectangles can't overlap, so in one direction their sides must fit beside each other.",
     "check": "6 + 12 = 18 fits in 25.",
     "diagnostic": {
       "question": "Which step in placing the rectangles needs practice?",
@@ -503969,7 +503969,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-8": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Radius squared is 40 + 10.",
+    "insight": "The center is the middle of the square's base, so the radius goes from there to a top corner.",
     "check": "50 pi/2.",
     "diagnostic": {
       "question": "Which step in drawing the radius needs practice?",
@@ -503999,7 +503999,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-9": {
     "practiceCard": "setting-up-proportions",
-    "insight": "411 in 600 grams.",
+    "insight": "Water has no calories but counts for the weight, so find the calories of the whole mixture first.",
     "check": "411/3.",
     "diagnostic": {
       "question": "Which step in counting the whole mix needs practice?",
@@ -504029,7 +504029,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-10": {
     "practiceCard": "triangle-inequality",
-    "insight": "a = 7: 7, 21, 15.",
+    "insight": "The triangle inequality limits the short side, and the perimeter grows with it.",
     "check": "7 + 15 = 22 is more than 21.",
     "diagnostic": {
       "question": "Which step in writing the sides needs practice?",
@@ -504059,7 +504059,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-11": {
     "practiceCard": "last-digit-patterns",
-    "insight": "Only 7!, 8! and 9! matter.",
+    "insight": "From 10! on every factorial ends in two zeros, so only the first three count.",
     "check": "40 + 20 + 80 = 140.",
     "diagnostic": {
       "question": "Which step in seeing where zeros start needs practice?",
@@ -504088,7 +504088,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2006-amc-10b-12": {
-    "insight": "a = 1/2 and b = 7/4.",
+    "insight": "The point lies on both lines, so its coordinates fit both equations.",
     "check": "1/2 + 7/4.",
     "diagnostic": {
       "question": "Which step in putting the point in needs practice?",
@@ -504117,7 +504117,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-13": {
     "practiceCard": "weighted-average",
-    "insight": "Joe has 2, JoAnn has 12/7.",
+    "insight": "Joe keeps all his cream, while JoAnn drinks a part of hers with the mixture.",
     "check": "2 · 7/12 = 7/6.",
     "diagnostic": {
       "question": "Which step in following the cream needs practice?",
@@ -504147,7 +504147,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-14": {
     "practiceCard": "vietas-quadratic",
-    "insight": "ab + 2 + 1/ab with ab = 2.",
+    "insight": "Multiply out the new product; it contains only ab, which the first equation gives.",
     "check": "2 + 2 + 0.5.",
     "diagnostic": {
       "question": "Which step in multiplying the new roots needs practice?",
@@ -504212,7 +504212,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-16": {
     "practiceCard": "calendar-problems",
-    "insight": "20 days of shift: 16 + 4.",
+    "insight": "A year moves the day by 1 and a leap day by 1 more; only the remainder by 7 counts.",
     "check": "20 = 2 · 7 + 6.",
     "diagnostic": {
       "question": "Which step in counting the shift needs practice?",
@@ -504370,7 +504370,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-21": {
     "practiceCard": "independent-events",
-    "insight": "56 of 441.",
+    "insight": "Face k has probability k/21, so add the products of the six pairs that make 7.",
     "check": "6 + 10 + 12 + 12 + 10 + 6 = 56.",
     "diagnostic": {
       "question": "Which step in weighing each face needs practice?",
@@ -504400,7 +504400,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-22": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "253 = 11 · 23.",
+    "insight": "The number of sandwiches times the cost of one is 253 cents, which has only two prime factors.",
     "check": "11 · (8 + 15) = 253.",
     "diagnostic": {
       "question": "Which step in factoring the cost needs practice?",
@@ -504504,7 +504504,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-10b-25": {
     "practiceCard": "divisibility-rules",
-    "insight": "Only 5 can be missing: 5544.",
+    "insight": "With 5 as an age the number would end in 0, so see whether that can work with the other ages.",
     "check": "5544 = 7 · 8 · 9 · 11.",
     "diagnostic": {
       "question": "Which step in trying an age as missing needs practice?",
@@ -504537,7 +504537,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2006-amc-12a-7": {
-    "insight": "Danielle is 10 and Mary 7.2.",
+    "insight": "Write Sally and Mary as parts of Danielle's age; the percents multiply.",
     "check": "10 + 6 + 7.2 = 23.2.",
     "diagnostic": {
       "question": "Which step in writing all with Danielle needs practice?",
@@ -504566,7 +504566,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12a-9": {
     "practiceCard": "coins-and-prices",
-    "insight": "7 cents and 3 cents.",
+    "insight": "Erasers add multiples of 3, so the remainder by 3 leaves few prices for the pencil.",
     "check": "91 + 9 = 100.",
     "diagnostic": {
       "question": "Which step in trying pencil prices needs practice?",
@@ -504596,7 +504596,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12a-13": {
     "practiceCard": "tangent-facts",
-    "insight": "Radii 1, 2, 3.",
+    "insight": "The sides are the sums of two radii each, so all three sides together are twice the sum of the radii.",
     "check": "1 + 2 = 3, 1 + 3 = 4, 2 + 3 = 5.",
     "diagnostic": {
       "question": "Which step in using the distances needs practice?",
@@ -504626,7 +504626,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12a-15": {
     "practiceCard": "reduction-identities",
-    "insight": "x at 3 pi/2, and then pi/6 more.",
+    "insight": "The cosine is zero at two places on the circle, and the choice of x decides how small z can be.",
     "check": "cos 300 degrees = 1/2.",
     "diagnostic": {
       "question": "Which step in choosing x needs practice?",
@@ -504656,7 +504656,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12a-17": {
     "practiceCard": "law-of-cosines",
-    "insight": "AF^2 = s^2 + root 2 · rs.",
+    "insight": "The tangent gives a right angle at F, and the triangle at D has an angle of 135 degrees.",
     "check": "s = 3, r = 5/3: 9 + 5 root 2.",
     "diagnostic": {
       "question": "Which step in finding AE needs practice?",
@@ -504760,7 +504760,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12a-21": {
     "practiceCard": "log-rules",
-    "insight": "Two disks: 49 and 4998.",
+    "insight": "Without the logs each condition becomes a circle after completing the squares.",
     "check": "50 - 1 and 5000 - 2.",
     "diagnostic": {
       "question": "Which step in removing the logs needs practice?",
@@ -504834,7 +504834,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12a-23": {
     "practiceCard": "binomial-theorem",
-    "insight": "((1 + x)/2) to the power 100.",
+    "insight": "Averaging neighbors again and again builds binomial coefficients, which sum to a single power.",
     "check": "1 + x = 2^(1/2).",
     "diagnostic": {
       "question": "Which step in trying short rows needs practice?",
@@ -504903,7 +504903,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12a-25": {
     "practiceCard": "non-adjacent-selection",
-    "insight": "Choose k from 16 - k, with gaps.",
+    "insight": "Choosing numbers without neighbors means placing them into gaps, so each size gives one binomial number.",
     "check": "15 + 78 + 165 + 126 + 21 = 405.",
     "diagnostic": {
       "question": "Which step in fixing the size needs practice?",
@@ -504936,7 +504936,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2006-amc-12b-4": {
-    "insight": "1.05 of 20.",
+    "insight": "Round each price up to a whole dollar and correct by one cent each.",
     "check": "20 - 18.95.",
     "diagnostic": {
       "question": "Which step in rounding the prices needs practice?",
@@ -504965,7 +504965,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12b-5": {
     "practiceCard": "relative-motion",
-    "insight": "2 miles per hour closer.",
+    "insight": "Both walk the same way, so the gap closes with the difference of the speeds.",
     "check": "1/2 hour.",
     "diagnostic": {
       "question": "Which step in looking at the gap needs practice?",
@@ -504995,7 +504995,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12b-7": {
     "practiceCard": "permutations-combinations",
-    "insight": "2 · 6.",
+    "insight": "Fill the driver's seat first, since only the parents can sit there; the other three sit anywhere.",
     "check": "24 ways in all, half of them with a parent driving.",
     "diagnostic": {
       "question": "Which step in starting with the driver needs practice?",
@@ -505025,7 +505025,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12b-9": {
     "practiceCard": "permutations-combinations",
-    "insight": "3 + 10 + 21.",
+    "insight": "Choose the even last digit first; the other two are any two smaller nonzero digits, in one fixed order.",
     "check": "Last digit 4: 12, 13, 23.",
     "diagnostic": {
       "question": "Which step in starting at the last digit needs practice?",
@@ -505055,7 +505055,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12b-12": {
     "practiceCard": "vertex-form",
-    "insight": "y = a(x - p)^2 + p with ap = -2.",
+    "insight": "With the vertex known, write the parabola in vertex form and put in the y-intercept.",
     "check": "p = 1: -2x^2 + 4x - 1.",
     "diagnostic": {
       "question": "Which step in using the vertex needs practice?",
@@ -505085,7 +505085,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12b-16": {
     "practiceCard": "regular-hexagon-area",
-    "insight": "Side squared is 50/3.",
+    "insight": "AC is a short diagonal of the hexagon, which is root 3 times the side.",
     "check": "1.5 · 50/3 = 25.",
     "diagnostic": {
       "question": "Which step in seeing what AC is needs practice?",
@@ -505115,7 +505115,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12b-18": {
     "practiceCard": "invariants-coloring",
-    "insight": "11 · 11 points.",
+    "insight": "After ten steps the sum of the coordinates is even, and every such point near enough can be reached.",
     "check": "1 + 8 + 16 + 24 + 32 + 40.",
     "diagnostic": {
       "question": "Which step in trying few steps needs practice?",
@@ -505183,7 +505183,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-amc-12b-21": {
     "practiceCard": "ellipse-properties",
-    "insight": "x + y = 2a and xy = 2 b^2.",
+    "insight": "The distances from a point of the ellipse to both foci add to 2a, and here they are the rectangle's sides.",
     "check": "2006/31.67 = 63.34, and 8 · 31.67 = 253.4.",
     "diagnostic": {
       "question": "Which step in using A on the ellipse needs practice?",
@@ -505329,7 +505329,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-i-1": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Three squares add up: 31^2.",
+    "insight": "The diagonal AC is shared by two right triangles, so the squares just add.",
     "check": "324 + 441 + 196 = 961.",
     "diagnostic": {
       "question": "Which step in using both right angles needs practice?",
@@ -505359,7 +505359,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-i-2": {
     "practiceCard": "complementary-counting",
-    "insight": "All sums from 4095 to 4995.",
+    "insight": "Every sum between the smallest and the largest can be reached by raising one element at a time.",
     "check": "55 to 955 for the ten left out.",
     "diagnostic": {
       "question": "Which step in looking at the ten left out needs practice?",
@@ -505463,7 +505463,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-i-5": {
     "practiceCard": "square-of-sum",
-    "insight": "ab = 52, ac = 234, bc = 72.",
+    "insight": "Square the sum with a, b and c and compare the numbers in front of each root.",
     "check": "13, 4, 18: 338 + 48 + 1620 = 2006.",
     "diagnostic": {
       "question": "Which step in squaring the form needs practice?",
@@ -505529,7 +505529,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-i-7": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "Areas 5 - 2a, 9 - 2a, 13 - 2a.",
+    "insight": "The angle cuts similar triangles off the lines, so the areas between lines grow by a fixed amount.",
     "check": "(34/3)/(1/36) = 408.",
     "diagnostic": {
       "question": "Which step in placing the corner of the angle needs practice?",
@@ -505563,7 +505563,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-i-8": {
     "practiceCard": "trig-area",
-    "insight": "K = 2 root(2006) cos y.",
+    "insight": "All rhombuses have the same side, and the last one has twice the angle, so its area has the factor 2 cos y.",
     "check": "89^2 = 7921, 90^2 = 8100, and 4 · 2006 = 8024.",
     "diagnostic": {
       "question": "Which step in finding T's angle needs practice?",
@@ -505598,7 +505598,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-i-9": {
     "practiceCard": "log-rules",
-    "insight": "2x + 11y = 1003.",
+    "insight": "Joining the logs turns the condition into an equation in the exponents of 2, and its whole solutions are counted.",
     "check": "y = 1: 496, y = 91: 1.",
     "diagnostic": {
       "question": "Which step in turning to powers of 2 needs practice?",
@@ -505701,7 +505701,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-i-12": {
     "practiceCard": "trigonometric-sums-products",
-    "insight": "a^3 + b^3 = (a + b)^3 means ab(a + b) = 0.",
+    "insight": "The right side is the cube of the sum of the two cosines, so one of three factors must be zero.",
     "check": "150 + 486 + 270 = 906.",
     "diagnostic": {
       "question": "Which step in seeing the sum needs practice?",
@@ -505735,7 +505735,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-i-13": {
     "practiceCard": "linear-recurrence",
-    "insight": "S = (n + 1) times 2^(n - 1).",
+    "insight": "The odd numbers give 1 each, and the even ones are twice the same problem one size smaller.",
     "check": "899: 900 · 2^898.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -505844,7 +505844,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-ii-2": {
     "practiceCard": "triangle-inequality",
-    "insight": "12, 75 and n: n from 7 to 899.",
+    "insight": "Adding logs multiplies the numbers, so the triangle inequality becomes bounds for n.",
     "check": "899 - 6.",
     "diagnostic": {
       "question": "Which step in writing the three conditions needs practice?",
@@ -505875,7 +505875,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-ii-3": {
     "practiceCard": "legendres-formula",
-    "insight": "97 - 48.",
+    "insight": "The product of the odd numbers is 200! without its even factors, so Legendre's formula counts the 3s.",
     "check": "33 + 11 + 4 + 1 = 49 odd multiples of 3, 9, 27 and 81.",
     "diagnostic": {
       "question": "Which step in counting only odd multiples needs practice?",
@@ -505940,7 +505940,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-ii-5": {
     "practiceCard": "basic-probability",
-    "insight": "1/6 - 2x^2 with x = 1/24.",
+    "insight": "In every sum of 7 the two faces are opposite, so the changes appear as (1/6 + x)(1/6 - x).",
     "check": "48/288 - 1/288.",
     "diagnostic": {
       "question": "Which step in naming the change needs practice?",
@@ -506040,7 +506040,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-ii-8": {
     "practiceCard": "burnsides-lemma",
-    "insight": "Center times corners: 6 · 56.",
+    "insight": "Only the three corners can be turned into each other, so choose the center's color apart from them.",
     "check": "6 + 30 + 20 = 56.",
     "diagnostic": {
       "question": "Which step in separating the middle needs practice?",
@@ -506144,7 +506144,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-ii-11": {
     "practiceCard": "telescoping",
-    "insight": "Twice the sum is a28 + a30.",
+    "insight": "Write each term as a difference of later ones; the sum then telescopes to a few last terms.",
     "check": "(6090307 + 20603361)/2 = 13346834.",
     "diagnostic": {
       "question": "Which step in finding sums for small n needs practice?",
@@ -506259,7 +506259,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-aime-ii-14": {
     "practiceCard": "constructive-counting",
-    "insight": "n must be a multiple of 63.",
+    "insight": "Each digit stands in each place equally often, so the sum is a multiple of 1/1 to 1/9 added up.",
     "check": "7129/2520, and 2520 = 40 · 63.",
     "diagnostic": {
       "question": "Which step in counting each digit needs practice?",
@@ -506330,7 +506330,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-8-1": {
     "practiceCard": "working-backwards",
-    "insight": "60, 30, 15.",
+    "insight": "Undo the wrong step to get the number itself, then do the right step.",
     "check": "60/4.",
     "diagnostic": {
       "question": "Which step in undoing the mistake needs practice?",
@@ -506360,7 +506360,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-8-2": {
     "practiceCard": "percent-change",
-    "insight": "A fifth of 12.50.",
+    "insight": "The saving is the sale's percent of the whole cost.",
     "check": "5 · 0.50.",
     "diagnostic": {
       "question": "Which step in finding the whole price needs practice?",
@@ -506419,7 +506419,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-amc-8-4": {
-    "insight": "24 around, so side 6.",
+    "insight": "The triangle's three sides give the square's whole perimeter, and a quarter of it is the side.",
     "check": "6.1 + 8.2 + 9.7 = 24.",
     "diagnostic": {
       "question": "Which step in finding the perimeter needs practice?",
@@ -506447,7 +506447,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-amc-8-5": {
-    "insight": "24, 24, 24, 12, 6.",
+    "insight": "Take as many of the largest packs as fit, then check that fewer packs can't work.",
     "check": "72 + 18 = 90.",
     "diagnostic": {
       "question": "Which step in starting with large packs needs practice?",
@@ -506475,7 +506475,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-amc-8-6": {
-    "insight": "d from 5 to 9.",
+    "insight": "Compare place by place; with d = 5 the last 5 still makes the number larger.",
     "check": "2.0055 is larger than 2.005.",
     "diagnostic": {
       "question": "Which step in comparing place by place needs practice?",
@@ -506504,7 +506504,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-8-7": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "1 south and 3/4 east.",
+    "insight": "Both walks south add up, so the trip is one right triangle.",
     "check": "3, 4, 5 quarters.",
     "diagnostic": {
       "question": "Which step in adding both south parts needs practice?",
@@ -506592,7 +506592,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-8-10": {
     "practiceCard": "time-per-leg",
-    "insight": "6 + 2.",
+    "insight": "Both halves have the same length, so three times the speed takes a third of the time.",
     "check": "6/3 = 2.",
     "diagnostic": {
       "question": "Which step in finding the second half's time needs practice?",
@@ -506652,7 +506652,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-8-12": {
     "practiceCard": "arithmetic-series",
-    "insight": "The middle day is 20.",
+    "insight": "Evenly spaced numbers have their mean in the middle, so the third day is a fifth of the total.",
     "check": "8 + 14 + 20 + 26 + 32 = 100.",
     "diagnostic": {
       "question": "Which step in finding the middle day needs practice?",
@@ -506716,7 +506716,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-8-14": {
     "practiceCard": "permutations-combinations",
-    "insight": "30 + 30 + 36.",
+    "insight": "Count the games inside a division and the games between the divisions separately.",
     "check": "12 · 16/2 = 96.",
     "diagnostic": {
       "question": "Which step in splitting the games needs practice?",
@@ -506837,7 +506837,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-8-18": {
     "practiceCard": "floor-multiples",
-    "insight": "76 less 7.",
+    "insight": "Count the multiples up to 999 and take off those with fewer than three digits.",
     "check": "13 · 8 = 104 and 13 · 76 = 988.",
     "diagnostic": {
       "question": "Which step in counting the multiples needs practice?",
@@ -506867,7 +506867,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-8-19": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "18 + 50 + 7 on the long side.",
+    "insight": "Two heights cut the long side into the short side and the legs of two right triangles.",
     "check": "30 + 50 + 25 + 75.",
     "diagnostic": {
       "question": "Which step in cutting off two triangles needs practice?",
@@ -506927,7 +506927,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-8-21": {
     "practiceCard": "permutations-combinations",
-    "insight": "20 less the two rows.",
+    "insight": "Any three dots make a triangle unless they lie in one row.",
     "check": "9 + 9.",
     "diagnostic": {
       "question": "Which step in counting all triples needs practice?",
@@ -506958,7 +506958,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-8-22": {
     "practiceCard": "setting-up-proportions",
-    "insight": "Price per unit: 20, 18.75 and 19.5.",
+    "insight": "Choose handy amounts and prices, then compare the price for one unit.",
     "check": "1.5/8 and 1.95/10.",
     "diagnostic": {
       "question": "Which step in choosing handy numbers needs practice?",
@@ -506993,7 +506993,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-8-23": {
     "practiceCard": "circle-basics",
-    "insight": "Radius 2, legs 4.",
+    "insight": "The center is the middle of the hypotenuse, so the radius is half of each leg.",
     "check": "4 · 4/2.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
@@ -507024,7 +507024,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-8-25": {
     "practiceCard": "circle-basics",
-    "insight": "Equal areas: pi r^2 = 4.",
+    "insight": "Adding the shared part to both equal regions shows that the circle and the square have equal areas.",
     "check": "r = 1.128.",
     "diagnostic": {
       "question": "Which step in adding the common part needs practice?",
@@ -507054,7 +507054,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-1": {
     "practiceCard": "percent-change",
-    "insight": "20 and 10.",
+    "insight": "Ten percent of a bill is a tenth, and twenty percent a fifth, so go from the tip back to the bill.",
     "check": "2/0.1 and 2/0.2.",
     "diagnostic": {
       "question": "Which step in finding one bill needs practice?",
@@ -507084,7 +507084,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-2": {
     "practiceCard": "defined-operation",
-    "insight": "-3, then 0.",
+    "insight": "Work out the inner bracket first; its value is the opposite of 3, so the next top is zero.",
     "check": "(-3 + 3)/(-3 - 3).",
     "diagnostic": {
       "question": "Which step in working from the inside needs practice?",
@@ -507113,7 +507113,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-amc-10a-3": {
-    "insight": "x = -2, so b = -4.",
+    "insight": "Solve the equation without b first, and put its solution into the other one.",
     "check": "-4 · -2 - 10 = -2.",
     "diagnostic": {
       "question": "Which step in solving the first one needs practice?",
@@ -507142,7 +507142,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-4": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "x^2 is 5 w^2, the area 2 w^2.",
+    "insight": "Write both sides with the width; the diagonal then gives its square.",
     "check": "2/5.",
     "diagnostic": {
       "question": "Which step in naming the width needs practice?",
@@ -507171,7 +507171,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-amc-10a-5": {
-    "insight": "13 paid apart, 12 together.",
+    "insight": "Every fifth window is free, so compare the free ones when buying apart and together.",
     "check": "15 - 3 = 12.",
     "diagnostic": {
       "question": "Which step in finding what each pays alone needs practice?",
@@ -507200,7 +507200,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-6": {
     "practiceCard": "averages-to-totals",
-    "insight": "600 + 600 over 50.",
+    "insight": "Turn both averages into totals and divide by all 50 numbers.",
     "check": "24 · 50 = 1200.",
     "diagnostic": {
       "question": "Which step in turning to totals needs practice?",
@@ -507259,7 +507259,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-8": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "A triangle with legs 1 and 7.",
+    "insight": "The four corner triangles are equal, so the long leg is the inner side plus the short leg.",
     "check": "1 + 49 = 50.",
     "diagnostic": {
       "question": "Which step in finding the right triangle needs practice?",
@@ -507293,7 +507293,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-9": {
     "practiceCard": "multiset-permutations",
-    "insight": "One of ten orders.",
+    "insight": "All places for the two O's are equally likely, and only one choice fits.",
     "check": "5!/(3! 2!) = 10.",
     "diagnostic": {
       "question": "Which step in counting the orders needs practice?",
@@ -507323,7 +507323,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-10": {
     "practiceCard": "quadratic-formula",
-    "insight": "a + 8 is 12 or -12.",
+    "insight": "One solution means that the discriminant is zero, and the square of a + 8 then has two roots.",
     "check": "4 - 20 = -16.",
     "diagnostic": {
       "question": "Which step in knowing when there is one solution needs practice?",
@@ -507383,7 +507383,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-12": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "Four sectors of 60 degrees.",
+    "insight": "Each triangle together with a neighboring arc piece makes a sector of 60 degrees.",
     "check": "4 · pi/6.",
     "diagnostic": {
       "question": "Which step in cutting it into sectors needs practice?",
@@ -507414,7 +507414,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-13": {
     "practiceCard": "exponent-laws",
-    "insight": "n from 5 to 129.",
+    "insight": "All exponents are multiples of 50, so take the 50th root everywhere.",
     "check": "129 - 4.",
     "diagnostic": {
       "question": "Which step in making the powers alike needs practice?",
@@ -507474,7 +507474,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-15": {
     "practiceCard": "number-of-divisors",
-    "insight": "Exponents 0, 3, 6 and 0, 3.",
+    "insight": "In a cube every prime has an exponent divisible by 3, so count those exponents in the product.",
     "check": "2^8 · 3^4 · 5^2 · 7.",
     "diagnostic": {
       "question": "Which step in factoring the product needs practice?",
@@ -507566,7 +507566,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-18": {
     "practiceCard": "conditional-probability",
-    "insight": "1/8 against 1/2.",
+    "insight": "B won the second game, so sort by who won the first and find A's chance of coming back in each case.",
     "check": "1/(1 + 4).",
     "diagnostic": {
       "question": "Which step in listing how A can win needs practice?",
@@ -507596,7 +507596,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-19": {
     "practiceCard": "special-right-triangles",
-    "insight": "Center at 1/2 + 0.707, top 0.707 more.",
+    "insight": "The tilted square rests with its lower sides on the corners of its neighbors, half an inch from the middle.",
     "check": "1.914.",
     "diagnostic": {
       "question": "Which step in seeing where it rests needs practice?",
@@ -507661,7 +507661,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-21": {
     "practiceCard": "arithmetic-series",
-    "insight": "n + 1 divides 12.",
+    "insight": "The sum is n(n + 1)/2, and after canceling n + 1 must divide 12.",
     "check": "n = 1, 2, 3, 5, 11.",
     "diagnostic": {
       "question": "Which step in dividing by the sum needs practice?",
@@ -507691,7 +507691,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-22": {
     "practiceCard": "floor-multiples",
-    "insight": "Multiples of 12 up to 8020.",
+    "insight": "Common numbers are multiples of 12, and the smaller set ends first.",
     "check": "12 · 668 = 8016.",
     "diagnostic": {
       "question": "Which step in finding common multiples needs practice?",
@@ -507785,7 +507785,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10a-25": {
     "practiceCard": "shared-angle-area-ratio",
-    "insight": "19/25 · 14/42 = 19/75.",
+    "insight": "Triangles that share an angle have areas in the ratio of the products of the sides along that angle.",
     "check": "19 + 56 = 75.",
     "diagnostic": {
       "question": "Which step in using the common angle needs practice?",
@@ -507814,7 +507814,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-amc-10b-1": {
-    "insight": "10 cents on each bar.",
+    "insight": "Find the price of one bar when buying and when selling; the difference is the profit per bar.",
     "check": "500 - 400.",
     "diagnostic": {
       "question": "Which step in finding one price needs practice?",
@@ -507842,7 +507842,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-amc-10b-2": {
-    "insight": "x^2 = 400.",
+    "insight": "Write x percent as x/100, so that x percent of x is x^2/100.",
     "check": "20 percent of 20 is 4.",
     "diagnostic": {
       "question": "Which step in writing it with x needs practice?",
@@ -507870,7 +507870,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-amc-10b-3": {
-    "insight": "2/3 of 2/3.",
+    "insight": "Each day leaves two thirds of what was there, so multiply the parts that stay.",
     "check": "1 - 1/3 - 2/9.",
     "diagnostic": {
       "question": "Which step in looking at what stays needs practice?",
@@ -507899,7 +507899,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-4": {
     "practiceCard": "defined-operation",
-    "insight": "13 and 13.",
+    "insight": "Each operation gives the hypotenuse of a right triangle, and both inner ones are equal.",
     "check": "root(169 + 169).",
     "diagnostic": {
       "question": "Which step in working on each bracket needs practice?",
@@ -507929,7 +507929,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-5": {
     "practiceCard": "setting-up-proportions",
-    "insight": "All CDs cost 3/5.",
+    "insight": "If a third of the CDs costs a fifth of the money, all of them cost three times that.",
     "check": "1 - 3/5.",
     "diagnostic": {
       "question": "Which step in finding the whole cost needs practice?",
@@ -507958,7 +507958,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-amc-10b-6": {
-    "insight": "18 more A's out of 20.",
+    "insight": "The goal fixes the number of A's for the whole year, so see how many are still missing.",
     "check": "22 + 18 = 40.",
     "diagnostic": {
       "question": "Which step in finding the number needed needs practice?",
@@ -508048,7 +508048,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-9": {
     "practiceCard": "independent-events",
-    "insight": "4/9 + 1/9.",
+    "insight": "The sum is odd when exactly one die is odd, which happens in two separate ways.",
     "check": "20 of 36.",
     "diagnostic": {
       "question": "Which step in splitting into two cases needs practice?",
@@ -508078,7 +508078,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-10": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "The height foot M: MD = 4.",
+    "insight": "The height from C halves AB and gives a second right triangle with D.",
     "check": "48 + 16 = 64.",
     "diagnostic": {
       "question": "Which step in dropping the height needs practice?",
@@ -508108,7 +508108,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-11": {
     "practiceCard": "periodic-sequences",
-    "insight": "133, 55, 250 repeat.",
+    "insight": "The terms soon repeat in a cycle of three, so only the remainder of the position matters.",
     "check": "8 + 125 = 133 and 1 + 27 + 27 = 55.",
     "diagnostic": {
       "question": "Which step in finding the loop needs practice?",
@@ -508138,7 +508138,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-12": {
     "practiceCard": "constructive-counting",
-    "insight": "Eleven ones and a 2, 3 or 5.",
+    "insight": "A product is prime only when all but one of the numbers are 1.",
     "check": "36/6^12.",
     "diagnostic": {
       "question": "Which step in seeing when a product is prime needs practice?",
@@ -508168,7 +508168,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-13": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "Take out the 12s twice.",
+    "insight": "The multiples of 12 are counted in both groups, and since they aren't allowed they go off twice.",
     "check": "501 + 334 = 835.",
     "diagnostic": {
       "question": "Which step in drawing the overlap needs practice?",
@@ -508198,7 +508198,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-14": {
     "practiceCard": "trig-area",
-    "insight": "Base 2, height root 3 over 2.",
+    "insight": "The angle at C is 120 degrees, and both sides beside it are known.",
     "check": "1 · 0.866.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
@@ -508228,7 +508228,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-15": {
     "practiceCard": "complementary-counting",
-    "insight": "14 pairs stay below 20.",
+    "insight": "Without a twenty the sum is below 20 except for the two tens, so count the pairs that fail.",
     "check": "13 with a twenty, 1 with two tens.",
     "diagnostic": {
       "question": "Which step in counting the good pairs needs practice?",
@@ -508289,7 +508289,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-17": {
     "practiceCard": "exponent-laws",
-    "insight": "4 to the abcd is 8.",
+    "insight": "Put each equation into the next one, so that all exponents multiply over the base 4.",
     "check": "2 · 3/2 = 3.",
     "diagnostic": {
       "question": "Which step in chaining the powers needs practice?",
@@ -508349,7 +508349,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-19": {
     "practiceCard": "mean-median-mode",
-    "insight": "86 and 85.",
+    "insight": "The mean weighs every score with its share, and the median is where the shares pass half.",
     "check": "7 + 20 + 17 + 13.5 + 28.5.",
     "diagnostic": {
       "question": "Which step in taking 20 students needs practice?",
@@ -508379,7 +508379,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-20": {
     "practiceCard": "symmetry-probability",
-    "insight": "4.8 in each place.",
+    "insight": "Every digit stands equally often in each place, so each place averages the mean of the digits.",
     "check": "4.8 · 11111.",
     "diagnostic": {
       "question": "Which step in using that all places are alike needs practice?",
@@ -508409,7 +508409,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-21": {
     "practiceCard": "constructive-counting",
-    "insight": "45 · 36 against 10.",
+    "insight": "Both chances have the same bottom, so only the numbers of good draws are compared.",
     "check": "1620/10.",
     "diagnostic": {
       "question": "Which step in counting with equal hands needs practice?",
@@ -508439,7 +508439,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-23": {
     "practiceCard": "midsegment-theorem",
-    "insight": "Middle line m: AB + m = 2(m + DC).",
+    "insight": "The middle line has the mean length and halves the height, so the areas compare like sums of parallels.",
     "check": "5, 3, 1: 8 and 4.",
     "diagnostic": {
       "question": "Which step in comparing two trapezoids needs practice?",
@@ -508470,7 +508470,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-24": {
     "practiceCard": "difference-of-squares",
-    "insight": "99(a + b)(a - b) is a square: 11 and 1.",
+    "insight": "The difference of squares is 99 times (a + b)(a - b), and a square needs the missing 11.",
     "check": "65^2 - 56^2 = 1089.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -508505,7 +508505,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-10b-25": {
     "practiceCard": "pairing-to-bound",
-    "insight": "24 free numbers and 38 pairs.",
+    "insight": "Small numbers without a partner can all be taken, and from each pair with the sum 125 only one.",
     "check": "1 to 62: the largest sum is 123.",
     "diagnostic": {
       "question": "Which step in pairing the numbers needs practice?",
@@ -508535,7 +508535,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2005-amc-12a-1": {
-    "insight": "20 and 10.",
+    "insight": "A percent of an unknown number is a product, so solve each statement separately.",
     "check": "2/0.1 - 2/0.2.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -508564,7 +508564,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12a-8": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "401 · 5.",
+    "insight": "The left side is a product of two whole numbers, and 2005 has very few factors.",
     "check": "4 + 0 + 1 = 5.",
     "diagnostic": {
       "question": "Which step in factoring 2005 needs practice?",
@@ -508594,7 +508594,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12a-12": {
     "practiceCard": "lattice-points-gcd",
-    "insight": "Nine equal steps of (11, 111).",
+    "insight": "The greatest common divisor of both distances tells into how many equal whole steps the segment splits.",
     "check": "9 · 11 = 99 and 9 · 111 = 999.",
     "diagnostic": {
       "question": "Which step in making the step small needs practice?",
@@ -508624,7 +508624,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12a-14": {
     "practiceCard": "basic-probability",
-    "insight": "33/63 after even faces gain.",
+    "insight": "A face with an odd number must keep its dots, and one with an even number must lose one.",
     "check": "(63 - 9 + 12)/126.",
     "diagnostic": {
       "question": "Which step in looking at one face needs practice?",
@@ -508658,7 +508658,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12a-16": {
     "practiceCard": "tangent-circles",
-    "insight": "(r - s)(r - 9s) = 0.",
+    "insight": "The distance between the centers of touching circles is the sum of their radii; compare it with the coordinates.",
     "check": "6^2 + 8^2 = 10^2.",
     "diagnostic": {
       "question": "Which step in placing the centers needs practice?",
@@ -508727,7 +508727,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12a-18": {
     "practiceCard": "pie",
-    "insight": "266 numbers, less 1 and 165 primes.",
+    "insight": "Count the numbers free of 2, 3 and 5, then take away 1 and the primes.",
     "check": "999 - 733 = 266.",
     "diagnostic": {
       "question": "Which step in counting numbers without 2, 3, 5 needs practice?",
@@ -508757,7 +508757,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12a-19": {
     "practiceCard": "base-conversion",
-    "insight": "2004 in base 9.",
+    "insight": "With nine digits in use the odometer counts in base 9, and the digits after 4 stand for one less.",
     "check": "2 · 729 + 4.",
     "diagnostic": {
       "question": "Which step in seeing base 9 needs practice?",
@@ -508817,7 +508817,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12a-21": {
     "practiceCard": "log-rules",
-    "insight": "Only c = 0 and c = 1.",
+    "insight": "The exponent c^2005 explodes for c above 1, so only the smallest values of c can work.",
     "check": "(2004, 1, 0) and (1002, 1002, 1).",
     "diagnostic": {
       "question": "Which step in turning the log around needs practice?",
@@ -508851,7 +508851,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12a-22": {
     "practiceCard": "square-of-sum",
-    "insight": "The diagonal is 20.",
+    "insight": "The edges and the surface give the sum of the squares, and the space diagonal is the sphere's diameter.",
     "check": "784 - 384 = 400.",
     "diagnostic": {
       "question": "Which step in writing with three edges needs practice?",
@@ -508990,7 +508990,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12b-7": {
     "practiceCard": "abs-value-relations",
-    "insight": "A rhombus with diagonals 8 and 6.",
+    "insight": "Set one variable to zero to find the corners; the shape is a rhombus.",
     "check": "Four triangles with legs 4 and 3.",
     "diagnostic": {
       "question": "Which step in finding the corners needs practice?",
@@ -509021,7 +509021,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12b-8": {
     "practiceCard": "vertex-form",
-    "insight": "a = a^2: 0 and 1.",
+    "insight": "The vertex is at (0, a^2), and the line meets the y-axis at a, so these must be equal.",
     "check": "a = 1: (0, 1) lies on y = x + 1.",
     "diagnostic": {
       "question": "Which step in finding the lowest point needs practice?",
@@ -509082,7 +509082,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12b-14": {
     "practiceCard": "point-line-distance",
-    "insight": "k - 6 = k over root 2.",
+    "insight": "The radius is the distance from the center to each line, so write that distance twice.",
     "check": "r = 14.49 and k = 20.49: 20.49/1.414 = 14.49.",
     "diagnostic": {
       "question": "Which step in finding the distances needs practice?",
@@ -509278,7 +509278,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12b-21": {
     "practiceCard": "number-of-divisors",
-    "insight": "(k + 2)/(k + 1) = 4/3.",
+    "insight": "Multiplying by 7 raises only the exponent of 7, so the two divisor counts are in the ratio (k + 2)/(k + 1).",
     "check": "3 · 20 = 60 and 4 · 20 = 80.",
     "diagnostic": {
       "question": "Which step in taking out the sevens needs practice?",
@@ -509342,7 +509342,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12b-23": {
     "practiceCard": "two-variable-identities",
-    "insight": "With s = 10^z: -1/2 s^3 + 15 s^2.",
+    "insight": "Let s be 10^z: the sum is s and the sum of squares is 10s, which gives the product and then the cubes.",
     "check": "x = y = s/2 needs s = 20: 2000 = -4000 + 6000.",
     "diagnostic": {
       "question": "Which step in naming the sum needs practice?",
@@ -509410,7 +509410,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-amc-12b-25": {
     "practiceCard": "casework-method",
-    "insight": "80 good moves of 4096.",
+    "insight": "The ants from the two opposite corners must land on two of the other four, which limits the rest.",
     "check": "2 · (32 + 8) = 80.",
     "diagnostic": {
       "question": "Which step in starting with the poles needs practice?",
@@ -509444,7 +509444,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-i-1": {
     "practiceCard": "triangle-of-centers",
-    "insight": "Three small radii make 30.",
+    "insight": "The six centers form a regular hexagon, so the big radius is three small ones.",
     "check": "900 - 600 = 300.",
     "diagnostic": {
       "question": "Which step in joining the centers needs practice?",
@@ -509480,7 +509480,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-i-2": {
     "practiceCard": "arithmetic-series",
-    "insight": "k divides 2004.",
+    "insight": "2005 is in the sequence when its distance from 1, which is 2004, is a multiple of k.",
     "check": "12 divisors of 4 · 3 · 167.",
     "diagnostic": {
       "question": "Which step in writing the term needs practice?",
@@ -509549,7 +509549,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-i-4": {
     "practiceCard": "squeeze-between-squares",
-    "insight": "With 14 columns: 294 = 17^2 + 5.",
+    "insight": "The number is n(n + 7) and also a square plus 5, which squeezes it between neighboring squares.",
     "check": "14 · 21.",
     "diagnostic": {
       "question": "Which step in writing one equation needs practice?",
@@ -509615,7 +509615,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-i-6": {
     "practiceCard": "binomial-theorem",
-    "insight": "(x - 1)^4 = 2006.",
+    "insight": "The left side is the expansion of (x - 1)^4 without its last 1, so add 1 to both sides.",
     "check": "1 + 44.79.",
     "diagnostic": {
       "question": "Which step in completing the fourth power needs practice?",
@@ -509759,7 +509759,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-i-10": {
     "practiceCard": "coordinate-bash",
-    "insight": "A is on y = 107 - 5x at p = 15 or 20.",
+    "insight": "The median runs through the middle of BC, so A lies on a known line, and the area fixes the place.",
     "check": "(15, 32): 352 - 15 - 197 = 140.",
     "diagnostic": {
       "question": "Which step in using the median needs practice?",
@@ -509794,7 +509794,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-i-11": {
     "practiceCard": "special-right-triangles",
-    "insight": "Radius r with r + r over root 2 = 8.",
+    "insight": "The largest half disk is symmetric to the square's diagonal, so the radius and its slanted part fill the side.",
     "check": "r = 4.686: 4.686 + 3.314 = 8.",
     "diagnostic": {
       "question": "Which step in placing the half circle needs practice?",
@@ -509979,7 +509979,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-ii-2": {
     "practiceCard": "basic-probability",
-    "insight": "9/28 times 2/5.",
+    "insight": "Fill the bags one at a time: each guest needs one roll of every kind from what is left.",
     "check": "216/1680 = 9/70.",
     "diagnostic": {
       "question": "Which step in filling one bag first needs practice?",
@@ -510011,7 +510011,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-ii-3": {
     "practiceCard": "geometric-series",
-    "insight": "a/(1 + r) = 10.",
+    "insight": "The squared terms form a geometric series too, and dividing its sum by the first sum leaves a simple fraction.",
     "check": "1995/2015.",
     "diagnostic": {
       "question": "Which step in writing both sums needs practice?",
@@ -510045,7 +510045,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-ii-4": {
     "practiceCard": "number-of-divisors",
-    "insight": "121 + 64 + 276 - 27 + 1.",
+    "insight": "Count the divisors of each number, then correct for the common ones with inclusion-exclusion.",
     "check": "461 - 26.",
     "diagnostic": {
       "question": "Which step in counting each set needs practice?",
@@ -510076,7 +510076,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-ii-5": {
     "practiceCard": "change-of-base",
-    "insight": "b is a^2 or a^3.",
+    "insight": "The two logs are reciprocals, so the equation is a quadratic in one of them.",
     "check": "44^2 = 1936 and 12^3 = 1728.",
     "diagnostic": {
       "question": "Which step in naming the log needs practice?",
@@ -510111,7 +510111,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-ii-6": {
     "practiceCard": "modular-basics",
-    "insight": "131 stays when 2n + 1 - 262 = 131.",
+    "insight": "Cards of pile A land on even places from below, and the place of 131 must be the old one.",
     "check": "392 = 3 · 131 - 1.",
     "diagnostic": {
       "question": "Which step in finding each card's new place needs practice?",
@@ -510211,7 +510211,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-ii-9": {
     "practiceCard": "de-moivre",
-    "insight": "n leaves 1 by 4.",
+    "insight": "Turn sine and cosine into the angle 90 degrees less t; then only n's remainder by 4 matters.",
     "check": "n = 1 works, n = 5 works.",
     "diagnostic": {
       "question": "Which step in turning to cosine and sine needs practice?",
@@ -510246,7 +510246,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-ii-10": {
     "practiceCard": "regular-octahedron",
-    "insight": "4/3 against 8/27.",
+    "insight": "Put the octahedron's corners on the axes; each face center is the average of three corners.",
     "check": "36/8 = 9/2.",
     "diagnostic": {
       "question": "Which step in choosing coordinates needs practice?",
@@ -510315,7 +510315,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-ii-12": {
     "practiceCard": "angle-addition",
-    "insight": "x + y = 400 and xy = 22500.",
+    "insight": "The height from O splits the 45 degrees into two angles, whose tangents give the product of the parts.",
     "check": "450 - 200 + 132.3 = 382.3.",
     "diagnostic": {
       "question": "Which step in dropping the height from O needs practice?",
@@ -510350,7 +510350,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-aime-ii-13": {
     "practiceCard": "subtract-and-factor",
-    "insight": "(n - 17)(n - 24) divides 10.",
+    "insight": "P(x) - x + 7 is zero at 17 and 24, so it has both factors, and their product at n divides 10.",
     "check": "2 · (-5) = -10 and 5 · (-2) = -10.",
     "diagnostic": {
       "question": "Which step in using both known values needs practice?",
@@ -510460,7 +510460,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-8-1": {
     "practiceCard": "setting-up-proportions",
-    "insight": "6 km for each centimeter.",
+    "insight": "Find the kilometers for one centimeter and multiply.",
     "check": "17 · 6.",
     "diagnostic": {
       "question": "Which step in finding one centimeter needs practice?",
@@ -510520,7 +510520,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-8-3": {
     "practiceCard": "setting-up-proportions",
-    "insight": "Each meal feeds 1.5.",
+    "insight": "The food of 12 meals feeds 18, so find how many people one meal feeds.",
     "check": "8 · 1.5 = 12.",
     "diagnostic": {
       "question": "Which step in finding what one meal feeds needs practice?",
@@ -510609,7 +510609,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-amc-8-6": {
-    "insight": "11, then 14.",
+    "insight": "Turn both percents into numbers of shots made and subtract.",
     "check": "0.55 · 20 and 0.56 · 25.",
     "diagnostic": {
       "question": "Which step in counting made shots needs practice?",
@@ -510637,7 +510637,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-amc-8-7": {
-    "insight": "194, then 155.2.",
+    "insight": "Find the maximum rate first, then take 80% of it.",
     "check": "194 - 38.8.",
     "diagnostic": {
       "question": "Which step in working in the right order needs practice?",
@@ -510665,7 +510665,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-amc-8-8": {
-    "insight": "Tens digit 1 to 7.",
+    "insight": "The first digit fixes the second one, and it can't be 0.",
     "check": "16, 25, 34, 43, 52, 61, 70.",
     "diagnostic": {
       "question": "Which step in going by the tens digit needs practice?",
@@ -510694,7 +510694,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-8-9": {
     "practiceCard": "averages-to-totals",
-    "insight": "270 - 96 = 174.",
+    "insight": "Work with sums instead of averages: all five numbers minus the first two leaves the last three.",
     "check": "174/3.",
     "diagnostic": {
       "question": "Which step in turning to totals needs practice?",
@@ -510723,7 +510723,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-amc-8-10": {
-    "insight": "300 minutes.",
+    "insight": "Write all four times in minutes before adding.",
     "check": "75 + 50 + 145 + 30.",
     "diagnostic": {
       "question": "Which step in using minutes needs practice?",
@@ -510846,7 +510846,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-8-14": {
     "practiceCard": "shoelace-formula",
-    "insight": "Corners (0, 5), (3, 4), (10, 10), (4, 0).",
+    "insight": "Read the corners from the board and use the shoelace formula.",
     "check": "45/2.",
     "diagnostic": {
       "question": "Which step in reading the corners needs practice?",
@@ -510875,7 +510875,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-amc-8-15": {
-    "insight": "18 new tiles: 24 - 13.",
+    "insight": "The new border is the next ring of hexagons, which has 6 tiles more than the ring before.",
     "check": "Rings of 6, 12 and 18.",
     "diagnostic": {
       "question": "Which step in counting the ring needs practice?",
@@ -510904,7 +510904,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-8-16": {
     "practiceCard": "weighted-average",
-    "insight": "440 of 1200.",
+    "insight": "Water changes only the total, so compare all the juice with both full pitchers.",
     "check": "200 + 240.",
     "diagnostic": {
       "question": "Which step in counting the juice needs practice?",
@@ -510994,7 +510994,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-8-19": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "60 + 2.",
+    "insight": "The number minus 2 is divisible by 3, 4, 5 and 6, so it is a multiple of their least common multiple.",
     "check": "62 leaves 2 each time.",
     "diagnostic": {
       "question": "Which step in taking 2 away needs practice?",
@@ -511024,7 +511024,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-8-20": {
     "practiceCard": "setting-up-proportions",
-    "insight": "24 chairs, 18 sit, 27 people.",
+    "insight": "The empty chairs are a quarter of all chairs; from there find the seated and then all people.",
     "check": "2/3 of 27 = 18 = 3/4 of 24.",
     "diagnostic": {
       "question": "Which step in starting at the empty chairs needs practice?",
@@ -511088,7 +511088,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-amc-8-22": {
-    "insight": "2 single, 3 wives, 3 husbands.",
+    "insight": "Take 5 women, since the chance has the bottom 5; each married one brings a husband.",
     "check": "3/8.",
     "diagnostic": {
       "question": "Which step in taking five women needs practice?",
@@ -511147,7 +511147,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-8-24": {
     "practiceCard": "area-by-pieces",
-    "insight": "38 over 5.",
+    "insight": "The parallelogram is the rectangle without four triangles, and its area is also side times d.",
     "check": "80 - 42 = 38.",
     "diagnostic": {
       "question": "Which step in finding the middle area needs practice?",
@@ -511213,7 +511213,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-amc-10a-1": {
-    "insight": "1500 over 6.",
+    "insight": "You are one of the group, so six people share the amount.",
     "check": "6 · 250.",
     "diagnostic": {
       "question": "Which step in counting the people needs practice?",
@@ -511242,7 +511242,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-2": {
     "practiceCard": "defined-operation",
-    "insight": "-1, 1 and -3 go in.",
+    "insight": "Work out the three inner values first, then use the rule once more.",
     "check": "-1/(1 + 3).",
     "diagnostic": {
       "question": "Which step in working from the inside needs practice?",
@@ -511272,7 +511272,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-3": {
     "practiceCard": "percent-change",
-    "insight": "2000 cents times 0.0145.",
+    "insight": "Change the wage into cents first, then take the percent.",
     "check": "1 percent is 20, and 0.45 percent is 9.",
     "diagnostic": {
       "question": "Which step in using cents needs practice?",
@@ -511302,7 +511302,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-4": {
     "practiceCard": "absolute-value-rules",
-    "insight": "Halfway between 1 and 2.",
+    "insight": "The absolute values are distances, so x lies in the middle between 1 and 2.",
     "check": "1/2 = 1/2.",
     "diagnostic": {
       "question": "Which step in reading it as distance needs practice?",
@@ -511332,7 +511332,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-5": {
     "practiceCard": "basic-probability",
-    "insight": "8 lines of 84 triples.",
+    "insight": "Three points of the small grid lie on a line only in a row, a column or a diagonal.",
     "check": "3 + 3 + 2.",
     "diagnostic": {
       "question": "Which step in counting the triples needs practice?",
@@ -511361,7 +511361,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-amc-10a-6": {
-    "insight": "24 granddaughters and 2 daughters.",
+    "insight": "The 24 granddaughters come in groups of 6, which tells how many of the 30 have daughters.",
     "check": "4 · 6 = 24.",
     "diagnostic": {
       "question": "Which step in counting granddaughters needs practice?",
@@ -511389,7 +511389,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-amc-10a-7": {
-    "insight": "40, 28, 18, 10, 4.",
+    "insight": "Each level is one orange shorter in both directions than the level below.",
     "check": "100.",
     "diagnostic": {
       "question": "Which step in finding the next level needs practice?",
@@ -511452,7 +511452,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-9": {
     "practiceCard": "area-by-pieces",
-    "insight": "16 - 12.",
+    "insight": "Adding the shared triangle ABD to both doesn't change their difference, and it gives two right triangles.",
     "check": "ABD is in both.",
     "diagnostic": {
       "question": "Which step in adding the common triangle needs practice?",
@@ -511482,7 +511482,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-10": {
     "practiceCard": "binomial-probability",
-    "insight": "1 + 12 + 18 + 4 = 35.",
+    "insight": "Go through the possible common numbers of heads and add the products of the two counts.",
     "check": "7 over 3 is 35.",
     "diagnostic": {
       "question": "Which step in going by the number of heads needs practice?",
@@ -511517,7 +511517,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-11": {
     "practiceCard": "prism-pyramid-volumes",
-    "insight": "16/25 of the height stays.",
+    "insight": "At the same volume the height shrinks by the square of the factor by which the width grows.",
     "check": "1.5625 · 0.64 = 1.",
     "diagnostic": {
       "question": "Which step in writing the volume needs practice?",
@@ -511548,7 +511548,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-12": {
     "practiceCard": "constructive-counting",
-    "insight": "3 · 2^8.",
+    "insight": "Each condiment is either on or off, and the number of patties is chosen independently.",
     "check": "3 · 256.",
     "diagnostic": {
       "question": "Which step in treating each topping alone needs practice?",
@@ -511578,7 +511578,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-13": {
     "practiceCard": "double-counting",
-    "insight": "36 pairs.",
+    "insight": "Count the dancing pairs in two ways, from the men and from the women.",
     "check": "18 · 2 = 12 · 3.",
     "diagnostic": {
       "question": "Which step in counting pairs needs practice?",
@@ -511608,7 +511608,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-14": {
     "practiceCard": "averages-to-totals",
-    "insight": "Four coins, 80 cents.",
+    "insight": "One more quarter raises the average by 1, and that gives the number of coins and their total.",
     "check": "25 + 25 + 25 + 5.",
     "diagnostic": {
       "question": "Which step in writing totals needs practice?",
@@ -511642,7 +511642,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-15": {
     "practiceCard": "placing-digits-extremes",
-    "insight": "1 + y/x with y = 2, x = -4.",
+    "insight": "The fraction is 1 + y/x, and y/x is negative, so it should be as close to 0 as possible.",
     "check": "-2/-4 = 1/2.",
     "diagnostic": {
       "question": "Which step in splitting the fraction needs practice?",
@@ -511672,7 +511672,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-16": {
     "practiceCard": "counting-shapes",
-    "insight": "1, 4, 9, 4, 1.",
+    "insight": "Go through the sizes of square and count for each in how many positions it covers the center.",
     "check": "55 in all, 19 with the middle.",
     "diagnostic": {
       "question": "Which step in going by size needs practice?",
@@ -511702,7 +511702,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-17": {
     "practiceCard": "relative-motion",
-    "insight": "Half a round: 100; a whole one: 200.",
+    "insight": "Up to the first meeting both cover half a lap together, and then a whole lap, so each runs twice as far.",
     "check": "200 + 150.",
     "diagnostic": {
       "question": "Which step in comparing both stretches needs practice?",
@@ -511732,7 +511732,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-18": {
     "practiceCard": "arithmetic-series",
-    "insight": "Steps 10 and -14.",
+    "insight": "For a geometric progression the middle term squared is the product of the others.",
     "check": "9, -3, 1 and 9, 21, 49.",
     "diagnostic": {
       "question": "Which step in naming the step needs practice?",
@@ -511767,7 +511767,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-19": {
     "practiceCard": "unfold-the-surface",
-    "insight": "3 wide and 80 high.",
+    "insight": "Unroll the silo into a rectangle; the stripe is then a slanted band with a known base and height.",
     "check": "240.",
     "diagnostic": {
       "question": "Which step in unrolling it needs practice?",
@@ -511797,7 +511797,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-20": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "DE = root 3 - 1.",
+    "insight": "By symmetry D cuts off equal legs, and the two expressions for the equilateral side give them.",
     "check": "0.268 against 0.134.",
     "diagnostic": {
       "question": "Which step in using the symmetry needs practice?",
@@ -511832,7 +511832,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-21": {
     "practiceCard": "circle-basics",
-    "insight": "Shaded 3 pi + 3 angle of 9 pi.",
+    "insight": "Each ring has its own area, and its shaded share depends only on the angle between the lines.",
     "check": "8/21 · 9 = 24/7 = 3 + 3/7.",
     "diagnostic": {
       "question": "Which step in writing the rings needs practice?",
@@ -511866,7 +511866,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-22": {
     "practiceCard": "tangent-facts",
-    "insight": "CE = 2 + e, with e = 1/2.",
+    "insight": "The two tangents from a point are equally long, so CE is 2 plus the small piece at A.",
     "check": "1.5, 2, 2.5.",
     "diagnostic": {
       "question": "Which step in using equal tangents needs practice?",
@@ -511897,7 +511897,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10a-23": {
     "practiceCard": "tangent-circles",
-    "insight": "D has radius 2; then r = 8/9.",
+    "insight": "Touching circles fix the distances between centers, and coordinates on the line of symmetry give two equations.",
     "check": "x = -2/3: 4/9 + 64/81 = 100/81 = (10/9)^2.",
     "diagnostic": {
       "question": "Which step in finding D's radius needs practice?",
@@ -511996,7 +511996,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-1": {
     "practiceCard": "fencepost-counting",
-    "insight": "11 rows of 33.",
+    "insight": "From row 12 through row 22 both ends count, so add one to the difference.",
     "check": "363.",
     "diagnostic": {
       "question": "Which step in counting the rows needs practice?",
@@ -512026,7 +512026,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-2": {
     "practiceCard": "pie",
-    "insight": "10 + 9 - 1.",
+    "insight": "It is easier to count the numbers without any 7 and subtract them from all 90.",
     "check": "90 - 72.",
     "diagnostic": {
       "question": "Which step in counting by place needs practice?",
@@ -512057,7 +512057,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-3": {
     "practiceCard": "working-backwards",
-    "insight": "48, 24, 12, 6, 3.",
+    "insight": "Go backwards from the fifth practice and halve each time.",
     "check": "3 · 16 = 48.",
     "diagnostic": {
       "question": "Which step in going backwards needs practice?",
@@ -512117,7 +512117,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-5": {
     "practiceCard": "placing-digits-extremes",
-    "insight": "3^2 · 1 - 0.",
+    "insight": "Subtract the 0, since taking away anything else only loses, then make the power as large as possible.",
     "check": "9 and 8.",
     "diagnostic": {
       "question": "Which step in choosing what to take away needs practice?",
@@ -512147,7 +512147,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-6": {
     "practiceCard": "factor-out-factorial",
-    "insight": "99! twice and 100.",
+    "insight": "Take out the square of the smaller factorial and look at what is left.",
     "check": "(10 · 99!)^2.",
     "diagnostic": {
       "question": "Which step in taking out the smaller factorial needs practice?",
@@ -512177,7 +512177,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-7": {
     "practiceCard": "setting-up-proportions",
-    "insight": "3/7 of d is 60.",
+    "insight": "She gets ten sevenths of d; the three sevenths more are what she spends.",
     "check": "140 to 200, less 60.",
     "diagnostic": {
       "question": "Which step in writing the exchange needs practice?",
@@ -512207,7 +512207,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-8": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Legs 8 and 10.",
+    "insight": "Southwest and southeast are at right angles, so the three places form a right triangle.",
     "check": "12.8^2 = 163.84.",
     "diagnostic": {
       "question": "Which step in drawing the map needs practice?",
@@ -512267,7 +512267,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-10": {
     "practiceCard": "arithmetic-series",
-    "insight": "1 + 3 + 5 and so on: a square.",
+    "insight": "The first n odd numbers add to n^2.",
     "check": "1 to 19 is ten rows.",
     "diagnostic": {
       "question": "Which step in seeing the pattern needs practice?",
@@ -512297,7 +512297,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-11": {
     "practiceCard": "sfft",
-    "insight": "(a - 1)(b - 1) is above 1.",
+    "insight": "Product above sum means (a - 1)(b - 1) above 1, which fails only in few cases.",
     "check": "64 - 16.",
     "diagnostic": {
       "question": "Which step in factoring the condition needs practice?",
@@ -512328,7 +512328,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-12": {
     "practiceCard": "tangent-facts",
-    "insight": "b^2 - c^2 = a^2.",
+    "insight": "The area is π times b^2 - c^2, and the right angle at the tangent point turns that difference into one square.",
     "check": "c = 0: then a = b.",
     "diagnostic": {
       "question": "Which step in finding the right angle needs practice?",
@@ -512426,7 +512426,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-15": {
     "practiceCard": "linear-elimination",
-    "insight": "14 more nickels: 17 and 3.",
+    "insight": "Each swap of a nickel for a dime gains 5 cents, so the gain tells how many more nickels there are.",
     "check": "17 · 10 + 15 = 185, and 185 - 115 = 70.",
     "diagnostic": {
       "question": "Which step in looking at the swap needs practice?",
@@ -512460,7 +512460,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-16": {
     "practiceCard": "triangle-of-centers",
-    "insight": "2 over root 3, and 1.",
+    "insight": "The large radius is the way from the middle of the centers' triangle to a center, plus 1.",
     "check": "2.15.",
     "diagnostic": {
       "question": "Which step in joining the centers needs practice?",
@@ -512492,7 +512492,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-17": {
     "practiceCard": "digit-manipulation",
-    "insight": "8a = 19b + 5: 31 and 13.",
+    "insight": "Write both ages with their digits; the condition in five years is one equation for two digits.",
     "check": "36 = 2 · 18.",
     "diagnostic": {
       "question": "Which step in writing both ages needs practice?",
@@ -512527,7 +512527,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-18": {
     "practiceCard": "shared-angle-area-ratio",
-    "insight": "Each corner takes 3/16.",
+    "insight": "Each corner triangle shares an angle with the large one, so its share is the product of the two side ratios.",
     "check": "1 - 9/16.",
     "diagnostic": {
       "question": "Which step in looking at the corners needs practice?",
@@ -512587,7 +512587,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-20": {
     "practiceCard": "mass-points",
-    "insight": "Masses 1, 4/5, 11/5.",
+    "insight": "Put weights on the corners so that T balances; the two given ratios fix them.",
     "check": "4/5 + 11/5 = 3 and 16/5 = 4 · 4/5.",
     "diagnostic": {
       "question": "Which step in choosing masses needs practice?",
@@ -512621,7 +512621,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-10b-22": {
     "practiceCard": "right-triangle-inradius",
-    "insight": "(2, 2) and (6, 2.5).",
+    "insight": "In a right triangle one center is the middle of the hypotenuse, and the other is one inradius from both legs.",
     "check": "16 + 1/4 = 65/4.",
     "diagnostic": {
       "question": "Which step in placing the right angle needs practice?",
@@ -512782,7 +512782,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-amc-12a-3": {
-    "insight": "y from 1 to 49.",
+    "insight": "x is fixed by y, so count the values of y that leave x positive.",
     "check": "y = 49 leaves x = 2.",
     "diagnostic": {
       "question": "Which step in choosing y first needs practice?",
@@ -512811,7 +512811,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12a-5": {
     "practiceCard": "line-forms",
-    "insight": "m = -1/2 and b = 4/5 or so.",
+    "insight": "Read from the graph whether the slope and the intercept are positive and whether they stay below 1.",
     "check": "Both below 1 in size, and of different sign.",
     "diagnostic": {
       "question": "Which step in reading the line needs practice?",
@@ -512840,7 +512840,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-amc-12a-6": {
-    "insight": "U - V is a whole V.",
+    "insight": "Each number is a small factor times a power of 2004, and the largest power decides.",
     "check": "V - W is one 2004^2004.",
     "diagnostic": {
       "question": "Which step in taking out a power needs practice?",
@@ -512869,7 +512869,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12a-10": {
     "practiceCard": "mean-median-mode",
-    "insight": "7^5 over 7^2.",
+    "insight": "For consecutive integers the median is the average, so divide the sum by their number.",
     "check": "343 · 49 = 16807.",
     "diagnostic": {
       "question": "Which step in seeing middle and mean needs practice?",
@@ -512899,7 +512899,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12a-12": {
     "practiceCard": "line-forms",
-    "insight": "(6, 6) and (4, 4).",
+    "insight": "Each point is the crossing of a line through C with y = x.",
     "check": "2 · 1.414.",
     "diagnostic": {
       "question": "Which step in finding both lines needs practice?",
@@ -512964,7 +512964,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12a-16": {
     "practiceCard": "log-rules",
-    "insight": "x > 2001^2002.",
+    "insight": "A log exists only for a positive number, so work from the outermost log inwards.",
     "check": "The logs: above 0, above 1, above 2002.",
     "diagnostic": {
       "question": "Which step in starting outside needs practice?",
@@ -513024,7 +513024,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12a-21": {
     "practiceCard": "geometric-series",
-    "insight": "sin squared is 1/5.",
+    "insight": "The sum is a geometric series, and 1 minus cos squared is sin squared.",
     "check": "1/(1 - 4/5) = 5.",
     "diagnostic": {
       "question": "Which step in adding the series needs practice?",
@@ -513164,7 +513164,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12b-3": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "6^4.",
+    "insight": "Write 1296 as a product of powers of 2 and 3 and compare the exponents.",
     "check": "16 · 81 = 1296.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -513194,7 +513194,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12b-4": {
     "practiceCard": "pie",
-    "insight": "18 of 90.",
+    "insight": "Count the numbers with a 7 in either place, and count 77 only once.",
     "check": "10 + 9 - 1.",
     "diagnostic": {
       "question": "Which step in counting by place needs practice?",
@@ -513224,7 +513224,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12b-9": {
     "practiceCard": "rotation-90",
-    "insight": "(2, 3), then (3, 2).",
+    "insight": "A quarter turn clockwise sends (x, y) to (y, -x), and the reflection swaps the coordinates.",
     "check": "All have distance root 13.",
     "diagnostic": {
       "question": "Which step in turning the point needs practice?",
@@ -513254,7 +513254,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12b-11": {
     "practiceCard": "averages-to-totals",
-    "insight": "16 n is at least 200.",
+    "insight": "With the five 100s fixed, all others need at least 60, which bounds the total from below.",
     "check": "13 · 76 = 988 = 500 + 488.",
     "diagnostic": {
       "question": "Which step in comparing with the mean needs practice?",
@@ -513284,7 +513284,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12b-13": {
     "practiceCard": "inverse-function-properties",
-    "insight": "a = b = -1.",
+    "insight": "A function put into its inverse gives back x for every x, so compare the coefficients.",
     "check": "f(x) = -x - 1 is its own inverse.",
     "diagnostic": {
       "question": "Which step in putting one into the other needs practice?",
@@ -513318,7 +513318,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12b-14": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "Cut off 1/169 and 64/169.",
+    "insight": "The pentagon is the triangle less two small ones of the same shape, whose areas go with the square.",
     "check": "30 · 104/169.",
     "diagnostic": {
       "question": "Which step in finding what is cut off needs practice?",
@@ -513378,7 +513378,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12b-17": {
     "practiceCard": "log-rules",
-    "insight": "The product is 32 = -a/8.",
+    "insight": "The sum of the logs gives the product of the roots, and the coefficients give it too.",
     "check": "8 · 32 = 256.",
     "diagnostic": {
       "question": "Which step in turning the sum of logs needs practice?",
@@ -513409,7 +513409,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12b-18": {
     "practiceCard": "distance-midpoint",
-    "insight": "t = 1/2: (0.5, 3.5).",
+    "insight": "The origin is the midpoint, so the two points are opposites: (t, s) and (-t, -s).",
     "check": "49 + 1 = 50.",
     "diagnostic": {
       "question": "Which step in using the middle needs practice?",
@@ -513443,7 +513443,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-amc-12b-19": {
     "practiceCard": "pitots-theorem",
-    "insight": "r^2 = 18 · 2.",
+    "insight": "Cut through the axis: the cross-section is a trapezoid with a circle inside that touches all four sides.",
     "check": "Height 12, side 20.",
     "diagnostic": {
       "question": "Which step in cutting through the axis needs practice?",
@@ -513688,7 +513688,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-aime-i-2": {
     "practiceCard": "arithmetic-series",
-    "insight": "Averages 2 and 1/2.",
+    "insight": "For consecutive integers the mean is the middle, and the largest lies half the length above it.",
     "check": "A ends at 102 and B at 201.",
     "diagnostic": {
       "question": "Which step in finding the averages needs practice?",
@@ -513722,7 +513722,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-aime-i-3": {
     "practiceCard": "handshakes-diagonals",
-    "insight": "325 pairs less 60 and 24.",
+    "insight": "Each pair of corners is an edge, a diagonal of a face or a space diagonal, so subtract the first two.",
     "check": "325 - 84 = 241.",
     "diagnostic": {
       "question": "Which step in counting all pairs needs practice?",
@@ -513857,7 +513857,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-aime-i-7": {
     "practiceCard": "square-of-sum",
-    "insight": "Half of 64 less 1240.",
+    "insight": "The coefficient of x^2 is the sum of all products of two, half of the squared sum less the squares.",
     "check": "-1176/2.",
     "diagnostic": {
       "question": "Which step in seeing which products appear needs practice?",
@@ -513927,7 +513927,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-aime-i-9": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "Scale 1/8: area 6/64.",
+    "insight": "The cut pieces must be similar, so the triangle cut from the rectangle has the shape of the 3-4-5 one.",
     "check": "7 to 6 to 0.75 is like 3.5, 3, 0.375.",
     "diagnostic": {
       "question": "Which step in finding the two cuts needs practice?",
@@ -514006,7 +514006,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-aime-i-11": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "24x = 15, so x = 5/8.",
+    "insight": "The small cone is a scaled copy, so its surface goes with the square of the scale and its volume with the cube.",
     "check": "x^3 = 125/512.",
     "diagnostic": {
       "question": "Which step in scaling the cone needs practice?",
@@ -514041,7 +514041,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-aime-i-12": {
     "practiceCard": "floor-basics",
-    "insight": "2/3 times 5/6.",
+    "insight": "The two conditions are independent, and each allows intervals whose lengths form a geometric series.",
     "check": "10/18 = 5/9.",
     "diagnostic": {
       "question": "Which step in looking at x alone needs practice?",
@@ -514257,7 +514257,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-aime-ii-3": {
     "practiceCard": "factor-pair-counting",
-    "insight": "3 · 7 · 11 hidden: 4 · 8 · 12.",
+    "insight": "The hidden cubes form a block that is one shorter in each direction, and 231 is their product.",
     "check": "384 - 231 = 153 seen.",
     "diagnostic": {
       "question": "Which step in finding the hidden block needs practice?",
@@ -514361,7 +514361,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-aime-ii-6": {
     "practiceCard": "linear-elimination",
-    "insight": "11 to 13 to 27, times 8.",
+    "insight": "Write what each monkey holds at the end, set it in the ratio 3 to 2 to 1, and make all shares whole.",
     "check": "204, 136, 68.",
     "diagnostic": {
       "question": "Which step in writing all shares needs practice?",
@@ -514467,7 +514467,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-aime-ii-9": {
     "practiceCard": "geometric-series",
-    "insight": "17 · 38 = 646, so x = 5.",
+    "insight": "Call the second term x; using the two conditions in turn makes every term a product of simple factors.",
     "check": "1, 5, 25, 45, 81, 117, 169.",
     "diagnostic": {
       "question": "Which step in writing the first terms needs practice?",
@@ -514687,7 +514687,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-1": {
     "practiceCard": "cube",
-    "insight": "12 + 8 + 6.",
+    "insight": "Edges, corners and faces are counted one kind at a time: 12, 8 and 6.",
     "check": "8 - 12 + 6 = 2.",
     "diagnostic": {
       "question": "Which step in counting each kind needs practice?",
@@ -514717,7 +514717,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-2": {
     "practiceCard": "only-even-prime",
-    "insight": "Only 58 is even.",
+    "insight": "No prime is smaller than 2, so the even number wins.",
     "check": "5, 3, 2, 59, 61.",
     "diagnostic": {
       "question": "Which step in looking for the smallest prime needs practice?",
@@ -514746,7 +514746,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2003-amc-8-3": {
-    "insight": "90 of 120.",
+    "insight": "Take the filler off first, then compare the rest with the whole burger.",
     "check": "3/4.",
     "diagnostic": {
       "question": "Which step in finding the other part needs practice?",
@@ -514775,7 +514775,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-4": {
     "practiceCard": "assume-all-one-kind",
-    "insight": "14 wheels and 5 more.",
+    "insight": "Give every child a bicycle first; each tricycle then adds one wheel.",
     "check": "5 · 3 + 2 · 2 = 19.",
     "diagnostic": {
       "question": "Which step in starting with all bicycles needs practice?",
@@ -514804,7 +514804,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2003-amc-8-5": {
-    "insight": "10 percent are 6.",
+    "insight": "30 percent is one and a half times 20 percent, so the number itself isn't needed.",
     "check": "3 · 6.",
     "diagnostic": {
       "question": "Which step in finding 10 percent needs practice?",
@@ -514833,7 +514833,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-6": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Legs 5 and 12.",
+    "insight": "The roots of the areas are the sides, and they fit a right triangle.",
     "check": "25 + 144 = 169.",
     "diagnostic": {
       "question": "Which step in finding the sides needs practice?",
@@ -514868,7 +514868,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-7": {
     "practiceCard": "averages-to-totals",
-    "insight": "40 points over 4 tests.",
+    "insight": "Only the differences between the two matter; add them up and share them over four tests.",
     "check": "10 - 10 + 20 + 20.",
     "diagnostic": {
       "question": "Which step in adding the differences needs practice?",
@@ -514929,7 +514929,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-9": {
     "practiceCard": "trapezoid-parallelogram-areas",
-    "insight": "18 cookies for 720 cents.",
+    "insight": "Equal dough and equal income: find the number of Roger's cookies and share Art's total among them.",
     "check": "60 · 8/12 = 40.",
     "diagnostic": {
       "question": "Which step in comparing one cookie needs practice?",
@@ -514960,7 +514960,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-10": {
     "practiceCard": "trapezoid-parallelogram-areas",
-    "insight": "144 over 6.",
+    "insight": "The same dough is used each time, so the total area divided by one triangle gives the number.",
     "check": "24 · 6 = 12 · 12.",
     "diagnostic": {
       "question": "Which step in finding all the dough needs practice?",
@@ -514991,7 +514991,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-11": {
     "practiceCard": "percent-change",
-    "insight": "44, then 4.40 off.",
+    "insight": "The second percent is taken from the raised price, not from the old one.",
     "check": "40 · 0.99.",
     "diagnostic": {
       "question": "Which step in taking the steps in order needs practice?",
@@ -515081,7 +515081,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-14": {
     "practiceCard": "cryptarithms",
-    "insight": "O = 4, R = 8, W = 3.",
+    "insight": "The hundreds column forces F and almost forces O; the other columns then leave few choices.",
     "check": "734 + 734 = 1468.",
     "diagnostic": {
       "question": "Which step in looking at the front needs practice?",
@@ -515145,7 +515145,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-16": {
     "practiceCard": "permutations-combinations",
-    "insight": "2 · 3 · 2 · 1.",
+    "insight": "Fill the driver's seat first, since only two people can drive; the others sit anywhere.",
     "check": "12.",
     "diagnostic": {
       "question": "Which step in starting with the driver needs practice?",
@@ -515175,7 +515175,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-17": {
     "practiceCard": "forced-entries",
-    "insight": "Blond: Jim, Austin, Sue.",
+    "insight": "The third child must share one trait with both others, so test hair and eyes in turn.",
     "check": "The others all have black hair.",
     "diagnostic": {
       "question": "Which step in looking at Jim's features needs practice?",
@@ -515205,7 +515205,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-18": {
     "practiceCard": "layer-by-layer-search",
-    "insight": "14 are invited, 6 are not.",
+    "insight": "Follow the lines one and two steps from Sarah; all others aren't invited.",
     "check": "1 + 3 + 2.",
     "diagnostic": {
       "question": "Which step in going out in steps needs practice?",
@@ -515235,7 +515235,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-19": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "Multiples of 300.",
+    "insight": "Having all three as factors means being a multiple of their least common multiple.",
     "check": "1200, 1500, 1800.",
     "diagnostic": {
       "question": "Which step in finding the common multiple needs practice?",
@@ -515295,7 +515295,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-21": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Both bases add to 41.",
+    "insight": "The heights cut off two right triangles, so the long base is the short one plus both legs.",
     "check": "10 + 31.",
     "diagnostic": {
       "question": "Which step in dropping both heights needs practice?",
@@ -515330,7 +515330,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-22": {
     "practiceCard": "circle-basics",
-    "insight": "0.86, 0.86 and 1.14.",
+    "insight": "In two figures the circles leave out the same area; compare it with the circle that holds a square.",
     "check": "3.14 - 2.",
     "diagnostic": {
       "question": "Which step in finding each area needs practice?",
@@ -515361,7 +515361,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-23": {
     "practiceCard": "periodic-sequences",
-    "insight": "Remainders 3 and 7.",
+    "insight": "The cat repeats every 4 moves and the mouse every 8, so only the remainders matter.",
     "check": "247 = 4 · 61 + 3 = 8 · 30 + 7.",
     "diagnostic": {
       "question": "Which step in finding both rounds needs practice?",
@@ -515421,7 +515421,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-8-25": {
     "practiceCard": "folded-paper",
-    "insight": "Base 3, height 4.5.",
+    "insight": "The fold puts A on O, so the height of the triangle equals the distance from BC to the center.",
     "check": "13.5/2.",
     "diagnostic": {
       "question": "Which step in finding BC needs practice?",
@@ -515456,7 +515456,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-1": {
     "practiceCard": "alternating-sum-grouping",
-    "insight": "2003 pairs, each 1 apart.",
+    "insight": "Pair each even number with the odd number just before it.",
     "check": "For 3: 12 - 9.",
     "diagnostic": {
       "question": "Which step in pairing needs practice?",
@@ -515485,7 +515485,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2003-amc-10a-2": {
-    "insight": "26 for each member.",
+    "insight": "Every member costs the same, so find the price of one full outfit and divide.",
     "check": "91 · 26 = 2366.",
     "diagnostic": {
       "question": "Which step in finding one member's cost needs practice?",
@@ -515513,7 +515513,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2003-amc-10a-3": {
-    "insight": "216 of 1200.",
+    "insight": "Each of the eight corners loses a 3 by 3 by 3 cube; compare with the whole volume.",
     "check": "18 · 12 = 216.",
     "diagnostic": {
       "question": "Which step in finding the small cubes needs practice?",
@@ -515542,7 +515542,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-4": {
     "practiceCard": "average-speed",
-    "insight": "2 km in 40 minutes.",
+    "insight": "Average speed is the whole way over the whole time, not the mean of the two speeds.",
     "check": "2 · 3/2.",
     "diagnostic": {
       "question": "Which step in using the whole way needs practice?",
@@ -515573,7 +515573,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-5": {
     "practiceCard": "vietas-quadratic",
-    "insight": "x = 1 is a solution.",
+    "insight": "(d - 1)(e - 1) is the polynomial at 1 divided by its leading coefficient.",
     "check": "2 + 3 - 5 = 0.",
     "diagnostic": {
       "question": "Which step in trying 1 needs practice?",
@@ -515603,7 +515603,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-6": {
     "practiceCard": "defined-operation",
-    "insight": "|x| isn't x for x below 0.",
+    "insight": "An absolute value is never negative, so test the statements with a negative x.",
     "check": "-1 and 0 give 1.",
     "diagnostic": {
       "question": "Which step in testing with negative numbers needs practice?",
@@ -515633,7 +515633,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-7": {
     "practiceCard": "triangle-inequality",
-    "insight": "1, 3, 3 and 2, 2, 3.",
+    "insight": "The longest side must be less than half of the perimeter, so it can only be 3.",
     "check": "2 + 2 is above 3.",
     "diagnostic": {
       "question": "Which step in bounding the longest side needs practice?",
@@ -515663,7 +515663,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-8": {
     "practiceCard": "number-of-divisors",
-    "insight": "1 to 6 all divide 60.",
+    "insight": "Count all factors from the prime exponents and see which numbers below 7 divide 60.",
     "check": "6 of 12.",
     "diagnostic": {
       "question": "Which step in counting the factors needs practice?",
@@ -515723,7 +515723,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-10": {
     "practiceCard": "cube-nets",
-    "insight": "Positions 4 to 9 work.",
+    "insight": "Fold the four squares to a box without two sides, and see where the fifth one doesn't overlap.",
     "check": "1, 2, 3 cover a wall twice.",
     "diagnostic": {
       "question": "Which step in folding the four squares needs practice?",
@@ -515757,7 +515757,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-11": {
     "practiceCard": "digit-manipulation",
-    "insight": "Twice AMC is 1234.",
+    "insight": "The ends 10 and 12 add to 22, and the rest is twice the number AMC in the hundreds.",
     "check": "61710 + 61712 = 123422.",
     "diagnostic": {
       "question": "Which step in splitting off the last digits needs practice?",
@@ -515787,7 +515787,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-12": {
     "practiceCard": "geometric-probability",
-    "insight": "A triangle of 1/2 in 4.",
+    "insight": "The chance is an area ratio, and the points with x below y form a small triangle.",
     "check": "1/8.",
     "diagnostic": {
       "question": "Which step in drawing the line needs practice?",
@@ -515817,7 +515817,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-13": {
     "practiceCard": "linear-elimination",
-    "insight": "16, 3.5 and 0.5.",
+    "insight": "The first number is 4 times the rest, so it is four fifths of the sum; the rest splits seven to one.",
     "check": "16 = 4 · 4.",
     "diagnostic": {
       "question": "Which step in treating two as one needs practice?",
@@ -515847,7 +515847,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-14": {
     "practiceCard": "casework-method",
-    "insight": "7 · 3 · 73.",
+    "insight": "Only the digits 2, 3, 5 and 7 can be used, and few of their two-digit numbers are prime.",
     "check": "1 + 5 + 3 + 3 = 12.",
     "diagnostic": {
       "question": "Which step in listing the primes needs practice?",
@@ -515881,7 +515881,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-15": {
     "practiceCard": "floor-multiples",
-    "insight": "50 less 16.",
+    "insight": "Take the multiples of 6 off the even numbers.",
     "check": "34.",
     "diagnostic": {
       "question": "Which step in counting even numbers first needs practice?",
@@ -515911,7 +515911,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-16": {
     "practiceCard": "cycle-hunting",
-    "insight": "It ends like 3^3.",
+    "insight": "Only the last digit matters, and the last digits of the powers of 3 repeat every 4.",
     "check": "3, 9, 7, 1.",
     "diagnostic": {
       "question": "Which step in looking at the last digit needs practice?",
@@ -515941,7 +515941,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-17": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "3 root 3 R = pi R^2.",
+    "insight": "Write both the perimeter and the circle's area with the radius; the side is √3 times the radius.",
     "check": "R = 1.654: 8.59 and 8.59.",
     "diagnostic": {
       "question": "Which step in writing both with R needs practice?",
@@ -515972,7 +515972,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-18": {
     "practiceCard": "vietas-quadratic",
-    "insight": "Put y = 1/x: y^2 + y + 2003/2004 = 0.",
+    "insight": "The sum of the reciprocals is the sum of the roots over their product, and the coefficients give both.",
     "check": "The sum is -1.",
     "diagnostic": {
       "question": "Which step in clearing the fraction needs practice?",
@@ -516037,7 +516037,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-20": {
     "practiceCard": "base-conversion",
-    "insight": "121 to 728.",
+    "insight": "Find the range of numbers with three digits in each base and take their overlap.",
     "check": "608/900 = 0.676.",
     "diagnostic": {
       "question": "Which step in finding both ranges needs practice?",
@@ -516101,7 +516101,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-22": {
     "practiceCard": "coordinate-bash",
-    "insight": "G = (20, 15).",
+    "insight": "Put the rectangle on coordinates; G is then the crossing of two lines.",
     "check": "3/4 · 20 = 5 + 10.",
     "diagnostic": {
       "question": "Which step in placing the rectangle needs practice?",
@@ -516165,7 +516165,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10a-24": {
     "practiceCard": "casework-method",
-    "insight": "5, 5, 1, 3, 3, 6, 2, 4, 4.",
+    "insight": "Some red cards can lie next to only one blue card, so they must be at the ends of the stack.",
     "check": "3 + 3 + 6.",
     "diagnostic": {
       "question": "Which step in starting with picky cards needs practice?",
@@ -516233,7 +516233,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2003-amc-10b-1": {
-    "insight": "2 to 3.",
+    "insight": "Take 2 out of the top and 3 out of the bottom; the same bracket is left in both.",
     "check": "8/12.",
     "diagnostic": {
       "question": "Which step in taking out a factor needs practice?",
@@ -516262,7 +516262,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-2": {
     "practiceCard": "linear-elimination",
-    "insight": "39 a day: 20 and 19.",
+    "insight": "Every day costs the same, so find the price of one pair and split it with the difference of 1.",
     "check": "14 · 39 = 546.",
     "diagnostic": {
       "question": "Which step in finding one day needs practice?",
@@ -516292,7 +516292,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-3": {
     "practiceCard": "arithmetic-series",
-    "insight": "The middle one is 12.",
+    "insight": "The first 8 odd numbers add to 8 squared, and five evenly spaced numbers have their mean in the middle.",
     "check": "8 + 10 + 12 + 14 + 16 = 60.",
     "diagnostic": {
       "question": "Which step in finding the odd sum needs practice?",
@@ -516351,7 +516351,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2003-amc-10b-5": {
-    "insight": "2 feet wide, 6750 feet long.",
+    "insight": "The overlap makes each strip narrower, and the strips side by side fill the width.",
     "check": "13500/10000.",
     "diagnostic": {
       "question": "Which step in finding the new width needs practice?",
@@ -516384,7 +516384,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-6": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "4/5 of 27.",
+    "insight": "With sides 4 and 3 the diagonal is 5, so the width is four fifths of it.",
     "check": "21.6.",
     "diagnostic": {
       "question": "Which step in seeing the triangle needs practice?",
@@ -516414,7 +516414,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-7": {
     "practiceCard": "group-equal-floors",
-    "insight": "3 ones, 5 twos, 7 threes and a 4.",
+    "insight": "The value changes only at squares, so count how many terms share each value.",
     "check": "3 + 10 + 21 + 4.",
     "diagnostic": {
       "question": "Which step in grouping equal numbers needs practice?",
@@ -516474,7 +516474,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-9": {
     "practiceCard": "exponent-laws",
-    "insight": "-4 = -12/x.",
+    "insight": "Write everything as a power of 5 and compare the exponents.",
     "check": "16 - 26/3 - 34/3 = -4.",
     "diagnostic": {
       "question": "Which step in writing all with 5 needs practice?",
@@ -516534,7 +516534,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-11": {
     "practiceCard": "line-forms",
-    "insight": "x = 5 and x = 7.",
+    "insight": "The slope tells how far to go left for a drop of 15, and the two distances are compared.",
     "check": "15/3 - 15/5.",
     "diagnostic": {
       "question": "Which step in going down to the axis needs practice?",
@@ -516594,7 +516594,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-13": {
     "practiceCard": "defined-operation",
-    "insight": "Digit sums 3 and 12.",
+    "insight": "Work backward: first find which digit sums have the digit sum 3, then count the numbers for each.",
     "check": "3 + 7.",
     "diagnostic": {
       "question": "Which step in working backwards needs practice?",
@@ -516625,7 +516625,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-14": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "405 squared.",
+    "insight": "The exponent b must divide both 8 and 2, and the larger one gives the smaller base.",
     "check": "81 · 5 + 2.",
     "diagnostic": {
       "question": "Which step in seeing the exponents needs practice?",
@@ -516655,7 +516655,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-15": {
     "practiceCard": "elimination-counting",
-    "insight": "99 losers.",
+    "insight": "Every match sends one player home, and all but one go home.",
     "check": "9 · 11.",
     "diagnostic": {
       "question": "Which step in counting losers needs practice?",
@@ -516685,7 +516685,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-16": {
     "practiceCard": "constructive-counting",
-    "insight": "6m^2 at least 365.",
+    "insight": "The number of dinners is a product of the three counts, and it must reach the days of a year.",
     "check": "384.",
     "diagnostic": {
       "question": "Which step in writing the number of dinners needs practice?",
@@ -516715,7 +516715,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-17": {
     "practiceCard": "sphere-formulas",
-    "insight": "h = 3r.",
+    "insight": "The melted volume equals the cone's volume and the radii are the same, so only the height is left.",
     "check": "3/4 · 4/3 = 1.",
     "diagnostic": {
       "question": "Which step in writing both volumes needs practice?",
@@ -516746,7 +516746,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-19": {
     "practiceCard": "circular-segment",
-    "insight": "2 pi less (5 pi/6 + root 3 over 2).",
+    "insight": "Take the small half disks from the large one, but count their overlaps only once.",
     "check": "3.665 - 0.866 = 2.80.",
     "diagnostic": {
       "question": "Which step in finding the overlaps needs practice?",
@@ -516811,7 +516811,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-21": {
     "practiceCard": "casework-method",
-    "insight": "GG, GRG and RGG.",
+    "insight": "Both green beads must be drawn, so at most one of the three draws may be red; list the orders.",
     "check": "4/32 + 3/32 + 2/32.",
     "diagnostic": {
       "question": "Which step in listing the good orders needs practice?",
@@ -516841,7 +516841,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-22": {
     "practiceCard": "arithmetic-series",
-    "insight": "180 a day, 91 on the first.",
+    "insight": "Find the chimes of one full day, take off those of the first evening and divide the rest.",
     "check": "91 + 1800 = 1891, and 112 more.",
     "diagnostic": {
       "question": "Which step in counting one day needs practice?",
@@ -516905,7 +516905,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-10b-24": {
     "practiceCard": "arithmetic-series",
-    "insight": "Step -2y, with y = -3/5.",
+    "insight": "The first two terms give the common difference, and the next two then give two equations.",
     "check": "-69/40, -21/40, 27/40, 75/40, 123/40.",
     "diagnostic": {
       "question": "Which step in finding the step needs practice?",
@@ -516970,7 +516970,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12a-9": {
     "practiceCard": "reflection-coordinates",
-    "insight": "(2, 3) and (3, 2) with all signs.",
+    "insight": "The mirrors change the signs and swap the two coordinates, so count all such points.",
     "check": "4 + 4.",
     "diagnostic": {
       "question": "Which step in reflecting the point needs practice?",
@@ -516999,7 +516999,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2003-amc-12a-10": {
-    "insight": "1/2 · 2/3 · 5/6.",
+    "insight": "Each person leaves a fixed fraction of the pile behind, so multiply those fractions; the order doesn't matter.",
     "check": "10/36.",
     "diagnostic": {
       "question": "Which step in looking at what is left needs practice?",
@@ -517028,7 +517028,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12a-11": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "Sides 3 and 4.",
+    "insight": "Choose a handy common perimeter; the ratio of the circles doesn't depend on it.",
     "check": "9/2 against 16/3.",
     "diagnostic": {
       "question": "Which step in choosing the perimeter needs practice?",
@@ -517058,7 +517058,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12a-14": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "Half diagonal 2 + 2 root 3.",
+    "insight": "The four tips lie evenly around the center, so the distance to one tip gives half a diagonal.",
     "check": "2(4 + 12 + 8 root 3).",
     "diagnostic": {
       "question": "Which step in finding a tip's distance needs practice?",
@@ -517088,7 +517088,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12a-16": {
     "practiceCard": "geometric-probability",
-    "insight": "Three equal parts.",
+    "insight": "The three triangles have equal bases, so by symmetry each is the largest equally often.",
     "check": "1/3 + 1/3 + 1/3 = 1.",
     "diagnostic": {
       "question": "Which step in seeing that all sides are alike needs practice?",
@@ -517118,7 +517118,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12a-17": {
     "practiceCard": "circle-equation",
-    "insight": "P mirrors D in AM: (16/5, 8/5).",
+    "insight": "Subtracting the equations of both circles gives the line through D and P.",
     "check": "1.2^2 + 1.6^2 = 4.",
     "diagnostic": {
       "question": "Which step in placing the square needs practice?",
@@ -517248,7 +517248,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12a-22": {
     "practiceCard": "grid-paths",
-    "insight": "12 over 5 of 4096.",
+    "insight": "They can meet only after 6 steps each, on one diagonal line; add the chances over its points.",
     "check": "0.193.",
     "diagnostic": {
       "question": "Which step in seeing when they meet needs practice?",
@@ -517283,7 +517283,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12a-23": {
     "practiceCard": "legendres-formula",
-    "insight": "2^30 · 3^13 · 5^5 · 7^3.",
+    "insight": "Write the product with its prime factors; a square divisor takes an even exponent of each prime.",
     "check": "16 · 7 · 3 · 2.",
     "diagnostic": {
       "question": "Which step in counting each prime needs practice?",
@@ -517314,7 +517314,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12a-24": {
     "practiceCard": "log-rules",
-    "insight": "2 - (t + 1/t).",
+    "insight": "The two logs are reciprocals of each other, and a positive number plus its reciprocal is at least 2.",
     "check": "a = b gives 0 + 0.",
     "diagnostic": {
       "question": "Which step in using one log needs practice?",
@@ -517345,7 +517345,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12a-25": {
     "practiceCard": "vertex-form",
-    "insight": "a = 0 and a = -4.",
+    "insight": "The sign of a decides the domain; for negative a its end must equal the highest value of the function.",
     "check": "a = -4: 0 to b/4 on both sides.",
     "diagnostic": {
       "question": "Which step in splitting by the sign of a needs practice?",
@@ -517379,7 +517379,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12b-7": {
     "practiceCard": "coins-and-prices",
-    "insight": "Steps of 4 dimes: 67 to 3.",
+    "insight": "Trading coins at the same number and value takes 4 dimes for 3 nickels and a quarter.",
     "check": "16 quarters, 3 dimes, 81 nickels: 400 + 30 + 405.",
     "diagnostic": {
       "question": "Which step in writing two equations needs practice?",
@@ -517413,7 +517413,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12b-9": {
     "practiceCard": "line-forms",
-    "insight": "Up 3 for each step.",
+    "insight": "A linear function rises equally for each step, so find the rise per step.",
     "check": "12/4 · 10.",
     "diagnostic": {
       "question": "Which step in finding the slope needs practice?",
@@ -517503,7 +517503,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12b-17": {
     "practiceCard": "log-rules",
-    "insight": "log x = 2/5 and log y = 1/5.",
+    "insight": "Products and powers come out of logs as sums, which gives two linear equations.",
     "check": "2/5 + 3/5 = 1 and 4/5 + 1/5 = 1.",
     "diagnostic": {
       "question": "Which step in splitting the logs needs practice?",
@@ -517533,7 +517533,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12b-18": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "x = 7^5 · 11^8.",
+    "insight": "Each side's exponents of 7 and 11 must match, which gives a small congruence for each prime.",
     "check": "7^26 and 11^40 = 11 · 11^39.",
     "diagnostic": {
       "question": "Which step in looking at each prime needs practice?",
@@ -517567,7 +517567,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12b-19": {
     "practiceCard": "permutations-combinations",
-    "insight": "Start with 3, 4 or 5, then 2.",
+    "insight": "Choose the first term so that it is neither 1 nor 2, put 2 second and compare with all allowed orders.",
     "check": "18/96.",
     "diagnostic": {
       "question": "Which step in counting the good orders needs practice?",
@@ -517597,7 +517597,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12b-20": {
     "practiceCard": "odd-even-functions",
-    "insight": "f(1) + f(-1) = 2b + 2d = 0.",
+    "insight": "The graph crosses the x-axis at 1 and -1, and adding those two equations removes a and c.",
     "check": "d = 2.",
     "diagnostic": {
       "question": "Which step in adding f(1) and f(-1) needs practice?",
@@ -517627,7 +517627,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12b-21": {
     "practiceCard": "law-of-cosines",
-    "insight": "cos(alpha) below -1/2.",
+    "insight": "The law of cosines turns AC below 7 into a bound for the angle alone.",
     "check": "At 120 degrees AC is exactly 7.",
     "diagnostic": {
       "question": "Which step in writing AC with the angle needs practice?",
@@ -517662,7 +517662,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12b-22": {
     "practiceCard": "right-triangle-altitude",
-    "insight": "8 · 15/17.",
+    "insight": "The feet and the center form a rectangle, so PQ equals the distance from the center to N, which is least at a right angle.",
     "check": "7.06.",
     "diagnostic": {
       "question": "Which step in seeing PQ = ON needs practice?",
@@ -517691,7 +517691,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2003-amc-12b-23": {
-    "insight": "k from 319 to 3183.",
+    "insight": "The sine is zero at multiples of π, so count the multiples between the two ends of 1/x.",
     "check": "9000/3.1416 = 2865.",
     "diagnostic": {
       "question": "Which step in finding the zeros needs practice?",
@@ -517720,7 +517720,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12b-24": {
     "practiceCard": "abs-value-graphing",
-    "insight": "Touch at (a, 2003 - 2a): b + c = 2003.",
+    "insight": "The line is steeper than one piece of the graph and flatter than the next, so it touches at the corner x = a.",
     "check": "1001 and 1002.",
     "diagnostic": {
       "question": "Which step in comparing slopes needs practice?",
@@ -517754,7 +517754,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-amc-12b-25": {
     "practiceCard": "geometric-probability",
-    "insight": "3 of 36 parts.",
+    "insight": "A chord is shorter than the radius when its arc is under 60 degrees, so the angles fill a region of a square.",
     "check": "1/3 · 1/3 · 3/4.",
     "diagnostic": {
       "question": "Which step in using arcs needs practice?",
@@ -517784,7 +517784,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-i-1": {
     "practiceCard": "bounding-diophantine",
-    "insight": "720!/6 = 120 · 719!.",
+    "insight": "Work out the inner factorials first, then take as many factors as possible into the last factorial.",
     "check": "120 + 719.",
     "diagnostic": {
       "question": "Which step in undoing the factorials needs practice?",
@@ -517814,7 +517814,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-i-2": {
     "practiceCard": "circle-basics",
-    "insight": "Ring 2k has 4k - 1.",
+    "insight": "Each green ring is a difference of two neighboring squares, which makes the areas an arithmetic series.",
     "check": "5050/10000.",
     "diagnostic": {
       "question": "Which step in finding one ring needs practice?",
@@ -517875,7 +517875,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-i-4": {
     "practiceCard": "log-rules",
-    "insight": "1 + 2/10 = n/10.",
+    "insight": "The first equation gives sin x cos x, and squaring sin x + cos x needs exactly that product.",
     "check": "n = 12.",
     "diagnostic": {
       "question": "Which step in squaring the sum needs practice?",
@@ -517941,7 +517941,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-i-6": {
     "practiceCard": "casework-method",
-    "insight": "24 · 1/2, 24 · root 2/2, 8 · root 3/2.",
+    "insight": "Sort the triangles by their sides: only three shapes occur, each with its own area.",
     "check": "24 + 24 + 8 = 56.",
     "diagnostic": {
       "question": "Which step in sorting the triangles needs practice?",
@@ -517971,7 +517971,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-i-7": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "m^2 - d^2 = 225 - 36.",
+    "insight": "Stewart's Theorem gives m^2 - d^2 = 189 for the two whole lengths, and a difference of squares factors.",
     "check": "220 + 96 + 64.",
     "diagnostic": {
       "question": "Which step in writing one equation needs practice?",
@@ -518006,7 +518006,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-i-9": {
     "practiceCard": "casework-method",
-    "insight": "n(n + 1) up to 9, then (19 - n)^2.",
+    "insight": "Count the pairs of digits with each sum; the first pair can't start with 0, the last one can.",
     "check": "330 + 285.",
     "diagnostic": {
       "question": "Which step in counting pairs by their sum needs practice?",
@@ -518041,7 +518041,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-i-10": {
     "practiceCard": "triangle-congruence",
-    "insight": "CMN is equilateral.",
+    "insight": "Mirror M to the other side; the 60 degrees that stay at C make an equilateral triangle.",
     "check": "60 + 23.",
     "diagnostic": {
       "question": "Which step in mirroring M needs practice?",
@@ -518077,7 +518077,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-i-11": {
     "practiceCard": "triangle-inequality",
-    "insight": "tan 2x at most 2.",
+    "insight": "The triangle fails when cos squared is the largest and too large, and double angles make that a tangent.",
     "check": "arctan 2/90.",
     "diagnostic": {
       "question": "Which step in using half the range needs practice?",
@@ -518112,7 +518112,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-i-12": {
     "practiceCard": "law-of-cosines",
-    "insight": "AD + BC = 360 cos A.",
+    "insight": "Write BD with the law of cosines from both equal angles and subtract.",
     "check": "280/360 = 0.7777.",
     "diagnostic": {
       "question": "Which step in writing BD twice needs practice?",
@@ -518143,7 +518143,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-i-13": {
     "practiceCard": "binomial-row-sums",
-    "insight": "1199 - 44.",
+    "insight": "Sort the numbers by length; after the leading 1 the other digits are free, and symmetry pairs more 1s with more 0s.",
     "check": "638 = 512 + 252/2.",
     "diagnostic": {
       "question": "Which step in counting by length needs practice?",
@@ -518177,7 +518177,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-i-14": {
     "practiceCard": "bounding-diophantine",
-    "insight": "4m - n = 1, n above 125.",
+    "insight": "Move the point so that the fraction begins with 0.251; four times it is then just over 1.",
     "check": "32/127 = 0.25197.",
     "diagnostic": {
       "question": "Which step in moving the digits to the front needs practice?",
@@ -518212,7 +518212,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-i-15": {
     "practiceCard": "perp-to-angle-bisector",
-    "insight": "BF = 2k with D = k(u + v).",
+    "insight": "In vectors from B, the bisector is the sum of the two unit vectors along the sides.",
     "check": "49/(289 - 49).",
     "diagnostic": {
       "question": "Which step in choosing vectors from B needs practice?",
@@ -518248,7 +518248,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-1": {
     "practiceCard": "factor-pair-counting",
-    "insight": "c = a + b gives ab = 12.",
+    "insight": "With one number the sum of the others, the total is twice that number, which then cancels.",
     "check": "13 · 12, 8 · 12, 7 · 12.",
     "diagnostic": {
       "question": "Which step in putting in c needs practice?",
@@ -518278,7 +518278,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-2": {
     "practiceCard": "divisibility-rules",
-    "insight": "9876543120.",
+    "insight": "Keep the front digits as large as possible and arrange only the last three, since they decide divisibility by 8.",
     "check": "120/8 = 15.",
     "diagnostic": {
       "question": "Which step in keeping the front large needs practice?",
@@ -518308,7 +518308,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-3": {
     "practiceCard": "constructive-counting",
-    "insight": "3 first, then 2 each time.",
+    "insight": "After each letter exactly one letter is forbidden, so every later place has two choices.",
     "check": "3 · 64.",
     "diagnostic": {
       "question": "Which step in counting the next letter needs practice?",
@@ -518338,7 +518338,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-4": {
     "practiceCard": "tetrahedron-centroid",
-    "insight": "Edges 1 to 3.",
+    "insight": "A face's center is the average of three corners, so centers are a third as far apart as the corners.",
     "check": "1 + 27.",
     "diagnostic": {
       "question": "Which step in finding the edge ratio needs practice?",
@@ -518373,7 +518373,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-5": {
     "practiceCard": "prism-pyramid-volumes",
-    "insight": "Half of 432 pi.",
+    "insight": "Two equal wedges fit together into a full cylinder.",
     "check": "432/2.",
     "diagnostic": {
       "question": "Which step in doubling the wedge needs practice?",
@@ -518403,7 +518403,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-6": {
     "practiceCard": "triangle-13-14-15",
-    "insight": "4/3 of 84.",
+    "insight": "The turned triangle cuts three small corners off the original, each a ninth of its area.",
     "check": "84 + 3 · 28/3.",
     "diagnostic": {
       "question": "Which step in finding the corners needs practice?",
@@ -518439,7 +518439,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-7": {
     "practiceCard": "circumradius-area",
-    "insight": "a = 2b, and 5b/2 = 25.",
+    "insight": "The two radii give the same side with half-diagonals swapped, so their ratio is the ratio of the diagonals.",
     "check": "2 · 20 · 10.",
     "diagnostic": {
       "question": "Which step in writing both radii needs practice?",
@@ -518473,7 +518473,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-8": {
     "practiceCard": "finite-differences",
-    "insight": "Second difference -144.",
+    "insight": "The product of two arithmetic sequences is quadratic, so its second differences are constant.",
     "check": "1440 + 7 · 276 - 21 · 144.",
     "diagnostic": {
       "question": "Which step in using differences needs practice?",
@@ -518507,7 +518507,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-9": {
     "practiceCard": "vietas-general",
-    "insight": "The rest is x^2 - x + 1.",
+    "insight": "At a root of Q only the remainder of P divided by Q is left, and sums of roots do the rest.",
     "check": "3 - 1 + 4.",
     "diagnostic": {
       "question": "Which step in dividing by Q needs practice?",
@@ -518542,7 +518542,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-10": {
     "practiceCard": "difference-of-squares",
-    "insight": "48 and 108.",
+    "insight": "Squaring shows that the product of the two numbers is a square, which gives a difference of squares equal to 900.",
     "check": "48 + 108 = 156, c = 300.",
     "diagnostic": {
       "question": "Which step in finding squares needs practice?",
@@ -518577,7 +518577,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-11": {
     "practiceCard": "perpendicular-bisector-locus",
-    "insight": "1/2 · DM · 10.54.",
+    "insight": "D lies on the perpendicular through M, so DM is a base, and the height is C's distance along AB.",
     "check": "527 + 11 + 40.",
     "diagnostic": {
       "question": "Which step in choosing the base DM needs practice?",
@@ -518612,7 +518612,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-12": {
     "practiceCard": "bounding-diophantine",
-    "insight": "4 votes each from 134 on.",
+    "insight": "Each candidate needs enough votes for the percent to be one below them, and 27 such numbers must fit.",
     "check": "100 · 4/134 + 1 = 3.985.",
     "diagnostic": {
       "question": "Which step in writing the condition needs practice?",
@@ -518647,7 +518647,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-13": {
     "practiceCard": "first-order-recurrence",
-    "insight": "171/512.",
+    "insight": "The bug is at the start after n moves only if it was elsewhere before, and then half the moves lead back.",
     "check": "1, 0, 1/2, 1/4, 3/8, 5/16.",
     "diagnostic": {
       "question": "Which step in finding a recurrence needs practice?",
@@ -518677,7 +518677,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-14": {
     "practiceCard": "complex-bash",
-    "insight": "Heights 0, 2, 6, 10, 8, 4.",
+    "insight": "Opposite sides are equal and parallel, so the heights 0, 2, 4, 6, 8, 10 fix the order of the corners.",
     "check": "144/root 3 = 48 root 3.",
     "diagnostic": {
       "question": "Which step in finding the heights needs practice?",
@@ -518712,7 +518712,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-aime-ii-15": {
     "practiceCard": "geometric-series",
-    "insight": "x(1 + x + up to x^23)^2.",
+    "insight": "Coefficients that rise by one and fall again come from squaring a run of ones.",
     "check": "4 + 4 + 4 root 3.",
     "diagnostic": {
       "question": "Which step in factoring P needs practice?",
@@ -518746,7 +518746,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-amc-8-1": {
-    "insight": "2 + 2 + 1.",
+    "insight": "Count the crossings pair by pair: each line with the circle, then the two lines with each other.",
     "check": "5.",
     "diagnostic": {
       "question": "Which step in counting pairs needs practice?",
@@ -518775,7 +518775,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-2": {
     "practiceCard": "coins-and-prices",
-    "insight": "One or three fives.",
+    "insight": "17 is odd and the twos are even, so the number of fives must be odd.",
     "check": "5 + 12 and 15 + 2.",
     "diagnostic": {
       "question": "Which step in using odd and even needs practice?",
@@ -518804,7 +518804,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-amc-8-3": {
-    "insight": "2, 4, 6, 8.",
+    "insight": "The average is smallest when the four numbers themselves are the smallest allowed.",
     "check": "20/4.",
     "diagnostic": {
       "question": "Which step in choosing the numbers needs practice?",
@@ -518833,7 +518833,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-4": {
     "practiceCard": "palindromes",
-    "insight": "2112.",
+    "insight": "The first two digits fix a four-digit palindrome, so raise them by one and mirror them.",
     "check": "2 · 1 · 1 · 2.",
     "diagnostic": {
       "question": "Which step in finding the next palindrome needs practice?",
@@ -518863,7 +518863,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-5": {
     "practiceCard": "calendar-problems",
-    "insight": "6 days after Saturday.",
+    "insight": "Whole weeks don't change the day, so only the remainder by 7 matters.",
     "check": "700 is 100 weeks.",
     "diagnostic": {
       "question": "Which step in taking out the weeks needs practice?",
@@ -518924,7 +518924,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-7": {
     "practiceCard": "reading-graphs",
-    "insight": "5 of 25.",
+    "insight": "Add all the bars to get the number of students, and compare bar E with it.",
     "check": "6 + 8 + 4 + 2 + 5.",
     "diagnostic": {
       "question": "Which step in reading all bars needs practice?",
@@ -518954,7 +518954,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-8": {
     "practiceCard": "reading-graphs",
-    "insight": "France 15 and Spain 9.",
+    "insight": "Only the two European countries count, and only the column of the '80s.",
     "check": "24.",
     "diagnostic": {
       "question": "Which step in choosing the rows needs practice?",
@@ -518984,7 +518984,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-9": {
     "practiceCard": "reading-graphs",
-    "insight": "11 at 6 cents, 10 at 4 cents.",
+    "insight": "Only the '50s and '60s count, so add those stamps for each country and use its price.",
     "check": "66 + 40.",
     "diagnostic": {
       "question": "Which step in choosing rows and columns needs practice?",
@@ -519014,7 +519014,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-10": {
     "practiceCard": "reading-graphs",
-    "insight": "233 cents for 43 stamps.",
+    "insight": "The countries have different prices, so add all costs before dividing by the number of stamps.",
     "check": "43 · 5.4 = 232.2.",
     "diagnostic": {
       "question": "Which step in using numbers as weights needs practice?",
@@ -519048,7 +519048,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-amc-8-11": {
-    "insight": "49 - 36.",
+    "insight": "The n-th square uses n^2 tiles, so the extra tiles are a difference of two squares.",
     "check": "7 + 6.",
     "diagnostic": {
       "question": "Which step in counting the tiles needs practice?",
@@ -519077,7 +519077,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-12": {
     "practiceCard": "basic-probability",
-    "insight": "1 - 5/6.",
+    "insight": "The three chances together make 1, so the last one is what the others leave.",
     "check": "2/6 + 3/6 + 1/6.",
     "diagnostic": {
       "question": "Which step in using the sum 1 needs practice?",
@@ -519108,7 +519108,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-13": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "8 · 125.",
+    "insight": "Doubling height, width and length doubles the volume three times.",
     "check": "10^3.",
     "diagnostic": {
       "question": "Which step in scaling the volume needs practice?",
@@ -519138,7 +519138,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-14": {
     "practiceCard": "percent-change",
-    "insight": "0.7 · 0.8.",
+    "insight": "Each discount keeps a fraction of the current price, so multiply the parts that are kept.",
     "check": "100, 70, 56.",
     "diagnostic": {
       "question": "Which step in taking one after the other needs practice?",
@@ -519168,7 +519168,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-15": {
     "practiceCard": "area-by-pieces",
-    "insight": "5.5 for E.",
+    "insight": "Count whole and half squares for each figure.",
     "check": "5, 5, 5, 4.5, 5.5.",
     "diagnostic": {
       "question": "Which step in counting squares and halves needs practice?",
@@ -519198,7 +519198,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-16": {
     "practiceCard": "special-right-triangles",
-    "insight": "9/2 + 8 = 25/2.",
+    "insight": "Each triangle's area is half the square of its side, so the Pythagorean theorem carries over to the areas.",
     "check": "12.5.",
     "diagnostic": {
       "question": "Which step in finding the areas needs practice?",
@@ -519228,7 +519228,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-17": {
     "practiceCard": "scoring-rules",
-    "insight": "7c = 49.",
+    "insight": "Every problem not solved correctly costs 2 points, so the score depends only on the number of correct answers.",
     "check": "35 - 6.",
     "diagnostic": {
       "question": "Which step in writing the score needs practice?",
@@ -519258,7 +519258,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-18": {
     "practiceCard": "averages-to-totals",
-    "insight": "765 - 645.",
+    "insight": "The average fixes the total number of minutes for nine days; subtract what is already done.",
     "check": "9 · 85 = 765.",
     "diagnostic": {
       "question": "Which step in using totals needs practice?",
@@ -519318,7 +519318,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-20": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "4 - 1.",
+    "insight": "The altitude halves the triangle, and the line through the midpoints cuts off a quarter of that half.",
     "check": "3/8 of 8.",
     "diagnostic": {
       "question": "Which step in using half the triangle needs practice?",
@@ -519349,7 +519349,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-21": {
     "practiceCard": "binomial-probability",
-    "insight": "6 + 4 + 1 of 16.",
+    "insight": "At least as many heads means 2, 3 or 4 heads, and 16 outcomes are equally likely.",
     "check": "11/16.",
     "diagnostic": {
       "question": "Which step in counting 2, 3 and 4 heads needs practice?",
@@ -519379,7 +519379,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-22": {
     "practiceCard": "joined-shapes-perimeter",
-    "insight": "36 - 10.",
+    "insight": "Start from all the faces of the six cubes and take off two for every place where cubes touch.",
     "check": "26.",
     "diagnostic": {
       "question": "Which step in counting hidden faces needs practice?",
@@ -519408,7 +519408,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-amc-8-23": {
-    "insight": "16 of 36.",
+    "insight": "The pattern repeats, so one repeating block has the same dark fraction as the whole floor.",
     "check": "4/9.",
     "diagnostic": {
       "question": "Which step in finding the repeating block needs practice?",
@@ -519437,7 +519437,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-24": {
     "practiceCard": "setting-up-proportions",
-    "insight": "8/3 to 4.",
+    "insight": "Compare the juice of one pear with that of one orange, since equal numbers are used.",
     "check": "2/5.",
     "diagnostic": {
       "question": "Which step in finding juice per fruit needs practice?",
@@ -519467,7 +519467,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-8-25": {
     "practiceCard": "setting-up-proportions",
-    "insight": "3 of 12.",
+    "insight": "All three gave the same amount, so call it x and write everyone's money with it.",
     "check": "5 + 4 + 3.",
     "diagnostic": {
       "question": "Which step in letting each gift be 1 needs practice?",
@@ -519497,7 +519497,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-1": {
     "practiceCard": "exponent-laws",
-    "insight": "101/20.",
+    "insight": "Take the common power of 10 out of the top and the bottom, and only small numbers remain.",
     "check": "5.05.",
     "diagnostic": {
       "question": "Which step in taking out a power needs practice?",
@@ -519527,7 +519527,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-2": {
     "practiceCard": "defined-operation",
-    "insight": "1/6 + 8/6 + 27/6.",
+    "insight": "Put the three numbers into the rule in the given order, then use a common denominator.",
     "check": "36/6.",
     "diagnostic": {
       "question": "Which step in putting the numbers in needs practice?",
@@ -519557,7 +519557,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-3": {
     "practiceCard": "exponent-laws",
-    "insight": "2^16 twice, 2^8 three times.",
+    "insight": "List the five ways to set the brackets and write each value as a power of 2.",
     "check": "Five ways to set brackets.",
     "diagnostic": {
       "question": "Which step in listing the groupings needs practice?",
@@ -519587,7 +519587,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-4": {
     "practiceCard": "sfft",
-    "insight": "n = 1: m is at most m + 1.",
+    "insight": "With n = 1 the inequality is true for every m.",
     "check": "m = 1000: 1000 and 1001.",
     "diagnostic": {
       "question": "Which step in trying n = 1 needs practice?",
@@ -519617,7 +519617,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-5": {
     "practiceCard": "tangent-circles",
-    "insight": "9 pi less 7 pi.",
+    "insight": "The large radius is three small ones; take the seven small circles off the large one.",
     "check": "R = 3.",
     "diagnostic": {
       "question": "Which step in finding the large radius needs practice?",
@@ -519648,7 +519648,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-6": {
     "practiceCard": "working-backwards",
-    "insight": "138 first.",
+    "insight": "Undo the wrong steps in reverse order to get the number, then do the right ones.",
     "check": "135/9.",
     "diagnostic": {
       "question": "Which step in undoing her steps needs practice?",
@@ -519678,7 +519678,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-7": {
     "practiceCard": "circle-basics",
-    "insight": "Radii 2 to 3.",
+    "insight": "Equal arcs mean that the radii are in the opposite ratio of the angles, and areas go with the square.",
     "check": "45 · 2 = 30 · 3.",
     "diagnostic": {
       "question": "Which step in comparing the radii needs practice?",
@@ -519738,7 +519738,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-9": {
     "practiceCard": "linear-elimination",
-    "insight": "A + B + C = 9.",
+    "insight": "Add the two equations: A, B and C then appear equally often, so their sum comes out directly.",
     "check": "A = 0: C = 4, B = 5.",
     "diagnostic": {
       "question": "Which step in dividing by 1001 needs practice?",
@@ -519767,7 +519767,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-amc-10a-10": {
-    "insight": "(2x + 3)(2x - 10).",
+    "insight": "Both products share the factor 2x + 3, so take it out instead of expanding.",
     "check": "-1.5 + 5.",
     "diagnostic": {
       "question": "Which step in taking out 2x + 3 needs practice?",
@@ -519795,7 +519795,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-amc-10a-11": {
-    "insight": "3 + 6 + 4.",
+    "insight": "Place the biggest files first and see what can share a disk with each of them.",
     "check": "3 + 12 + 15 = 30 files: 3 + 3, 12 and 12.",
     "diagnostic": {
       "question": "Which step in pairing the files needs practice?",
@@ -519828,7 +519828,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-12": {
     "practiceCard": "several-rates",
-    "insight": "120 over 2.5.",
+    "insight": "The distance is the same both times, and the two trips miss the right time by the same three minutes.",
     "check": "48.",
     "diagnostic": {
       "question": "Which step in using the same distance needs practice?",
@@ -519863,7 +519863,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-13": {
     "practiceCard": "altitude-hypotenuse",
-    "insight": "15 · 20/25.",
+    "insight": "It is a right triangle, so the legs are altitudes, and two ways to write the area give the third.",
     "check": "150 = 25 · 12/2.",
     "diagnostic": {
       "question": "Which step in seeing the right angle needs practice?",
@@ -519893,7 +519893,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-14": {
     "practiceCard": "vietas-quadratic",
-    "insight": "2 and 61.",
+    "insight": "The primes add to an odd number, so one of them must be 2.",
     "check": "2 · 61 = 122.",
     "diagnostic": {
       "question": "Which step in using odd and even needs practice?",
@@ -519922,7 +519922,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-amc-10a-15": {
-    "insight": "10 · 17 + 20.",
+    "insight": "A two-digit prime ends in 1, 3, 7 or 9, so which digits are units and which are tens is forced.",
     "check": "41 + 23 + 59 + 67 = 190.",
     "diagnostic": {
       "question": "Which step in finding the last digits needs practice?",
@@ -519951,7 +519951,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-16": {
     "practiceCard": "linear-elimination",
-    "insight": "4s + 10 = s.",
+    "insight": "Name the sum s; each letter is then s plus a number, and adding the four gives an equation in s.",
     "check": "a = 2/3, d = -7/3.",
     "diagnostic": {
       "question": "Which step in naming the sum needs practice?",
@@ -519981,7 +519981,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-17": {
     "practiceCard": "weighted-average",
-    "insight": "3 coffee, 2 cream.",
+    "insight": "Keep coffee and cream apart in both cups and follow each pour.",
     "check": "2 + 3 = 5 ounces.",
     "diagnostic": {
       "question": "Which step in following both liquids needs practice?",
@@ -520015,7 +520015,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-18": {
     "practiceCard": "painted-cubes",
-    "insight": "48 + 36 + 6.",
+    "insight": "Corner, edge and center dice show three, two and one faces, and each can show its smallest numbers.",
     "check": "8 · 6 + 12 · 3 + 6.",
     "diagnostic": {
       "question": "Which step in sorting the dice needs practice?",
@@ -520045,7 +520045,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-19": {
     "practiceCard": "tethered-animal",
-    "insight": "8/3 pi and two times 1/6 pi.",
+    "insight": "The rope wraps around two corners, so beyond each side a smaller sector with the rest of the rope is added.",
     "check": "16/6 + 2/6.",
     "diagnostic": {
       "question": "Which step in splitting his region needs practice?",
@@ -520081,7 +520081,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-20": {
     "practiceCard": "triangle-similarity",
-    "insight": "1/3 to 1/5.",
+    "insight": "Each parallel segment makes a smaller copy of the triangle with AG, and the scale is read on line AF.",
     "check": "AG = 15: 5 and 3.",
     "diagnostic": {
       "question": "Which step in using AG for both needs practice?",
@@ -520115,7 +520115,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-21": {
     "practiceCard": "mean-median-mode",
-    "insight": "4M + 8 at most 64.",
+    "insight": "For the largest number make all others as small as the mean, median, mode and range allow.",
     "check": "6, 6, 6, 8, 8, 8, 8, 14.",
     "diagnostic": {
       "question": "Which step in making the others small needs practice?",
@@ -520145,7 +520145,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-22": {
     "practiceCard": "floor-basics",
-    "insight": "100, 90, 81.",
+    "insight": "Two operations take the number of tiles from one perfect square to the next smaller one.",
     "check": "2 · 9.",
     "diagnostic": {
       "question": "Which step in trying two steps needs practice?",
@@ -520179,7 +520179,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-23": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "8, 15, 17.",
+    "insight": "The height from E meets both BC and AD in their common midpoint, so the figure splits into right triangles.",
     "check": "17 + 17 + 30.",
     "diagnostic": {
       "question": "Which step in dropping the height needs practice?",
@@ -520209,7 +520209,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-24": {
     "practiceCard": "basic-probability",
-    "insight": "40 of 100.",
+    "insight": "List the ten sums that Tina can have and count for each how many numbers of Sergio are larger.",
     "check": "7 + 6 + 5 + 5 + 4 + 4 + 3 + 3 + 2 + 1.",
     "diagnostic": {
       "question": "Which step in listing Tina's sums needs practice?",
@@ -520239,7 +520239,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10a-25": {
     "practiceCard": "altitude-hypotenuse",
-    "insight": "5, 12, 13.",
+    "insight": "Slide one leg along the base: the two legs and the difference of the bases form a triangle.",
     "check": "91/2 · 60/13 = 210.",
     "diagnostic": {
       "question": "Which step in sliding a leg needs practice?",
@@ -520274,7 +520274,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-1": {
     "practiceCard": "exponent-laws",
-    "insight": "3/2.",
+    "insight": "Split the power of 6 into powers of 2 and 3, and subtract exponents.",
     "check": "2001 - 2002 = -1 and 2003 - 2002 = 1.",
     "diagnostic": {
       "question": "Which step in splitting 6 needs practice?",
@@ -520304,7 +520304,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-2": {
     "practiceCard": "defined-operation",
-    "insight": "48/12.",
+    "insight": "Put the three numbers into the rule: their product over their sum.",
     "check": "4.",
     "diagnostic": {
       "question": "Which step in putting the numbers in needs practice?",
@@ -520334,7 +520334,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-3": {
     "practiceCard": "geometric-series",
-    "insight": "1, 11, 111 and on.",
+    "insight": "Dividing each term by 9 gives 1, 11, 111 and so on, which are easy to add.",
     "check": "123456789.",
     "diagnostic": {
       "question": "Which step in dividing each by 9 needs practice?",
@@ -520362,7 +520362,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-amc-10b-4": {
-    "insight": "3x - 1.",
+    "insight": "The first two terms share the factor 3x - 2, and the rest of them cancels.",
     "check": "10 · 17 - 10 · 16 + 1.",
     "diagnostic": {
       "question": "Which step in taking out 3x - 2 needs practice?",
@@ -520391,7 +520391,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-5": {
     "practiceCard": "tangent-circles",
-    "insight": "25 - 4 - 9.",
+    "insight": "The two small circles fill the big circle's diameter, so its diameter is the sum of theirs.",
     "check": "12.",
     "diagnostic": {
       "question": "Which step in finding the large radius needs practice?",
@@ -520422,7 +520422,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-6": {
     "practiceCard": "only-even-prime",
-    "insight": "(n - 1)(n - 2) = 2.",
+    "insight": "The expression factors, and a product is prime only when one of its factors is 1.",
     "check": "n = 3: 9 - 9 + 2.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -520451,7 +520451,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-amc-10b-7": {
-    "insight": "n = 42.",
+    "insight": "The three known fractions fall just short of 1, and 1/n must fill the gap exactly.",
     "check": "41/42 + 1/42.",
     "diagnostic": {
       "question": "Which step in adding three fractions needs practice?",
@@ -520514,7 +520514,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-9": {
     "practiceCard": "constructive-counting",
-    "insight": "96, 18, 1.",
+    "insight": "Count the words that come earlier, one leading letter at a time.",
     "check": "120 - 5.",
     "diagnostic": {
       "question": "Which step in counting the words before needs practice?",
@@ -520544,7 +520544,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-10": {
     "practiceCard": "vietas-quadratic",
-    "insight": "ab = b gives a = 1.",
+    "insight": "The sum and the product of the roots give two equations, and one of them lets b cancel.",
     "check": "x^2 + x - 2 = (x - 1)(x + 2).",
     "diagnostic": {
       "question": "Which step in using sum and product needs practice?",
@@ -520573,7 +520573,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-amc-10b-11": {
-    "insight": "n^2 - 1 = 24.",
+    "insight": "Call the middle number n; the sum is then 3n, and n cancels from both sides.",
     "check": "120 = 8 · 15.",
     "diagnostic": {
       "question": "Which step in naming the middle one needs practice?",
@@ -520602,7 +520602,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-12": {
     "practiceCard": "transforming-equations",
-    "insight": "k = 5 leaves 0 = 4.",
+    "insight": "After multiplying out, the x^2 terms cancel, and one value of k removes x as well.",
     "check": "x^2 - 7x + 6 = x^2 - 7x + 10.",
     "diagnostic": {
       "question": "Which step in cross-multiplying needs practice?",
@@ -520632,7 +520632,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-13": {
     "practiceCard": "comparing-coefficients",
-    "insight": "(2x - 3)(4y + 1).",
+    "insight": "Factor by grouping; the factor without y must be zero.",
     "check": "x = 3/2: 12y - 12y + 3 - 3.",
     "diagnostic": {
       "question": "Which step in factoring in pairs needs practice?",
@@ -520663,7 +520663,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-14": {
     "practiceCard": "exponent-laws",
-    "insight": "5^64 · 2^75.",
+    "insight": "Halve the exponents to take the square root, then pair the 2s and 5s into tens.",
     "check": "2048.",
     "diagnostic": {
       "question": "Which step in writing powers of 5 and 2 needs practice?",
@@ -520697,7 +520697,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-15": {
     "practiceCard": "modular-basics",
-    "insight": "3, 5, 7 and 2.",
+    "insight": "The sum A + B is odd, so B is 2, and then three primes lie two apart.",
     "check": "17.",
     "diagnostic": {
       "question": "Which step in finding the even prime needs practice?",
@@ -520727,7 +520727,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-16": {
     "practiceCard": "consecutive-coprime",
-    "insight": "k^2 + 1 is 1, 2, 5, 10.",
+    "insight": "Solve for n; k^2 + 1 shares no factor with k^2, so it must divide 20.",
     "check": "0, 10, 16, 18.",
     "diagnostic": {
       "question": "Which step in solving for n needs practice?",
@@ -520757,7 +520757,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-17": {
     "practiceCard": "regular-octagon",
-    "insight": "Base 2 + 2 root 2, height 2 + root 2.",
+    "insight": "AD is the full width of the octagon, and G lies on the far side from it.",
     "check": "4 + 4.24 = 8.24.",
     "diagnostic": {
       "question": "Which step in choosing the base AD needs practice?",
@@ -520792,7 +520792,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-18": {
     "practiceCard": "handshakes-diagonals",
-    "insight": "2 for each of 6 pairs.",
+    "insight": "Two circles meet in at most two points, so count the pairs of circles.",
     "check": "12.",
     "diagnostic": {
       "question": "Which step in counting pairs needs practice?",
@@ -520822,7 +520822,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-19": {
     "practiceCard": "arithmetic-series",
-    "insight": "100 · 100d = 100.",
+    "insight": "Each term of the second hundred is exactly 100 differences above its partner in the first hundred.",
     "check": "1/100.",
     "diagnostic": {
       "question": "Which step in comparing the two sums needs practice?",
@@ -520852,7 +520852,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-20": {
     "practiceCard": "square-and-add",
-    "insight": "65 and 65.",
+    "insight": "Keep a and c on one side; squaring both equations and adding removes the mixed terms.",
     "check": "64 + 1 = 49 + 16.",
     "diagnostic": {
       "question": "Which step in moving b over needs practice?",
@@ -520882,7 +520882,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-21": {
     "practiceCard": "work-rates",
-    "insight": "2, 1.5 and 2.",
+    "insight": "The time is the area divided by the speed, so choose simple numbers for the areas and speeds.",
     "check": "6/3, 3/2, 2/1.",
     "diagnostic": {
       "question": "Which step in choosing numbers needs practice?",
@@ -520916,7 +520916,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-22": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "5(a^2 + b^2) = 845.",
+    "insight": "The Pythagorean theorem for both medians gives two equations, and adding them is enough for XY.",
     "check": "4 · 169 = 26^2.",
     "diagnostic": {
       "question": "Which step in writing two right triangles needs practice?",
@@ -520946,7 +520946,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-23": {
     "practiceCard": "arithmetic-series",
-    "insight": "Add m + 1 each time.",
+    "insight": "With n = 1 the rule tells how much each step adds.",
     "check": "1, 3, 6, 10.",
     "diagnostic": {
       "question": "Which step in taking n = 1 needs practice?",
@@ -520976,7 +520976,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-24": {
     "practiceCard": "special-right-triangles",
-    "insight": "60 degrees.",
+    "insight": "The height depends on the cosine of the angle turned, and 10 feet up is half a radius.",
     "check": "60/6.",
     "diagnostic": {
       "question": "Which step in finding the angle needs practice?",
@@ -521010,7 +521010,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-10b-25": {
     "practiceCard": "averages-to-totals",
-    "insight": "m = 5, n = 4.",
+    "insight": "Write each new sum in two ways, as the old sum plus the new number and as mean times count.",
     "check": "20, 35, 36: means 5, 7, 6.",
     "diagnostic": {
       "question": "Which step in writing the sums needs practice?",
@@ -521044,7 +521044,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-amc-12a-4": {
-    "insight": "360 - 4x = 180 - x.",
+    "insight": "Write the complement as 90 - x and the supplement as 180 - x.",
     "check": "30 and 120.",
     "diagnostic": {
       "question": "Which step in writing both angles needs practice?",
@@ -521073,7 +521073,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12a-13": {
     "practiceCard": "quadratic-formula",
-    "insight": "1.618 and 0.618.",
+    "insight": "One number is its reciprocal plus 1 and the other its reciprocal minus 1, so each solves a quadratic.",
     "check": "2.236.",
     "diagnostic": {
       "question": "Which step in splitting the two cases needs practice?",
@@ -521103,7 +521103,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12a-14": {
     "practiceCard": "log-rules",
-    "insight": "log of 2002 squared.",
+    "insight": "Logs add by multiplying their numbers, and 11, 13 and 14 multiply to 2002.",
     "check": "11 · 13 · 14 = 2002.",
     "diagnostic": {
       "question": "Which step in adding logs needs practice?",
@@ -521132,7 +521132,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-amc-12a-17": {
-    "insight": "Tens 4, 6, 8.",
+    "insight": "The digits 4, 6 and 8 can't end a prime, so they must at least stand in the tens place.",
     "check": "180 + 27.",
     "diagnostic": {
       "question": "Which step in looking at last digits needs practice?",
@@ -521161,7 +521161,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12a-18": {
     "practiceCard": "common-tangent-lengths",
-    "insight": "15, 20, 25.",
+    "insight": "The shortest tangent segment crosses between the circles; slide it and it is the leg of a right triangle whose other leg is the sum of the radii.",
     "check": "625 - 225.",
     "diagnostic": {
       "question": "Which step in choosing the crossing tangent needs practice?",
@@ -521191,7 +521191,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12a-19": {
     "practiceCard": "piecewise-graph-counting",
-    "insight": "f = -2 twice, f = 1 four times.",
+    "insight": "Work from the outside: first find where f is 6, then how often the graph reaches those values.",
     "check": "2 + 4.",
     "diagnostic": {
       "question": "Which step in working from the outside needs practice?",
@@ -521221,7 +521221,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12a-20": {
     "practiceCard": "repeating-decimals",
-    "insight": "Divisors of 99 but 1.",
+    "insight": "The fraction has 99 below, so in lowest terms the bottom is a divisor of 99.",
     "check": "3, 9, 11, 33, 99.",
     "diagnostic": {
       "question": "Which step in writing it over 99 needs practice?",
@@ -521251,7 +521251,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12a-21": {
     "practiceCard": "periodic-sequences",
-    "insight": "12 terms with sum 60.",
+    "insight": "The sequence repeats every 12 terms, so count full periods and then go on term by term.",
     "check": "166 · 60 = 9960.",
     "diagnostic": {
       "question": "Which step in finding the period needs practice?",
@@ -521285,7 +521285,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12a-22": {
     "practiceCard": "special-right-triangles",
-    "insight": "CD above 5.",
+    "insight": "Only the place of D matters, and areas with the same height compare like their bases.",
     "check": "3.66/8.66 = 0.42.",
     "diagnostic": {
       "question": "Which step in turning BD into CD needs practice?",
@@ -521316,7 +521316,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12a-23": {
     "practiceCard": "triangle-similarity",
-    "insight": "AB = 12.",
+    "insight": "The equal angles make the small triangle at A similar to the whole one, which gives AB from AD and AC.",
     "check": "s = 14: 14 · 2 · 5 · 7 = 980.",
     "diagnostic": {
       "question": "Which step in using equal angles needs practice?",
@@ -521351,7 +521351,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12a-24": {
     "practiceCard": "eulers-formula",
-    "insight": "z^2003 = 1, and 0.",
+    "insight": "Taking absolute values leaves the sizes 0 and 1, and for size 1 the condition becomes z^2003 = 1.",
     "check": "2003 + 1.",
     "diagnostic": {
       "question": "Which step in comparing the sizes needs practice?",
@@ -521381,7 +521381,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12a-25": {
     "practiceCard": "coefficient-extraction",
-    "insight": "P(1) = Q(1).",
+    "insight": "At x = 1 a polynomial gives the sum of its coefficients, and replacing them by their mean keeps that sum.",
     "check": "3x + 1 and 2x + 2 meet at 1.",
     "diagnostic": {
       "question": "Which step in putting in x = 1 needs practice?",
@@ -521411,7 +521411,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12b-5": {
     "practiceCard": "polygon-angle-sums",
-    "insight": "540/5.",
+    "insight": "In an arithmetic sequence with five terms, the middle one is the average.",
     "check": "108.",
     "diagnostic": {
       "question": "Which step in using the middle one needs practice?",
@@ -521441,7 +521441,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12b-9": {
     "practiceCard": "arithmetic-series",
-    "insight": "1, 2, 3, 4.",
+    "insight": "Write all four with the first term and the difference; the geometric condition then makes those two equal.",
     "check": "1, 2, 4.",
     "diagnostic": {
       "question": "Which step in writing with one step needs practice?",
@@ -521470,7 +521470,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-amc-12b-10": {
-    "insight": "3 to 15.",
+    "insight": "Every member is 1 more than a multiple of 3, so count the sums of three numbers from 0 to 6.",
     "check": "12, 15, up to 48.",
     "diagnostic": {
       "question": "Which step in shrinking the numbers needs practice?",
@@ -521499,7 +521499,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12b-13": {
     "practiceCard": "arithmetic-series",
-    "insight": "9(2a + 17).",
+    "insight": "The sum always contains the square factor 9, so only the other factor has to be a square.",
     "check": "4 to 21: 9 · 25.",
     "diagnostic": {
       "question": "Which step in taking out the 9 needs practice?",
@@ -521529,7 +521529,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12b-15": {
     "practiceCard": "digit-manipulation",
-    "insight": "125 d, d from 1 to 7.",
+    "insight": "Without its first digit d the number is 1/9 as large, so 1000d is eight times the rest.",
     "check": "1125 = 9 · 125.",
     "diagnostic": {
       "question": "Which step in splitting off the first digit needs practice?",
@@ -521559,7 +521559,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12b-16": {
     "practiceCard": "complementary-counting",
-    "insight": "1 - 3/4 · 2/3.",
+    "insight": "Count the opposite: the product misses a factor 3 only if both rolls do.",
     "check": "24 of 48.",
     "diagnostic": {
       "question": "Which step in counting the misses needs practice?",
@@ -521589,7 +521589,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12b-18": {
     "practiceCard": "perpendicular-bisector-locus",
-    "insight": "1.5 of 2.",
+    "insight": "The points equally far from both lie on a line, which cuts a trapezoid off the rectangle.",
     "check": "(4/3 + 5/3)/2.",
     "diagnostic": {
       "question": "Which step in drawing the middle line needs practice?",
@@ -521624,7 +521624,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12b-19": {
     "practiceCard": "add-all-equations",
-    "insight": "72, 80, 90.",
+    "insight": "Adding the equations gives all three pair products, and multiplying those gives the square of abc.",
     "check": "a = 8, b = 9, c = 10.",
     "diagnostic": {
       "question": "Which step in adding all three needs practice?",
@@ -521658,7 +521658,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12b-21": {
     "practiceCard": "floor-multiples",
-    "insight": "10 · 11 + 12 · 13 + 13 · 14.",
+    "insight": "2002 is 11 · 13 · 14, so no smaller number meets two of the conditions at once.",
     "check": "110 + 156 + 182.",
     "diagnostic": {
       "question": "Which step in counting the multiples needs practice?",
@@ -521688,7 +521688,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12b-22": {
     "practiceCard": "change-of-base",
-    "insight": "log of 120/240240.",
+    "insight": "Turning each log over gives base 2002, and then all terms join into one log.",
     "check": "240240 = 120 · 2002.",
     "diagnostic": {
       "question": "Which step in turning the logs over needs practice?",
@@ -521719,7 +521719,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12b-23": {
     "practiceCard": "apollonius-theorem",
-    "insight": "10 - a^2 = 4a^2.",
+    "insight": "The median's length follows from the three sides, so setting it equal to BC leaves one unknown.",
     "check": "1 + 4 = 2 · 2 + 2 · 1/2.",
     "diagnostic": {
       "question": "Which step in writing the median needs practice?",
@@ -521749,7 +521749,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12b-24": {
     "practiceCard": "trig-area",
-    "insight": "1/2 · 52 · 77 = 2002.",
+    "insight": "Four triangles at P have the most area with right angles at P, and that most is exactly 2002.",
     "check": "40 + 53 + 51 = 144.",
     "diagnostic": {
       "question": "Which step in finding the largest area needs practice?",
@@ -521784,7 +521784,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-amc-12b-25": {
     "practiceCard": "completing-the-square",
-    "insight": "Half of 16 pi.",
+    "insight": "The first condition is a disk, and the second cuts it with two perpendicular lines through its center.",
     "check": "25.13.",
     "diagnostic": {
       "question": "Which step in completing the squares needs practice?",
@@ -521819,7 +521819,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-i-1": {
     "practiceCard": "pie",
-    "insight": "10 + 26 - 1 of 260.",
+    "insight": "Each half is a palindrome when its last sign repeats its first; join the two chances with inclusion-exclusion.",
     "check": "35/260 = 7/52.",
     "diagnostic": {
       "question": "Which step in finding each chance needs practice?",
@@ -521849,7 +521849,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-i-2": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "14 over 2 + 2 root 3.",
+    "insight": "Join the centers of touching circles: they form equilateral triangles, which give the height of the rows.",
     "check": "147 + 7.",
     "diagnostic": {
       "question": "Which step in finding both sides needs practice?",
@@ -521884,7 +521884,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-i-3": {
     "practiceCard": "base-conversion",
-    "insight": "36 - 11.",
+    "insight": "Two reversed numbers differ by a multiple of 9, and every pair of different digits gives one year.",
     "check": "7 + 6 + 5 + 4 + 3 + 2 + 1 less 3.",
     "diagnostic": {
       "question": "Which step in counting Jane's ages needs practice?",
@@ -521915,7 +521915,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-i-4": {
     "practiceCard": "telescoping",
-    "insight": "(29 - m)(29 + n) = 841.",
+    "insight": "Each term splits into 1/k - 1/(k + 1), so the sum collapses and the equation can be factored.",
     "check": "1/28 - 1/812 = 28/812.",
     "diagnostic": {
       "question": "Which step in telescoping the sum needs practice?",
@@ -521981,7 +521981,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-i-6": {
     "practiceCard": "change-of-base",
-    "insight": "Sums 6 and 2.",
+    "insight": "The logs in the two equations are reciprocals, so name them and solve for their sums.",
     "check": "A(4 - A) = 4 - 2A: A^2 - 6A + 4 = 0.",
     "diagnostic": {
       "question": "Which step in naming the logs needs practice?",
@@ -522016,7 +522016,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-i-7": {
     "practiceCard": "binomial-theorem",
-    "insight": "10^859/7 after the point.",
+    "insight": "Only the second term of the expansion reaches the places after the point; the later ones are far too small.",
     "check": "859 = 6 · 143 + 1.",
     "diagnostic": {
       "question": "Which step in finding the term that counts needs practice?",
@@ -522047,7 +522047,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-i-8": {
     "practiceCard": "linear-recurrence",
-    "insight": "13 + 21 · 35.",
+    "insight": "The ninth term depends only on the first two, as 13 times one plus 21 times the other, with two solutions needed.",
     "check": "13 · 22 + 21 · 22 = 34 · 22.",
     "diagnostic": {
       "question": "Which step in writing a_9 needs practice?",
@@ -522117,7 +522117,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-i-10": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "[ADC] less [AGF].",
+    "insight": "The quadrilateral is the difference of two triangles at A, which the bisector cuts in known ratios.",
     "check": "158.57 - 10.91 = 147.66.",
     "diagnostic": {
       "question": "Which step in finding both triangles needs practice?",
@@ -522188,7 +522188,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-i-12": {
     "practiceCard": "cycle-hunting",
-    "insight": "F three times gives z back.",
+    "insight": "Applying F three times gives the start back, so only the remainder of 2002 by 3 matters.",
     "check": "1 + 274.",
     "diagnostic": {
       "question": "Which step in finding the cycle needs practice?",
@@ -522224,7 +522224,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-i-13": {
     "practiceCard": "apollonius-theorem",
-    "insight": "EF = 16/3.",
+    "insight": "The medians give the other sides, and the chord through E gives the missing piece of CF.",
     "check": "4 · 729 = 2916 and 2916 + 576 = 2 · 1746.",
     "diagnostic": {
       "question": "Which step in finding the sides needs practice?",
@@ -522260,7 +522260,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-i-14": {
     "practiceCard": "modular-basics",
-    "insight": "n divides 2001, n at most 44.",
+    "insight": "All whole means force equal remainders by n, one less than the size, so n divides 2002 - 1.",
     "check": "1 + 29 · 29 = 842.",
     "diagnostic": {
       "question": "Which step in finding what n must divide needs practice?",
@@ -522295,7 +522295,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-i-15": {
     "practiceCard": "coordinate-bash",
-    "insight": "E = (0, 2, 12) and G = (-3, -6 + root 19, 6).",
+    "insight": "Put the square on the ground; the symmetry and the given lengths fix the other points.",
     "check": "9 + 64 + 19 + 36 = 128.",
     "diagnostic": {
       "question": "Which step in placing the solid needs practice?",
@@ -522330,7 +522330,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-1": {
     "practiceCard": "base-conversion",
-    "insight": "99 times 0 to 8.",
+    "insight": "Turning a number around keeps the middle digit, so the difference is 99 times that of the outer digits.",
     "check": "99 · 8 = 901 - 109.",
     "diagnostic": {
       "question": "Which step in taking the difference needs practice?",
@@ -522360,7 +522360,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-2": {
     "practiceCard": "distance-3d",
-    "insight": "98 three times.",
+    "insight": "The three distances are equal, and in a cube equal distances among three corners are face diagonals.",
     "check": "6 · 49.",
     "diagnostic": {
       "question": "Which step in finding the distances needs practice?",
@@ -522395,7 +522395,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-3": {
     "practiceCard": "log-rules",
-    "insight": "b = 36, a = 27.",
+    "insight": "The logs give the product of the three, and in a geometric sequence that is the cube of the middle one.",
     "check": "27 · 48 = 1296.",
     "diagnostic": {
       "question": "Which step in finding b needs practice?",
@@ -522430,7 +522430,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-4": {
     "practiceCard": "arithmetic-series",
-    "insight": "1 + 6(1 + 2 + up to 200).",
+    "insight": "The garden is made of one hexagon and rings that grow by 6 each time.",
     "check": "n = 3: 7 blocks inside.",
     "diagnostic": {
       "question": "Which step in counting rings needs practice?",
@@ -522465,7 +522465,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-5": {
     "practiceCard": "exponent-tracking",
-    "insight": "6n above a or 6m above a.",
+    "insight": "Compare the exponents of 2 and of 3 on both sides; they fail only for small numbers.",
     "check": "2, 4, 8, 16, 3, 9.",
     "diagnostic": {
       "question": "Which step in comparing exponents needs practice?",
@@ -522500,7 +522500,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-6": {
     "practiceCard": "telescoping",
-    "insight": "250 · 25/12.",
+    "insight": "Each term splits into a difference of two fractions four apart, so only the first four and a tiny rest survive.",
     "check": "520.83 - 0.10.",
     "diagnostic": {
       "question": "Which step in splitting each term needs practice?",
@@ -522530,7 +522530,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-7": {
     "practiceCard": "power-sums",
-    "insight": "1200 divides k(k + 1)(2k + 1).",
+    "insight": "The three factors share no common factor, so 16 and 25 must each divide a single one.",
     "check": "112 · 113 · 225/6 = 474600.",
     "diagnostic": {
       "question": "Which step in clearing the 6 needs practice?",
@@ -522565,7 +522565,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-8": {
     "practiceCard": "floor-basics",
-    "insight": "2002/41 = 48.8 and 2002/40 = 50.05.",
+    "insight": "For large n the values step by at most 1, so gaps appear only among the small n.",
     "check": "49 · 40 = 1960 and 49 · 41 = 2009.",
     "diagnostic": {
       "question": "Which step in finding where gaps begin needs practice?",
@@ -522596,7 +522596,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-9": {
     "practiceCard": "constructive-counting",
-    "insight": "59049 - 2048 + 1.",
+    "insight": "Each element goes to the first set, the second or neither; then remove the cases with an empty set.",
     "check": "57002/2 = 28501.",
     "diagnostic": {
       "question": "Which step in placing each element needs practice?",
@@ -522627,7 +522627,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-10": {
     "practiceCard": "reduction-identities",
-    "insight": "3.088 and 6.395.",
+    "insight": "The sines of x degrees and x radians agree when the two angles are equal up to full turns or add to a half turn.",
     "check": "360 + 180 + 180 + 180.",
     "diagnostic": {
       "question": "Which step in writing when sines agree needs practice?",
@@ -522661,7 +522661,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-11": {
     "practiceCard": "geometric-series",
-    "insight": "8r^3 - 8r^2 + 1 = (2r - 1)(4r^2 - 2r - 1).",
+    "insight": "The sum 1 makes the first term 1 - r, so the two ratios are r and 1 - r, and the known third term gives a cubic.",
     "check": "0.809 · 0.191 = 0.1545.",
     "diagnostic": {
       "question": "Which step in writing first term 1 - r needs practice?",
@@ -522696,7 +522696,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-13": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "XP is 15/26 of XC.",
+    "insight": "PQR is a scaled copy of the whole triangle, and the scale is a ratio of pieces on the line CP.",
     "check": "15 + 11.",
     "diagnostic": {
       "question": "Which step in seeing the small copy needs practice?",
@@ -522727,7 +522727,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-14": {
     "practiceCard": "triangle-similarity",
-    "insight": "AM = 38.",
+    "insight": "The radius to the touching point makes a small right triangle similar to APM, so the perimeters are in ratio.",
     "check": "Sides 38, 50.67 and 63.33.",
     "diagnostic": {
       "question": "Which step in comparing two triangles needs practice?",
@@ -522762,7 +522762,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-aime-ii-15": {
     "practiceCard": "tangent-facts",
-    "insight": "Product of the roots: 117/k^2 = 68.",
+    "insight": "The centers lie on the bisector, so both radii solve one quadratic, whose product of roots is known.",
     "check": "468/(117 - 68) = 9.55 times root of 68/117.",
     "diagnostic": {
       "question": "Which step in writing one equation for both needs practice?",
@@ -522797,7 +522797,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2001-amc-8-1": {
-    "insight": "600 seconds.",
+    "insight": "Multiply the dimples by the seconds for each and change to minutes.",
     "check": "30 in a minute.",
     "diagnostic": {
       "question": "Which step in changing the units needs practice?",
@@ -522825,7 +522825,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2001-amc-8-2": {
-    "insight": "3 and 8.",
+    "insight": "List the factor pairs of 24 and look for the sum 11.",
     "check": "3 + 8 and 3 · 8.",
     "diagnostic": {
       "question": "Which step in listing the pairs needs practice?",
@@ -522853,7 +522853,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2001-amc-8-3": {
-    "insight": "21 + 2.",
+    "insight": "Go step by step from the known amount: a third of it, then two dollars more.",
     "check": "3 · 21 = 63.",
     "diagnostic": {
       "question": "Which step in finding Anjou first needs practice?",
@@ -522882,7 +522882,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-4": {
     "practiceCard": "divisibility-rules",
-    "insight": "12394.",
+    "insight": "The early digits matter most, so keep them small and give the last place to an even digit.",
     "check": "12349 is odd.",
     "diagnostic": {
       "question": "Which step in choosing the last digit needs practice?",
@@ -522913,7 +522913,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-5": {
     "practiceCard": "setting-up-proportions",
-    "insight": "10880 feet.",
+    "insight": "Distance is speed times time; compare the feet with the length of a mile.",
     "check": "2 miles are 10560.",
     "diagnostic": {
       "question": "Which step in finding the feet needs practice?",
@@ -522943,7 +522943,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-6": {
     "practiceCard": "fencepost-counting",
-    "insight": "5 gaps of 20.",
+    "insight": "Count gaps and not trees: four trees have three gaps.",
     "check": "60/3.",
     "diagnostic": {
       "question": "Which step in counting gaps needs practice?",
@@ -522973,7 +522973,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-7": {
     "practiceCard": "quadrilateral-diagonal-area",
-    "insight": "Half of 42.",
+    "insight": "The diagonals are perpendicular, so the area is half of their product.",
     "check": "21.",
     "diagnostic": {
       "question": "Which step in reading the diagonals needs practice?",
@@ -523003,7 +523003,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-8": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "18 + 21.",
+    "insight": "The cross pieces run along the diagonals, and tripling the kite triples both.",
     "check": "3 · 13.",
     "diagnostic": {
       "question": "Which step in scaling the lengths needs practice?",
@@ -523033,7 +523033,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-9": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "378 - 189.",
+    "insight": "A kite fills exactly half of the rectangle around it, so the other half is waste.",
     "check": "Half of 18 · 21.",
     "diagnostic": {
       "question": "Which step in comparing kite and grid needs practice?",
@@ -523068,7 +523068,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2001-amc-8-10": {
-    "insight": "20 times 1 dollar.",
+    "insight": "2000 percent means 20 times.",
     "check": "5 dollars for each.",
     "diagnostic": {
       "question": "Which step in reading 2000 percent needs practice?",
@@ -523097,7 +523097,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-11": {
     "practiceCard": "trapezoid-parallelogram-areas",
-    "insight": "(4 + 2)/2 · 6.",
+    "insight": "Two sides are vertical, so it is a trapezoid lying on its side.",
     "check": "18.",
     "diagnostic": {
       "question": "Which step in seeing the trapezoid needs practice?",
@@ -523127,7 +523127,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-12": {
     "practiceCard": "defined-operation",
-    "insight": "5, then 8/2.",
+    "insight": "Work out the bracket first and use its value in the same rule again.",
     "check": "10/2 = 5.",
     "diagnostic": {
       "question": "Which step in starting inside needs practice?",
@@ -523157,7 +523157,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-13": {
     "practiceCard": "reading-graphs",
-    "insight": "5 of 36.",
+    "insight": "Find how many students are left, take half of them, and turn that part of 36 into degrees.",
     "check": "5 · 10.",
     "diagnostic": {
       "question": "Which step in finding the number for cherry needs practice?",
@@ -523187,7 +523187,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-14": {
     "practiceCard": "permutations-combinations",
-    "insight": "3 · 6 · 4.",
+    "insight": "Choose meat, vegetables and dessert one after another; the two vegetables have no order.",
     "check": "72.",
     "diagnostic": {
       "question": "Which step in choosing two vegetables needs practice?",
@@ -523217,7 +523217,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-15": {
     "practiceCard": "work-rates",
-    "insight": "4 minutes together.",
+    "insight": "Take off what the first one does alone; the rest goes at both speeds together.",
     "check": "24 + 20 = 44.",
     "diagnostic": {
       "question": "Which step in taking off Homer's start needs practice?",
@@ -523247,7 +523247,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-16": {
     "practiceCard": "folded-paper",
-    "insight": "10 to 12.",
+    "insight": "The cut frees two narrow strips at the outside, but the folded middle stays one wide piece.",
     "check": "1 by 4 and 2 by 4.",
     "diagnostic": {
       "question": "Which step in finding the sizes needs practice?",
@@ -523281,7 +523281,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-17": {
     "practiceCard": "percent-change",
-    "insight": "50 percent.",
+    "insight": "The percent compares the increase with the old value, so most steps are a doubling.",
     "check": "100 of 200.",
     "diagnostic": {
       "question": "Which step in comparing increases needs practice?",
@@ -523311,7 +523311,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-18": {
     "practiceCard": "complementary-counting",
-    "insight": "36 - 25.",
+    "insight": "A multiple of 5 needs a 5 on at least one die, so count the outcomes without any 5.",
     "check": "6 + 6 - 1.",
     "diagnostic": {
       "question": "Which step in counting the fives needs practice?",
@@ -523370,7 +523370,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2001-amc-8-20": {
-    "insight": "S below K = Q below M.",
+    "insight": "Each one knows only two scores, so each sentence compares the speaker with Kaleana.",
     "check": "Each knows two scores.",
     "diagnostic": {
       "question": "Which step in using what each can know needs practice?",
@@ -523403,7 +523403,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-21": {
     "practiceCard": "mean-median-mode",
-    "insight": "75 - 40.",
+    "insight": "The total is fixed, so the largest number grows when the other four are as small as the median allows.",
     "check": "1 + 2 + 18 + 19 + 35.",
     "diagnostic": {
       "question": "Which step in making the others small needs practice?",
@@ -523433,7 +523433,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-22": {
     "practiceCard": "scoring-rules",
-    "insight": "19 right and 2 blank are 21.",
+    "insight": "Just below the top score only few combinations exist, so see which one needs more than 20 questions.",
     "check": "20 right give 100, one less at most 96.",
     "diagnostic": {
       "question": "Which step in trying to make each score needs practice?",
@@ -523463,7 +523463,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-23": {
     "practiceCard": "counting-shapes",
-    "insight": "2, 2, 2 and 1, 1, 1 and two more.",
+    "insight": "Only four lengths of sides can occur, so list the shapes by their sides.",
     "check": "1, 1, root 3 and 1, root 3, 2.",
     "diagnostic": {
       "question": "Which step in sorting by side lengths needs practice?",
@@ -523493,7 +523493,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-24": {
     "practiceCard": "folded-paper",
-    "insight": "8 less 1 less 2.",
+    "insight": "Follow the white triangles: take away those that meet a red or a blue one.",
     "check": "1 red and 2 blue are left over.",
     "diagnostic": {
       "question": "Which step in following the left-over ones needs practice?",
@@ -523527,7 +523527,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-8-25": {
     "practiceCard": "digit-manipulation",
-    "insight": "3 · 2475.",
+    "insight": "The largest arrangement is barely more than 3 times the smallest, so the factor can only be 2 or 3.",
     "check": "7425.",
     "diagnostic": {
       "question": "Which step in bounding the factor needs practice?",
@@ -523557,7 +523557,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-1": {
     "practiceCard": "mean-median-mode",
-    "insight": "n = 4, and 63/9 = 7.",
+    "insight": "The median is the fifth number, which gives n, and the average adds the mean of the extras to it.",
     "check": "4 + 7.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -523586,7 +523586,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2001-amc-10-2": {
-    "insight": "-1 + 2.",
+    "insight": "A number's reciprocal times its opposite is always -1.",
     "check": "x = 1.",
     "diagnostic": {
       "question": "Which step in reading the sentence needs practice?",
@@ -523614,7 +523614,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2001-amc-10-3": {
-    "insight": "2S + 12.",
+    "insight": "Each number gains 3 before the doubling, so the sum gains 6 and then doubles.",
     "check": "1 and 2: 8 + 10 = 18.",
     "diagnostic": {
       "question": "Which step in writing both new numbers needs practice?",
@@ -523642,7 +523642,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2001-amc-10-4": {
-    "insight": "3 · 2.",
+    "insight": "A circle crosses each side at most twice, and the triangle has three sides.",
     "check": "6.",
     "diagnostic": {
       "question": "Which step in counting by sides needs practice?",
@@ -523671,7 +523671,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-5": {
     "practiceCard": "figure-symmetries",
-    "insight": "I, T, X, U, V, W.",
+    "insight": "Look for a mirror line in each piece, and don't forget the diagonal ones.",
     "check": "Two of them have a slanted mirror.",
     "diagnostic": {
       "question": "Which step in testing each piece needs practice?",
@@ -523701,7 +523701,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-6": {
     "practiceCard": "digit-manipulation",
-    "insight": "9a = ab.",
+    "insight": "Write N as 10a + b; the letter b cancels almost everywhere.",
     "check": "19 = 9 + 10.",
     "diagnostic": {
       "question": "Which step in writing N with digits needs practice?",
@@ -523730,7 +523730,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2001-amc-10-7": {
-    "insight": "x^2 = 4/10000.",
+    "insight": "Moving the point four places to the right multiplies the number by 10000.",
     "check": "200 = 4 · 50.",
     "diagnostic": {
       "question": "Which step in writing the move as a product needs practice?",
@@ -523759,7 +523759,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-8": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "12 · 7.",
+    "insight": "All four meet on days that are multiples of each of their numbers, so take the least common multiple.",
     "check": "84.",
     "diagnostic": {
       "question": "Which step in finding a common multiple needs practice?",
@@ -523817,7 +523817,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-10": {
     "practiceCard": "add-all-equations",
-    "insight": "xyz = 288.",
+    "insight": "Multiplying all three equations gives the square of xyz.",
     "check": "4, 6, 12.",
     "diagnostic": {
       "question": "Which step in multiplying all three needs practice?",
@@ -523847,7 +523847,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-11": {
     "practiceCard": "difference-of-squares",
-    "insight": "8 · 100.",
+    "insight": "A ring is a larger square minus the one inside it, and that difference grows by 8 each time.",
     "check": "9 - 1 = 8, 25 - 9 = 16.",
     "diagnostic": {
       "question": "Which step in finding the ring's size needs practice?",
@@ -523877,7 +523877,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-12": {
     "practiceCard": "consecutive-product-factorial",
-    "insight": "5 · 6 · 7 = 210.",
+    "insight": "Three consecutive numbers always contain a factor 2 and a factor 3; a second factor 2 isn't certain.",
     "check": "210/28 = 7.5.",
     "diagnostic": {
       "question": "Which step in finding sure factors needs practice?",
@@ -523907,7 +523907,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-13": {
     "practiceCard": "cryptarithms",
-    "insight": "8, 1, 0.",
+    "insight": "All ten digits are used once, and the four consecutive odd digits leave only two choices.",
     "check": "642 and 9753.",
     "diagnostic": {
       "question": "Which step in using all ten digits needs practice?",
@@ -523942,7 +523942,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-14": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "p(f + 140) = 2 · 3 · 23 · 29.",
+    "insight": "Write the income with the full price as a factor; the other factor lies in a short range.",
     "check": "34 · 23 = 782 and 106 · 11.5 = 1219.",
     "diagnostic": {
       "question": "Which step in making one product needs practice?",
@@ -523976,7 +523976,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-15": {
     "practiceCard": "trapezoid-parallelogram-areas",
-    "insight": "600 = 50 · 12.",
+    "insight": "The crosswalk is a parallelogram, and its area can be found from either of two bases.",
     "check": "15 · 40.",
     "diagnostic": {
       "question": "Which step in finding the area twice needs practice?",
@@ -524006,7 +524006,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-16": {
     "practiceCard": "mean-median-mode",
-    "insight": "2m + 10 = 3m.",
+    "insight": "Write all three numbers with the mean; their sum is also 3 times the mean.",
     "check": "0, 5, 25.",
     "diagnostic": {
       "question": "Which step in writing all with the mean needs practice?",
@@ -524036,7 +524036,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-17": {
     "practiceCard": "cone-formulas",
-    "insight": "r = 7, slant 10.",
+    "insight": "The sector's radius becomes the slanted side, and its arc becomes the edge of the base.",
     "check": "252/360 = 7/10.",
     "diagnostic": {
       "question": "Which step in turning the arc into a circle needs practice?",
@@ -524066,7 +524066,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2001-amc-10-18": {
-    "insight": "5 of 9.",
+    "insight": "The tiling repeats in 3 by 3 blocks, so look at one block only.",
     "check": "55.6.",
     "diagnostic": {
       "question": "Which step in finding the repeating block needs practice?",
@@ -524095,7 +524095,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-19": {
     "practiceCard": "stars-and-bars",
-    "insight": "6 choose 2.",
+    "insight": "Only the numbers of each kind matter, so place two dividers among the four donuts.",
     "check": "5 + 4 + 3 + 2 + 1.",
     "diagnostic": {
       "question": "Which step in counting numbers of each kind needs practice?",
@@ -524125,7 +524125,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-20": {
     "practiceCard": "special-right-triangles",
-    "insight": "2000 - 2x = x root 2.",
+    "insight": "A cut corner with legs x has the slanted side x√2, which must equal what is left of the square's side.",
     "check": "828.4 = 2000 - 2 · 585.8.",
     "diagnostic": {
       "question": "Which step in naming the cut needs practice?",
@@ -524160,7 +524160,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-21": {
     "practiceCard": "cross-section-method",
-    "insight": "r/5 = (12 - 2r)/12.",
+    "insight": "Cut through the axis: the small cone above the cylinder is similar to the whole cone.",
     "check": "5 - 25/11 = 30/11.",
     "diagnostic": {
       "question": "Which step in cutting through the axis needs practice?",
@@ -524191,7 +524191,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-22": {
     "practiceCard": "magic-squares",
-    "insight": "x = 22.",
+    "insight": "In a 3 by 3 magic square the center is a third of the line sum, and opposite cells add to twice the center.",
     "check": "23 + 24 + 19 = 66.",
     "diagnostic": {
       "question": "Which step in using the center needs practice?",
@@ -524255,7 +524255,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-24": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "4ab = 49.",
+    "insight": "Drop a height from B: the right triangle has the sum and the difference of the two lengths as sides.",
     "check": "(b + a)^2 - (b - a)^2.",
     "diagnostic": {
       "question": "Which step in dropping a height needs practice?",
@@ -524285,7 +524285,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-10-25": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "1001 - 200.",
+    "insight": "Count the multiples of 3 or 4 first, then take off those that are also multiples of 5.",
     "check": "667 + 500 - 166 = 1001.",
     "diagnostic": {
       "question": "Which step in counting 3 or 4 needs practice?",
@@ -524316,7 +524316,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-5": {
     "practiceCard": "factor-out-factorial",
-    "insight": "2^5000 · 5000!.",
+    "insight": "The odd numbers are what is left of 10000! after the even ones, and each even number gives one factor 2.",
     "check": "4!: 24/(4 · 2) = 3.",
     "diagnostic": {
       "question": "Which step in taking out the even ones needs practice?",
@@ -524346,7 +524346,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-9": {
     "practiceCard": "functional-substitution",
-    "insight": "3 over 6/5.",
+    "insight": "Write 600 as 500 times a number, and the rule gives the new value at once.",
     "check": "500 · 3 = 600 · 2.5.",
     "diagnostic": {
       "question": "Which step in choosing y needs practice?",
@@ -524376,7 +524376,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-13": {
     "practiceCard": "coefficient-extraction",
-    "insight": "y = 2k - P(x).",
+    "insight": "The coefficients of a quadratic add to its value at x = 1, and the two graphs are mirror images in y = k.",
     "check": "x^2 + 1 and 1 - x^2: 2 + 0.",
     "diagnostic": {
       "question": "Which step in using x = 1 needs practice?",
@@ -524406,7 +524406,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-14": {
     "practiceCard": "counting-shapes",
-    "insight": "72 - 6.",
+    "insight": "Every pair of vertices is a side of two equilateral triangles; correct for triangles counted three times.",
     "check": "36 · 2.",
     "diagnostic": {
       "question": "Which step in counting by pairs needs practice?",
@@ -524436,7 +524436,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-15": {
     "practiceCard": "unfold-the-surface",
-    "insight": "1, a straight line.",
+    "insight": "Unfold the two faces that the path crosses; the shortest way is then a straight line.",
     "check": "The line is as long as a side.",
     "diagnostic": {
       "question": "Which step in unfolding two faces needs practice?",
@@ -524466,7 +524466,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-16": {
     "practiceCard": "multiset-permutations",
-    "insight": "Half for each leg.",
+    "insight": "Order all 16 things freely; on each leg half of the orders have the sock first.",
     "check": "One leg: 2!/2 = 1. Two: 24/4 = 6.",
     "diagnostic": {
       "question": "Which step in ordering all 16 needs practice?",
@@ -524496,7 +524496,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-17": {
     "practiceCard": "inscribed-angle-theorem",
-    "insight": "Half a disk: 5 pi/2 of 8 pi.",
+    "insight": "The angle is obtuse exactly for points inside the circle with diameter AB.",
     "check": "4(2 pi + 1) - 4 = 8 pi.",
     "diagnostic": {
       "question": "Which step in using the circle on AB needs practice?",
@@ -524531,7 +524531,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-18": {
     "practiceCard": "common-tangent-lengths",
-    "insight": "2 root r + 4 root r = 4.",
+    "insight": "Two touching circles on one line touch it 2 times the root of the product of their radii apart.",
     "check": "4/3 + 8/3.",
     "diagnostic": {
       "question": "Which step in measuring along the line needs practice?",
@@ -524561,7 +524561,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-19": {
     "practiceCard": "vietas-general",
-    "insight": "All equal -2.",
+    "insight": "The y-intercept gives c, and with it the product of the zeros, which all three numbers equal.",
     "check": "1 + 6 - 11 + 2 = -2.",
     "diagnostic": {
       "question": "Which step in using c first needs practice?",
@@ -524595,7 +524595,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-20": {
     "practiceCard": "varignons-theorem",
-    "insight": "BD = (6, 2).",
+    "insight": "The midpoints form a square exactly when the diagonals are equal and perpendicular.",
     "check": "(1 + 6, 1 + 2).",
     "diagnostic": {
       "question": "Which step in using the diagonals needs practice?",
@@ -524625,7 +524625,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-21": {
     "practiceCard": "sfft",
-    "insight": "525, 147, 105.",
+    "insight": "Adding 1 to each equation makes its left side a product of two brackets.",
     "check": "25 · 21, 21 · 7, 7 · 15.",
     "diagnostic": {
       "question": "Which step in adding 1 to each needs practice?",
@@ -524659,7 +524659,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-22": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "6/35 of 17.5.",
+    "insight": "Similar triangles on both sides of AC give the places of H and J, and so the part HJ of the diagonal.",
     "check": "4/7 - 2/5 = 6/35.",
     "diagnostic": {
       "question": "Which step in cutting AC needs practice?",
@@ -524693,7 +524693,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-23": {
     "practiceCard": "conjugate-root-theorems",
-    "insight": "x^2 - x + 3.",
+    "insight": "After the two integer roots are divided out, a quadratic with integer coefficients must remain.",
     "check": "(1 + 11)/4 = 3.",
     "diagnostic": {
       "question": "Which step in finding the other factor needs practice?",
@@ -524762,7 +524762,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-amc-12-25": {
     "practiceCard": "periodic-sequences",
-    "insight": "Period 5.",
+    "insight": "Solving for the next term shows that the sequence repeats after five terms.",
     "check": "x, 2000, 2001/x, and two more.",
     "diagnostic": {
       "question": "Which step in writing the next terms needs practice?",
@@ -524796,7 +524796,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-i-1": {
     "practiceCard": "base-conversion",
-    "insight": "b is a, 2a or 5a.",
+    "insight": "The first digit must divide the second one, and the quotient must divide 10.",
     "check": "495 + 120 + 15.",
     "diagnostic": {
       "question": "Which step in dividing by each digit needs practice?",
@@ -524827,7 +524827,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-i-2": {
     "practiceCard": "averages-before-after",
-    "insight": "2000 = 40(n + 1).",
+    "insight": "A new number moves the mean by its distance divided by the new count; add the two moves.",
     "check": "1 + 650 and 2001 - 1350.",
     "diagnostic": {
       "question": "Which step in writing the pull needs practice?",
@@ -524858,7 +524858,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-i-3": {
     "practiceCard": "binomial-theorem",
-    "insight": "x and 1/2 - x together.",
+    "insight": "If x is a root, so is 1/2 - x, so the roots pair up with a fixed sum.",
     "check": "2000/4.",
     "diagnostic": {
       "question": "Which step in pairing the roots needs practice?",
@@ -524889,7 +524889,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-i-4": {
     "practiceCard": "angle-chasing",
-    "insight": "AC = 24.",
+    "insight": "The angles make triangle ATC isosceles, so AC equals AT, and then the law of sines gives the rest.",
     "check": "216 + 72 + 3.",
     "diagnostic": {
       "question": "Which step in seeing the isosceles triangle needs practice?",
@@ -524925,7 +524925,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-i-5": {
     "practiceCard": "coordinate-bash",
-    "insight": "x = 8 root 3/13.",
+    "insight": "The sides through the top corner have slopes √3 and -√3, so cut the ellipse with one of them.",
     "check": "256 · 3 = 768.",
     "diagnostic": {
       "question": "Which step in writing one side as a line needs practice?",
@@ -524960,7 +524960,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-i-6": {
     "practiceCard": "bijection-method",
-    "insight": "9 choose 4 = 126.",
+    "insight": "A sequence that never falls is fixed by how often each number appears, so count those choices.",
     "check": "126/18 = 7.",
     "diagnostic": {
       "question": "Which step in counting rising orders needs practice?",
@@ -524991,7 +524991,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-i-7": {
     "practiceCard": "parallel-exterior-angles",
-    "insight": "DE = DB + EC.",
+    "insight": "The bisectors with the parallel line make two isosceles triangles, so DE can be laid onto AB and AC.",
     "check": "43/63 · 20 = 13.65.",
     "diagnostic": {
       "question": "Which step in seeing DI = DB needs practice?",
@@ -525027,7 +525027,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-i-8": {
     "practiceCard": "base-conversion",
-    "insight": "2a = 4b + c.",
+    "insight": "Compare place values: a fourth digit would make the base-10 reading more than twice as large, so three digits are the most.",
     "check": "630: 6 · 49 + 3 · 7 = 315.",
     "diagnostic": {
       "question": "Which step in writing both values needs practice?",
@@ -525062,7 +525062,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-i-9": {
     "practiceCard": "shared-angle-area-ratio",
-    "insight": "1 - sum + sum of pairs.",
+    "insight": "Take away the three corner triangles; each one's share is the product of two side ratios.",
     "check": "45/45 - 30/45 + 1/45.",
     "diagnostic": {
       "question": "Which step in finding one corner needs practice?",
@@ -525097,7 +525097,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-i-10": {
     "practiceCard": "modular-basics",
-    "insight": "5 · 8 · 13 = 520.",
+    "insight": "The midpoint has integer coordinates when both points agree in even or odd for each coordinate.",
     "check": "230/1770 = 23/177.",
     "diagnostic": {
       "question": "Which step in matching odd and even needs practice?",
@@ -525132,7 +525132,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-i-11": {
     "practiceCard": "linear-elimination",
-    "insight": "5c = 4 by 31, c is 7.",
+    "insight": "Write both numbers of a point with its row and column; only the columns and N are unknown.",
     "check": "N = 24 · 7 - 19 = 149.",
     "diagnostic": {
       "question": "Which step in writing x and y with columns needs practice?",
@@ -525167,7 +525167,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-i-12": {
     "practiceCard": "cross-product-area",
-    "insight": "3 · 8/36.",
+    "insight": "Joining the sphere's center to the faces cuts the volume into four pyramids that all have height r.",
     "check": "12 + 6 + 4 + 14.",
     "diagnostic": {
       "question": "Which step in using volume and surface needs practice?",
@@ -525202,7 +525202,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-i-13": {
     "practiceCard": "ptolemys-theorem",
-    "insight": "(c + 20)^2 = 22^2 + 22c.",
+    "insight": "Three equal arcs give an isosceles trapezoid in the circle, and Ptolemy's theorem links the chords.",
     "check": "400 - 484 = -84.",
     "diagnostic": {
       "question": "Which step in finding the four-sided shape needs practice?",
@@ -525237,7 +525237,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-ii-1": {
     "practiceCard": "casework-method",
-    "insight": "8, 1, 6, 4, 9.",
+    "insight": "Each digit forces the next one, so follow the chain of two-digit squares from every start.",
     "check": "81, 16, 64, 49.",
     "diagnostic": {
       "question": "Which step in making chains needs practice?",
@@ -525267,7 +525267,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-ii-2": {
     "practiceCard": "pie",
-    "insight": "1601 to 1700, 601 to 800.",
+    "insight": "The overlap is the sum of both groups less 2001, so its ends come from the ends of the groups.",
     "check": "99 + 199.",
     "diagnostic": {
       "question": "Which step in writing the overlap needs practice?",
@@ -525298,7 +525298,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-ii-3": {
     "practiceCard": "telescoping",
-    "insight": "x_n = -x of 5 before.",
+    "insight": "Adding the rule for two neighboring terms shows that a term returns with the other sign after 5 steps.",
     "check": "211 + 420 + 267.",
     "diagnostic": {
       "question": "Which step in adding the rule twice needs practice?",
@@ -525333,7 +525333,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-ii-4": {
     "practiceCard": "coordinate-bash",
-    "insight": "P = (32/7, 60/7) and Q = (80/7, 24/7).",
+    "insight": "Write P and Q as points on their lines with one unknown each; the midpoint gives two equations.",
     "check": "48, 36, 60 over 7.",
     "diagnostic": {
       "question": "Which step in writing P and Q needs practice?",
@@ -525368,7 +525368,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-ii-5": {
     "practiceCard": "triangle-inequality",
-    "insight": "4, 5, 9, 14, up to 254.",
+    "insight": "A set without a triangle grows at least as fast as sums of two neighbors, so build the slowest one.",
     "check": "97 + 157 = 254, the tenth.",
     "diagnostic": {
       "question": "Which step in building the worst set needs practice?",
@@ -525403,7 +525403,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-ii-6": {
     "practiceCard": "power-of-a-point",
-    "insight": "s = 1/5.",
+    "insight": "Put the figure on coordinates; the far corner of the small square lies on the circle.",
     "check": "1/5 · 6/5 = 2/5 · 3/5.",
     "diagnostic": {
       "question": "Which step in placing both squares needs practice?",
@@ -525437,7 +525437,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-ii-7": {
     "practiceCard": "right-triangle-inradius",
-    "insight": "(75, 15) and (10, 70).",
+    "insight": "The small triangles are scaled copies of the big one, so their incircles have centers that are easy to place.",
     "check": "4225 + 3025 = 7250.",
     "diagnostic": {
       "question": "Which step in finding the first circle needs practice?",
@@ -525507,7 +525507,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-ii-9": {
     "practiceCard": "complementary-counting",
-    "insight": "128 - 40 + 8 - 1.",
+    "insight": "Count the colorings that do have a red 2 by 2 square, with inclusion-exclusion over its four places.",
     "check": "512 - 95 = 417.",
     "diagnostic": {
       "question": "Which step in counting the bad ones needs practice?",
@@ -525542,7 +525542,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-ii-10": {
     "practiceCard": "cycle-hunting",
-    "insight": "6 divides j - i.",
+    "insight": "The factor 10^i doesn't matter, and powers of 10 repeat modulo 1001 after six steps.",
     "check": "16 terms with mean 49.",
     "diagnostic": {
       "question": "Which step in taking out 10^i needs practice?",
@@ -525577,7 +525577,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-ii-11": {
     "practiceCard": "symmetry-probability",
-    "insight": "(729 - 141)/2.",
+    "insight": "Winning more and losing more are equally likely, so only the chance of a tie is needed.",
     "check": "294/729 = 98/243.",
     "diagnostic": {
       "question": "Which step in using the balance needs practice?",
@@ -525613,7 +525613,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-ii-12": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "1/2, 3/8, 9/32.",
+    "insight": "Each step adds tetrahedra with an eighth of the volume but on six times as many faces, a geometric series.",
     "check": "32 + 16 + 12 + 9 = 69.",
     "diagnostic": {
       "question": "Which step in following the added part needs practice?",
@@ -525648,7 +525648,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-ii-13": {
     "practiceCard": "extend-sides-to-meet",
-    "insight": "CE = 16 and 8/CD = 10/16.",
+    "insight": "Equal angles at A and D suggest extending the sides until they meet in an isosceles triangle.",
     "check": "12.8 = 8 · 1.6.",
     "diagnostic": {
       "question": "Which step in extending two sides needs practice?",
@@ -525718,7 +525718,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-aime-ii-15": {
     "practiceCard": "coordinate-bash",
-    "insight": "384 - 12 and 39 root 6.",
+    "insight": "The tunnel is a prism along the cube's diagonal; find what it takes from the faces and what its walls add.",
     "check": "3 · 13 root 6.",
     "diagnostic": {
       "question": "Which step in placing the cube needs practice?",
@@ -525753,7 +525753,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2000-amc-8-1": {
-    "insight": "21 - 5.",
+    "insight": "Go through the people in order: half of Anna's age, then five years less.",
     "check": "16.",
     "diagnostic": {
       "question": "Which step in starting with Anna needs practice?",
@@ -525781,7 +525781,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2000-amc-8-2": {
-    "insight": "-2 is below -1/2.",
+    "insight": "Numbers below -1 are smaller than their reciprocals, because turning them over brings them closer to zero.",
     "check": "On the line, -2 is left of -0.5.",
     "diagnostic": {
       "question": "Which step in testing each needs practice?",
@@ -525809,7 +525809,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2000-amc-8-3": {
-    "insight": "2, 3, 4, 5, 6.",
+    "insight": "Write both ends as decimals and list the whole numbers between them.",
     "check": "1.67 and 6.28.",
     "diagnostic": {
       "question": "Which step in writing both as decimals needs practice?",
@@ -525838,7 +525838,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-4": {
     "practiceCard": "reading-graphs",
-    "insight": "5, 8, 15, 30.",
+    "insight": "The increases grow from decade to decade, so the right graph gets steeper.",
     "check": "Steps 3, 7, 15.",
     "diagnostic": {
       "question": "Which step in comparing the steps needs practice?",
@@ -525867,7 +525867,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2000-amc-8-5": {
-    "insight": "1 + 3 + 3 + 1.",
+    "insight": "The period can begin in the last year of one term and end in the first year of another.",
     "check": "8 years.",
     "diagnostic": {
       "question": "Which step in using parts of terms needs practice?",
@@ -525896,7 +525896,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-6": {
     "practiceCard": "area-by-pieces",
-    "insight": "4 + 3.",
+    "insight": "The L is one unit wide, so its area is its length along the two arms.",
     "check": "25 - 18 = 7.",
     "diagnostic": {
       "question": "Which step in finding the strips needs practice?",
@@ -525926,7 +525926,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-7": {
     "practiceCard": "casework-method",
-    "insight": "-8 · 5 · 7.",
+    "insight": "The smallest product is negative and as large in size as possible: one negative number with two large positive ones.",
     "check": "280 against 192.",
     "diagnostic": {
       "question": "Which step in counting minus signs needs practice?",
@@ -525956,7 +525956,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-8": {
     "practiceCard": "complementary-counting",
-    "insight": "63 - 22.",
+    "insight": "Each die has 21 dots, so the hidden dots are all the dots minus the visible ones.",
     "check": "41.",
     "diagnostic": {
       "question": "Which step in adding all dots needs practice?",
@@ -525985,7 +525985,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2000-amc-8-9": {
-    "insight": "256.",
+    "insight": "List the three-digit powers; the shared square must fit the middle of one and the start of the other.",
     "check": "125 and 625 both have a 2.",
     "diagnostic": {
       "question": "Which step in listing the powers needs practice?",
@@ -526014,7 +526014,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-10": {
     "practiceCard": "percent-change",
-    "insight": "50 + 5.",
+    "insight": "Work back from 60 inches to the common old height, then give Ara half of the growth.",
     "check": "50 · 1.2 = 60.",
     "diagnostic": {
       "question": "Which step in finding the first height needs practice?",
@@ -526044,7 +526044,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-11": {
     "practiceCard": "casework-method",
-    "insight": "12 + 5.",
+    "insight": "Go through the units digits: 1, 2 and 5 always divide the number, the others need a check.",
     "check": "33, 24, 44, 36, 48.",
     "diagnostic": {
       "question": "Which step in sorting by the last digit needs practice?",
@@ -526073,7 +526073,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2000-amc-8-12": {
-    "insight": "4 · 50 + 3 · 51.",
+    "insight": "Rows with and without half blocks at the ends alternate, so use the cheaper kind in the first row.",
     "check": "200 + 153.",
     "diagnostic": {
       "question": "Which step in finding the two kinds of rows needs practice?",
@@ -526106,7 +526106,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-13": {
     "practiceCard": "angle-chasing",
-    "insight": "180 - 72 - 36.",
+    "insight": "The triangle is isosceles, so its base angles are known, and the bisector halves one of them.",
     "check": "72.",
     "diagnostic": {
       "question": "Which step in finding the base angles needs practice?",
@@ -526136,7 +526136,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-14": {
     "practiceCard": "modular-basics",
-    "insight": "9 + 9.",
+    "insight": "A number that ends in 9 has odd powers that end in 9 again.",
     "check": "18 ends in 8.",
     "diagnostic": {
       "question": "Which step in looking at powers of 9 needs practice?",
@@ -526166,7 +526166,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-15": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "8 + 4 + 3.",
+    "insight": "Each triangle has half the side of the one before; go once around the outside and add.",
     "check": "4, 4, 2, 2, 1, 1, 1.",
     "diagnostic": {
       "question": "Which step in finding the three sides needs practice?",
@@ -526195,7 +526195,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2000-amc-8-16": {
-    "insight": "40 by 10.",
+    "insight": "Each walk is 1000 meters, which gives the length and the whole perimeter.",
     "check": "100 = 2 · 50.",
     "diagnostic": {
       "question": "Which step in finding the length needs practice?",
@@ -526228,7 +526228,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-17": {
     "practiceCard": "defined-operation",
-    "insight": "1/12 - 9/12.",
+    "insight": "The order of the brackets matters, so work out each side from its own inner bracket.",
     "check": "-8/12.",
     "diagnostic": {
       "question": "Which step in starting in the brackets needs practice?",
@@ -526258,7 +526258,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-18": {
     "practiceCard": "shoelace-formula",
-    "insight": "Area 1 and 1, 4.83 and 6.06.",
+    "insight": "Find the area and the perimeter of both separately; equal areas don't mean equal perimeters.",
     "check": "2 root 2 is in both.",
     "diagnostic": {
       "question": "Which step in finding the areas needs practice?",
@@ -526289,7 +526289,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-19": {
     "practiceCard": "area-by-pieces",
-    "insight": "10 by 5.",
+    "insight": "The half circle on top fills exactly the two quarter circles missing below.",
     "check": "12.5 pi added and 12.5 pi taken off.",
     "diagnostic": {
       "question": "Which step in cutting along BD needs practice?",
@@ -526320,7 +526320,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-20": {
     "practiceCard": "coins-and-prices",
-    "insight": "41 cents, and 61 in 5 coins.",
+    "insight": "Set one coin of each kind aside and make the rest of the value with the other five coins.",
     "check": "2 + 15 + 10 + 75 = 102.",
     "diagnostic": {
       "question": "Which step in using one of each first needs practice?",
@@ -526354,7 +526354,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-21": {
     "practiceCard": "independent-events",
-    "insight": "1/8 + 2/8.",
+    "insight": "They match with no heads or with one head each; add those two chances.",
     "check": "3 of 8.",
     "diagnostic": {
       "question": "Which step in sorting by Keiko's coin needs practice?",
@@ -526384,7 +526384,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-22": {
     "practiceCard": "cube",
-    "insight": "4 more on 24.",
+    "insight": "The small cube's top replaces the part that it covers, so only its four sides are new.",
     "check": "1/6.",
     "diagnostic": {
       "question": "Which step in counting only new area needs practice?",
@@ -526420,7 +526420,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-23": {
     "practiceCard": "averages-to-totals",
-    "insight": "20 + 32 - 46.",
+    "insight": "The two groups of four share one number, so their totals together exceed the full total by that number.",
     "check": "46/7 = 6 4/7.",
     "diagnostic": {
       "question": "Which step in turning averages into sums needs practice?",
@@ -526450,7 +526450,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-24": {
     "practiceCard": "parallel-exterior-angles",
-    "insight": "(180 - 20)/2.",
+    "insight": "The triangle at A is isosceles, and the angle at F is an outside angle of the triangle with B and D.",
     "check": "80 + 80 + 20.",
     "diagnostic": {
       "question": "Which step in finding angle AFG needs practice?",
@@ -526480,7 +526480,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-8-25": {
     "practiceCard": "area-by-pieces",
-    "insight": "72 - 18 - 18 - 9.",
+    "insight": "Take the three right triangles in the corners away from the rectangle.",
     "check": "3/8 of 72.",
     "diagnostic": {
       "question": "Which step in cutting off corners needs practice?",
@@ -526511,7 +526511,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-1": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "1 + 3 + 667.",
+    "insight": "For a fixed product, the sum is largest when one factor is as large as possible.",
     "check": "2001/3.",
     "diagnostic": {
       "question": "Which step in factoring 2001 needs practice?",
@@ -526541,7 +526541,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-2": {
     "practiceCard": "exponent-laws",
-    "insight": "1 + 2000.",
+    "insight": "A number by itself is its first power, and multiplying powers adds the exponents.",
     "check": "2 · 2^2 = 2^3.",
     "diagnostic": {
       "question": "Which step in writing 2000 as a power needs practice?",
@@ -526571,7 +526571,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-3": {
     "practiceCard": "percent-change",
-    "insight": "32/0.64.",
+    "insight": "Each day keeps 80 percent, so divide the remainder by 0.8 twice.",
     "check": "50, 40, 32.",
     "diagnostic": {
       "question": "Which step in using what is left needs practice?",
@@ -526602,7 +526602,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-4": {
     "practiceCard": "linear-elimination",
-    "insight": "12.48 - 5.06.",
+    "insight": "The fixed fee is in both bills, so their difference is exactly December's connect time.",
     "check": "7.42 + 10.12 = 17.54.",
     "diagnostic": {
       "question": "Which step in comparing both bills needs practice?",
@@ -526696,7 +526696,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-7": {
     "practiceCard": "special-right-triangles",
-    "insight": "DB = 2, DP = PB.",
+    "insight": "The three angles at D are 30 degrees each, so all triangles are half equilateral ones.",
     "check": "2 + 1.155 + 1.155.",
     "diagnostic": {
       "question": "Which step in using 30 degrees needs practice?",
@@ -526730,7 +526730,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-8": {
     "practiceCard": "setting-up-proportions",
-    "insight": "2F = 4S.",
+    "insight": "Equal numbers took part, so set the two fractions of the classes equal.",
     "check": "100 and 50: 40 and 40.",
     "diagnostic": {
       "question": "Which step in writing both parts needs practice?",
@@ -526760,7 +526760,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-9": {
     "practiceCard": "absolute-value-rules",
-    "insight": "x = 2 - p.",
+    "insight": "For x below 2 the absolute value is 2 - x.",
     "check": "x = 0: p = 2, and -2.",
     "diagnostic": {
       "question": "Which step in opening the bars needs practice?",
@@ -526790,7 +526790,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-10": {
     "practiceCard": "triangle-inequality",
-    "insight": "Both between 2 and 10.",
+    "insight": "Both sides lie strictly between 2 and 10, so their difference stays below the length of that range.",
     "check": "10 - 2.",
     "diagnostic": {
       "question": "Which step in finding the range needs practice?",
@@ -526820,7 +526820,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-11": {
     "practiceCard": "sfft",
-    "insight": "10 · 12 - 1.",
+    "insight": "Product minus sum is (p - 1)(q - 1) - 1, so add 1 to the choices and factor.",
     "check": "143 - 24.",
     "diagnostic": {
       "question": "Which step in adding 1 needs practice?",
@@ -526850,7 +526850,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-12": {
     "practiceCard": "arithmetic-series",
-    "insight": "100^2 + 101^2.",
+    "insight": "Each figure is made of two square grids, one with n and one with n + 1 squares on a side.",
     "check": "9 + 16 = 25.",
     "diagnostic": {
       "question": "Which step in seeing two squares needs practice?",
@@ -526913,7 +526913,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-14": {
     "practiceCard": "modular-basics",
-    "insight": "400 - x is a multiple of 4.",
+    "insight": "The first four scores must add to a multiple of 4, which limits the last score.",
     "check": "76, 82, 91: 249 = 3 · 83.",
     "diagnostic": {
       "question": "Which step in working from the end needs practice?",
@@ -526948,7 +526948,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-15": {
     "practiceCard": "symmetric-polynomial-strategies",
-    "insight": "ab + 2 - ab.",
+    "insight": "Add the fractions; the top is the square of a - b plus 2ab, and a - b is ab.",
     "check": "a = 1, b = 1/2: 2 + 1/2 - 1/2.",
     "diagnostic": {
       "question": "Which step in using (a - b)^2 needs practice?",
@@ -526978,7 +526978,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-16": {
     "practiceCard": "coordinate-bash",
-    "insight": "E = (10/3, 4/3).",
+    "insight": "Put coordinates on the grid; E is the crossing of two lines.",
     "check": "5/9 of AB, which is 3 root 5.",
     "diagnostic": {
       "question": "Which step in choosing coordinates needs practice?",
@@ -527012,7 +527012,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-17": {
     "practiceCard": "invariants-coloring",
-    "insight": "1 + 124k.",
+    "insight": "Only trading a penny changes the value, always by 124 cents, so look at the remainder.",
     "check": "744 = 6 · 124.",
     "diagnostic": {
       "question": "Which step in looking at what changes needs practice?",
@@ -527046,7 +527046,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-18": {
     "practiceCard": "circle-basics",
-    "insight": "16 + 20 + pi.",
+    "insight": "The path has a band inside, four rectangles outside and a quarter circle at each corner.",
     "check": "39.14.",
     "diagnostic": {
       "question": "Which step in splitting inside and outside needs practice?",
@@ -527077,7 +527077,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-19": {
     "practiceCard": "triangle-similarity",
-    "insight": "Legs 1, 2m and 1, 1/(2m).",
+    "insight": "Both small triangles are similar and the square's side is a leg of each, a long one and a short one.",
     "check": "m = 1/2: both 1/2.",
     "diagnostic": {
       "question": "Which step in choosing side 1 needs practice?",
@@ -527107,7 +527107,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-20": {
     "practiceCard": "sfft",
-    "insight": "4 · 4 · 5 - 11.",
+    "insight": "Adding 11 turns the expression into the product (A + 1)(M + 1)(C + 1), which is largest when the factors are nearly equal.",
     "check": "3, 3, 4: 36 + 9 + 12 + 12.",
     "diagnostic": {
       "question": "Which step in making a product needs practice?",
@@ -527168,7 +527168,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-22": {
     "practiceCard": "linear-elimination",
-    "insight": "n between 4 and 6.",
+    "insight": "Angela's cup lies between a sixth and a quarter of everything, which limits the number of cups.",
     "check": "n = 5: m = 16, c = 24: 4 + 4.",
     "diagnostic": {
       "question": "Which step in writing Angela's cup needs practice?",
@@ -527202,7 +527202,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-23": {
     "practiceCard": "mean-median-mode",
-    "insight": "3 and 17.",
+    "insight": "The mode is always 2, and the median depends on where x lies, so sort by x.",
     "check": "28/7 = 4 and 42/7 = 6.",
     "diagnostic": {
       "question": "Which step in splitting by the median needs practice?",
@@ -527233,7 +527233,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-24": {
     "practiceCard": "vietas-quadratic",
-    "insight": "81z^2 + 9z - 6 = 0.",
+    "insight": "Find the input that makes x/3 equal to 3z, and then only the sum of the roots is needed.",
     "check": "-9/81.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -527263,7 +527263,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-10-25": {
     "practiceCard": "calendar-problems",
-    "insight": "Year N has 366 days.",
+    "insight": "The days between the two Tuesdays are a multiple of 7 only if year N is a leap year.",
     "check": "266 = 7 · 38 and 565 = 7 · 80 + 5.",
     "diagnostic": {
       "question": "Which step in finding the leap year needs practice?",
@@ -527297,7 +527297,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-12-7": {
     "practiceCard": "exponent-laws",
-    "insight": "3, 9, 27, 729.",
+    "insight": "729 is 3^6, so the base is a power of 3 whose exponent divides 6.",
     "check": "6 has 4 divisors.",
     "diagnostic": {
       "question": "Which step in writing 729 as a power needs practice?",
@@ -527327,7 +527327,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-12-10": {
     "practiceCard": "reflection-coordinates",
-    "insight": "(1, 2, -3), then (1, -2, 3).",
+    "insight": "Follow the point through the three moves and watch which coordinates change sign.",
     "check": "Add 5 to -2.",
     "diagnostic": {
       "question": "Which step in doing one move at a time needs practice?",
@@ -527361,7 +527361,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-12-12": {
     "practiceCard": "sfft",
-    "insight": "5 · 5 · 5 - 13.",
+    "insight": "Adding 13 turns the expression into the product (A + 1)(M + 1)(C + 1), which is largest when the factors are equal.",
     "check": "64 + 48.",
     "diagnostic": {
       "question": "Which step in making a product needs practice?",
@@ -527392,7 +527392,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-12-16": {
     "practiceCard": "bezouts-identity",
-    "insight": "4r - 3c = 1.",
+    "insight": "Write both numbers of a square with its row and column and set them equal.",
     "check": "5 · 111.",
     "diagnostic": {
       "question": "Which step in writing both numbers needs practice?",
@@ -527456,7 +527456,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-12-19": {
     "practiceCard": "angle-bisector-theorem",
-    "insight": "DE = 7 - 6.5.",
+    "insight": "D and E both lie on BC, so the triangle has the full height and only the short base DE.",
     "check": "1/2 · 1/2 · 12.",
     "diagnostic": {
       "question": "Which step in finding BE needs practice?",
@@ -527487,7 +527487,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-12-20": {
     "practiceCard": "add-all-equations",
-    "insight": "P + 1/P = 2.",
+    "insight": "Multiplying all three equations gives xyz and its reciprocal, and the rest is the sum of the equations.",
     "check": "28/3 - 22/3.",
     "diagnostic": {
       "question": "Which step in multiplying all three needs practice?",
@@ -527521,7 +527521,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-12-22": {
     "practiceCard": "vietas-general",
-    "insight": "d over more than 6.",
+    "insight": "Read each number from the graph: P(0), P(1), P(-1) and the real zeros tell the sizes.",
     "check": "Near 5/8.7.",
     "diagnostic": {
       "question": "Which step in reading the graph needs practice?",
@@ -527555,7 +527555,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-12-24": {
     "practiceCard": "circle-basics",
-    "insight": "3/8 of AB.",
+    "insight": "The circle's center is above the middle of AB, and touching an arc from inside fixes its distance from A.",
     "check": "9/64 + 16/64 = 25/64.",
     "diagnostic": {
       "question": "Which step in finding AB needs practice?",
@@ -527590,7 +527590,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-amc-12-25": {
     "practiceCard": "burnsides-lemma",
-    "insight": "40320/24.",
+    "insight": "All colors are different, so each octahedron appears once for every one of its 24 rotations.",
     "check": "1680.",
     "diagnostic": {
       "question": "Which step in dividing by rotations needs practice?",
@@ -527620,7 +527620,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-1": {
     "practiceCard": "bounding-diophantine",
-    "insight": "5^8 = 390625.",
+    "insight": "Without a zero at the end, the only split is 2^n times 5^n, so look for the first zero in those powers.",
     "check": "2^10 is the first with a 0 for 2.",
     "diagnostic": {
       "question": "Which step in splitting 10^n needs practice?",
@@ -527650,7 +527650,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-2": {
     "practiceCard": "reflection-coordinates",
-    "insight": "u(u + 3v) = 451.",
+    "insight": "The area of the pentagon is u(u + 3v), so it must match a factor pair of 451.",
     "check": "440 + 11 = 451.",
     "diagnostic": {
       "question": "Which step in drawing the points needs practice?",
@@ -527685,7 +527685,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-3": {
     "practiceCard": "binomial-theorem",
-    "insight": "b = 666a.",
+    "insight": "Setting the two binomial terms equal cancels almost everything and leaves b as a multiple of a.",
     "check": "1998/3.",
     "diagnostic": {
       "question": "Which step in writing both coefficients needs practice?",
@@ -527715,7 +527715,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-4": {
     "practiceCard": "linear-elimination",
-    "insight": "2, 5, 7, 9, 16, 25, 28, 33, 36.",
+    "insight": "Name two small squares; every other side is then a sum of sides along an edge.",
     "check": "69 · 61 = 4209.",
     "diagnostic": {
       "question": "Which step in naming two squares needs practice?",
@@ -527749,7 +527749,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-5": {
     "practiceCard": "factor-pair-counting",
-    "insight": "5 and 20, or 10 and 15.",
+    "insight": "The product of the two box sizes must be a multiple of 50, which leaves two splits of 25.",
     "check": "4/100 and 6/150.",
     "diagnostic": {
       "question": "Which step in finding the box sizes needs practice?",
@@ -527784,7 +527784,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-6": {
     "practiceCard": "completing-the-square",
-    "insight": "The roots differ by 2.",
+    "insight": "The condition is a perfect square in the roots: the two square roots differ by 2.",
     "check": "1 and 9: 5 = 3 + 2.",
     "diagnostic": {
       "question": "Which step in making a square needs practice?",
@@ -527819,7 +527819,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-7": {
     "practiceCard": "symmetric-polynomial-strategies",
-    "insight": "145r = 36 + r.",
+    "insight": "Multiplying the three sums, with xyz = 1, gives back the three sums plus 2.",
     "check": "x = 1/5, y = 24, z = 5/24: 5/24 + 1/24.",
     "diagnostic": {
       "question": "Which step in multiplying the three needs practice?",
@@ -527849,7 +527849,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-8": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "12 - 3 · cube root of 37.",
+    "insight": "Liquid and empty space are cones of the same shape as the container, so volumes go with the cube.",
     "check": "27 + 37 = 64.",
     "diagnostic": {
       "question": "Which step in using volume parts needs practice?",
@@ -527883,7 +527883,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-9": {
     "practiceCard": "log-rules",
-    "insight": "1 - b is plus or minus log 2.",
+    "insight": "With a, b and c for the logs, each equation factors as a product of two terms like 1 - a.",
     "check": "5 · 20 = 100.",
     "diagnostic": {
       "question": "Which step in naming the logs needs practice?",
@@ -527918,7 +527918,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-10": {
     "practiceCard": "arithmetic-series",
-    "insight": "98S = 5050.",
+    "insight": "Write each condition with the total S; adding all hundred of them leaves only S.",
     "check": "2525/49 - 50 = 75/49.",
     "diagnostic": {
       "question": "Which step in naming the whole sum needs practice?",
@@ -527952,7 +527952,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-11": {
     "practiceCard": "number-of-divisors",
-    "insight": "127/8 · 19531/125.",
+    "insight": "Each fraction is a power of 2 times a power of 5, so the sum is a product of two geometric series.",
     "check": "15.875 · 156.248 = 2480.4.",
     "diagnostic": {
       "question": "Which step in writing the sum as a product needs practice?",
@@ -527983,7 +527983,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-12": {
     "practiceCard": "periodic-sequences",
-    "insight": "Period 352, pairs x and 46 - x.",
+    "insight": "Two mirror symmetries together make a shift, so f has a period, and the mirror pairs values within it.",
     "check": "350/2 + 2.",
     "diagnostic": {
       "question": "Which step in joining two mirrors needs practice?",
@@ -528018,7 +528018,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-13": {
     "practiceCard": "coordinate-bash",
-    "insight": "8 · 175/62.",
+    "insight": "From every point where the truck can leave the road it reaches a disc, and the discs shrink evenly toward a tip.",
     "check": "35/31 is a little more than 1.1.",
     "diagnostic": {
       "question": "Which step in finding the edge line needs practice?",
@@ -528053,7 +528053,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-i-14": {
     "practiceCard": "angle-chasing",
-    "insight": "sin(3x/2) = 1/2.",
+    "insight": "The equal segments make a chain of isosceles triangles, so every angle follows from the one at A.",
     "check": "80/140.",
     "diagnostic": {
       "question": "Which step in naming angle A needs practice?",
@@ -528122,7 +528122,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-1": {
     "practiceCard": "change-of-base",
-    "insight": "log 2000 over 6 log 2000.",
+    "insight": "Turning each log over makes the base 2000^6, and then the two logs join into one.",
     "check": "16 · 125 = 2000.",
     "diagnostic": {
       "question": "Which step in turning the fractions over needs practice?",
@@ -528153,7 +528153,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-2": {
     "practiceCard": "difference-of-squares",
-    "insight": "2 · 49.",
+    "insight": "Factor the left side; both factors are even, so halve them and count divisors.",
     "check": "10^6 has 7 · 7 divisors.",
     "diagnostic": {
       "question": "Which step in factoring the left side needs practice?",
@@ -528188,7 +528188,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-3": {
     "practiceCard": "permutations-combinations",
-    "insight": "54 + 1 of 703.",
+    "insight": "The pair comes from one of nine full numbers or from the number with two cards left.",
     "check": "703 = 19 · 37.",
     "diagnostic": {
       "question": "Which step in splitting the pairs needs practice?",
@@ -528223,7 +528223,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-4": {
     "practiceCard": "number-of-divisors",
-    "insight": "2^2 · 3^2 · 5.",
+    "insight": "Each even divisor is an odd one times 2, 4 and so on, so the two counts fix the power of 2.",
     "check": "3 · 6 = 18 divisors.",
     "diagnostic": {
       "question": "Which step in finding the power of 2 needs practice?",
@@ -528253,7 +528253,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-5": {
     "practiceCard": "permutations-combinations",
-    "insight": "56 · 120 · 56.",
+    "insight": "Choose the rings, put them in order, then place three dividers between the fingers.",
     "check": "376320.",
     "diagnostic": {
       "question": "Which step in separating the choices needs practice?",
@@ -528284,7 +528284,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-6": {
     "practiceCard": "trapezoid-parallelogram-areas",
-    "insight": "75 and 175.",
+    "insight": "The middle segment is the average of the bases, and the ratio of the two areas gives the bases.",
     "check": "(5625 + 30625)/2 = 18125.",
     "diagnostic": {
       "question": "Which step in finding the bases needs practice?",
@@ -528315,7 +528315,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-7": {
     "practiceCard": "permutations-combinations",
-    "insight": "2^18 - 20 over 19.",
+    "insight": "Multiply by 19! and every term becomes a binomial coefficient, half a row of Pascal's triangle.",
     "check": "262124/19 = 13796.",
     "diagnostic": {
       "question": "Which step in multiplying by 19! needs practice?",
@@ -528350,7 +528350,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-8": {
     "practiceCard": "triangle-similarity",
-    "insight": "CD = 10 root 11.",
+    "insight": "The perpendicular diagonals make two similar right triangles, so BC is the geometric mean of the bases.",
     "check": "110 + 81 · 11 = 1001.",
     "diagnostic": {
       "question": "Which step in comparing two right triangles needs practice?",
@@ -528385,7 +528385,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-9": {
     "practiceCard": "quadratic-formula",
-    "insight": "2 cos 6000 = 2 cos 240.",
+    "insight": "The equation puts z on the unit circle at 3 degrees, and a power multiplies the angle.",
     "check": "6000 = 16 · 360 + 240.",
     "diagnostic": {
       "question": "Which step in finding z needs practice?",
@@ -528416,7 +528416,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-10": {
     "practiceCard": "tangent-facts",
-    "insight": "45(r^2 - 851) = 60(494 - r^2).",
+    "insight": "The angles at the center come in equal pairs that add to 180 degrees, so tangents give an equation in r.",
     "check": "647 - 494 = 153, 647 - 851 = -204: 45/153 = 60/204.",
     "diagnostic": {
       "question": "Which step in using half angles at the center needs practice?",
@@ -528451,7 +528451,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-11": {
     "practiceCard": "lattice-points-circle",
-    "insight": "3, 4/3, 1, 1/2, 1/3, 3/4, 1, 2.",
+    "insight": "Shift A to the origin; the other leg is the mirror image of (1, 7) in the base's direction.",
     "check": "36 + 16 + 12 + 6 + 4 + 9 + 12 + 24 = 119 twelfths.",
     "diagnostic": {
       "question": "Which step in using AD and its mirror needs practice?",
@@ -528487,7 +528487,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-12": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "R = 65/8.",
+    "insight": "All three vertices are equally far from the center, so the foot of the height is the circumcenter of the triangle.",
     "check": "25600 - 4225 = 21375.",
     "diagnostic": {
       "question": "Which step in dropping from O needs practice?",
@@ -528523,7 +528523,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-13": {
     "practiceCard": "difference-of-squares",
-    "insight": "(20x^2 + x - 2)(100x^4 + 10x^2 + 1).",
+    "insight": "Group the terms so that a difference of cubes appears; its long factor is shared by the rest.",
     "check": "1 + 4 · 20 · 2 = 161.",
     "diagnostic": {
       "question": "Which step in grouping the terms needs practice?",
@@ -528558,7 +528558,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-14": {
     "practiceCard": "telescoping",
-    "insight": "62 · 8 - 1.",
+    "insight": "k times k! is (k + 1)! - k!, so each difference of factorials is a run of such terms with digits k.",
     "check": "2000 = 32 · 62 + 16.",
     "diagnostic": {
       "question": "Which step in telescoping the differences needs practice?",
@@ -528593,7 +528593,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-aime-ii-15": {
     "practiceCard": "angle-addition",
-    "insight": "1/sin 1.",
+    "insight": "Each term is a difference of two cotangents divided by sin 1°, and the angles pair up around 90°.",
     "check": "cot 45 = 1 and cot 90 = 0.",
     "diagnostic": {
       "question": "Which step in splitting one term needs practice?",
@@ -528623,7 +528623,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1999-amc-8-1": {
-    "insight": "2 + 4 - 1.",
+    "insight": "Work out everything that is known, and the missing operation must give 2.",
     "check": "6/3 = 2.",
     "diagnostic": {
       "question": "Which step in working backwards needs practice?",
@@ -528652,7 +528652,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-2": {
     "practiceCard": "clock-angle",
-    "insight": "2 of 12 marks.",
+    "insight": "The 12 hour marks split the full circle evenly, 30 degrees each.",
     "check": "360/6.",
     "diagnostic": {
       "question": "Which step in counting marks needs practice?",
@@ -528681,7 +528681,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1999-amc-8-3": {
-    "insight": "1.1 - 2.1 + 1 = 0.",
+    "insight": "Opposite signs and decimals hide the sums, so add each triple and look for the one that misses 1.",
     "check": "The others give 1.",
     "diagnostic": {
       "question": "Which step in adding each needs practice?",
@@ -528710,7 +528710,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-4": {
     "practiceCard": "reading-graphs",
-    "insight": "60 - 45.",
+    "insight": "Read both lines at the same time, 4 hours, and compare the heights.",
     "check": "15 and 11.25 each hour.",
     "diagnostic": {
       "question": "Which step in reading at four hours needs practice?",
@@ -528739,7 +528739,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1999-amc-8-5": {
-    "insight": "900 - 500.",
+    "insight": "The fence stays the same length, so it gives the side of the square.",
     "check": "4 · 30 = 120.",
     "diagnostic": {
       "question": "Which step in finding the fence needs practice?",
@@ -528771,7 +528771,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1999-amc-8-6": {
-    "insight": "Moe is below all.",
+    "insight": "Follow the chain of comparisons and see who is below everyone.",
     "check": "F, B, J, M.",
     "diagnostic": {
       "question": "Which step in putting them in order needs practice?",
@@ -528799,7 +528799,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1999-amc-8-7": {
-    "insight": "40 + 90.",
+    "insight": "Find the distance between the two exits, take three fourths of it, and add it to the first milepost.",
     "check": "3/4 of 120.",
     "diagnostic": {
       "question": "Which step in finding the distance needs practice?",
@@ -528858,7 +528858,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-9": {
     "practiceCard": "pie",
-    "insight": "1300 - 150.",
+    "insight": "Plants in two beds are counted twice, so take the shared ones off once.",
     "check": "350 + 400 + 250 + 50 + 100.",
     "diagnostic": {
       "question": "Which step in adding all beds needs practice?",
@@ -528888,7 +528888,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-10": {
     "practiceCard": "basic-probability",
-    "insight": "35 of 60.",
+    "insight": "Add the seconds that aren't green and compare with the full cycle.",
     "check": "1 - 5/12.",
     "diagnostic": {
       "question": "Which step in counting seconds needs practice?",
@@ -528918,7 +528918,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-11": {
     "practiceCard": "double-counting",
-    "insight": "(35 + 13)/2.",
+    "insight": "The center number counts in both sums, so make it the largest one.",
     "check": "13 + 1 + 10 and 13 + 4 + 7.",
     "diagnostic": {
       "question": "Which step in counting the center twice needs practice?",
@@ -528948,7 +528948,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-12": {
     "practiceCard": "setting-up-proportions",
-    "insight": "4 of 15.",
+    "insight": "Won and lost together make 15 parts, and 4 of them are lost.",
     "check": "26.7.",
     "diagnostic": {
       "question": "Which step in finding all games needs practice?",
@@ -528978,7 +528978,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-13": {
     "practiceCard": "averages-to-totals",
-    "insight": "680 - 540.",
+    "insight": "Turn each average into a total, and the adults' total is what the others leave.",
     "check": "5 · 28 = 140.",
     "diagnostic": {
       "question": "Which step in using sums needs practice?",
@@ -529008,7 +529008,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-14": {
     "practiceCard": "isosceles-trapezoid",
-    "insight": "8 + 16 + 10.",
+    "insight": "Two heights cut equal right triangles off the ends of the long base.",
     "check": "9 + 16 = 25.",
     "diagnostic": {
       "question": "Which step in finding a leg needs practice?",
@@ -529039,7 +529039,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-15": {
     "practiceCard": "constructive-counting",
-    "insight": "5 · 5 · 4 = 100.",
+    "insight": "The number of plates is a product of three set sizes, so a new letter helps most in a small set.",
     "check": "5 · 4 · 5 is 100 too.",
     "diagnostic": {
       "question": "Which step in testing where the letters go needs practice?",
@@ -529072,7 +529072,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1999-amc-8-16": {
-    "insight": "45 - 40.",
+    "insight": "Turn the percents into numbers of problems and compare with what passing needs.",
     "check": "7 + 12 + 21.",
     "diagnostic": {
       "question": "Which step in counting the right ones needs practice?",
@@ -529101,7 +529101,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-17": {
     "practiceCard": "round-up-whole-items",
-    "insight": "15 pans, 30 eggs.",
+    "insight": "Only whole recipes are allowed, so round up before counting the eggs.",
     "check": "15 · 15 = 225 cookies.",
     "diagnostic": {
       "question": "Which step in finding the pans needs practice?",
@@ -529135,7 +529135,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-18": {
     "practiceCard": "percent-change",
-    "insight": "162/15 = 10.8.",
+    "insight": "Find the cookies for the smaller crowd, then round the number of recipes up.",
     "check": "11 · 15 = 165.",
     "diagnostic": {
       "question": "Which step in finding the new number needs practice?",
@@ -529170,7 +529170,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-19": {
     "practiceCard": "round-up-whole-items",
-    "insight": "45 tablespoons.",
+    "insight": "Round the recipes up first, then find the butter, and round the sticks up too.",
     "check": "5 sticks are 40, 6 are 48.",
     "diagnostic": {
       "question": "Which step in finding the pans needs practice?",
@@ -529204,7 +529204,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-20": {
     "practiceCard": "cube-stack-views",
-    "insight": "2, 3, 4.",
+    "insight": "From the front only the tallest stack of each column can be seen.",
     "check": "Each is the largest in its column.",
     "diagnostic": {
       "question": "Which step in taking the largest in a column needs practice?",
@@ -529234,7 +529234,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-21": {
     "practiceCard": "angle-chasing",
-    "insight": "180 - 80 - 70.",
+    "insight": "Follow the lines: known angles in one triangle give an angle of the next.",
     "check": "40 + 70 + 70.",
     "diagnostic": {
       "question": "Which step in finding a small triangle needs practice?",
@@ -529268,7 +529268,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-22": {
     "practiceCard": "setting-up-proportions",
-    "insight": "8/3.",
+    "insight": "Chain the trades: fish to bread, then bread to rice.",
     "check": "3 · 8/3 = 2 · 4.",
     "diagnostic": {
       "question": "Which step in turning bread into rice needs practice?",
@@ -529298,7 +529298,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-23": {
     "practiceCard": "triangle-area-standard",
-    "insight": "BM = 2.",
+    "insight": "Each part has area 3, which gives the short leg of a right triangle, and CM is its hypotenuse.",
     "check": "9 + 4.",
     "diagnostic": {
       "question": "Which step in using a third of the area needs practice?",
@@ -529333,7 +529333,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-24": {
     "practiceCard": "modular-basics",
-    "insight": "1 less than a multiple of 5.",
+    "insight": "1999 is one less than a multiple of 5, so it acts like -1, and an even power gives 1.",
     "check": "4, 1, 4, 1.",
     "diagnostic": {
       "question": "Which step in writing 1999 by 5 needs practice?",
@@ -529363,7 +529363,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-amc-8-25": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "4.5 over 3/4.",
+    "insight": "Each step repeats the picture at a quarter of the size, so the shaded areas form a geometric series.",
     "check": "4.5 + 1.125 + 0.281 = 5.906.",
     "diagnostic": {
       "question": "Which step in comparing one step with the next needs practice?",
@@ -529398,7 +529398,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-1": {
     "practiceCard": "arithmetic-series",
-    "insight": "5, 11, 17, 23, 29.",
+    "insight": "The difference must be a multiple of 6, or some term is divisible by 2 or 3; then try small first primes.",
     "check": "3 + 24 = 27 is the least.",
     "diagnostic": {
       "question": "Which step in finding the step needs practice?",
@@ -529433,7 +529433,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-2": {
     "practiceCard": "distance-midpoint",
-    "insight": "(19, 99).",
+    "insight": "A line cuts a parallelogram into two congruent parts when it goes through the center.",
     "check": "(45 + 153)/2.",
     "diagnostic": {
       "question": "Which step in using the center needs practice?",
@@ -529468,7 +529468,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-3": {
     "practiceCard": "completing-the-square",
-    "insight": "35 = 1 · 35 = 5 · 7.",
+    "insight": "Multiply by 4 and complete the square; a difference of two squares then equals 35.",
     "check": "18 + 1 and 10 + 9.",
     "diagnostic": {
       "question": "Which step in making two squares needs practice?",
@@ -529504,7 +529504,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-4": {
     "practiceCard": "triangle-area-standard",
-    "insight": "8 triangles of height 1/2.",
+    "insight": "Join the center to all corners: each triangle has the same height, half of the square's side.",
     "check": "86 + 99.",
     "diagnostic": {
       "question": "Which step in cutting from the center needs practice?",
@@ -529534,7 +529534,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-5": {
     "practiceCard": "digit-sum-carries",
-    "insight": "2 and 9n - 2 for n to 222.",
+    "insight": "Adding 2 raises the digit sum by 2, and every carry lowers it by 9.",
     "check": "9 · 222 - 2 = 1996.",
     "diagnostic": {
       "question": "Which step in counting carries needs practice?",
@@ -529569,7 +529569,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-6": {
     "practiceCard": "coordinate-bash",
-    "insight": "1/12 of 1200 pi.",
+    "insight": "Taking roots turns the lines into circles and rays, so the region is a part of a ring.",
     "check": "314.16.",
     "diagnostic": {
       "question": "Which step in finding the new edges needs practice?",
@@ -529604,7 +529604,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-8": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "1/36 + 9/36 + 4/36.",
+    "insight": "Each pair of conditions cuts off a small triangle similar to the whole one, and areas go with the square of the scale.",
     "check": "14/36.",
     "diagnostic": {
       "question": "Which step in drawing the triangle needs practice?",
@@ -529634,7 +529634,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-9": {
     "practiceCard": "complex-basics",
-    "insight": "a = 1/2.",
+    "insight": "The image of 1 is a + bi itself, and being equally far from 1 and 0 fixes its real part.",
     "check": "255/4 + 1/4 = 64.",
     "diagnostic": {
       "question": "Which step in testing z = 1 needs practice?",
@@ -529668,7 +529668,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-10": {
     "practiceCard": "permutations-combinations",
-    "insight": "120 · 42.",
+    "insight": "Four segments can hold at most one triangle, so choose the triangle and then one more segment.",
     "check": "148995/315 = 473.",
     "diagnostic": {
       "question": "Which step in counting sets with a triangle needs practice?",
@@ -529703,7 +529703,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-11": {
     "practiceCard": "telescoping",
-    "insight": "cos 2.5 over sin 2.5.",
+    "insight": "A sum of sines with evenly spaced angles has a closed form, here the cotangent of 2.5 degrees.",
     "check": "87.5 = 175/2.",
     "diagnostic": {
       "question": "Which step in multiplying by sin 2.5 needs practice?",
@@ -529738,7 +529738,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-12": {
     "practiceCard": "incircle-tangent-lengths",
-    "insight": "441(50 + x) = 621x.",
+    "insight": "Write the area in two ways, as the radius times half the perimeter and with Heron's formula.",
     "check": "2 · 172.5.",
     "diagnostic": {
       "question": "Which step in naming the third length needs practice?",
@@ -529774,7 +529774,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-13": {
     "practiceCard": "permutations-combinations",
-    "insight": "780 - 38.",
+    "insight": "Different numbers of wins for all must be exactly 0 to 39, and each order of the teams gives one outcome.",
     "check": "20 + 10 + 5 + 2 + 1.",
     "diagnostic": {
       "question": "Which step in seeing the order of teams needs practice?",
@@ -529809,7 +529809,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-14": {
     "practiceCard": "triangle-area-standard",
-    "insight": "168 = 295t.",
+    "insight": "Drop heights from P to the sides; each is the tangent times a piece of the side, and the areas add up.",
     "check": "590/2.",
     "diagnostic": {
       "question": "Which step in dropping from P needs practice?",
@@ -529846,7 +529846,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-aime-15": {
     "practiceCard": "isosceles-tetrahedron",
-    "insight": "A third of the box 1224.",
+    "insight": "The folded solid has equal opposite edges, so it fits into a box and fills a third of it.",
     "check": "136 + 153 = 289.",
     "diagnostic": {
       "question": "Which step in seeing equal opposite edges needs practice?",
@@ -529879,7 +529879,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1998-ajhsme-1": {
-    "insight": "6/8.",
+    "insight": "A fraction gets smaller when its bottom grows, and fractions above 1 can be left out at once.",
     "check": "0.857, 0.75, 1, 1.17, 1.33.",
     "diagnostic": {
       "question": "Which step in putting in 7 needs practice?",
@@ -529908,7 +529908,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-2": {
     "practiceCard": "defined-operation",
-    "insight": "6 - 4.",
+    "insight": "Put the four numbers into the rule by their places: one diagonal product minus the other.",
     "check": "3 · 2 and 4 · 1.",
     "diagnostic": {
       "question": "Which step in matching the letters needs practice?",
@@ -529937,7 +529937,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1998-ajhsme-3": {
-    "insight": "5/4 over 4/5.",
+    "insight": "Add the top first; dividing by 4/5 then multiplies by 5/4.",
     "check": "1.25/0.8 = 1.5625.",
     "diagnostic": {
       "question": "Which step in adding the top needs practice?",
@@ -529966,7 +529966,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-4": {
     "practiceCard": "counting-shapes",
-    "insight": "3 small and 2 large.",
+    "insight": "Count by size: first the single pieces, then the triangles made of two or more.",
     "check": "TLM, TMN, MNR, TMR, TLR.",
     "diagnostic": {
       "question": "Which step in sorting by pieces needs practice?",
@@ -529995,7 +529995,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1998-ajhsme-5": {
-    "insight": "9.123444.",
+    "insight": "Write each repeating decimal a few places further and compare digit by digit.",
     "check": "440, 444, 434, 423, 412.",
     "diagnostic": {
       "question": "Which step in writing more digits needs practice?",
@@ -530024,7 +530024,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-6": {
     "practiceCard": "area-by-pieces",
-    "insight": "6 - 1/2 + 1/2.",
+    "insight": "The piece that sticks out at the top fills the notch at the bottom.",
     "check": "6.",
     "diagnostic": {
       "question": "Which step in moving a piece needs practice?",
@@ -530053,7 +530053,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1998-ajhsme-7": {
-    "insight": "1998 · 1998.",
+    "insight": "Move the powers of 10 to the decimals, and the two products become equal.",
     "check": "100 · 19.98.",
     "diagnostic": {
       "question": "Which step in pairing the factors needs practice?",
@@ -530081,7 +530081,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1998-ajhsme-8": {
-    "insight": "200 - 15.",
+    "insight": "Find the total loss over 30 days and subtract it once.",
     "check": "1 gallon in two days.",
     "diagnostic": {
       "question": "Which step in finding what is lost needs practice?",
@@ -530110,7 +530110,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-9": {
     "practiceCard": "percent-change",
-    "insight": "10, 8, 4.",
+    "insight": "Each cut is taken from the current price, not from the first one.",
     "check": "0.8 · 0.5 = 0.4.",
     "diagnostic": {
       "question": "Which step in taking one cut at a time needs practice?",
@@ -530140,7 +530140,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-10": {
     "practiceCard": "casework-method",
-    "insight": "3/1 - 4/2.",
+    "insight": "The first fraction must be 1 more than the second, so few choices for it remain.",
     "check": "3 - 2 = 1.",
     "diagnostic": {
       "question": "Which step in trying the first fraction needs practice?",
@@ -530169,7 +530169,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1998-ajhsme-11": {
-    "insight": "2 · 6.",
+    "insight": "Count the whole family first; Harriet is not her own sister, but Harry is her brother.",
     "check": "3 girls and 6 boys.",
     "diagnostic": {
       "question": "Which step in counting the whole family needs practice?",
@@ -530198,7 +530198,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-12": {
     "practiceCard": "arithmetic-series",
-    "insight": "1 + 2 + up to 9.",
+    "insight": "Multiply each bracket out; every term becomes one less than its factor.",
     "check": "10 - 1 = 9.",
     "diagnostic": {
       "question": "Which step in making one term simple needs practice?",
@@ -530228,7 +530228,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-13": {
     "practiceCard": "distance-midpoint",
-    "insight": "2 of 16.",
+    "insight": "Place the squares on a grid of quarter steps and read off the small side.",
     "check": "1/8.",
     "diagnostic": {
       "question": "Which step in using side 4 needs practice?",
@@ -530258,7 +530258,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-14": {
     "practiceCard": "setting-up-proportions",
-    "insight": "12 in both.",
+    "insight": "The students in both clubs are counted from the one club and then used for the other.",
     "check": "0.3 · 40 = 12.",
     "diagnostic": {
       "question": "Which step in finding those in both needs practice?",
@@ -530288,7 +530288,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-15": {
     "practiceCard": "percent-change",
-    "insight": "200 · 9.",
+    "insight": "52 years is about two periods of 25, so the number triples twice.",
     "check": "200, 600, 1800.",
     "diagnostic": {
       "question": "Which step in counting the periods needs practice?",
@@ -530318,7 +530318,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-16": {
     "practiceCard": "percent-change",
-    "insight": "200 · 27 = 5400.",
+    "insight": "Ask how many times the number must triple to become about 30 times as large.",
     "check": "1998 + 75 = 2073.",
     "diagnostic": {
       "question": "Which step in finding how often it triples needs practice?",
@@ -530348,7 +530348,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-17": {
     "practiceCard": "percent-change",
-    "insight": "16600 people.",
+    "insight": "Find how many people the land can feed, then count how often 200 must triple to reach that.",
     "check": "200 · 81 = 16200.",
     "diagnostic": {
       "question": "Which step in finding the most people needs practice?",
@@ -530408,7 +530408,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-19": {
     "practiceCard": "basic-probability",
-    "insight": "17, 18, 19 against 15, 18, 30.",
+    "insight": "Each has three equally likely results, so compare all nine pairs.",
     "check": "1 + 1 + 2 = 4 of 9.",
     "diagnostic": {
       "question": "Which step in listing both needs practice?",
@@ -530438,7 +530438,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-20": {
     "practiceCard": "folded-paper",
-    "insight": "A quarter of the square.",
+    "insight": "Each fold halves the area, so the result is a quarter of the square.",
     "check": "36 = 6 · 6.",
     "diagnostic": {
       "question": "Which step in seeing both folds needs practice?",
@@ -530472,7 +530472,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-21": {
     "practiceCard": "complementary-counting",
-    "insight": "64 - 12.",
+    "insight": "It is easier to count the cubes that touch neither a wall nor the bottom.",
     "check": "16 + 3 · 12 = 52.",
     "diagnostic": {
       "question": "Which step in counting the others needs practice?",
@@ -530503,7 +530503,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-22": {
     "practiceCard": "cycle-hunting",
-    "insight": "22, 11, 6, 54, 27.",
+    "insight": "Write out the first terms until they repeat; then only the remainder of the position matters.",
     "check": "98 = 3 + 5 · 19.",
     "diagnostic": {
       "question": "Which step in writing the terms needs practice?",
@@ -530538,7 +530538,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-23": {
     "practiceCard": "arithmetic-series",
-    "insight": "28 of 64.",
+    "insight": "The n-th triangle has n^2 small triangles, and the shaded ones are 1 + 2 + up to n - 1.",
     "check": "1 + 2 + up to 7.",
     "diagnostic": {
       "question": "Which step in counting small triangles needs practice?",
@@ -530568,7 +530568,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-24": {
     "practiceCard": "arithmetic-series",
-    "insight": "15 · 16/2.",
+    "insight": "The shaded numbers are 1, 1 + 2, 1 + 2 + 3 and so on, and the column is the remainder by 8.",
     "check": "120 = 8 · 15.",
     "diagnostic": {
       "question": "Which step in numbering the columns needs practice?",
@@ -530602,7 +530602,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ajhsme-25": {
     "practiceCard": "working-backwards",
-    "insight": "144 + 108.",
+    "insight": "Follow only Toy's money: it doubles twice before Toy's own turn, and the total never changes.",
     "check": "36, 72, 144.",
     "diagnostic": {
       "question": "Which step in following Toy needs practice?",
@@ -530636,7 +530636,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-1": {
     "practiceCard": "gcd-lcm-product",
-    "insight": "2^a · 3^12, a from 0 to 24.",
+    "insight": "In a least common multiple each prime takes its largest exponent, so k must bring the missing threes.",
     "check": "24 + 1.",
     "diagnostic": {
       "question": "Which step in comparing the primes needs practice?",
@@ -530670,7 +530670,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-2": {
     "practiceCard": "arithmetic-series",
-    "insight": "30 + 2 · 225.",
+    "insight": "The two conditions mirror each other, so count the pairs with x < y, double them and add the equal ones.",
     "check": "120 + 105.",
     "diagnostic": {
       "question": "Which step in counting one half needs practice?",
@@ -530706,7 +530706,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-3": {
     "practiceCard": "completing-the-square",
-    "insight": "(x + y)^2 = (|x| - 20)^2.",
+    "insight": "Completing the square makes both sides squares, so the graph consists of straight lines.",
     "check": "20 · 40.",
     "diagnostic": {
       "question": "Which step in completing a square needs practice?",
@@ -530741,7 +530741,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-4": {
     "practiceCard": "modular-basics",
-    "insight": "3, 1, 1 odd ones.",
+    "insight": "An odd sum needs one or three odd tiles, and five odd tiles can be split in only one way.",
     "check": "360/1680.",
     "diagnostic": {
       "question": "Which step in splitting the odd tiles needs practice?",
@@ -530776,7 +530776,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-5": {
     "practiceCard": "modular-basics",
-    "insight": "20 blocks of -2.",
+    "insight": "The cosine only gives signs, which repeat every four terms, so group the terms in fours.",
     "check": "171 and 190 begin: - + + -.",
     "diagnostic": {
       "question": "Which step in finding the signs needs practice?",
@@ -530811,7 +530811,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-6": {
     "practiceCard": "triangle-similarity",
-    "insight": "RC^2 = QR · PR.",
+    "insight": "The parallel sides give two pairs of similar triangles, and both ratios meet at R.",
     "check": "112 · 847 = 308^2.",
     "diagnostic": {
       "question": "Which step in finding similar triangles needs practice?",
@@ -530845,7 +530845,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-7": {
     "practiceCard": "stars-and-bars",
-    "insight": "50 choose 3.",
+    "insight": "Write each odd number as 2a - 1; then four positive numbers must add to 51.",
     "check": "(98 + 4)/2 = 51.",
     "diagnostic": {
       "question": "Which step in halving the numbers needs practice?",
@@ -530875,7 +530875,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-8": {
     "practiceCard": "bounding-diophantine",
-    "insight": "617.98 to 618.06.",
+    "insight": "Every term is 1000 and x with Fibonacci numbers in front, and staying positive squeezes x more and more.",
     "check": "1000, 618, 382, 236, 146, 90.",
     "diagnostic": {
       "question": "Which step in writing terms with x needs practice?",
@@ -530910,7 +530910,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-9": {
     "practiceCard": "geometric-probability",
-    "insight": "(60 - m)^2 = 0.6 · 3600.",
+    "insight": "Draw the two arrival times as a point in a square; they miss each other in two corner triangles.",
     "check": "2160 = 144 · 15.",
     "diagnostic": {
       "question": "Which step in drawing the square needs practice?",
@@ -530944,7 +530944,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-10": {
     "practiceCard": "triangle-of-centers",
-    "insight": "400r = R^2.",
+    "insight": "Look at the centers: the ninth one stands over the octagon's center, and the heights differ by the difference of the radii.",
     "check": "20000 · 3.414/400 = 170.7.",
     "diagnostic": {
       "question": "Which step in looking from above needs practice?",
@@ -530980,7 +530980,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-11": {
     "practiceCard": "coordinate-bash",
-    "insight": "350 over 2/3.",
+    "insight": "Put the cube on coordinates; the plane cuts a hexagon, and its shadow on a face gives the area.",
     "check": "400 - 25 - 25.",
     "diagnostic": {
       "question": "Which step in finding the plane needs practice?",
@@ -531015,7 +531015,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-12": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "x^2 + x - 1 = 0.",
+    "insight": "By symmetry the three small triangles are alike, and similar triangles give a quadratic equation for the ratio.",
     "check": "4/(7 - 6.708) = 13.7.",
     "diagnostic": {
       "question": "Which step in using the turn by 120 needs practice?",
@@ -531051,7 +531051,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-13": {
     "practiceCard": "recursive-counting",
-    "insight": "2 S_8 + 9i(1 + i)^8.",
+    "insight": "Split the sets by whether they contain 9, and the sum for 9 builds on the sum for 8.",
     "check": "-352, and -128 + 144.",
     "diagnostic": {
       "question": "Which step in splitting by 9 needs practice?",
@@ -531086,7 +531086,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-aime-15": {
     "practiceCard": "eulerian-paths",
-    "insight": "780 - 19.",
+    "insight": "See the numbers as points and the dominoes as edges: the longest trail allows at most two points of odd degree.",
     "check": "(40 - 2)/2.",
     "diagnostic": {
       "question": "Which step in seeing a graph needs practice?",
@@ -531120,7 +531120,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1997-ajhsme-1": {
-    "insight": "1, 9, 9, 7 behind the point.",
+    "insight": "Tenths, hundredths and so on each fill their own place of the decimal.",
     "check": "0.1 + 0.09 + 0.009 + 0.0007.",
     "diagnostic": {
       "question": "Which step in reading the places needs practice?",
@@ -531148,7 +531148,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1997-ajhsme-2": {
-    "insight": "2 · 190.",
+    "insight": "The result is largest when the number taken away is smallest.",
     "check": "200 - 10.",
     "diagnostic": {
       "question": "Which step in choosing the number needs practice?",
@@ -531176,7 +531176,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1997-ajhsme-3": {
-    "insight": "0.9790.",
+    "insight": "Compare digit by digit from the left, filling up with zeros.",
     "check": "0.9790 - 0.9709 = 0.0081.",
     "diagnostic": {
       "question": "Which step in writing equal length needs practice?",
@@ -531204,7 +531204,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1997-ajhsme-4": {
-    "insight": "4500 to 6750.",
+    "insight": "Multiply the rate by the shortest and by the longest time.",
     "check": "5650/150 = 37.7.",
     "diagnostic": {
       "question": "Which step in finding both ends needs practice?",
@@ -531232,7 +531232,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1997-ajhsme-5": {
-    "insight": "28 + 91.",
+    "insight": "List the two-digit multiples of 7 and check the digit sums.",
     "check": "2 + 8 and 9 + 1.",
     "diagnostic": {
       "question": "Which step in listing multiples of 7 needs practice?",
@@ -531260,7 +531260,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1997-ajhsme-6": {
-    "insight": "100 over 0.001.",
+    "insight": "Compare the places, not the digits: hundreds against thousandths.",
     "check": "Five steps to the right.",
     "diagnostic": {
       "question": "Which step in finding both places needs practice?",
@@ -531288,7 +531288,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1997-ajhsme-7": {
-    "insight": "8 · 8.",
+    "insight": "The square must be as wide as the circle's diameter.",
     "check": "4 small squares of 16.",
     "diagnostic": {
       "question": "Which step in finding the width needs practice?",
@@ -531316,7 +531316,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1997-ajhsme-8": {
-    "insight": "510 - 450.",
+    "insight": "Everything between leaving and returning that isn't school time is bus time.",
     "check": "300 + 30 + 120.",
     "diagnostic": {
       "question": "Which step in counting the minutes away needs practice?",
@@ -531345,7 +531345,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-9": {
     "practiceCard": "permutations-combinations",
-    "insight": "1 of 6.",
+    "insight": "Only one of all the possible orders is alphabetical.",
     "check": "1/3 · 1/2.",
     "diagnostic": {
       "question": "Which step in counting the orders needs practice?",
@@ -531376,7 +531376,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-10": {
     "practiceCard": "area-by-pieces",
-    "insight": "11 + 7 + 3.",
+    "insight": "Each stripe is a square minus the next smaller square, so the areas are odd numbers.",
     "check": "36 - 21 = 15 = 9 + 5 + 1.",
     "diagnostic": {
       "question": "Which step in counting small squares needs practice?",
@@ -531406,7 +531406,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-11": {
     "practiceCard": "number-of-divisors",
-    "insight": "2 · 6 = 12.",
+    "insight": "Work from the inner boxes outwards, counting divisors each time.",
     "check": "1, 2, 3, 4, 6, 12.",
     "diagnostic": {
       "question": "Which step in starting inside needs practice?",
@@ -531437,7 +531437,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-12": {
     "practiceCard": "angle-chasing",
-    "insight": "(180 - 110)/2.",
+    "insight": "Angle 1 comes from its own triangle, angle 2 from the straight line, and then two equal angles share the rest.",
     "check": "40 + 70 = 110.",
     "diagnostic": {
       "question": "Which step in finding angle 1 needs practice?",
@@ -531471,7 +531471,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-13": {
     "practiceCard": "weighted-average",
-    "insight": "26 of 84.",
+    "insight": "The bags differ in size, so count the yellow beans and divide by all beans.",
     "check": "13 + 7 + 6.",
     "diagnostic": {
       "question": "Which step in counting yellow beans needs practice?",
@@ -531501,7 +531501,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-14": {
     "practiceCard": "mean-median-mode",
-    "insight": "1, 3, 5, 8, 8.",
+    "insight": "The middle number is 5 and 8 appears twice, so the sum leaves only a little for the two smallest.",
     "check": "25 - 21 = 4.",
     "diagnostic": {
       "question": "Which step in placing 5 and 8 needs practice?",
@@ -531535,7 +531535,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-15": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "9 - 4 = 5.",
+    "insight": "The side of the inner square is the hypotenuse of a corner triangle with legs 1 and 2.",
     "check": "1 + 4.",
     "diagnostic": {
       "question": "Which step in using side 3 needs practice?",
@@ -531565,7 +531565,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-16": {
     "practiceCard": "percent-change",
-    "insight": "96, 93.75, 100.",
+    "insight": "Two percent changes multiply, so 20% up and 20% down don't cancel.",
     "check": "1 - 0.04 and 1 - 0.0625.",
     "diagnostic": {
       "question": "Which step in multiplying the changes needs practice?",
@@ -531595,7 +531595,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-17": {
     "practiceCard": "handshakes-diagonals",
-    "insight": "28 - 12.",
+    "insight": "Count all pairs of corners and take away the edges.",
     "check": "12 + 4.",
     "diagnostic": {
       "question": "Which step in counting all segments needs practice?",
@@ -531625,7 +531625,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-18": {
     "practiceCard": "percent-change",
-    "insight": "0.45 of 1.25.",
+    "insight": "Find the price of a single box both times and compare the drop with the old price.",
     "check": "1.25 · 0.64 = 0.80.",
     "diagnostic": {
       "question": "Which step in finding both prices needs practice?",
@@ -531655,7 +531655,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-19": {
     "practiceCard": "telescoping",
-    "insight": "a/2 = 9.",
+    "insight": "Every top cancels the next bottom, so only the last top and the first bottom stay.",
     "check": "18 + 17.",
     "diagnostic": {
       "question": "Which step in cancelling needs practice?",
@@ -531685,7 +531685,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-20": {
     "practiceCard": "basic-probability",
-    "insight": "10 of 64.",
+    "insight": "Count the pairs with a large product, which need two large numbers.",
     "check": "4 · 2 + 2.",
     "diagnostic": {
       "question": "Which step in listing the large products needs practice?",
@@ -531715,7 +531715,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-21": {
     "practiceCard": "joined-shapes-perimeter",
-    "insight": "3 off, 3 on.",
+    "insight": "Removing a corner cube takes three small faces away and uncovers three others.",
     "check": "6 · 9.",
     "diagnostic": {
       "question": "Which step in looking at one corner needs practice?",
@@ -531746,7 +531746,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-22": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "27 of 8.",
+    "insight": "Weight and worth go with the volume, which is the cube of the edge.",
     "check": "25 for one small cube.",
     "diagnostic": {
       "question": "Which step in counting small cubes needs practice?",
@@ -531775,7 +531775,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1997-ajhsme-23": {
-    "insight": "1236.",
+    "insight": "With rising digits, more digits make a larger number, so use as many small squares as add to 50.",
     "check": "1 + 4 + 9 + 36.",
     "diagnostic": {
       "question": "Which step in trying many digits needs practice?",
@@ -531804,7 +531804,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-24": {
     "practiceCard": "circle-basics",
-    "insight": "30 to 20.",
+    "insight": "Each region is half the big circle with one small half circle added and another taken off.",
     "check": "25 - 4 + 9 and 25 + 4 - 9.",
     "diagnostic": {
       "question": "Which step in choosing sizes needs practice?",
@@ -531834,7 +531834,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-ajhsme-25": {
     "practiceCard": "modular-basics",
-    "insight": "10 groups ending in 4.",
+    "insight": "Only last digits matter, and each group of 2, 4, 6, 8 ends the same way.",
     "check": "4 · 4 = 16.",
     "diagnostic": {
       "question": "Which step in grouping by tens needs practice?",
@@ -531864,7 +531864,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-1": {
     "practiceCard": "difference-of-squares-rep",
-    "insight": "4 divides or odd.",
+    "insight": "The two factors a - b and a + b are both even or both odd, so 2 alone can't be a factor.",
     "check": "1000 - 250.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -531898,7 +531898,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-2": {
     "practiceCard": "rectangles-in-grid",
-    "insight": "204 and 1296.",
+    "insight": "A rectangle is two horizontal and two vertical lines; squares are counted size by size.",
     "check": "36 · 36.",
     "diagnostic": {
       "question": "Which step in choosing lines needs practice?",
@@ -531929,7 +531929,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-3": {
     "practiceCard": "sfft",
-    "insight": "(9x - 1)(9y - 1000) = 1000.",
+    "insight": "Writing the numbers side by side means 1000x + y, and that equation can be factored.",
     "check": "9 · 14 · 112 = 14112.",
     "diagnostic": {
       "question": "Which step in writing the long number needs practice?",
@@ -531964,7 +531964,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-4": {
     "practiceCard": "triangle-of-centers",
-    "insight": "12 - 8 = 4, and (4 - r)^2 + 25.",
+    "insight": "Join the centers: the distances are sums of radii, and the middle line gives right triangles.",
     "check": "28/9 and 5: 53/9.",
     "diagnostic": {
       "question": "Which step in joining the centers needs practice?",
@@ -532001,7 +532001,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-5": {
     "practiceCard": "bounding-diophantine",
-    "insight": "0.2679 to 0.3095.",
+    "insight": "2/7 is the nearest when r lies between the midpoints to its two neighbors, 1/4 and 1/3.",
     "check": "(1/4 + 2/7)/2 = 0.26786.",
     "diagnostic": {
       "question": "Which step in finding the neighbors needs practice?",
@@ -532035,7 +532035,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-6": {
     "practiceCard": "polygon-angle-sums",
-    "insight": "(m - 6)(n - 6) = 36.",
+    "insight": "The three angles at one vertex make a full turn, which gives an equation that factors.",
     "check": "1/7 + 1/42 = 1/6.",
     "diagnostic": {
       "question": "Which step in adding angles at A_1 needs practice?",
@@ -532070,7 +532070,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-7": {
     "practiceCard": "coordinate-bash",
-    "insight": "t1 + t2 = 396.",
+    "insight": "The car is at the edge of the storm when the squared distance is 51^2, and the sum of the two times is enough.",
     "check": "1/36 + 1/4 = 5/18.",
     "diagnostic": {
       "question": "Which step in placing car and storm needs practice?",
@@ -532105,7 +532105,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-8": {
     "practiceCard": "permutations-combinations",
-    "insight": "6 · (1 + 6 + 8).",
+    "insight": "Fix the first column and sort the second by how many rows it shares with the first.",
     "check": "6 · 15.",
     "diagnostic": {
       "question": "Which step in placing two 1s in each column needs practice?",
@@ -532140,7 +532140,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-9": {
     "practiceCard": "floor-basics",
-    "insight": "a^3 = 2a + 1.",
+    "insight": "The size of a fixes both whole parts, so the condition becomes an ordinary equation.",
     "check": "1/a = a - 1.",
     "diagnostic": {
       "question": "Which step in writing the two whole parts needs practice?",
@@ -532175,7 +532175,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-10": {
     "practiceCard": "bijection-method",
-    "insight": "27 · 26/6.",
+    "insight": "Any two cards determine the third, so count pairs of cards and divide by 3.",
     "check": "27 · 26 · 1/6 = 117.",
     "diagnostic": {
       "question": "Which step in choosing two cards needs practice?",
@@ -532206,7 +532206,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-11": {
     "practiceCard": "sin-cos-ap-sum",
-    "insight": "cot of 22.5.",
+    "insight": "The angles pair up around 22.5 degrees, so the ratio is the cotangent of that angle.",
     "check": "1 + 1.4142.",
     "diagnostic": {
       "question": "Which step in pairing the ends needs practice?",
@@ -532240,7 +532240,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-12": {
     "practiceCard": "functional-substitution",
-    "insight": "a/c = 58.",
+    "insight": "The missing value is a/c, and the fixed points 19 and 97 are the roots of a quadratic that gives it.",
     "check": "(19 + 97)/2.",
     "diagnostic": {
       "question": "Which step in finding the missing value needs practice?",
@@ -532275,7 +532275,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-13": {
     "practiceCard": "abs-value-relations",
-    "insight": "16 diamonds of 4 root 2.",
+    "insight": "Each absolute value mirrors the picture, so find one small square and count its copies.",
     "check": "4 · 4 in all.",
     "diagnostic": {
       "question": "Which step in opening bars from outside needs practice?",
@@ -532309,7 +532309,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-14": {
     "practiceCard": "roots-of-unity",
-    "insight": "166 steps each way.",
+    "insight": "The length of the sum depends only on the angle between the roots, so count the steps that are small enough.",
     "check": "1997/12 = 166.4.",
     "diagnostic": {
       "question": "Which step in writing the sum's length needs practice?",
@@ -532344,7 +532344,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1997-aime-15": {
     "practiceCard": "angle-addition",
-    "insight": "s cos x = 11, s sin x = 20 - 11 root 3.",
+    "insight": "The largest triangle has one corner in a corner of the rectangle and reaches the two far sides.",
     "check": "221 · 1.73205 = 382.78: 52.78.",
     "diagnostic": {
       "question": "Which step in placing a corner needs practice?",
@@ -532378,7 +532378,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1996-ajhsme-1": {
-    "insight": "4, 12, 36.",
+    "insight": "List the factors of 36 and keep those that 4 divides.",
     "check": "4 · 1, 4 · 3, 4 · 9.",
     "diagnostic": {
       "question": "Which step in listing the factors needs practice?",
@@ -532406,7 +532406,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1996-ajhsme-2": {
-    "insight": "20, 21, 22.",
+    "insight": "The order of the steps matters, so work out each person's result one step at a time.",
     "check": "9 · 2 + 2, 20 + 1, 11 · 2.",
     "diagnostic": {
       "question": "Which step in doing steps in order needs practice?",
@@ -532434,7 +532434,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1996-ajhsme-3": {
-    "insight": "65 + 65.",
+    "insight": "Opposite corners add to the same number, the first plus the last.",
     "check": "9 + 121.",
     "diagnostic": {
       "question": "Which step in finding the corners needs practice?",
@@ -532463,7 +532463,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-4": {
     "practiceCard": "arithmetic-series",
-    "insight": "2 of 3.",
+    "insight": "Both sums contain the same bracket, 1 + 2 + up to 17, which cancels.",
     "check": "306/459.",
     "diagnostic": {
       "question": "Which step in taking out a factor needs practice?",
@@ -532492,7 +532492,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1996-ajhsme-5": {
-    "insight": "P is left of Q.",
+    "insight": "Left of zero means negative, and a smaller number minus a larger one is negative.",
     "check": "Take -3.5 and -1: -2.5.",
     "diagnostic": {
       "question": "Which step in reading the signs needs practice?",
@@ -532521,7 +532521,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-6": {
     "practiceCard": "placing-digits-extremes",
-    "insight": "(5 + 7) · 3.",
+    "insight": "Multiply by the smallest number, since it multiplies both of the others.",
     "check": "36, 50, 56.",
     "diagnostic": {
       "question": "Which step in choosing the multiplier needs practice?",
@@ -532551,7 +532551,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-7": {
     "practiceCard": "exponent-laws",
-    "insight": "32 times, twice as fast.",
+    "insight": "Each month Brent gains a factor of 2 on Gretel, so see how often 4 must double to reach 128.",
     "check": "4096 and 4096.",
     "diagnostic": {
       "question": "Which step in comparing each month needs practice?",
@@ -532581,7 +532581,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-8": {
     "practiceCard": "triangle-inequality",
-    "insight": "10 - 7.",
+    "insight": "The points are closest when both short steps lead straight back toward A.",
     "check": "10, 6, 3.",
     "diagnostic": {
       "question": "Which step in going back on the line needs practice?",
@@ -532610,7 +532610,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1996-ajhsme-9": {
-    "insight": "5/2 · 100.",
+    "insight": "The reciprocal comes directly from the fraction: turn it over, then multiply.",
     "check": "1/0.4 = 2.5.",
     "diagnostic": {
       "question": "Which step in finding the number needs practice?",
@@ -532639,7 +532639,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-10": {
     "practiceCard": "setting-up-proportions",
-    "insight": "4/8 is 7.5.",
+    "insight": "The gasoline bought is the difference of two fractions of the tank.",
     "check": "1/8 of 15 and 7.5 are 9.375.",
     "diagnostic": {
       "question": "Which step in comparing both levels needs practice?",
@@ -532668,7 +532668,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1996-ajhsme-11": {
-    "insight": "3 over x.",
+    "insight": "The number x is tiny, and dividing by a tiny number gives a huge one.",
     "check": "3 over 0.001 = 3000.",
     "diagnostic": {
       "question": "Which step in thinking of a tiny x needs practice?",
@@ -532697,7 +532697,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-12": {
     "practiceCard": "averages-to-totals",
-    "insight": "66 - 61.",
+    "insight": "The sum before minus the sum after is the number removed.",
     "check": "61/10.",
     "diagnostic": {
       "question": "Which step in using sums needs practice?",
@@ -532727,7 +532727,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-13": {
     "practiceCard": "percent-change",
-    "insight": "800, 1200, 1800, 2700.",
+    "insight": "Going up by 50% means multiplying by 3/2 each year.",
     "check": "100 · 27.",
     "diagnostic": {
       "question": "Which step in adding half each year needs practice?",
@@ -532757,7 +532757,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-14": {
     "practiceCard": "double-counting",
-    "insight": "9, 8, 6 and 1, 2, 3, 6.",
+    "insight": "Large digits are needed for 23 and small ones for 12, so only the shared square can be large and small at once.",
     "check": "23 + 12 - 6.",
     "diagnostic": {
       "question": "Which step in starting with 23 needs practice?",
@@ -532791,7 +532791,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-15": {
     "practiceCard": "modular-basics",
-    "insight": "2 · 1 · 2 · 1.",
+    "insight": "Replace each number by its remainder by 5 before multiplying.",
     "check": "Last digits 2, 6, 2, 6: 144.",
     "diagnostic": {
       "question": "Which step in using last digits needs practice?",
@@ -532821,7 +532821,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-16": {
     "practiceCard": "alternating-sum-grouping",
-    "insight": "499 groups of 0.",
+    "insight": "Group the terms in fours; every group is zero.",
     "check": "1996 = 4 · 499.",
     "diagnostic": {
       "question": "Which step in grouping in fours needs practice?",
@@ -532851,7 +532851,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-17": {
     "practiceCard": "triangle-area-standard",
-    "insight": "TP = 4.",
+    "insight": "The height PQ is known, so the base on the x-axis must be long enough to give the square's area.",
     "check": "1/2 · 4 · 2.",
     "diagnostic": {
       "question": "Which step in choosing the base needs practice?",
@@ -532881,7 +532881,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-18": {
     "practiceCard": "percent-change",
-    "insight": "2400 less 480.",
+    "insight": "The cut is taken from the larger salary, so it takes away more than the raise added.",
     "check": "0.96 · 2000.",
     "diagnostic": {
       "question": "Which step in taking steps in order needs practice?",
@@ -532911,7 +532911,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-19": {
     "practiceCard": "weighted-average",
-    "insight": "440 + 1000.",
+    "insight": "The schools differ in size, so add the numbers of students, not the percents.",
     "check": "1440/4500.",
     "diagnostic": {
       "question": "Which step in counting students needs practice?",
@@ -532941,7 +532941,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-20": {
     "practiceCard": "cycle-hunting",
-    "insight": "5, -1/4, 4/5.",
+    "insight": "Press the key a few times: the display repeats after three presses.",
     "check": "100 = 99 + 1.",
     "diagnostic": {
       "question": "Which step in pressing a few times needs practice?",
@@ -532972,7 +532972,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-21": {
     "practiceCard": "permutations-combinations",
-    "insight": "Two odd, one even.",
+    "insight": "The sum is even only when the number of odd terms is even.",
     "check": "6 · 2.",
     "diagnostic": {
       "question": "Which step in sorting odd and even needs practice?",
@@ -533006,7 +533006,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-22": {
     "practiceCard": "shoelace-formula",
-    "insight": "Half of 9 - 8.",
+    "insight": "Read the corners from the grid; their coordinates give the area without a base or a height.",
     "check": "12 - 6 - 3 - 2 - 0.5 = 0.5.",
     "diagnostic": {
       "question": "Which step in choosing a corner as (0, 0) needs practice?",
@@ -533036,7 +533036,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-23": {
     "practiceCard": "linear-elimination",
-    "insight": "5n = 100.",
+    "insight": "The fund is the same in both plans, so write it in two ways with the number of employees.",
     "check": "20 · 45 + 95.",
     "diagnostic": {
       "question": "Which step in writing the fund twice needs practice?",
@@ -533066,7 +533066,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-24": {
     "practiceCard": "triangle-center-angles",
-    "insight": "180 - 65.",
+    "insight": "The two halves of the angles at A and C add to half of what the angle at B leaves.",
     "check": "130/2.",
     "diagnostic": {
       "question": "Which step in using half angles needs practice?",
@@ -533096,7 +533096,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-ajhsme-25": {
     "practiceCard": "geometric-probability",
-    "insight": "Half the radius.",
+    "insight": "The points closer to the center fill a circle with half the radius.",
     "check": "(1/2)^2.",
     "diagnostic": {
       "question": "Which step in finding the edge needs practice?",
@@ -533126,7 +533126,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-1": {
     "practiceCard": "magic-squares",
-    "insight": "3(x - 95) = x + 115.",
+    "insight": "The center of a magic square is a third of the line sum, and every line can be written with x.",
     "check": "200: center 105, sum 315.",
     "diagnostic": {
       "question": "Which step in writing the line sum needs practice?",
@@ -533160,7 +533160,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-2": {
     "practiceCard": "floor-basics",
-    "insight": "4 + 16 + 64 + 256.",
+    "insight": "The whole part of the log is constant between two powers of 2, so count those blocks.",
     "check": "511 is the last one counted.",
     "diagnostic": {
       "question": "Which step in finding one block needs practice?",
@@ -533195,7 +533195,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-3": {
     "practiceCard": "sfft",
-    "insight": "(n + 1)^2 at least 1996.",
+    "insight": "The base splits into (x + 7)(y - 3), so the terms of the two powers are counted apart and multiplied.",
     "check": "44^2 = 1936 and 45^2 = 2025.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -533226,7 +533226,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-4": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "(x + 1)/x = 7.",
+    "insight": "The cube's top face and its shadow are similar squares with the light as the center.",
     "check": "1/6 + 1 = 7/6.",
     "diagnostic": {
       "question": "Which step in adding the covered square needs practice?",
@@ -533256,7 +533256,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-5": {
     "practiceCard": "vietas-general",
-    "insight": "t = -P(-3).",
+    "insight": "Each new root is -3 minus an old one, so their product is a value of the first polynomial.",
     "check": "27 - 27 + 12 + 11 = 23.",
     "diagnostic": {
       "question": "Which step in writing a + b with c needs practice?",
@@ -533291,7 +533291,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-6": {
     "practiceCard": "complementary-counting",
-    "insight": "5/16 + 5/16 - 5/32.",
+    "insight": "Count the opposite: an undefeated team, a winless team, and both at once.",
     "check": "17 + 32.",
     "diagnostic": {
       "question": "Which step in counting the bad ones needs practice?",
@@ -533326,7 +533326,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-7": {
     "practiceCard": "permutations-combinations",
-    "insight": "(1176 + 24)/4.",
+    "insight": "Average the number of pairs that each of the four rotations leaves in place.",
     "check": "24 · 1/2 + 1152 · 1/4.",
     "diagnostic": {
       "question": "Which step in sorting by symmetry needs practice?",
@@ -533361,7 +533361,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-8": {
     "practiceCard": "sfft",
-    "insight": "(41 · 39 - 1)/2.",
+    "insight": "The equation factors after a constant is added, so count the divisors and keep half of them.",
     "check": "1598/2.",
     "diagnostic": {
       "question": "Which step in making a product needs practice?",
@@ -533396,7 +533396,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-10": {
     "practiceCard": "angle-addition",
-    "insight": "19x = 141 + 180k.",
+    "insight": "Dividing by cos 96 turns the right side into the tangent of a sum with 45 degrees.",
     "check": "19 · 159 = 3021 = 16 · 180 + 141.",
     "diagnostic": {
       "question": "Which step in writing the right side as a tangent needs practice?",
@@ -533431,7 +533431,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-11": {
     "practiceCard": "roots-of-unity",
-    "insight": "60, 72 and 144.",
+    "insight": "The polynomial splits into two factors whose roots all lie on the unit circle, so only angles must be added.",
     "check": "60 + 216.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -533466,7 +533466,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-12": {
     "practiceCard": "symmetry-probability",
-    "insight": "5 · 11/3.",
+    "insight": "Each of the five places has the same average difference, so find one and multiply by 5.",
     "check": "55/3 = 18.33.",
     "diagnostic": {
       "question": "Which step in taking one pair needs practice?",
@@ -533501,7 +533501,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-13": {
     "practiceCard": "apollonius-theorem",
-    "insight": "81/57 and a half.",
+    "insight": "The median to BC comes from the three sides, and the right angle then fixes how far D lies on it.",
     "check": "30 + 57/4 - 15/4 = 81/2.",
     "diagnostic": {
       "question": "Which step in using the middle of BC needs practice?",
@@ -533537,7 +533537,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-14": {
     "practiceCard": "lattice-points-gcd",
-    "insight": "849 - 84 + 3.",
+    "insight": "The diagonal enters a new cube at each plane it crosses; planes crossed at the same time count once.",
     "check": "2 by 2 by 2: 6 - 6 + 2 = 2.",
     "diagnostic": {
       "question": "Which step in counting walls needs practice?",
@@ -533572,7 +533572,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1996-aime-15": {
     "practiceCard": "angle-chasing",
-    "insight": "sin t · sin 5t = sin^2 2t.",
+    "insight": "The diagonals bisect each other, so the law of sines in two triangles links the angles.",
     "check": "0.2588 · 0.9659 = 0.25.",
     "diagnostic": {
       "question": "Which step in naming the angle needs practice?",
@@ -533606,7 +533606,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1995-ajhsme-1": {
-    "insight": "1 + 5 + 10 + 25.",
+    "insight": "The value in cents is the percent of a dollar.",
     "check": "41 of 100.",
     "diagnostic": {
       "question": "Which step in knowing the coins needs practice?",
@@ -533635,7 +533635,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-2": {
     "practiceCard": "age-problems",
-    "insight": "18 - 4.",
+    "insight": "Start with the known age and go from person to person.",
     "check": "15 - 1.",
     "diagnostic": {
       "question": "Which step in starting with Inez needs practice?",
@@ -533664,7 +533664,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1995-ajhsme-3": {
-    "insight": "3/4 · 5/3.",
+    "insight": "Dividing by a fraction multiplies by its reciprocal, so join both steps into one factor.",
     "check": "60: 45, then 75.",
     "diagnostic": {
       "question": "Which step in turning the fraction needs practice?",
@@ -533692,7 +533692,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1995-ajhsme-4": {
-    "insight": "14, then 26.",
+    "insight": "Follow the steps in the order in which they are said, first Ben and then Sue.",
     "check": "2 · 13.",
     "diagnostic": {
       "question": "Which step in doing Ben's part needs practice?",
@@ -533720,7 +533720,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1995-ajhsme-5": {
-    "insight": "14 and 77/60.",
+    "insight": "Add the whole parts and the fractions apart; the fractions come to a little more than 1.",
     "check": "0.5 + 0.33 + 0.25 + 0.2 = 1.28.",
     "diagnostic": {
       "question": "Which step in splitting whole and fraction needs practice?",
@@ -533748,7 +533748,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1995-ajhsme-6": {
-    "insight": "3 + 6 = 9.",
+    "insight": "The sides of the two squares lie next to each other and make the side of the third.",
     "check": "12 + 24.",
     "diagnostic": {
       "question": "Which step in finding the sides needs practice?",
@@ -533776,7 +533776,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1995-ajhsme-7": {
-    "insight": "20 - 10 - 5 - 2.",
+    "insight": "The fractions add to 1, so the walkers are what is left.",
     "check": "3 of 20.",
     "diagnostic": {
       "question": "Which step in using twentieths needs practice?",
@@ -533805,7 +533805,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-8": {
     "practiceCard": "setting-up-proportions",
-    "insight": "3000 over 1.6.",
+    "insight": "Divide the lire by the dollars to get the lire for a single dollar.",
     "check": "1875 · 1.6 = 3000.",
     "diagnostic": {
       "question": "Which step in dividing by dollars needs practice?",
@@ -533835,7 +533835,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-9": {
     "practiceCard": "circle-basics",
-    "insight": "4 by 8.",
+    "insight": "The rectangle is one diameter high, and the radii across the middle give its width.",
     "check": "2 + 2 + 2 + 2.",
     "diagnostic": {
       "question": "Which step in finding the width needs practice?",
@@ -533865,7 +533865,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-10": {
     "practiceCard": "percent-change",
-    "insight": "54 of 120.",
+    "insight": "Find both savings in dollars, then compare them with both prices together.",
     "check": "32 + 22.",
     "diagnostic": {
       "question": "Which step in finding the savings needs practice?",
@@ -533896,7 +533896,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-11": {
     "practiceCard": "relative-motion",
-    "insight": "12 and 6.",
+    "insight": "Jane walks twice as fast, so of the whole way around she covers two thirds when they meet.",
     "check": "3 + 3.",
     "diagnostic": {
       "question": "Which step in sharing the way needs practice?",
@@ -533929,7 +533929,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1995-ajhsme-12": {
-    "insight": "94 = 2 · 47.",
+    "insight": "The last two digits must split into a month up to 12 and a day up to 31.",
     "check": "9 · 10, 7 · 13, 4 · 23, 3 · 31.",
     "diagnostic": {
       "question": "Which step in factoring the years needs practice?",
@@ -533958,7 +533958,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-13": {
     "practiceCard": "angle-chasing",
-    "insight": "45 + 50.",
+    "insight": "Angles that cross are equal, so carry the known angle from one right triangle to the next.",
     "check": "40 + 50 and 90.",
     "diagnostic": {
       "question": "Which step in splitting the angle at D needs practice?",
@@ -533987,7 +533987,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1995-ajhsme-14": {
-    "insight": "63 - 40.",
+    "insight": "Find how many wins 70% of the whole season is, and subtract those already won.",
     "check": "0.7 · 90.",
     "diagnostic": {
       "question": "Which step in counting all games needs practice?",
@@ -534016,7 +534016,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-15": {
     "practiceCard": "repeating-decimals",
-    "insight": "108, 108 and on.",
+    "insight": "The decimal repeats in blocks of three, so only the remainder of 100 by 3 matters.",
     "check": "100 = 99 + 1.",
     "diagnostic": {
       "question": "Which step in finding the block needs practice?",
@@ -534046,7 +534046,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-16": {
     "practiceCard": "setting-up-proportions",
-    "insight": "86 days' work.",
+    "insight": "Count the work in student-days, which are all paid alike.",
     "check": "86 · 9 = 774.",
     "diagnostic": {
       "question": "Which step in counting days of work needs practice?",
@@ -534080,7 +534080,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-17": {
     "practiceCard": "weighted-average",
-    "insight": "11 + 34.",
+    "insight": "The schools differ in size, so count the sixth graders in each and then take the percent.",
     "check": "45/300.",
     "diagnostic": {
       "question": "Which step in counting students needs practice?",
@@ -534110,7 +534110,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-18": {
     "practiceCard": "area-by-pieces",
-    "insight": "A quarter is left.",
+    "insight": "The four pieces take three quarters, and the side comes from the area that is left.",
     "check": "50 · 50 = 2500.",
     "diagnostic": {
       "question": "Which step in adding the four parts needs practice?",
@@ -534140,7 +534140,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-19": {
     "practiceCard": "reading-graphs",
-    "insight": "7th of 13.",
+    "insight": "The bars tell how many families have each number, so count along them to the one in the middle.",
     "check": "2, 3, 5, 7.",
     "diagnostic": {
       "question": "Which step in counting the families needs practice?",
@@ -534175,7 +534175,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-20": {
     "practiceCard": "symmetry-probability",
-    "insight": "Half of 30 of 36.",
+    "insight": "Without a tie both are equally likely to be ahead, so halve what the ties leave.",
     "check": "15/36.",
     "diagnostic": {
       "question": "Which step in taking out ties needs practice?",
@@ -534205,7 +534205,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-21": {
     "practiceCard": "pigeonhole",
-    "insight": "A ring of four.",
+    "insight": "Each snap needs a neighbor, so follow them around until a ring closes.",
     "check": "2 by 2.",
     "diagnostic": {
       "question": "Which step in following the snaps needs practice?",
@@ -534239,7 +534239,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-22": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "85 · 77.",
+    "insight": "Break the number into primes and group them into two two-digit factors.",
     "check": "81^2 - 4^2 = 6561 - 16.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -534269,7 +534269,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-23": {
     "practiceCard": "constructive-counting",
-    "insight": "5 · 5 · 8 · 7.",
+    "insight": "Fill the digits from left to right; an odd and an even digit can never be the same.",
     "check": "25 · 56.",
     "diagnostic": {
       "question": "Which step in going from the left needs practice?",
@@ -534300,7 +534300,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-24": {
     "practiceCard": "parallelogram-area",
-    "insight": "72 = 10 · 7.2.",
+    "insight": "The area is base times height for either pair of sides, so write it twice.",
     "check": "8, 6, 10.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -534335,7 +534335,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ajhsme-25": {
     "practiceCard": "fencepost-counting",
-    "insight": "Starts from -4.5 to 4.5.",
+    "insight": "Two buses meet when their times on the road overlap, so count the starts from 5 hours before to 5 hours after.",
     "check": "5 already on the way and 5 later.",
     "diagnostic": {
       "question": "Which step in naming the start time needs practice?",
@@ -534365,7 +534365,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-1": {
     "practiceCard": "geometric-series",
-    "insight": "1364 - 85.",
+    "insight": "Add the areas as a geometric series, then take off the overlap of each neighboring pair.",
     "check": "1279 - 1024.",
     "diagnostic": {
       "question": "Which step in looking at overlaps needs practice?",
@@ -534400,7 +534400,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-2": {
     "practiceCard": "log-rules",
-    "insight": "The logs add to 2.",
+    "insight": "Taking logs gives a quadratic in log x, and the sum of its roots is the log of the product.",
     "check": "1995^2 ends like 5^2.",
     "diagnostic": {
       "question": "Which step in taking the log needs practice?",
@@ -534435,7 +534435,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-3": {
     "practiceCard": "multiset-permutations",
-    "insight": "6/256 + 96/4096.",
+    "insight": "The point can be reached in 4 or 6 steps; with 6, leave out the walks that were there already.",
     "check": "192/4096.",
     "diagnostic": {
       "question": "Which step in counting six-step ways needs practice?",
@@ -534470,7 +534470,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-4": {
     "practiceCard": "triangle-of-centers",
-    "insight": "4(81 - 25).",
+    "insight": "The heights over the tangent line change evenly along the line of centers, so the big center's height follows from the two radii.",
     "check": "3, 4, 5, 6 at equal steps.",
     "diagnostic": {
       "question": "Which step in placing the centers needs practice?",
@@ -534506,7 +534506,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-5": {
     "practiceCard": "conjugate-root-theorems",
-    "insight": "26 + 25.",
+    "insight": "The roots come in conjugate pairs, so the given product and sum determine all four.",
     "check": "9 + 16.",
     "diagnostic": {
       "question": "Which step in pairing the roots needs practice?",
@@ -534537,7 +534537,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-6": {
     "practiceCard": "bijection-method",
-    "insight": "1228 - 639.",
+    "insight": "The divisors of n^2 pair up around n, so half of them are smaller; then remove those that divide n.",
     "check": "31 · 19 = 589.",
     "diagnostic": {
       "question": "Which step in pairing the divisors needs practice?",
@@ -534568,7 +534568,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-7": {
     "practiceCard": "pythagorean-identities",
-    "insight": "u^2 + 2u = 3/2.",
+    "insight": "Both products depend only on sin t + cos t, so find that sum first.",
     "check": "1.25 + 2 - 3.162 = 0.088.",
     "diagnostic": {
       "question": "Which step in naming the sum needs practice?",
@@ -534603,7 +534603,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-8": {
     "practiceCard": "euclidean-algorithm",
-    "insight": "y(y + 1) divides x - y.",
+    "insight": "Both y and y + 1 divide x - y, and they share no factor, so their product divides it too.",
     "check": "49 + 16 + 8 + 4 + 3 + 2 + 3.",
     "diagnostic": {
       "question": "Which step in using x - y needs practice?",
@@ -534634,7 +534634,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-9": {
     "practiceCard": "triple-angle",
-    "insight": "tan x = 1/2.",
+    "insight": "Write the half base from both right triangles, with tan x and tan 3x.",
     "check": "2.75 over 0.25 is 11.",
     "diagnostic": {
       "question": "Which step in using the same leg needs practice?",
@@ -534669,7 +534669,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-10": {
     "practiceCard": "modular-basics",
-    "insight": "215: 173, 131, 89, 47, 5.",
+    "insight": "Taking off 42 again and again runs through all remainders by 5, so a multiple of 5 always turns up.",
     "check": "42 · 5 = 210.",
     "diagnostic": {
       "question": "Which step in taking off 42 again and again needs practice?",
@@ -534704,7 +534704,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-11": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "ac = 1995^2.",
+    "insight": "The small prism is a scaled copy that keeps two edges, which makes 1995 the middle of a geometric sequence.",
     "check": "(81 - 1)/2.",
     "diagnostic": {
       "question": "Which step in cutting the longest edge needs practice?",
@@ -534739,7 +534739,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-12": {
     "practiceCard": "dihedral-angle",
-    "insight": "cos = -3 + root 8.",
+    "insight": "Drop perpendiculars from A and C to the edge OB; they meet it at one point and make the angle.",
     "check": "8 - 5.657 = 2.343 and 1 - 1.17.",
     "diagnostic": {
       "question": "Which step in dropping to the edge OB needs practice?",
@@ -534775,7 +534775,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-13": {
     "practiceCard": "rounding-ranges",
-    "insight": "4k^2 + 1 for each k, and 30.",
+    "insight": "Count how many n share the same nearest integer k; each block then adds a simple number.",
     "check": "364 + 6 + 30.",
     "diagnostic": {
       "question": "Which step in finding one block needs practice?",
@@ -534810,7 +534810,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-14": {
     "practiceCard": "chord-length",
-    "insight": "48 and 30 at 60 degrees.",
+    "insight": "The chords are equally far from the center, which fixes their angle; cut the region into triangles and a sector.",
     "check": "360 - 441 = -81.",
     "diagnostic": {
       "question": "Which step in finding the crossing needs practice?",
@@ -534847,7 +534847,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-aime-15": {
     "practiceCard": "states-recursion-prob",
-    "insight": "h = 1/16 + 15/32 h.",
+    "insight": "Look at the chance just after a head and just after a tail; one equation links them.",
     "check": "2/17 · 3/4 = 6/68.",
     "diagnostic": {
       "question": "Which step in naming the chance after a head needs practice?",
@@ -534880,7 +534880,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1994-ajhsme-1": {
-    "insight": "10 of 24.",
+    "insight": "Write all five fractions with the same bottom number, 24.",
     "check": "8, 6, 9, 10, 7.",
     "diagnostic": {
       "question": "Which step in using one bottom needs practice?",
@@ -534909,7 +534909,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-2": {
     "practiceCard": "arithmetic-series",
-    "insight": "100 over 10.",
+    "insight": "All bottoms are 10, so add the tops: 1 to 9 and then 55.",
     "check": "45 + 55.",
     "diagnostic": {
       "question": "Which step in adding the tops needs practice?",
@@ -534938,7 +534938,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1994-ajhsme-3": {
-    "insight": "8 hours 45 minutes.",
+    "insight": "Lunch isn't work, so add it to the 8 hours before going on from the start time.",
     "check": "4:35 and 3:25.",
     "diagnostic": {
       "question": "Which step in adding the lunch needs practice?",
@@ -534995,7 +534995,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-5": {
     "practiceCard": "setting-up-proportions",
-    "insight": "8 · 40.",
+    "insight": "Chain the units: miles to furlongs, then furlongs to rods.",
     "check": "320.",
     "diagnostic": {
       "question": "Which step in chaining the units needs practice?",
@@ -535025,7 +535025,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-6": {
     "practiceCard": "last-digit-patterns",
-    "insight": "A 2 and a 5.",
+    "insight": "Among six numbers in a row there is always an even one and a multiple of 5.",
     "check": "1 to 6: 720.",
     "diagnostic": {
       "question": "Which step in finding a factor of 10 needs practice?",
@@ -535055,7 +535055,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-7": {
     "practiceCard": "angle-chasing",
-    "insight": "180 - 100 - 30.",
+    "insight": "The angle at B in the first triangle gives its supplement in the second.",
     "check": "60 + 40 = 100.",
     "diagnostic": {
       "question": "Which step in finding the angle at B needs practice?",
@@ -535085,7 +535085,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-8": {
     "practiceCard": "multiset-permutations",
-    "insight": "9, 9, 7 and 9, 8, 8.",
+    "insight": "25 is just 2 less than three nines, so few digit sets are possible; then count their orders.",
     "check": "3 + 3.",
     "diagnostic": {
       "question": "Which step in going down from 27 needs practice?",
@@ -535115,7 +535115,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-9": {
     "practiceCard": "percent-change",
-    "insight": "75 · 1.08.",
+    "insight": "Take the percent off first, then the coupon, and add the tax on what remains.",
     "check": "75 + 6.",
     "diagnostic": {
       "question": "Which step in taking steps in order needs practice?",
@@ -535149,7 +535149,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-10": {
     "practiceCard": "number-of-divisors",
-    "insight": "9 - 2.",
+    "insight": "N + 2 must divide 36, and it is at least 3.",
     "check": "N is 1, 2, 4, 7, 10, 16, 34.",
     "diagnostic": {
       "question": "Which step in listing the divisors needs practice?",
@@ -535178,7 +535178,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1994-ajhsme-11": {
-    "insight": "52 - 20.",
+    "insight": "Fill in a table of boys and girls by school; each row and column gives the missing number.",
     "check": "60 - 28.",
     "diagnostic": {
       "question": "Which step in making a table needs practice?",
@@ -535207,7 +535207,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-12": {
     "practiceCard": "triangle-area-standard",
-    "insight": "1, 1, 1.",
+    "insight": "Give the squares one side length and compute each shaded area.",
     "check": "A quarter of each.",
     "diagnostic": {
       "question": "Which step in using side 2 needs practice?",
@@ -535238,7 +535238,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-13": {
     "practiceCard": "mean-median-mode",
-    "insight": "4/24 and 6/24.",
+    "insight": "Halfway between two numbers is their average, so write both with the same bottom.",
     "check": "5/24.",
     "diagnostic": {
       "question": "Which step in using one bottom needs practice?",
@@ -535268,7 +535268,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-14": {
     "practiceCard": "double-counting",
-    "insight": "180 shared by 5.",
+    "insight": "Count child-minutes: two children play at once, and the five share the total equally.",
     "check": "5 · 36 = 180.",
     "diagnostic": {
       "question": "Which step in counting the time of both needs practice?",
@@ -535298,7 +535298,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-15": {
     "practiceCard": "periodic-sequences",
-    "insight": "425 is like 1.",
+    "insight": "The path repeats every 4 points, so only the remainder by 4 matters.",
     "check": "424 = 4 · 106.",
     "diagnostic": {
       "question": "Which step in finding the period needs practice?",
@@ -535328,7 +535328,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-16": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "3 · 3.",
+    "insight": "Perimeters go with the side, areas with the square of the side.",
     "check": "1 and 9.",
     "diagnostic": {
       "question": "Which step in comparing the sides needs practice?",
@@ -535358,7 +535358,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-17": {
     "practiceCard": "prism-pyramid-volumes",
-    "insight": "119 after 7 hours.",
+    "insight": "Find the volume of the snow, then add the falling hourly amounts until they reach it.",
     "check": "20 + 19 + 18 + 17 + 16 + 15 + 14.",
     "diagnostic": {
       "question": "Which step in finding the snow needs practice?",
@@ -535423,7 +535423,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-19": {
     "practiceCard": "circle-basics",
-    "insight": "2 + 4 + 2.",
+    "insight": "Each side of the outer square touches a semicircle at its farthest point, one radius away.",
     "check": "8 · 8.",
     "diagnostic": {
       "question": "Which step in finding the width needs practice?",
@@ -535453,7 +535453,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-20": {
     "practiceCard": "rearrangement",
-    "insight": "1/8 + 2/9.",
+    "insight": "The smallest digits go on top and the largest below, with the larger top over the larger bottom.",
     "check": "9/72 + 16/72.",
     "diagnostic": {
       "question": "Which step in choosing tops and bottoms needs practice?",
@@ -535483,7 +535483,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-21": {
     "practiceCard": "pigeonhole",
-    "insight": "3 · 3 + 1.",
+    "insight": "In the worst case there are three of every color before the fourth of one color comes.",
     "check": "9 can be 3, 3, 3.",
     "diagnostic": {
       "question": "Which step in thinking of the worst case needs practice?",
@@ -535513,7 +535513,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-22": {
     "practiceCard": "independent-events",
-    "insight": "2/12 + 3/12.",
+    "insight": "The sum is even when both numbers are odd or both are even; add the two chances.",
     "check": "5/12 and 7/12.",
     "diagnostic": {
       "question": "Which step in reading the parts needs practice?",
@@ -535543,7 +535543,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-23": {
     "practiceCard": "cryptarithms",
-    "insight": "888 + 98 + 8.",
+    "insight": "Write the sum with place values: X counts 113 times and Y only 10 times.",
     "check": "994.",
     "diagnostic": {
       "question": "Which step in writing the sum needs practice?",
@@ -535578,7 +535578,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-24": {
     "practiceCard": "casework-method",
-    "insight": "1 + 5.",
+    "insight": "A green square forces the squares above it and to its right to be green, so sort by the lower left one.",
     "check": "6 of 16.",
     "diagnostic": {
       "question": "Which step in looking at the lower left needs practice?",
@@ -535608,7 +535608,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-ajhsme-25": {
     "practiceCard": "digit-manipulation",
-    "insight": "9 · 94.",
+    "insight": "A row of nines is a power of 10 minus 1, so the product is a subtraction.",
     "check": "99 · 44 = 4356: 18.",
     "diagnostic": {
       "question": "Which step in writing nines as a power less 1 needs practice?",
@@ -535642,7 +535642,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-1": {
     "practiceCard": "difference-of-squares",
-    "insight": "2992^2 - 1.",
+    "insight": "The product (n - 1)(n + 1) is a multiple of 3 exactly when n isn't, which is two of every three n.",
     "check": "997 · 3 + 1 = 2992.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -535677,7 +535677,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-2": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "(s - 10)^2 + s^2/4 = 400.",
+    "insight": "Measure the heights from the big center: a corner of the square on the circle gives a right triangle.",
     "check": "64 + 240 = 304.",
     "diagnostic": {
       "question": "Which step in placing the centers needs practice?",
@@ -535712,7 +535712,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-3": {
     "practiceCard": "telescoping",
-    "insight": "4255 + 400 - 94.",
+    "insight": "Use the rule again and again with changing signs; the squares pair off as differences.",
     "check": "4465 + 96 = 4561.",
     "diagnostic": {
       "question": "Which step in going down from 94 needs practice?",
@@ -535748,7 +535748,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-4": {
     "practiceCard": "floor-basics",
-    "insight": "1538 to 255, then 57 eights.",
+    "insight": "The values stay the same between powers of 2, so add whole blocks until the sum is nearly reached.",
     "check": "57 · 8 = 456.",
     "diagnostic": {
       "question": "Which step in grouping equal values needs practice?",
@@ -535783,7 +535783,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-5": {
     "practiceCard": "generating-function-method",
-    "insight": "46^3 - 1.",
+    "insight": "A zero counts as a factor 1, so the whole sum is the product of the same bracket for each digit.",
     "check": "45 · 2163.",
     "diagnostic": {
       "question": "Which step in writing a 0 as 1 needs practice?",
@@ -535817,7 +535817,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-6": {
     "practiceCard": "regular-hexagon-area",
-    "insight": "600 + 60.",
+    "insight": "The outer lines form a hexagon, which is cut into rows of equal small triangles.",
     "check": "6 · 10 · 10.",
     "diagnostic": {
       "question": "Which step in finding the outer shape needs practice?",
@@ -535852,7 +535852,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-7": {
     "practiceCard": "lattice-points-circle",
-    "insight": "66 - 6 + 12.",
+    "insight": "The circle has only 12 points with integer coordinates; the line joins two of them or touches at one, but never goes through the origin.",
     "check": "72.",
     "diagnostic": {
       "question": "Which step in finding the whole points needs practice?",
@@ -535887,7 +535887,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-8": {
     "practiceCard": "complex-bash",
-    "insight": "a = 21 root 3, b = 5 root 3.",
+    "insight": "An equilateral triangle at the origin means that one corner is the other one turned by 60 degrees.",
     "check": "441 · 3 + 121 = 1444 = 75 + 1369.",
     "diagnostic": {
       "question": "Which step in turning by 60 degrees needs practice?",
@@ -535917,7 +535917,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-9": {
     "practiceCard": "states-recursion-prob",
-    "insight": "Times 3 over 2k - 1.",
+    "insight": "Only the number of pairs left in the bag matters, so go from k pairs to k - 1 and multiply the chances.",
     "check": "3/11 · 3/9 · 3/7 · 3/5.",
     "diagnostic": {
       "question": "Which step in naming the chance with k pairs needs practice?",
@@ -535951,7 +535951,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-10": {
     "practiceCard": "altitude-hypotenuse",
-    "insight": "x^2 - y^2 = 29^2.",
+    "insight": "The altitude makes similar triangles, which leaves two squares with a difference of 29^2.",
     "check": "(841 + 1)/2 = 421.",
     "diagnostic": {
       "question": "Which step in using BC^2 needs practice?",
@@ -535986,7 +535986,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-11": {
     "practiceCard": "chicken-mcnugget",
-    "insight": "2a + 5b, and 6 are missing.",
+    "insight": "Start with all bricks at 4 inches; turning one adds 6 or 15, so count the different sums.",
     "check": "0 to 470 is 471.",
     "diagnostic": {
       "question": "Which step in taking off the 4s needs practice?",
@@ -536021,7 +536021,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-12": {
     "practiceCard": "gcd-substitution",
-    "insight": "18 by 39.",
+    "insight": "The squares must fit both sides, so their numbers along the sides are in the ratio 6 to 13.",
     "check": "104 · 18 - 76 = 1796.",
     "diagnostic": {
       "question": "Which step in finding allowed numbers needs practice?",
@@ -536056,7 +536056,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-13": {
     "practiceCard": "de-moivre",
-    "insight": "1/x = 13 - w with w^10 = -1.",
+    "insight": "Divide by x^10; then 13 - 1/x is a tenth root of -1, and the conjugates pair up.",
     "check": "5 · (169 + 1).",
     "diagnostic": {
       "question": "Which step in turning x over needs practice?",
@@ -536091,7 +536091,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-14": {
     "practiceCard": "reflect-across-the-line",
-    "insight": "70 more steps of 1.994.",
+    "insight": "Mirror the wedge instead of the ray; the path becomes a straight line and the angles just add.",
     "check": "70 · 1.994 = 139.58.",
     "diagnostic": {
       "question": "Which step in unfolding the mirrors needs practice?",
@@ -536126,7 +536126,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1994-aime-15": {
     "practiceCard": "perpendicular-bisector-locus",
-    "insight": "Two circles, one lens.",
+    "insight": "The creases miss each other when P sees all sides under obtuse angles, so P lies in two half disks.",
     "check": "108 + 162 = 270, 81 + 243 = 324.",
     "diagnostic": {
       "question": "Which step in reading the creases needs practice?",
@@ -536161,7 +536161,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1993-ajhsme-1": {
-    "insight": "1/2 · -72.",
+    "insight": "Check the signs as well as the sizes of the products.",
     "check": "-36.",
     "diagnostic": {
       "question": "Which step in looking at signs needs practice?",
@@ -536189,7 +536189,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1993-ajhsme-2": {
-    "insight": "7/12.",
+    "insight": "Divide top and bottom by their greatest common factor before adding.",
     "check": "7 · 7 and 7 · 12.",
     "diagnostic": {
       "question": "Which step in finding a common factor needs practice?",
@@ -536218,7 +536218,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-3": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "51 = 3 · 17.",
+    "insight": "Break each number into primes and compare the largest ones.",
     "check": "13, 17, 11, 13, 11.",
     "diagnostic": {
       "question": "Which step in factoring each needs practice?",
@@ -536247,7 +536247,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1993-ajhsme-4": {
-    "insight": "1993 · 1993.",
+    "insight": "Move the powers of 10 to the decimal, and both factors become 1993.",
     "check": "0.1993 · 10000.",
     "diagnostic": {
       "question": "Which step in pairing the factors needs practice?",
@@ -536276,7 +536276,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-5": {
     "practiceCard": "reading-graphs",
-    "insight": "2, 1, 1.",
+    "insight": "Half of the circle is one kind and the rest is split equally, so look for bars of 2, 1 and 1.",
     "check": "1/2 and two quarters.",
     "diagnostic": {
       "question": "Which step in reading the circle needs practice?",
@@ -536306,7 +536306,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-6": {
     "practiceCard": "setting-up-proportions",
-    "insight": "2 cans left.",
+    "insight": "Find how many cans the children eat; only the rest feeds adults.",
     "check": "3 + 2 = 5.",
     "diagnostic": {
       "question": "Which step in counting the cans used needs practice?",
@@ -536336,7 +536336,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-7": {
     "practiceCard": "exponent-laws",
-    "insight": "3 · 27.",
+    "insight": "Adding three equal powers of 3 multiplies by 3, which raises the exponent by 1.",
     "check": "81.",
     "diagnostic": {
       "question": "Which step in seeing three equal numbers needs practice?",
@@ -536365,7 +536365,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1993-ajhsme-8": {
-    "insight": "4 days for a pill.",
+    "insight": "Half a pill every second day makes one pill last four days.",
     "check": "240/30.",
     "diagnostic": {
       "question": "Which step in finding the time for one pill needs practice?",
@@ -536394,7 +536394,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-9": {
     "practiceCard": "defined-operation",
-    "insight": "3 * 3.",
+    "insight": "Read each bracket from the table first, then read the table once more.",
     "check": "4.",
     "diagnostic": {
       "question": "Which step in reading the table needs practice?",
@@ -536428,7 +536428,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-10": {
     "practiceCard": "reading-graphs",
-    "insight": "4 to 1.50.",
+    "insight": "Read the price at the start and the end of each month and compare the drops.",
     "check": "0.50, 2.50, 1.50, 2.",
     "diagnostic": {
       "question": "Which step in reading both ends of a month needs practice?",
@@ -536458,7 +536458,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-11": {
     "practiceCard": "mean-median-mode",
-    "insight": "The 41st is in 70.",
+    "insight": "The median of 81 scores is the 41st, so add up the bars until it is reached.",
     "check": "28 before, 42 after.",
     "diagnostic": {
       "question": "Which step in finding the middle student needs practice?",
@@ -536487,7 +536487,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1993-ajhsme-12": {
-    "insight": "5 - 4 + 18.",
+    "insight": "Only six orders of the signs are possible, and the product is worked out first in each.",
     "check": "19.",
     "diagnostic": {
       "question": "Which step in multiplying first needs practice?",
@@ -536516,7 +536516,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-13": {
     "practiceCard": "area-by-pieces",
-    "insight": "75 - 39.",
+    "insight": "Count the painted unit squares letter by letter and take them off the whole sign.",
     "check": "11 + 11 + 7 + 10.",
     "diagnostic": {
       "question": "Which step in counting the letters needs practice?",
@@ -536546,7 +536546,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-14": {
     "practiceCard": "forced-entries",
-    "insight": "1, 3, 2 and 3, 2, 1.",
+    "insight": "A square whose row and column already hold two different numbers has only one choice.",
     "check": "A = 1, B = 3.",
     "diagnostic": {
       "question": "Which step in filling a forced square needs practice?",
@@ -536580,7 +536580,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-15": {
     "practiceCard": "averages-to-totals",
-    "insight": "340 - 97.",
+    "insight": "Turn the average into a total, remove the largest number, and average again.",
     "check": "3 · 81.",
     "diagnostic": {
       "question": "Which step in using the sum needs practice?",
@@ -536609,7 +536609,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1993-ajhsme-16": {
-    "insight": "7/3, 10/7, 7/10.",
+    "insight": "Start at the bottom fraction and work upwards.",
     "check": "0.7.",
     "diagnostic": {
       "question": "Which step in starting at the bottom needs practice?",
@@ -536638,7 +536638,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-17": {
     "practiceCard": "area-by-pieces",
-    "insight": "600 - 100.",
+    "insight": "The inside of the box is the sheet without its four corners; folding changes no area.",
     "check": "200 + 2 · 50 + 2 · 100.",
     "diagnostic": {
       "question": "Which step in looking at the flat sheet needs practice?",
@@ -536668,7 +536668,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-18": {
     "practiceCard": "area-by-pieces",
-    "insight": "640 - 160 - 160.",
+    "insight": "Take the two right triangles in the corners away from the rectangle.",
     "check": "320 is half of 640.",
     "diagnostic": {
       "question": "Which step in taking off two triangles needs practice?",
@@ -536699,7 +536699,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-19": {
     "practiceCard": "alternating-sum-grouping",
-    "insight": "93 · 1800.",
+    "insight": "Pair each number with its partner in the other sum; every difference is the same.",
     "check": "90 · 1800 + 3 · 1800 = 167400.",
     "diagnostic": {
       "question": "Which step in pairing the terms needs practice?",
@@ -536729,7 +536729,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-20": {
     "practiceCard": "digit-manipulation",
-    "insight": "91 nines, 0, 7.",
+    "insight": "Subtracting 93 changes only the last two places to 07 and leaves nines before them.",
     "check": "819 + 7.",
     "diagnostic": {
       "question": "Which step in trying small powers needs practice?",
@@ -536759,7 +536759,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-21": {
     "practiceCard": "percent-change",
-    "insight": "1.2 · 1.5.",
+    "insight": "The area is multiplied by both growth factors, not increased by their sum.",
     "check": "10 by 10: 12 by 15.",
     "diagnostic": {
       "question": "Which step in multiplying the changes needs practice?",
@@ -536789,7 +536789,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-22": {
     "practiceCard": "digit-occurrences",
-    "insight": "20 to page 99.",
+    "insight": "Count the twos in the units place and in the tens place separately.",
     "check": "102 and 112.",
     "diagnostic": {
       "question": "Which step in counting 2s to 99 needs practice?",
@@ -536818,7 +536818,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1993-ajhsme-23": {
-    "insight": "P, T, Q, S in order.",
+    "insight": "The clues put P, T, Q and S in a fixed order, so see who can have exactly two runners ahead.",
     "check": "R is free after P.",
     "diagnostic": {
       "question": "Which step in putting them in order needs practice?",
@@ -536851,7 +536851,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-24": {
     "practiceCard": "arithmetic-series",
-    "insight": "142 - 22.",
+    "insight": "Each row ends with a square number, which gives the row and the place of 142 in it.",
     "check": "121 - 1 and 144 - 2.",
     "diagnostic": {
       "question": "Which step in finding the row ends needs practice?",
@@ -536885,7 +536885,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-ajhsme-25": {
     "practiceCard": "special-right-triangles",
-    "insight": "4 + 8.",
+    "insight": "Turn the card like a diamond on a corner, so that its points reach into further squares.",
     "check": "1.06 is more than 1.",
     "diagnostic": {
       "question": "Which step in turning the card needs practice?",
@@ -536919,7 +536919,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-1": {
     "practiceCard": "casework-method",
-    "insight": "448 + 280.",
+    "insight": "The first and last digits share the even digits, so sort by whether the first digit is even or odd.",
     "check": "2 · 4 · 56 and 5 · 56.",
     "diagnostic": {
       "question": "Which step in splitting by the first digit needs practice?",
@@ -536954,7 +536954,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-2": {
     "practiceCard": "difference-of-squares",
-    "insight": "400 and 420.",
+    "insight": "East and west days pair off, and so do north and south; each pair is a difference of squares.",
     "check": "20 · 20, 20 · 21, 20 · 29.",
     "diagnostic": {
       "question": "Which step in joining opposite days needs practice?",
@@ -536990,7 +536990,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-3": {
     "practiceCard": "weighted-average",
-    "insight": "6y - 107 = 5y + 68.",
+    "insight": "Turn each average into a total of fish; both totals use the same two unknowns.",
     "check": "6 · 154 + 19 = 943.",
     "diagnostic": {
       "question": "Which step in naming fish and people needs practice?",
@@ -537024,7 +537024,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-4": {
     "practiceCard": "factor-pair-counting",
-    "insight": "pq = 93.",
+    "insight": "The equal sums mean that b and c lie evenly inside, and the product difference is then just p times q.",
     "check": "405 + 465.",
     "diagnostic": {
       "question": "Which step in using the gaps needs practice?",
@@ -537058,7 +537058,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-5": {
     "practiceCard": "arithmetic-series",
-    "insight": "P_0(x - 210).",
+    "insight": "The shifts add up to one shift by 210, and only the linear terms are needed.",
     "check": "132300 - 131460 - 77.",
     "diagnostic": {
       "question": "Which step in joining the shifts needs practice?",
@@ -537089,7 +537089,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-6": {
     "practiceCard": "arithmetic-series",
-    "insight": "9 · 5 · 11.",
+    "insight": "A sum of consecutive integers is a multiple of their count when it is odd, so each sum gives a remainder condition.",
     "check": "9 · 55 and 11 · 45.",
     "diagnostic": {
       "question": "Which step in using the middle needs practice?",
@@ -537124,7 +537124,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-7": {
     "practiceCard": "constructive-counting",
-    "insight": "5 of 20.",
+    "insight": "Only the order of the six numbers matters, so count the fitting splits among 20 equal ones.",
     "check": "1/4.",
     "diagnostic": {
       "question": "Which step in using only the order needs practice?",
@@ -537159,7 +537159,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-8": {
     "practiceCard": "constructive-counting",
-    "insight": "(729 - 1)/2 + 1.",
+    "insight": "Each element is in the first set, the second or both; then ignore the order of the two sets.",
     "check": "365 · 2 - 1 = 729.",
     "diagnostic": {
       "question": "Which step in placing each element needs practice?",
@@ -537190,7 +537190,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-10": {
     "practiceCard": "handshake-lemma",
-    "insight": "12 pentagons, 20 triangles.",
+    "insight": "Every corner looks alike, so count edges from the corners and from the faces and use Euler's formula.",
     "check": "30 - 60 + 32.",
     "diagnostic": {
       "question": "Which step in using the number at a corner needs practice?",
@@ -537225,7 +537225,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-11": {
     "practiceCard": "geometric-series",
-    "insight": "2/3 and 364/729.",
+    "insight": "The first to toss wins a game with probability 2/3, and the loser tosses first in the next one.",
     "check": "729 = 3^6.",
     "diagnostic": {
       "question": "Which step in finding the chance of the first needs practice?",
@@ -537260,7 +537260,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-12": {
     "practiceCard": "distance-midpoint",
-    "insight": "336 and 8.",
+    "insight": "Go backwards: the earlier point is twice the later one minus a corner, and only one corner stays inside.",
     "check": "896 - 560 = 336.",
     "diagnostic": {
       "question": "Which step in going backwards needs practice?",
@@ -537295,7 +537295,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-13": {
     "practiceCard": "coordinate-bash",
-    "insight": "15t = 800.",
+    "insight": "When the building first blocks the view, the line between the walkers touches its circle and crosses the paths.",
     "check": "53.3 - 25 = 28.3: 4 · 28.3 = 113.3.",
     "diagnostic": {
       "question": "Which step in placing the walkers needs practice?",
@@ -537331,7 +537331,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-14": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "8 root 7.",
+    "insight": "The small rectangle's diagonals are equal, which puts its corners on a circle; unfold its sides for the perimeter.",
     "check": "64 · 7.",
     "diagnostic": {
       "question": "Which step in using the center needs practice?",
@@ -537366,7 +537366,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1993-aime-15": {
     "practiceCard": "incircle-tangent-lengths",
-    "insight": "AH - BH = 3987/1995.",
+    "insight": "Each touch point's distance from H comes from the three sides, and in the difference CH cancels.",
     "check": "3987 - 1995 = 1992.",
     "diagnostic": {
       "question": "Which step in writing both tangent lengths needs practice?",
@@ -537430,7 +537430,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1992-ajhsme-2": {
-    "insight": "1/5 is not 1/4.",
+    "insight": "Compare only the parts beyond 1; all but one are a quarter.",
     "check": "6/5.",
     "diagnostic": {
       "question": "Which step in writing each with fourths needs practice?",
@@ -537458,7 +537458,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1992-ajhsme-3": {
-    "insight": "12 + 16.",
+    "insight": "The difference is largest between the largest and the smallest number, and subtracting a negative adds.",
     "check": "28.",
     "diagnostic": {
       "question": "Which step in using the two ends needs practice?",
@@ -537486,7 +537486,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1992-ajhsme-4": {
-    "insight": "28 of 35.",
+    "insight": "Take all the other hits away first, then compare the singles with 35.",
     "check": "7 of 35 is 20 percent.",
     "diagnostic": {
       "question": "Which step in finding the singles needs practice?",
@@ -537515,7 +537515,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-5": {
     "practiceCard": "circle-basics",
-    "insight": "6 - 0.8.",
+    "insight": "Take the circle's area, with radius one half, off the rectangle.",
     "check": "5.2.",
     "diagnostic": {
       "question": "Which step in finding the circle's area needs practice?",
@@ -537545,7 +537545,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-6": {
     "practiceCard": "defined-operation",
-    "insight": "0 and 1.",
+    "insight": "Apply the rule to each triangle alone and add the two values.",
     "check": "1 + 3 - 4, 2 + 5 - 6.",
     "diagnostic": {
       "question": "Which step in reading the rule needs practice?",
@@ -537574,7 +537574,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1992-ajhsme-7": {
-    "insight": "9, 9, 8.",
+    "insight": "26 is just one less than three nines, so only one digit can be an 8.",
     "check": "998.",
     "diagnostic": {
       "question": "Which step in going down from 27 needs practice?",
@@ -537602,7 +537602,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1992-ajhsme-8": {
-    "insight": "250 dollars.",
+    "insight": "The sales must cover what the pencils cost and the profit as well.",
     "check": "1000 · 0.25 - 150.",
     "diagnostic": {
       "question": "Which step in finding the needed sales needs practice?",
@@ -537635,7 +537635,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-9": {
     "practiceCard": "reading-graphs",
-    "insight": "3 equal parts.",
+    "insight": "One bar is twice as high as the other, so the whole town is three equal parts.",
     "check": "320 + 160.",
     "diagnostic": {
       "question": "Which step in reading the two bars needs practice?",
@@ -537665,7 +537665,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-10": {
     "practiceCard": "triangle-area-standard",
-    "insight": "10 of 16.",
+    "insight": "All 16 small triangles are equal, so count the shaded ones.",
     "check": "5/8 · 32.",
     "diagnostic": {
       "question": "Which step in counting small triangles needs practice?",
@@ -537695,7 +537695,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-11": {
     "practiceCard": "reading-graphs",
-    "insight": "60 of 250.",
+    "insight": "Add all the bars to get the number of people and compare the blue one with it.",
     "check": "24/100.",
     "diagnostic": {
       "question": "Which step in adding all bars needs practice?",
@@ -537725,7 +537725,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-12": {
     "practiceCard": "double-counting",
-    "insight": "120000 shared by 5.",
+    "insight": "Four tires roll at a time, so count the miles of all tires together and share them by five.",
     "check": "4/5 of 30000.",
     "diagnostic": {
       "question": "Which step in counting all wheels needs practice?",
@@ -537755,7 +537755,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-13": {
     "practiceCard": "mean-median-mode",
-    "insight": "450 - 279.",
+    "insight": "The total and the three largest scores are fixed, so the two lowest get what is left.",
     "check": "91 + 188 = 279.",
     "diagnostic": {
       "question": "Which step in placing the 94s needs practice?",
@@ -537789,7 +537789,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-14": {
     "practiceCard": "setting-up-proportions",
-    "insight": "4 is a sixth.",
+    "insight": "The added gallons are the difference between the two fractions of the tank.",
     "check": "8 + 4 = 12.",
     "diagnostic": {
       "question": "Which step in finding the part filled needs practice?",
@@ -537819,7 +537819,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-15": {
     "practiceCard": "periodic-sequences",
-    "insight": "3 left over.",
+    "insight": "The block has 9 letters, so only the remainder of 1992 by 9 matters.",
     "check": "9 · 221 = 1989.",
     "diagnostic": {
       "question": "Which step in finding the block needs practice?",
@@ -537879,7 +537879,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-17": {
     "practiceCard": "triangle-inequality",
-    "insight": "s is over 3.5.",
+    "insight": "The two shorter sides together must be longer than the third one.",
     "check": "4 + 6.5 = 10.5.",
     "diagnostic": {
       "question": "Which step in using two sides needs practice?",
@@ -537909,7 +537909,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-18": {
     "practiceCard": "average-speed",
-    "insight": "180 in 4 hours.",
+    "insight": "Average speed is all the miles over all the time, and the stop counts as time.",
     "check": "4 · 45.",
     "diagnostic": {
       "question": "Which step in counting the stop needs practice?",
@@ -537939,7 +537939,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-19": {
     "practiceCard": "fencepost-counting",
-    "insight": "20 gaps of 5.",
+    "insight": "One gap is largest when all the others are as small as allowed.",
     "check": "100 + 18.",
     "diagnostic": {
       "question": "Which step in counting the gaps needs practice?",
@@ -537969,7 +537969,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-20": {
     "practiceCard": "cube-nets",
-    "insight": "Two on one face.",
+    "insight": "Fold each pattern around one square and look for two squares on the same face.",
     "check": "6 squares, but only 5 faces covered.",
     "diagnostic": {
       "question": "Which step in folding around one square needs practice?",
@@ -537999,7 +537999,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-21": {
     "practiceCard": "reading-graphs",
-    "insight": "5 to 3.",
+    "insight": "The percent compares the gap with the smaller bar, so look for the largest ratio, not the largest gap.",
     "check": "67 percent.",
     "diagnostic": {
       "question": "Which step in comparing by percent needs practice?",
@@ -538030,7 +538030,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-22": {
     "practiceCard": "joined-shapes-perimeter",
-    "insight": "Up by 2 each.",
+    "insight": "A tile that touches with one side adds three sides and covers one.",
     "check": "14 + 4.",
     "diagnostic": {
       "question": "Which step in adding one tile needs practice?",
@@ -538064,7 +538064,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-23": {
     "practiceCard": "basic-probability",
-    "insight": "1 + 3 + 4 + 4 + 5.",
+    "insight": "Go through the first die and count for each number which second rolls are large enough.",
     "check": "19 are 10 or less.",
     "diagnostic": {
       "question": "Which step in counting by the first number needs practice?",
@@ -538094,7 +538094,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-24": {
     "practiceCard": "area-by-pieces",
-    "insight": "36 - 28.3.",
+    "insight": "The four quarter circles inside the square make one whole circle.",
     "check": "7.7.",
     "diagnostic": {
       "question": "Which step in joining the centers needs practice?",
@@ -538124,7 +538124,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-ajhsme-25": {
     "practiceCard": "telescoping",
-    "insight": "1/2, 1/3, 1/4.",
+    "insight": "Each pouring leaves a fraction whose top cancels the bottom of the one before.",
     "check": "Nine pourings keep 1/10.",
     "diagnostic": {
       "question": "Which step in finding what stays needs practice?",
@@ -538154,7 +538154,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-1": {
     "practiceCard": "eulers-totient",
-    "insight": "80 numbers with mean 5.",
+    "insight": "The numerators without a common factor with 30 pair up around the middle, 150.",
     "check": "40 pairs of 10.",
     "diagnostic": {
       "question": "Which step in pairing the numbers needs practice?",
@@ -538189,7 +538189,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-2": {
     "practiceCard": "bijection-method",
-    "insight": "512 - 1 - 9.",
+    "insight": "Increasing digits are fixed by which digits are used, so count sets of digits.",
     "check": "502.",
     "diagnostic": {
       "question": "Which step in picking digits only needs practice?",
@@ -538224,7 +538224,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-3": {
     "practiceCard": "setting-up-proportions",
-    "insight": "6n is less than 988.",
+    "insight": "The ratio .500 makes the total twice the wins, so the weekend gives one inequality for n.",
     "check": "167/332 is over 0.503.",
     "diagnostic": {
       "question": "Which step in writing the record needs practice?",
@@ -538258,7 +538258,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-4": {
     "practiceCard": "pascals-identity",
-    "insight": "k = 27, n = 62.",
+    "insight": "Neighbors in a row have a simple ratio, so the two given ratios make two equations.",
     "check": "36/27 and 35/28.",
     "diagnostic": {
       "question": "Which step in comparing neighbors needs practice?",
@@ -538292,7 +538292,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-5": {
     "practiceCard": "repeating-decimals",
-    "insight": "648 + 12.",
+    "insight": "Every such number is k/999 in lowest terms, so sort the numerators by common factors with 999.",
     "check": "999 = 27 · 37.",
     "diagnostic": {
       "question": "Which step in writing it over 999 needs practice?",
@@ -538326,7 +538326,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-6": {
     "practiceCard": "constructive-counting",
-    "insight": "125, 25, 5, 1.",
+    "insight": "No carry means small digits in each place, except for a run of 9s at the end.",
     "check": "156.",
     "diagnostic": {
       "question": "Which step in looking at the last digit needs practice?",
@@ -538361,7 +538361,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-7": {
     "practiceCard": "triangle-area-standard",
-    "insight": "16 · 1/2 = 8.",
+    "insight": "The shared edge is the base of both faces, and the 30 degree angle turns one face's height into the height of the solid.",
     "check": "40 · 8.",
     "diagnostic": {
       "question": "Which step in finding the height of D needs practice?",
@@ -538397,7 +538397,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-8": {
     "practiceCard": "finite-differences",
-    "insight": "(n - 19)(n - 92)/2.",
+    "insight": "Constant second differences mean a quadratic with leading coefficient 1/2, and its two zeros are given.",
     "check": "9 · 91.",
     "diagnostic": {
       "question": "Which step in seeing a quadratic needs practice?",
@@ -538431,7 +538431,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-9": {
     "practiceCard": "triangle-similarity",
-    "insight": "70 to 50.",
+    "insight": "The center is equally far from both legs, so it lies on the bisector of the angle where they meet.",
     "check": "92 · 7/12 = 161/3.",
     "diagnostic": {
       "question": "Which step in finding equal distances needs practice?",
@@ -538462,7 +538462,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-10": {
     "practiceCard": "complex-basics",
-    "insight": "1600 - 1028.3.",
+    "insight": "The first condition gives a square, and the second cuts two half circles out of it.",
     "check": "571.7.",
     "diagnostic": {
       "question": "Which step in reading both conditions needs practice?",
@@ -538498,7 +538498,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-11": {
     "practiceCard": "reflection-composition",
-    "insight": "8/945 of a half turn.",
+    "insight": "Two reflections make a turn by twice the angle between the lines.",
     "check": "70 - 54 = 16, 2 · 16/3780.",
     "diagnostic": {
       "question": "Which step in joining the reflections needs practice?",
@@ -538533,7 +538533,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-12": {
     "practiceCard": "bijection-method",
-    "insight": "12 steps, 5 of them down.",
+    "insight": "What is left always has a staircase border, so count the paths from corner to corner.",
     "check": "12 · 11 · 10 · 9 · 8/120.",
     "diagnostic": {
       "question": "Which step in looking at the edge needs practice?",
@@ -538564,7 +538564,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-13": {
     "practiceCard": "apollonius-circle",
-    "insight": "Height 1640/9.",
+    "insight": "With the ratio of two sides fixed, the third corner runs on a circle, and its radius is the greatest height.",
     "check": "9/2 · 1640/9.",
     "diagnostic": {
       "question": "Which step in fixing AB needs practice?",
@@ -538598,7 +538598,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-14": {
     "practiceCard": "cevian-area-ratio",
-    "insight": "Product = sum + 2.",
+    "insight": "Each ratio comes from the areas of the three triangles at O, and the product then differs from the sum by 2.",
     "check": "All equal: 2, 2, 2 gives 8 = 6 + 2.",
     "diagnostic": {
       "question": "Which step in using areas needs practice?",
@@ -538632,7 +538632,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1992-aime-15": {
     "practiceCard": "trailing-zeros",
-    "insight": "1595 tails.",
+    "insight": "The number of zeros jumps only at multiples of 5, so count how many different values appear.",
     "check": "1991 - 1595.",
     "diagnostic": {
       "question": "Which step in counting the tails needs practice?",
@@ -538666,7 +538666,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1991-ajhsme-1": {
-    "insight": "1 + 222222222222.",
+    "insight": "Subtract from all nines instead, where nothing is borrowed, and add 1 at the end.",
     "check": "It ends in 3.",
     "diagnostic": {
       "question": "Which step in using all nines needs practice?",
@@ -538694,7 +538694,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1991-ajhsme-2": {
-    "insight": "24 over 2.",
+    "insight": "Work out the top and the bottom first, then divide.",
     "check": "12.",
     "diagnostic": {
       "question": "Which step in doing top and bottom first needs practice?",
@@ -538723,7 +538723,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-3": {
     "practiceCard": "exponent-laws",
-    "insight": "4 and ten zeros.",
+    "insight": "Multiply the twos and add the zeros.",
     "check": "40 000 000 000.",
     "diagnostic": {
       "question": "Which step in counting zeros needs practice?",
@@ -538752,7 +538752,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1991-ajhsme-4": {
-    "insight": "9 + 7 + 5 + 3 + 1.",
+    "insight": "Each number is 1000 minus a small odd number, so only the small ones must be added.",
     "check": "5 · 995 = 4975.",
     "diagnostic": {
       "question": "Which step in comparing with 1000 needs practice?",
@@ -538781,7 +538781,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-5": {
     "practiceCard": "tiling-a-board",
-    "insight": "15 is odd.",
+    "insight": "Each domino covers two squares, so a board with an odd number of squares can't be covered.",
     "check": "12, 15, 16, 20, 18 squares.",
     "diagnostic": {
       "question": "Which step in counting squares needs practice?",
@@ -538810,7 +538810,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1991-ajhsme-6": {
-    "insight": "7 in row 2.",
+    "insight": "Mark the smallest number of each row, then see which one is the largest in its column.",
     "check": "6, 7, 3, 4, 2.",
     "diagnostic": {
       "question": "Which step in looking along rows needs practice?",
@@ -538839,7 +538839,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-7": {
     "practiceCard": "estimating-answers",
-    "insight": "10 to the 13th over 1000.",
+    "insight": "Round every number to a handy one and keep track of the zeros.",
     "check": "1.09 · 10^10.",
     "diagnostic": {
       "question": "Which step in taking out 487000 needs practice?",
@@ -538869,7 +538869,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-8": {
     "practiceCard": "placing-digits-extremes",
-    "insight": "24/2.",
+    "insight": "A large positive quotient needs two equal signs, a big top and a small bottom.",
     "check": "12.",
     "diagnostic": {
       "question": "Which step in choosing the signs needs practice?",
@@ -538899,7 +538899,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-9": {
     "practiceCard": "floor-multiples",
-    "insight": "15 + 9 - 3.",
+    "insight": "Add the multiples of 3 and of 5, and take off the multiples of 15, which were counted twice.",
     "check": "21.",
     "diagnostic": {
       "question": "Which step in counting 15, 30, 45 once needs practice?",
@@ -538930,7 +538930,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-10": {
     "practiceCard": "parallelogram-area",
-    "insight": "4 · 2.",
+    "insight": "The base lies flat on the grid, so its length and the height can be read off.",
     "check": "8.",
     "diagnostic": {
       "question": "Which step in reading the picture needs practice?",
@@ -538959,7 +538959,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1991-ajhsme-11": {
-    "insight": "Two that make 10.",
+    "insight": "With 5 fixed, the other two must add to 10.",
     "check": "1 and 9, 2 and 8, 3 and 7, 4 and 6.",
     "diagnostic": {
       "question": "Which step in taking off the 5 needs practice?",
@@ -538987,7 +538987,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1991-ajhsme-12": {
-    "insight": "3 · 1991.",
+    "insight": "Three consecutive numbers add to three times the middle one.",
     "check": "5973/1991.",
     "diagnostic": {
       "question": "Which step in using the middle number needs practice?",
@@ -539016,7 +539016,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-13": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "9 twos, 14 fives.",
+    "insight": "Each zero at the end needs a 2 and a 5, so the scarcer prime decides.",
     "check": "25^7 · 8^3 = 3125 · 10^9.",
     "diagnostic": {
       "question": "Which step in counting 2s and 5s needs practice?",
@@ -539046,7 +539046,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1991-ajhsme-14": {
-    "insight": "Two wins and a second.",
+    "insight": "Try the best results from above and see whether somebody else could still reach as many points.",
     "check": "13 against 11.",
     "diagnostic": {
       "question": "Which step in testing a tie needs practice?",
@@ -539075,7 +539075,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-15": {
     "practiceCard": "joined-shapes-perimeter",
-    "insight": "3 faces gone, 3 new ones.",
+    "insight": "The cut takes away as many unit faces as it uncovers.",
     "check": "3 - 3 = 0.",
     "diagnostic": {
       "question": "Which step in counting new faces needs practice?",
@@ -539105,7 +539105,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-16": {
     "practiceCard": "folded-paper",
-    "insight": "13, 1, 5, 9 from the top.",
+    "insight": "Follow the stack over square 9 fold by fold and note which layers come on top.",
     "check": "Top to bottom after three folds, 9 is the lowest on the left.",
     "diagnostic": {
       "question": "Which step in following the layers needs practice?",
@@ -539139,7 +539139,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-17": {
     "practiceCard": "round-up-whole-items",
-    "insight": "5, 6, 6 up to 14, 14, 15.",
+    "insight": "In one row at most every other seat is used, so take half of each row, rounded up.",
     "check": "10 · 20.",
     "diagnostic": {
       "question": "Which step in filling one row needs practice?",
@@ -539170,7 +539170,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-18": {
     "practiceCard": "reading-graphs",
-    "insight": "9 of 30.",
+    "insight": "Each mark stands for the same number of people, so counting marks is enough for a percent.",
     "check": "21 + 9.",
     "diagnostic": {
       "question": "Which step in counting the marks needs practice?",
@@ -539200,7 +539200,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-19": {
     "practiceCard": "averages-to-totals",
-    "insight": "100 - 45.",
+    "insight": "The sum is fixed, so make the other nine numbers as small as possible while still different.",
     "check": "55 + 45.",
     "diagnostic": {
       "question": "Which step in making the others small needs practice?",
@@ -539231,7 +539231,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-20": {
     "practiceCard": "cryptarithms",
-    "insight": "271 + 27 + 2.",
+    "insight": "Write the sum as 111A + 11B + C, and find the letters from the largest place down.",
     "check": "300.",
     "diagnostic": {
       "question": "Which step in starting at the left needs practice?",
@@ -539262,7 +539262,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-21": {
     "practiceCard": "setting-up-proportions",
-    "insight": "4 steps of 4.",
+    "insight": "Count how many steps of 3 degrees lie between the temperatures; each one changes the volume by 4.",
     "check": "24 - 16.",
     "diagnostic": {
       "question": "Which step in counting the steps needs practice?",
@@ -539292,7 +539292,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-22": {
     "practiceCard": "independent-events",
-    "insight": "1 - 2/9.",
+    "insight": "The product is odd only when both numbers are odd, so count that and subtract from 1.",
     "check": "7 of 9.",
     "diagnostic": {
       "question": "Which step in finding when it is odd needs practice?",
@@ -539323,7 +539323,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-23": {
     "practiceCard": "pie",
-    "insight": "130 in both.",
+    "insight": "Both groups together count the shared students twice; split that overlap into girls and boys.",
     "check": "100 + 50 + 80 = 230.",
     "diagnostic": {
       "question": "Which step in finding those in both needs practice?",
@@ -539357,7 +539357,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-24": {
     "practiceCard": "cube",
-    "insight": "8 + 19 = 27.",
+    "insight": "Only one cube of edge 2 fits, and the rest of the volume is made of unit cubes.",
     "check": "1 + 19 = 20 cubes.",
     "diagnostic": {
       "question": "Which step in using one cube of 2 needs practice?",
@@ -539391,7 +539391,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-ajhsme-25": {
     "practiceCard": "geometric-series",
-    "insight": "3/4 five times.",
+    "insight": "Each change keeps three quarters of the black, so the same factor is multiplied five times.",
     "check": "243/1024 is about 0.24.",
     "diagnostic": {
       "question": "Which step in finding what stays needs practice?",
@@ -539421,7 +539421,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-1": {
     "practiceCard": "symmetric-polynomial-strategies",
-    "insight": "16 and 55.",
+    "insight": "Both equations use only the sum and the product of x and y, so find those two first.",
     "check": "5 · 11 + 16 = 71.",
     "diagnostic": {
       "question": "Which step in using sum and product needs practice?",
@@ -539455,7 +539455,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-2": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "168 · 5.",
+    "insight": "Each segment is parallel to the diagonal, so its length shrinks evenly, and the lengths pair up.",
     "check": "2 · 167/2 · 5 + 5.",
     "diagnostic": {
       "question": "Which step in finding one length needs practice?",
@@ -539490,7 +539490,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-3": {
     "practiceCard": "largest-term-ratio",
-    "insight": "1000 - k against 5k + 5.",
+    "insight": "Compare each term with the next: the terms grow as long as the ratio is above 1.",
     "check": "1001/6 = 166.8.",
     "diagnostic": {
       "question": "Which step in comparing neighbors needs practice?",
@@ -539520,7 +539520,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-4": {
     "practiceCard": "log-rules",
-    "insight": "154 + 4 + 1.",
+    "insight": "A sine is never above 1, which limits x; then count the crossings in each wave.",
     "check": "77 humps above 1.",
     "diagnostic": {
       "question": "Which step in finding where they can meet needs practice?",
@@ -539555,7 +539555,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-5": {
     "practiceCard": "exponent-tracking",
-    "insight": "2^8 over 2.",
+    "insight": "In lowest terms each prime goes entirely to the top or to the bottom, and half of the choices are below 1.",
     "check": "2, 3, 5, 7, 11, 13, 17, 19.",
     "diagnostic": {
       "question": "Which step in placing each prime needs practice?",
@@ -539589,7 +539589,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-6": {
     "practiceCard": "floor-basics",
-    "insight": "38 sevens, 35 eights.",
+    "insight": "The terms are spread over less than 1, so only two neighboring whole numbers occur; find where the jump is.",
     "check": "266 + 280 = 546.",
     "diagnostic": {
       "question": "Which step in finding the two values needs practice?",
@@ -539623,7 +539623,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-7": {
     "practiceCard": "infinite-nest",
-    "insight": "x^2 = root 19 x + 91.",
+    "insight": "The repeated fraction has the same solutions as one step of it, a quadratic equation.",
     "check": "19 + 4 · 91 = 383.",
     "diagnostic": {
       "question": "Which step in naming the whole needs practice?",
@@ -539658,7 +539658,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-8": {
     "practiceCard": "vietas-quadratic",
-    "insight": "(r + 6)(s + 6) = 36.",
+    "insight": "The sum and the product of the roots both contain a, so remove a and factor.",
     "check": "5 pairs of each sign.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -539693,7 +539693,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-9": {
     "practiceCard": "pythagorean-identities",
-    "insight": "29/15.",
+    "insight": "sec x - tan x is the reciprocal of sec x + tan x, so both parts can be found.",
     "check": "22/7 - 1 = 15/7, 22/7 + 1 = 29/7.",
     "diagnostic": {
       "question": "Which step in using the reciprocal needs practice?",
@@ -539727,7 +539727,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-10": {
     "practiceCard": "basic-probability",
-    "insight": "4/9 + 16/81 + 64/729.",
+    "insight": "The first place where the two strings differ decides, so add the chances over that place.",
     "check": "324 + 144 + 64 = 532.",
     "diagnostic": {
       "question": "Which step in looking at the first place needs practice?",
@@ -539762,7 +539762,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-11": {
     "practiceCard": "15-75-90-triangle",
-    "insight": "r = tan 15.",
+    "insight": "Neighboring centers are 30 degrees apart, which gives a right triangle with an angle of 15 degrees at the middle.",
     "check": "12 · 0.0718 = 0.862.",
     "diagnostic": {
       "question": "Which step in looking at one disk needs practice?",
@@ -539796,7 +539796,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-12": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "38.4 by 28.8.",
+    "insight": "The half diagonals and the sides make right triangles, and similar ones in the corners give the rectangle.",
     "check": "48 · 7/5 · 2 = 134.4.",
     "diagnostic": {
       "question": "Which step in finding the diagonal of the rectangle needs practice?",
@@ -539832,7 +539832,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-13": {
     "practiceCard": "complementary-counting",
-    "insight": "(r - b)^2 = r + b.",
+    "insight": "The chance one half makes the square of the difference equal to the total, so the total is a perfect square.",
     "check": "990 - 946 = 44.",
     "diagnostic": {
       "question": "Which step in counting mixed pairs needs practice?",
@@ -539867,7 +539867,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1991-aime-15": {
     "practiceCard": "minkowski-inequality",
-    "insight": "289 = 1 · 289.",
+    "insight": "Each root is the length of a step, so the shortest path is the straight line: the root of n^4 + 289.",
     "check": "144 + 1 = 145.",
     "diagnostic": {
       "question": "Which step in seeing lengths needs practice?",
@@ -539902,7 +539902,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-1": {
     "practiceCard": "placing-digits-extremes",
-    "insight": "4 and 5 in front.",
+    "insight": "The smallest digits belong in the hundreds places and the largest in the units places.",
     "check": "900 + 130 + 17.",
     "diagnostic": {
       "question": "Which step in placing small digits needs practice?",
@@ -539931,7 +539931,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1990-ajhsme-2": {
-    "insight": "0.92345.",
+    "insight": "The digit just after the point counts the most, so change that one.",
     "check": "9 tenths.",
     "diagnostic": {
       "question": "Which step in looking at the first place needs practice?",
@@ -539960,7 +539960,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-3": {
     "practiceCard": "trapezoid-parallelogram-areas",
-    "insight": "4.5 of 9.",
+    "insight": "The shaded pieces on one side of the diagonal match the white ones on the other.",
     "check": "2.5 + 1.5 + 0.5.",
     "diagnostic": {
       "question": "Which step in cutting into 9 squares needs practice?",
@@ -539991,7 +539991,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-4": {
     "practiceCard": "last-digit-patterns",
-    "insight": "0, 1, 4, 5, 6, 9.",
+    "insight": "The last digit of a square depends only on the last digit of the number, so ten small squares are enough.",
     "check": "121, 64, 25, 36 end in the others.",
     "diagnostic": {
       "question": "Which step in squaring each digit needs practice?",
@@ -540021,7 +540021,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-5": {
     "practiceCard": "estimating-answers",
-    "insight": "A bit less than 1/8.",
+    "insight": "The factor is a little below one half, so the cube is a little below one eighth.",
     "check": "0.23 · 0.48.",
     "diagnostic": {
       "question": "Which step in rounding to a half needs practice?",
@@ -540050,7 +540050,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1990-ajhsme-6": {
-    "insight": "13579 · 2468.",
+    "insight": "Dividing by a tiny fraction is the same as multiplying by a large number.",
     "check": "About 33 million.",
     "diagnostic": {
       "question": "Which step in dividing by a small number needs practice?",
@@ -540078,7 +540078,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1990-ajhsme-7": {
-    "insight": "2 · 3 · 5.",
+    "insight": "Two negative numbers make a positive product, so use the two with the largest sizes and the largest positive.",
     "check": "30, and the next best with two minus numbers is 24.",
     "diagnostic": {
       "question": "Which step in choosing signs needs practice?",
@@ -540107,7 +540107,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-8": {
     "practiceCard": "percent-change",
-    "insight": "60 and 6.",
+    "insight": "Find the sale price first; the tax is then taken from that lower price.",
     "check": "66.",
     "diagnostic": {
       "question": "Which step in taking steps needs practice?",
@@ -540137,7 +540137,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-9": {
     "practiceCard": "reading-graphs",
-    "insight": "77, 75, 84, 78, 80.",
+    "insight": "Count the scores from 75 to 84 and compare with all fifteen.",
     "check": "5/15.",
     "diagnostic": {
       "question": "Which step in finding the C scores needs practice?",
@@ -540167,7 +540167,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-10": {
     "practiceCard": "calendar-problems",
-    "insight": "c + 14.",
+    "insight": "Write every date as C plus a number of days; one row down adds 7.",
     "check": "1 + 13.",
     "diagnostic": {
       "question": "Which step in writing dates from C needs practice?",
@@ -540196,7 +540196,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1990-ajhsme-11": {
-    "insight": "11 to 16.",
+    "insight": "Opposite faces have equal sums, so the smallest number is opposite the largest.",
     "check": "3 · 27.",
     "diagnostic": {
       "question": "Which step in finding the run needs practice?",
@@ -540225,7 +540225,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-12": {
     "practiceCard": "permutations-combinations",
-    "insight": "12 before the 5s.",
+    "insight": "Each first digit starts 6 numbers, so skip whole groups until the right one is reached.",
     "check": "The 18th is 5742.",
     "diagnostic": {
       "question": "Which step in counting by first digits needs practice?",
@@ -540260,7 +540260,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-13": {
     "practiceCard": "round-up-whole-items",
-    "insight": "1 and 4 more.",
+    "insight": "The first ounce has its own price, and a part of an ounce is charged as a whole one.",
     "check": "30 + 88.",
     "diagnostic": {
       "question": "Which step in counting the started ounces needs practice?",
@@ -540290,7 +540290,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-14": {
     "practiceCard": "basic-probability",
-    "insight": "24 in all.",
+    "insight": "The chance tells which part of the bag is blue, and that gives the number of all balls.",
     "check": "6/24.",
     "diagnostic": {
       "question": "Which step in finding all balls needs practice?",
@@ -540320,7 +540320,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-15": {
     "practiceCard": "joined-shapes-perimeter",
-    "insight": "10 sides of 5.",
+    "insight": "The area of one square gives its side; then count the sides on the outline.",
     "check": "16 - 6.",
     "diagnostic": {
       "question": "Which step in finding one side needs practice?",
@@ -540350,7 +540350,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-16": {
     "practiceCard": "alternating-sum-grouping",
-    "insight": "99 pairs and a 10.",
+    "insight": "Pair each plus with the minus that follows; every pair gives 10.",
     "check": "990 + 10.",
     "diagnostic": {
       "question": "Which step in pairing the terms needs practice?",
@@ -540380,7 +540380,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-17": {
     "practiceCard": "setting-up-proportions",
-    "insight": "20/12.",
+    "insight": "Change all three lengths to yards before multiplying, then round up.",
     "check": "1.67.",
     "diagnostic": {
       "question": "Which step in using yards needs practice?",
@@ -540410,7 +540410,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1990-ajhsme-18": {
-    "insight": "12 + 24.",
+    "insight": "Each cut adds a triangle with three new edges, and the old edges only get shorter.",
     "check": "24 corners, 14 faces, 36 edges.",
     "diagnostic": {
       "question": "Which step in counting new edges needs practice?",
@@ -540439,7 +540439,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-19": {
     "practiceCard": "bound-and-construct",
-    "insight": "Seats 2, 5, 8.",
+    "insight": "One person blocks at most three seats, so spread the people with two empty seats between them.",
     "check": "3 · 40.",
     "diagnostic": {
       "question": "Which step in seeing what one person blocks needs practice?",
@@ -540469,7 +540469,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-20": {
     "practiceCard": "averages-to-totals",
-    "insight": "882000 over 1000.",
+    "insight": "Only one number is wrong, so the mean is off by that error divided by 1000.",
     "check": "1000 · 882 = 882000.",
     "diagnostic": {
       "question": "Which step in looking only at the change needs practice?",
@@ -540528,7 +540528,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1990-ajhsme-22": {
-    "insight": "99 pieces are whole rounds.",
+    "insight": "Between Chris's first and last piece the bag goes around a whole number of times.",
     "check": "9 · 11.",
     "diagnostic": {
       "question": "Which step in counting from first to last needs practice?",
@@ -540557,7 +540557,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-23": {
     "practiceCard": "reading-graphs",
-    "insight": "The steepest hour.",
+    "insight": "The speed is the steepness of the graph, so look for the hour with the largest rise.",
     "check": "750 miles in one hour.",
     "diagnostic": {
       "question": "Which step in reading the rise needs practice?",
@@ -540587,7 +540587,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-24": {
     "practiceCard": "linear-elimination",
-    "insight": "4 diamonds are 6 dots.",
+    "insight": "Replace each triangle by a diamond and a dot; then only diamonds and dots are left.",
     "check": "2.5 · 3 + 1.5 = 9.",
     "diagnostic": {
       "question": "Which step in swapping the triangles needs practice?",
@@ -540617,7 +540617,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-ajhsme-25": {
     "practiceCard": "casework-method",
-    "insight": "Corner, edge, center.",
+    "insight": "Turns and flips leave three kinds of squares, so sort the pairs by kind and distance.",
     "check": "2 + 2 + 2 + 2.",
     "diagnostic": {
       "question": "Which step in sorting by kinds of squares needs practice?",
@@ -540647,7 +540647,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-1": {
     "practiceCard": "pie",
-    "insight": "528 - 22 - 8 + 2.",
+    "insight": "Count how many numbers are left out up to a guess; sixth powers are both squares and cubes.",
     "check": "500.",
     "diagnostic": {
       "question": "Which step in counting what is missing needs practice?",
@@ -540681,7 +540681,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-2": {
     "practiceCard": "denesting-radicals",
-    "insight": "root 43 + 3.",
+    "insight": "Each bracket is a perfect square of the form (√43 ± 3)^2, so the powers become cubes.",
     "check": "6 · (104 + 34).",
     "diagnostic": {
       "question": "Which step in taking the square root needs practice?",
@@ -540716,7 +540716,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-3": {
     "practiceCard": "polygon-angle-sums",
-    "insight": "118 - s is at least 1.",
+    "insight": "Solve the ratio for r; its bottom 118 - s must stay positive, which limits s.",
     "check": "r = 116 · 117.",
     "diagnostic": {
       "question": "Which step in writing both angles needs practice?",
@@ -540750,7 +540750,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-4": {
     "practiceCard": "substitute-repeated-block",
-    "insight": "10, -6, -30.",
+    "insight": "The three bottoms differ only by constants, so give their common part one name.",
     "check": "1/10 - 1/6 + 2/30 = 0.",
     "diagnostic": {
       "question": "Which step in naming the repeated part needs practice?",
@@ -540784,7 +540784,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-5": {
     "practiceCard": "number-of-divisors",
-    "insight": "16 · 81 · 25.",
+    "insight": "75 is 5 · 5 · 3, so the exponents are 4, 4 and 2, and the smallest prime gets a large one.",
     "check": "5 · 5 · 3.",
     "diagnostic": {
       "question": "Which step in splitting 75 needs practice?",
@@ -540818,7 +540818,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-6": {
     "practiceCard": "setting-up-proportions",
-    "insight": "3 of 42.",
+    "insight": "Take the newly arrived fish out of the second catch, and the tagged share then fits the May population.",
     "check": "60/840 = 1/14.",
     "diagnostic": {
       "question": "Which step in leaving out the new fish needs practice?",
@@ -540848,7 +540848,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-7": {
     "practiceCard": "angle-bisector-theorem",
-    "insight": "Slope -11/2.",
+    "insight": "The bisector meets the far side in the ratio of the two near sides.",
     "check": "11 · -8 + 10 + 78 = 0.",
     "diagnostic": {
       "question": "Which step in finding a second point needs practice?",
@@ -540883,7 +540883,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-8": {
     "practiceCard": "bijection-method",
-    "insight": "AAABBCCC.",
+    "insight": "Within a column the order is forced, so only the order of the columns' letters is counted.",
     "check": "56 · 10.",
     "diagnostic": {
       "question": "Which step in writing an order as letters needs practice?",
@@ -540918,7 +540918,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-9": {
     "practiceCard": "non-adjacent-selection",
-    "insight": "1 + 10 + 36 + 56 + 35 + 6.",
+    "insight": "Sort by the number of heads; each is a way to choose places with gaps between them.",
     "check": "144 of 1024.",
     "diagnostic": {
       "question": "Which step in counting good rows needs practice?",
@@ -540953,7 +540953,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-10": {
     "practiceCard": "roots-of-unity",
-    "insight": "lcm(18, 48).",
+    "insight": "Products of 18th and 48th roots of 1 are the roots of 1 for the least common multiple.",
     "check": "864/6.",
     "diagnostic": {
       "question": "Which step in adding the angles needs practice?",
@@ -540988,7 +540988,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-12": {
     "practiceCard": "chord-length",
-    "insight": "24 sin 15k.",
+    "insight": "Group the segments by how many sides they span; each length is a sine, and most occur 12 times.",
     "check": "About 1093.",
     "diagnostic": {
       "question": "Which step in sorting by length needs practice?",
@@ -541023,7 +541023,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-13": {
     "practiceCard": "digit-count",
-    "insight": "4001 - 3817.",
+    "insight": "Each power adds a digit unless it begins with 9, so the powers without a new digit are the ones to count.",
     "check": "3817 first of their length, 184 second: 4001.",
     "diagnostic": {
       "question": "Which step in counting by length needs practice?",
@@ -541057,7 +541057,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-14": {
     "practiceCard": "circumradius-area",
-    "insight": "18 · 99/3.",
+    "insight": "The three edges that meet at P are equal, so the height lands on the circumcenter of the base.",
     "check": "root 133 cancels.",
     "diagnostic": {
       "question": "Which step in seeing what becomes of the edges needs practice?",
@@ -541093,7 +541093,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1990-aime-15": {
     "practiceCard": "linear-recurrence",
-    "insight": "S = -14, P = -38.",
+    "insight": "Each sum follows from the two before it with the same two numbers, x + y and xy.",
     "check": "-98 + 114 = 16, -224 + 266 = 42.",
     "diagnostic": {
       "question": "Which step in finding the rule needs practice?",
@@ -541127,7 +541127,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-1": {
     "practiceCard": "alternating-sum-grouping",
-    "insight": "Five 50s.",
+    "insight": "Pair the numbers of the two brackets so that every pair makes 50.",
     "check": "1 + 49, 11 + 39.",
     "diagnostic": {
       "question": "Which step in pairing the numbers needs practice?",
@@ -541156,7 +541156,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1989-ajhsme-2": {
-    "insight": "2, 4, 6 in places.",
+    "insight": "Tenths, hundredths and thousandths each fill their own place of the decimal.",
     "check": "246/1000.",
     "diagnostic": {
       "question": "Which step in placing the digits needs practice?",
@@ -541184,7 +541184,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1989-ajhsme-3": {
-    "insight": "9 in the second place.",
+    "insight": "Compare the decimals place by place; the first difference decides.",
     "check": "0.9900.",
     "diagnostic": {
       "question": "Which step in comparing place by place needs practice?",
@@ -541213,7 +541213,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-4": {
     "practiceCard": "estimating-answers",
-    "insight": "400/0.2.",
+    "insight": "Round both numbers, and remember that dividing by 0.2 multiplies by 5.",
     "check": "2000 · 0.2.",
     "diagnostic": {
       "question": "Which step in rounding needs practice?",
@@ -541242,7 +541242,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1989-ajhsme-5": {
-    "insight": "18 - 15.",
+    "insight": "Brackets first, then the multiplication, and the addition last.",
     "check": "-15 + 18 = 3.",
     "diagnostic": {
       "question": "Which step in following the order needs practice?",
@@ -541270,7 +541270,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1989-ajhsme-6": {
-    "insight": "3 steps of 4.",
+    "insight": "Count the steps between the known marks to find the size of one step.",
     "check": "20/5.",
     "diagnostic": {
       "question": "Which step in finding a step needs practice?",
@@ -541299,7 +541299,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-7": {
     "practiceCard": "coins-and-prices",
-    "insight": "10 quarters are 25 dimes.",
+    "insight": "Compare only the change: ten quarters are replaced by dimes of the same value.",
     "check": "10 + 25.",
     "diagnostic": {
       "question": "Which step in taking off what is equal needs practice?",
@@ -541328,7 +541328,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1989-ajhsme-8": {
-    "insight": "12 + 8 + 6.",
+    "insight": "Multiply 24 by each fraction separately, and everything is whole.",
     "check": "24 · 13/12 = 26.",
     "diagnostic": {
       "question": "Which step in multiplying each needs practice?",
@@ -541356,7 +541356,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1989-ajhsme-9": {
-    "insight": "2 of 5.",
+    "insight": "Two boys for three girls makes groups of five, so two in five are boys.",
     "check": "12 of 30.",
     "diagnostic": {
       "question": "Which step in adding the parts needs practice?",
@@ -541385,7 +541385,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-10": {
     "practiceCard": "clock-angle",
-    "insight": "5 hours of 30.",
+    "insight": "Neighboring hour marks are 30 degrees apart, so count them on the shorter way.",
     "check": "150 + 210.",
     "diagnostic": {
       "question": "Which step in counting hours between needs practice?",
@@ -541415,7 +541415,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-11": {
     "practiceCard": "figure-symmetries",
-    "insight": "Left and right swap.",
+    "insight": "A mirror in an upright line swaps left and right but keeps up and down.",
     "check": "Choice B has the small square at the top right.",
     "diagnostic": {
       "question": "Which step in flipping it over needs practice?",
@@ -541444,7 +541444,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1989-ajhsme-12": {
-    "insight": "2/3 over 1/2.",
+    "insight": "Work out the top and the bottom first; dividing by one half doubles.",
     "check": "4/3 of 1/2 is 2/3.",
     "diagnostic": {
       "question": "Which step in working out top and bottom needs practice?",
@@ -541472,7 +541472,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1989-ajhsme-13": {
-    "insight": "Both by 10.",
+    "insight": "Dividing the top and the bottom by the same number keeps the value.",
     "check": "0.7 · 53 = 37.1.",
     "diagnostic": {
       "question": "Which step in moving the point needs practice?",
@@ -541501,7 +541501,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-14": {
     "practiceCard": "placing-digits-extremes",
-    "insight": "245 - 96.",
+    "insight": "Keep the upper number small and the lower number large, place by place.",
     "check": "149 + 96 = 245.",
     "diagnostic": {
       "question": "Which step in placing by size needs practice?",
@@ -541535,7 +541535,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-15": {
     "practiceCard": "parallelogram-area",
-    "insight": "80 - 16.",
+    "insight": "The shaded part is the parallelogram without one triangle of the same height.",
     "check": "(6 + 10)/2 · 8.",
     "diagnostic": {
       "question": "Which step in taking off a triangle needs practice?",
@@ -541566,7 +541566,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-16": {
     "practiceCard": "only-even-prime",
-    "insight": "2 + 45.",
+    "insight": "An odd sum needs one even prime, and the only even prime is 2.",
     "check": "45 = 9 · 5.",
     "diagnostic": {
       "question": "Which step in using odd and even needs practice?",
@@ -541596,7 +541596,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-17": {
     "practiceCard": "averages-to-totals",
-    "insight": "From 25/3 to 11.",
+    "insight": "Put both ends for N into the average; the answer must lie between the two results.",
     "check": "(16 + 14)/3.",
     "diagnostic": {
       "question": "Which step in finding both ends needs practice?",
@@ -541625,7 +541625,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1989-ajhsme-18": {
-    "insight": "1/32, then 32.",
+    "insight": "The reciprocal of a reciprocal is the number itself.",
     "check": "1/32 = 0.03125, and 1 over that is 32.",
     "diagnostic": {
       "question": "Which step in pressing twice needs practice?",
@@ -541654,7 +541654,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-19": {
     "practiceCard": "reading-graphs",
-    "insight": "4.5 - 2.2.",
+    "insight": "The graph shows running totals, so the summer's spending is a difference of two readings.",
     "check": "2.2 + 2.3 = 4.5.",
     "diagnostic": {
       "question": "Which step in reading both ends needs practice?",
@@ -541684,7 +541684,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-20": {
     "practiceCard": "cube-nets",
-    "insight": "Not 6 and 4.",
+    "insight": "Faces that are opposite on the cube never share a corner, so take one from each opposite pair.",
     "check": "6 + 5 + 3.",
     "diagnostic": {
       "question": "Which step in finding faces across needs practice?",
@@ -541714,7 +541714,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-21": {
     "practiceCard": "percent-change",
-    "insight": "9/16 of 128.",
+    "insight": "Each sale leaves three quarters of what is there, so multiply twice by 3/4.",
     "check": "96, 72, 71.",
     "diagnostic": {
       "question": "Which step in taking a quarter twice needs practice?",
@@ -541748,7 +541748,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-22": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "6 and 4.",
+    "insight": "The letters repeat every 6 lines and the digits every 4, so take the least common multiple.",
     "check": "12 = 2 · 6 = 3 · 4.",
     "diagnostic": {
       "question": "Which step in finding both cycles needs practice?",
@@ -541778,7 +541778,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-23": {
     "practiceCard": "joined-shapes-perimeter",
-    "insight": "9 + 4 · 6.",
+    "insight": "Seen from above only the 3 by 3 square shows; then add the sides of each layer.",
     "check": "9 + 12 + 8 + 4 = 33.",
     "diagnostic": {
       "question": "Which step in looking from each side needs practice?",
@@ -541808,7 +541808,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-24": {
     "practiceCard": "folded-paper",
-    "insight": "1 by 4 and 2 by 4.",
+    "insight": "The piece at the fold opens to double width, so the large rectangle is two small ones side by side.",
     "check": "10 and 12.",
     "diagnostic": {
       "question": "Which step in opening the fold needs practice?",
@@ -541842,7 +541842,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-ajhsme-25": {
     "practiceCard": "independent-events",
-    "insight": "2/6 + 1/6.",
+    "insight": "The sum is even when both numbers are odd or both are even; add the two chances.",
     "check": "6 of 12.",
     "diagnostic": {
       "question": "Which step in splitting into two cases needs practice?",
@@ -541872,7 +541872,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-1": {
     "practiceCard": "difference-of-squares",
-    "insight": "868 and 870.",
+    "insight": "Pair the outer and the inner factors; the two products are neighbors of the same number.",
     "check": "869 - 1 and 869 + 1.",
     "diagnostic": {
       "question": "Which step in pairing the factors needs practice?",
@@ -541902,7 +541902,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-2": {
     "practiceCard": "bijection-method",
-    "insight": "1024 - 56.",
+    "insight": "Any three or more of the points form exactly one convex polygon, so count sets of points.",
     "check": "120 + 210 + 252 + 210 + 120 + 45 + 10 + 1.",
     "diagnostic": {
       "question": "Which step in taking sets of points needs practice?",
@@ -541938,7 +541938,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-3": {
     "practiceCard": "repeating-decimals",
-    "insight": "925 = 25 · 37.",
+    "insight": "A repeating block of three digits is that block over 999.",
     "check": "750/810 = 25/27.",
     "diagnostic": {
       "question": "Which step in writing it over 999 needs practice?",
@@ -541973,7 +541973,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-4": {
     "practiceCard": "exponent-tracking",
-    "insight": "3c and 5c.",
+    "insight": "Three numbers in a row add to 3c and five to 5c, so look at the prime exponents of c.",
     "check": "2025 and 3375.",
     "diagnostic": {
       "question": "Which step in using the middle needs practice?",
@@ -542007,7 +542007,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-5": {
     "practiceCard": "binomial-probability",
-    "insight": "1/3 heads.",
+    "insight": "Setting the two probabilities equal cancels almost everything and gives the chance of heads.",
     "check": "80/243 for one and for two.",
     "diagnostic": {
       "question": "Which step in making both equal needs practice?",
@@ -542041,7 +542041,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-6": {
     "practiceCard": "law-of-cosines",
-    "insight": "t = 20.",
+    "insight": "They meet at the same time t, so the three sides are 8t, 7t and 100, with a known angle.",
     "check": "160, 140, 100.",
     "diagnostic": {
       "question": "Which step in drawing the triangle needs practice?",
@@ -542076,7 +542076,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-7": {
     "practiceCard": "difference-of-squares",
-    "insight": "31, 35, 39.",
+    "insight": "Subtracting neighboring squares removes k, and subtracting again gives the step.",
     "check": "264 and 296.",
     "diagnostic": {
       "question": "Which step in taking off k needs practice?",
@@ -542111,7 +542111,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-8": {
     "practiceCard": "finite-differences",
-    "insight": "1, 12, 123, 334.",
+    "insight": "The sums are values of one quadratic, so their second differences are constant and the next value follows.",
     "check": "11, 111, 211.",
     "diagnostic": {
       "question": "Which step in seeing a rule in k needs practice?",
@@ -542145,7 +542145,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-9": {
     "practiceCard": "fermats-little-theorem",
-    "insight": "24 more than a multiple of 30.",
+    "insight": "The remainders by 2, 3 and 5 fix n up to multiples of 30, and the size does the rest.",
     "check": "144 = 4 · 30 + 24.",
     "diagnostic": {
       "question": "Which step in finding its remainders needs practice?",
@@ -542180,7 +542180,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-10": {
     "practiceCard": "law-of-cosines",
-    "insight": "(a^2 + b^2 - c^2) over 2c^2.",
+    "insight": "Write every cotangent with the sides and the area; the area cancels.",
     "check": "(1989 - 1)/2.",
     "diagnostic": {
       "question": "Which step in writing cot with sides needs practice?",
@@ -542252,7 +542252,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-12": {
     "practiceCard": "apollonius-theorem",
-    "insight": "1009/4 and 425/4.",
+    "insight": "The segment between the midpoints is a median of a triangle, and so are its other two sides.",
     "check": "(49 + 324 + 1296 + 729 - 1681 - 169)/4 = 548/4.",
     "diagnostic": {
       "question": "Which step in using medians needs practice?",
@@ -542286,7 +542286,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-13": {
     "practiceCard": "periodic-sequences",
-    "insight": "5 of each 11.",
+    "insight": "In any 11 numbers in a row the forbidden pairs form a ring, so at most 5 can be chosen.",
     "check": "180 · 5 + 5.",
     "diagnostic": {
       "question": "Which step in finding the block needs practice?",
@@ -542321,7 +542321,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-14": {
     "practiceCard": "complex-basics",
-    "insight": "1, 5, 4 and 2, 9, 2.",
+    "insight": "The value is real only when the imaginary parts cancel, and the digits are at most 9.",
     "check": "145 + 345.",
     "diagnostic": {
       "question": "Which step in writing the powers needs practice?",
@@ -542357,7 +542357,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1989-aime-15": {
     "practiceCard": "mass-points",
-    "insight": "9, 12, 15.",
+    "insight": "Put weights on the corners so that P balances; they give the ratio on the third line and two midpoints.",
     "check": "54 is half of 108.",
     "diagnostic": {
       "question": "Which step in finding the ratios needs practice?",
@@ -542393,7 +542393,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-1": {
     "practiceCard": "reading-graphs",
-    "insight": "Just past 10.25.",
+    "insight": "Find what one small mark is worth, then read how far the arrow is beyond it.",
     "check": "10.25 is the first mark, 10.5 the second.",
     "diagnostic": {
       "question": "Which step in reading the marks needs practice?",
@@ -542422,7 +542422,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1988-ajhsme-2": {
-    "insight": "1 · 1/2.",
+    "insight": "Pair the factors so that each pair gives a simple number.",
     "check": "2 · 0.25.",
     "diagnostic": {
       "question": "Which step in pairing the factors needs practice?",
@@ -542450,7 +542450,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1988-ajhsme-3": {
-    "insight": "Three tenths.",
+    "insight": "Each fraction simplifies to the same value, one tenth.",
     "check": "6/60 + 6/60 + 6/60 = 18/60.",
     "diagnostic": {
       "question": "Which step in simplifying each needs practice?",
@@ -542506,7 +542506,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1988-ajhsme-5": {
-    "insight": "160 - 90 - 20.",
+    "insight": "An angle on a protractor is the difference of the two readings.",
     "check": "50 + 90 = 140.",
     "diagnostic": {
       "question": "Which step in reading both rays needs practice?",
@@ -542535,7 +542535,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-6": {
     "practiceCard": "exponent-laws",
-    "insight": "0.008 over 0.0004.",
+    "insight": "Write both powers out; the top has 3 decimal places and the bottom 4.",
     "check": "80/4.",
     "diagnostic": {
       "question": "Which step in working out the powers needs practice?",
@@ -542565,7 +542565,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-7": {
     "practiceCard": "estimating-answers",
-    "insight": "20 · 10.",
+    "insight": "The bracket is almost 10, and the first two factors make about 20.",
     "check": "2.5 · 8 = 20.",
     "diagnostic": {
       "question": "Which step in rounding needs practice?",
@@ -542594,7 +542594,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1988-ajhsme-8": {
-    "insight": "5 places.",
+    "insight": "The product has as many decimal places as both factors together.",
     "check": "About 0.08 · 2.5 = 0.2.",
     "diagnostic": {
       "question": "Which step in counting places needs practice?",
@@ -542623,7 +542623,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-9": {
     "practiceCard": "distance-midpoint",
-    "insight": "Four of five.",
+    "insight": "Find the sides from the grid steps and look for two equal ones in each triangle.",
     "check": "2, root 5, root 13 is the odd one.",
     "diagnostic": {
       "question": "Which step in finding side lengths needs practice?",
@@ -542653,7 +542653,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-10": {
     "practiceCard": "calendar-problems",
-    "insight": "4 days on.",
+    "insight": "Whole weeks don't change the day, so only the remainder by 7 matters.",
     "check": "56 + 4.",
     "diagnostic": {
       "question": "Which step in taking off weeks needs practice?",
@@ -542682,7 +542682,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1988-ajhsme-11": {
-    "insight": "144 and 169.",
+    "insight": "Look for the two squares on either side of 164.",
     "check": "12.8^2 = 163.84.",
     "diagnostic": {
       "question": "Which step in finding squares near it needs practice?",
@@ -542710,7 +542710,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1988-ajhsme-12": {
-    "insight": "20000 over 250.",
+    "insight": "Cancel the millions first, then divide.",
     "check": "80 · 250 = 20000.",
     "diagnostic": {
       "question": "Which step in cutting zeros needs practice?",
@@ -542739,7 +542739,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-13": {
     "practiceCard": "circle-basics",
-    "insight": "24 · 3.14.",
+    "insight": "With one bush per foot, the number of bushes is the circumference.",
     "check": "75.4.",
     "diagnostic": {
       "question": "Which step in finding the way around needs practice?",
@@ -542770,7 +542770,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-14": {
     "practiceCard": "factor-pair-counting",
-    "insight": "1 and 36.",
+    "insight": "For a fixed product the sum is largest when the two factors are as far apart as possible.",
     "check": "The others are 20, 15, 13, 12.",
     "diagnostic": {
       "question": "Which step in listing the pairs needs practice?",
@@ -542799,7 +542799,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1988-ajhsme-15": {
-    "insight": "1 over 5/6.",
+    "insight": "Add the fractions first, and only then turn the result over.",
     "check": "5/6 · 6/5 = 1.",
     "diagnostic": {
       "question": "Which step in adding first needs practice?",
@@ -542828,7 +542828,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-16": {
     "practiceCard": "bound-and-construct",
-    "insight": "3 empty squares on a diagonal.",
+    "insight": "Every row, column and diagonal needs an empty square, so find the fewest empty ones that block all.",
     "check": "9 - 3.",
     "diagnostic": {
       "question": "Which step in looking at empty squares needs practice?",
@@ -542862,7 +542862,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-17": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "20 + 24 - 6.",
+    "insight": "Add the two rectangles and take off the part they share once.",
     "check": "20 + 3 · 6 = 38.",
     "diagnostic": {
       "question": "Which step in finding the overlap needs practice?",
@@ -542892,7 +542892,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-18": {
     "practiceCard": "weighted-average",
-    "insight": "900 + 480.",
+    "insight": "The groups differ in size, so add the total weights and divide by ten children.",
     "check": "1380/10.",
     "diagnostic": {
       "question": "Which step in finding the sums needs practice?",
@@ -542922,7 +542922,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-19": {
     "practiceCard": "arithmetic-series",
-    "insight": "1 + 396.",
+    "insight": "The 100th number is 99 steps after the first.",
     "check": "4n - 3.",
     "diagnostic": {
       "question": "Which step in counting the steps needs practice?",
@@ -542952,7 +542952,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-20": {
     "practiceCard": "setting-up-proportions",
-    "insight": "9 percent is 11.25.",
+    "insight": "45 cups are 36 percent, so divide by that percent to get the whole.",
     "check": "0.36 · 125.",
     "diagnostic": {
       "question": "Which step in finding the whole needs practice?",
@@ -542982,7 +542982,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-21": {
     "practiceCard": "mean-median-mode",
-    "insight": "2, 7, 17.",
+    "insight": "The median depends on where n lies, so sort by low, middle and high n.",
     "check": "Means 6, 7, 9.",
     "diagnostic": {
       "question": "Which step in splitting by the middle needs practice?",
@@ -543016,7 +543016,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-22": {
     "practiceCard": "percent-change",
-    "insight": "5/4 · 4/5.",
+    "insight": "Two percent changes multiply: 5/4 times 4/5 is exactly 1.",
     "check": "100, 125, 100.",
     "diagnostic": {
       "question": "Which step in taking 100 dollars needs practice?",
@@ -543046,7 +543046,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-23": {
     "practiceCard": "coins-and-prices",
-    "insight": "5 on each 12.",
+    "insight": "Find the price of one disk both ways; the difference is the profit on each.",
     "check": "20 dozens.",
     "diagnostic": {
       "question": "Which step in taking 12 disks needs practice?",
@@ -543080,7 +543080,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-24": {
     "practiceCard": "polygon-angle-sums",
-    "insight": "3 turns of 150.",
+    "insight": "At each corner the square turns by what is left of the full circle without the two fixed angles.",
     "check": "450 = 360 + 90.",
     "diagnostic": {
       "question": "Which step in finding one turn needs practice?",
@@ -543115,7 +543115,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-ajhsme-25": {
     "practiceCard": "palindromes",
-    "insight": "9 · 6 + 3.",
+    "insight": "The hour fixes the last digit, so only the middle digit is free; the two-digit hours are counted apart.",
     "check": "54 + 3.",
     "diagnostic": {
       "question": "Which step in counting by the hour needs practice?",
@@ -543146,7 +543146,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-1": {
     "practiceCard": "binomial-row-sums",
-    "insight": "1022 - 252.",
+    "insight": "A combination is a set of buttons, so count the subsets with 1 to 9 elements and remove those with 5.",
     "check": "385 · 2 = 770.",
     "diagnostic": {
       "question": "Which step in counting all sets needs practice?",
@@ -543177,7 +543177,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-2": {
     "practiceCard": "cycle-hunting",
-    "insight": "169, 256, 169.",
+    "insight": "The values soon repeat, so compute a few steps and then look only at even or odd.",
     "check": "2 + 5 + 6 = 13.",
     "diagnostic": {
       "question": "Which step in working out the first few needs practice?",
@@ -543208,7 +543208,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-3": {
     "practiceCard": "change-of-base",
-    "insight": "y^3 = 27y.",
+    "insight": "Write every log with base 2; then the unknown is a single number, log_2 x.",
     "check": "y = 3 root 3: both sides are log_2(3)/2.",
     "diagnostic": {
       "question": "Which step in using one base needs practice?",
@@ -543243,7 +543243,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-4": {
     "practiceCard": "abs-triangle-inequality",
-    "insight": "20 at 19/20.",
+    "insight": "Each size is below 1, so a slack of 19 needs more than 19 numbers, and opposite signs make it possible.",
     "check": "10 up, 10 down.",
     "diagnostic": {
       "question": "Which step in finding a limit needs practice?",
@@ -543277,7 +543277,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-5": {
     "practiceCard": "number-of-divisors",
-    "insight": "12 of 100, twice.",
+    "insight": "A divisor is a choice of two exponents, and being a multiple only asks that both are large enough.",
     "check": "0.12 · 0.12.",
     "diagnostic": {
       "question": "Which step in counting exponents needs practice?",
@@ -543312,7 +543312,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-6": {
     "practiceCard": "arithmetic-series",
-    "insight": "t = -5.",
+    "insight": "An entry changes evenly along rows and along columns, so a few unknown steps describe the whole square.",
     "check": "39 + 50 - 15 = 74, 52 + 150 - 60 = 142.",
     "diagnostic": {
       "question": "Which step in naming the steps needs practice?",
@@ -543347,7 +543347,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-7": {
     "practiceCard": "angle-addition",
-    "insight": "h = 11.",
+    "insight": "The height splits the angle into two parts whose tangents are 3/h and 17/h; add them.",
     "check": "220/70 = 22/7.",
     "diagnostic": {
       "question": "Which step in splitting the angle needs practice?",
@@ -543382,7 +543382,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-8": {
     "practiceCard": "euclidean-algorithm",
-    "insight": "14 · 52 over 2.",
+    "insight": "The rule takes the smaller number off the larger one, as in Euclid's algorithm.",
     "check": "364 = 7 · 52.",
     "diagnostic": {
       "question": "Which step in using the last rule needs practice?",
@@ -543417,7 +543417,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-10": {
     "practiceCard": "handshakes-diagonals",
-    "insight": "48 · 35 over 2.",
+    "insight": "Count all pairs of corners and take off the edges and the diagonals of the faces.",
     "check": "47 - 12 = 35, 24 · 35 = 840.",
     "diagnostic": {
       "question": "Which step in counting corners needs practice?",
@@ -543452,7 +543452,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-11": {
     "practiceCard": "complex-basics",
-    "insight": "Real sum 3, other sum 504.",
+    "insight": "The condition only says that the points on the line have the same sum as the given ones.",
     "check": "163 · 3 + 15.",
     "diagnostic": {
       "question": "Which step in adding all points needs practice?",
@@ -543521,7 +543521,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-13": {
     "practiceCard": "binets-formula",
-    "insight": "1, 1, 2, 3, 5.",
+    "insight": "At a root of the factor, x^2 is x + 1, so every high power comes down to Fibonacci numbers.",
     "check": "987 · 1597 - 1597 · 987 = 0.",
     "diagnostic": {
       "question": "Which step in lowering the powers needs practice?",
@@ -543556,7 +543556,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-14": {
     "practiceCard": "reflection-coordinates",
-    "insight": "b = -7, c = -12.",
+    "insight": "Write the old coordinates with the reflected ones and put them into xy = 1.",
     "check": "-7 · -12.",
     "diagnostic": {
       "question": "Which step in turning points over needs practice?",
@@ -543590,7 +543590,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1988-aime-15": {
     "practiceCard": "binomial-row-sums",
-    "insight": "k + 2 for each set.",
+    "insight": "The letters left always lie in order, so count the sets of them and the places where letter 9 may go.",
     "check": "448 + 256.",
     "diagnostic": {
       "question": "Which step in seeing what can be left needs practice?",
@@ -543625,7 +543625,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1987-ajhsme-1": {
-    "insight": "4, 2, 6.",
+    "insight": "Line up the decimal points; each number fills a different place.",
     "check": "426/1000.",
     "diagnostic": {
       "question": "Which step in lining up places needs practice?",
@@ -543653,7 +543653,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1987-ajhsme-2": {
-    "insight": "8 over 100.",
+    "insight": "Widen the fraction so that the bottom is 100.",
     "check": "25 · 0.08 = 2.",
     "diagnostic": {
       "question": "Which step in using 100 needs practice?",
@@ -543682,7 +543682,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-3": {
     "practiceCard": "arithmetic-series",
-    "insight": "20 · 90.",
+    "insight": "The numbers are evenly spaced, so the sum is their count times the average of the ends.",
     "check": "5 · 180 · 2.",
     "diagnostic": {
       "question": "Which step in using the middle needs practice?",
@@ -543712,7 +543712,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-4": {
     "practiceCard": "setting-up-proportions",
-    "insight": "A quarter.",
+    "insight": "A right angle is a quarter of the full circle in any unit.",
     "check": "4 · 125.",
     "diagnostic": {
       "question": "Which step in finding the part needs practice?",
@@ -543741,7 +543741,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1987-ajhsme-5": {
-    "insight": "88 thousandths.",
+    "insight": "Length times width, and the product has as many decimal places as both together.",
     "check": "40 · 22 = 880 square cm.",
     "diagnostic": {
       "question": "Which step in multiplying the sides needs practice?",
@@ -543769,7 +543769,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1987-ajhsme-6": {
-    "insight": "-7 · 3.",
+    "insight": "The smallest product is negative, so take one number of each sign with the largest sizes.",
     "check": "-7 · 1 = -7 and -5 · 3 = -15 are larger.",
     "diagnostic": {
       "question": "Which step in choosing signs needs practice?",
@@ -543798,7 +543798,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-7": {
     "practiceCard": "painted-cubes",
-    "insight": "8 corners, 4 centers, 8 edges.",
+    "insight": "Sort the small cubes into corners, edges and centers, so that none is counted twice.",
     "check": "27 - 20 = 7.",
     "diagnostic": {
       "question": "Which step in sorting the small cubes needs practice?",
@@ -543827,7 +543827,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1987-ajhsme-8": {
-    "insight": "From 10019 to 10899.",
+    "insight": "Try the smallest and the largest digits; if both sums have the same length, all have.",
     "check": "Both have 5 digits.",
     "diagnostic": {
       "question": "Which step in testing both ends needs practice?",
@@ -543856,7 +543856,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-9": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "4 · 3 · 5 · 7.",
+    "insight": "Take the highest power of each prime that appears below the fractions.",
     "check": "420/6 = 70, 420/4 = 105.",
     "diagnostic": {
       "question": "Which step in taking prime powers needs practice?",
@@ -543886,7 +543886,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1987-ajhsme-10": {
-    "insight": "9 · 299 + 298.",
+    "insight": "Four, three and two times 299 make nine times 299, and 298 is one less.",
     "check": "2991 - 2.",
     "diagnostic": {
       "question": "Which step in counting the 299s needs practice?",
@@ -543914,7 +543914,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1987-ajhsme-11": {
-    "insight": "10 and about 0.7.",
+    "insight": "Add the whole parts, and only estimate the sum of the fractions.",
     "check": "0.5 + 0.14 + 0.05.",
     "diagnostic": {
       "question": "Which step in adding the wholes first needs practice?",
@@ -543942,7 +543942,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1987-ajhsme-12": {
-    "insight": "18 of 216.",
+    "insight": "Half the height and half the width are cut into six strips, and two of them are shaded.",
     "check": "1/2 · 1/2 · 1/3.",
     "diagnostic": {
       "question": "Which step in finding the shaded strip needs practice?",
@@ -543974,7 +543974,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1987-ajhsme-13": {
-    "insight": "151 of 301.",
+    "insight": "Compare each fraction with one half instead of with each other.",
     "check": "2 · 151 = 302.",
     "diagnostic": {
       "question": "Which step in comparing with a half needs practice?",
@@ -544002,7 +544002,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1987-ajhsme-14": {
-    "insight": "3600 · 10000.",
+    "insight": "An hour has 60 · 60 seconds, so multiply by 3600.",
     "check": "36 000 000.",
     "diagnostic": {
       "question": "Which step in finding the seconds needs practice?",
@@ -544031,7 +544031,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-15": {
     "practiceCard": "coins-and-prices",
-    "insight": "237 over 3.",
+    "insight": "Take the 3 dollars off, and the rest pays for three tires.",
     "check": "3 · 79 + 3 = 240.",
     "diagnostic": {
       "question": "Which step in taking off the cheap one needs practice?",
@@ -544060,7 +544060,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-16": {
     "practiceCard": "averages-to-totals",
-    "insight": "20 - 12.",
+    "insight": "An average of 50% after 40 shots means 20 made in all; compare with the 12 before.",
     "check": "20 of 40.",
     "diagnostic": {
       "question": "Which step in using the new total needs practice?",
@@ -544094,7 +544094,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-17": {
     "practiceCard": "truth-tellers-logic",
-    "insight": "C, D, B, A.",
+    "insight": "Both statements are false, so Carl can't sit beside Bret, and Abby isn't between them.",
     "check": "Abby isn't between, Carl isn't next.",
     "diagnostic": {
       "question": "Which step in turning both around needs practice?",
@@ -544128,7 +544128,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-18": {
     "practiceCard": "working-backwards",
-    "insight": "12, 18, 36.",
+    "insight": "Go backwards: the 12 are two thirds of those who stayed, and those are half of everyone.",
     "check": "18 left, 6 danced, 12 not.",
     "diagnostic": {
       "question": "Which step in going backwards needs practice?",
@@ -544157,7 +544157,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1987-ajhsme-19": {
-    "insight": "2, 4, 16, 256, 65536.",
+    "insight": "Repeated squaring grows very fast, so just write out the values.",
     "check": "4 presses.",
     "diagnostic": {
       "question": "Which step in squaring each time needs practice?",
@@ -544186,7 +544186,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-20": {
     "practiceCard": "settle-with-an-example",
-    "insight": "9 and 7.",
+    "insight": "The statement fails when n is not prime but n - 2 is.",
     "check": "9 = 3 · 3.",
     "diagnostic": {
       "question": "Which step in looking for a case against it needs practice?",
@@ -544216,7 +544216,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-21": {
     "practiceCard": "defined-operation",
-    "insight": "1/12 and 1/5.",
+    "insight": "Reciprocals can be multiplied and divided directly, but adding them needs a common bottom.",
     "check": "1/10 · 2 = 1/5.",
     "diagnostic": {
       "question": "Which step in writing fractions needs practice?",
@@ -544246,7 +544246,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-22": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "19.6 - 12.",
+    "insight": "The diagonal of the rectangle is the radius, and the shaded part is a quarter circle without the rectangle.",
     "check": "7.6 is between 7 and 8.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
@@ -544281,7 +544281,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-23": {
     "practiceCard": "reading-graphs",
-    "insight": "15 of 27.",
+    "insight": "The whole is the row of all Black people, so add that row only.",
     "check": "5/9.",
     "diagnostic": {
       "question": "Which step in reading the right row needs practice?",
@@ -544311,7 +544311,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-24": {
     "practiceCard": "scoring-rules",
-    "insight": "12 right, 6 wrong.",
+    "insight": "Try the largest numbers of right answers and check that right and wrong ones fit into 20.",
     "check": "60 - 12 = 48.",
     "diagnostic": {
       "question": "Which step in writing the score needs practice?",
@@ -544345,7 +544345,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-ajhsme-25": {
     "practiceCard": "drawing-without-replacement",
-    "insight": "4 of 9.",
+    "insight": "After the first ball, the second must match it, even with even or odd with odd.",
     "check": "20 + 20 of 90.",
     "diagnostic": {
       "question": "Which step in looking at the second ball needs practice?",
@@ -544376,7 +544376,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-1": {
     "practiceCard": "digit-sum-carries",
-    "insight": "2, 5, 10, 3.",
+    "insight": "Without carrying, each place is independent, and a digit d can be split in d + 1 ways.",
     "check": "10 · 10 · 3 = 300.",
     "diagnostic": {
       "question": "Which step in looking at each place needs practice?",
@@ -544407,7 +544407,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-2": {
     "practiceCard": "distance-3d",
-    "insight": "31 + 19 + 87.",
+    "insight": "The farthest points lie on the line through the centers: one radius, the distance, the other radius.",
     "check": "196 + 324 + 441 = 961.",
     "diagnostic": {
       "question": "Which step in finding the centers' distance needs practice?",
@@ -544472,7 +544472,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-4": {
     "practiceCard": "abs-value-relations",
-    "insight": "48, 60, 80, height 15.",
+    "insight": "The left side can't be smaller than |x - 60|, which limits x and makes the region a kite.",
     "check": "32 · 15.",
     "diagnostic": {
       "question": "Which step in finding where it lies needs practice?",
@@ -544507,7 +544507,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-5": {
     "practiceCard": "sfft",
-    "insight": "13 · 39.",
+    "insight": "Collecting terms and subtracting 10 makes the left side a product, and 507 has few factors.",
     "check": "3 · 4 · 49.",
     "diagnostic": {
       "question": "Which step in factoring needs practice?",
@@ -544538,7 +544538,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-6": {
     "practiceCard": "trapezoid-parallelogram-areas",
-    "insight": "XY = 106.",
+    "insight": "Equal areas give the two outer trapezoids the same height, half of BC, and one of them fixes XY.",
     "check": "2 · 193 + 38 = 424 = 4 · 106.",
     "diagnostic": {
       "question": "Which step in using equal heights needs practice?",
@@ -544572,7 +544572,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-7": {
     "practiceCard": "exponent-tracking",
-    "insight": "7 · 10.",
+    "insight": "A least common multiple takes the larger exponent, so treat the 2s and the 5s separately.",
     "check": "4 + 4 - 1 and 3 · 3 + 1.",
     "diagnostic": {
       "question": "Which step in looking at each prime needs practice?",
@@ -544607,7 +544607,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-8": {
     "practiceCard": "setting-up-proportions",
-    "insight": "96 and 98.",
+    "insight": "The condition puts k between 6n/7 and 7n/8, so find the largest n with a single whole number there.",
     "check": "97 is alone between them.",
     "diagnostic": {
       "question": "Which step in finding the range for k needs practice?",
@@ -544642,7 +544642,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-9": {
     "practiceCard": "law-cosines-60-120",
-    "insight": "4x = 132.",
+    "insight": "The three angles at P are 120 degrees, and the law of cosines gives each side for the Pythagorean theorem.",
     "check": "196 + 1323 = 1519.",
     "diagnostic": {
       "question": "Which step in finding the angles needs practice?",
@@ -544677,7 +544677,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-10": {
     "practiceCard": "relative-motion",
-    "insight": "120 = 75 + 45.",
+    "insight": "Count steps instead of time: what the escalator moves is proportional to the time each of them walks.",
     "check": "150 - 30, and 30/50 = 45/75.",
     "diagnostic": {
       "question": "Which step in counting the escalator's part needs practice?",
@@ -544712,7 +544712,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-11": {
     "practiceCard": "arithmetic-series",
-    "insight": "486 · 729.",
+    "insight": "Twice the sum is k times a larger number, so k is the largest divisor of 2 · 3^11 below its square root.",
     "check": "486 · 364.5 = 177147.",
     "diagnostic": {
       "question": "Which step in factoring twice the sum needs practice?",
@@ -544747,7 +544747,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-12": {
     "practiceCard": "binomial-theorem",
-    "insight": "3n^2 is over 1000.",
+    "insight": "A whole number must fit between n^3 and the cube of n + 1/1000, so that gap has to exceed 1.",
     "check": "972 and 1083.",
     "diagnostic": {
       "question": "Which step in finding the gap after n^3 needs practice?",
@@ -544781,7 +544781,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-13": {
     "practiceCard": "symmetry-probability",
-    "insight": "Largest at 31, next at 20.",
+    "insight": "The 20th number must beat all others of the first 30 and lose to the 31st.",
     "check": "30 · 31 + 1.",
     "diagnostic": {
       "question": "Which step in following one term needs practice?",
@@ -544816,7 +544816,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-14": {
     "practiceCard": "sophie-germain",
-    "insight": "61^2 + 9 over 10.",
+    "insight": "Each factor splits into two parts, and the second part of one cancels against the first of the next.",
     "check": "3721 + 9 = 3730.",
     "diagnostic": {
       "question": "Which step in factoring one needs practice?",
@@ -544851,7 +544851,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1987-aime-15": {
     "practiceCard": "inscribed-square",
-    "insight": "u^2 + 2u = 440 with u = 20.",
+    "insight": "Write both squares with the ratio of the legs, and the Pythagorean theorem then ties their sides together.",
     "check": "400 + 40 = 440.",
     "diagnostic": {
       "question": "Which step in writing both squares needs practice?",
@@ -544886,7 +544886,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-1": {
     "practiceCard": "setting-up-proportions",
-    "insight": "366 over 744.",
+    "insight": "A rate per hour divides the inches by all the hours of July.",
     "check": "31 · 24 = 744.",
     "diagnostic": {
       "question": "Which step in finding the hours needs practice?",
@@ -544915,7 +544915,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1986-ajhsme-2": {
-    "insight": "3, 5/2, 1, 1/5, 1/1986.",
+    "insight": "The smaller a positive number, the larger its reciprocal.",
     "check": "3 · 1/3 = 1.",
     "diagnostic": {
       "question": "Which step in turning them over needs practice?",
@@ -544943,7 +544943,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1986-ajhsme-3": {
-    "insight": "-3, -1, 7.",
+    "insight": "The three smallest numbers give the smallest sum, signs included.",
     "check": "-3 - 1 + 7 = 3.",
     "diagnostic": {
       "question": "Which step in putting them in order needs practice?",
@@ -544972,7 +544972,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-4": {
     "practiceCard": "estimating-answers",
-    "insight": "1.8 · 40.",
+    "insight": "The second bracket is just over 40, so estimate with one simple product.",
     "check": "72 and a bit.",
     "diagnostic": {
       "question": "Which step in rounding well needs practice?",
@@ -545001,7 +545001,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1986-ajhsme-5": {
-    "insight": "16 hours 40 minutes.",
+    "insight": "Change the minutes into hours and minutes first, then count on from noon.",
     "check": "960 + 40.",
     "diagnostic": {
       "question": "Which step in turning into hours needs practice?",
@@ -545029,7 +545029,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1986-ajhsme-6": {
-    "insight": "2 over 1/3.",
+    "insight": "Work out the bottom first; dividing by a third multiplies by 3.",
     "check": "6 · 1/3 = 2.",
     "diagnostic": {
       "question": "Which step in working out the bottom needs practice?",
@@ -545057,7 +545057,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1986-ajhsme-7": {
-    "insight": "3 to 8.",
+    "insight": "Put each root between two whole numbers and count those in between.",
     "check": "9 and 64.",
     "diagnostic": {
       "question": "Which step in squaring whole numbers needs practice?",
@@ -545086,7 +545086,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-8": {
     "practiceCard": "cryptarithms",
-    "insight": "82 · 78.",
+    "insight": "The last digit of the product leaves two choices for B, and the size decides.",
     "check": "80 · 80 - 4 = 6396.",
     "diagnostic": {
       "question": "Which step in looking at the last digit needs practice?",
@@ -545116,7 +545116,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-9": {
     "practiceCard": "grid-path-fill",
-    "insight": "1, 1, 2, 4, 6.",
+    "insight": "Count backwards from N: the ways from a point are the sum of the ways from the points it leads to.",
     "check": "2 + 4.",
     "diagnostic": {
       "question": "Which step in counting back from N needs practice?",
@@ -545149,7 +545149,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1986-ajhsme-10": {
-    "insight": "16 over 2.",
+    "insight": "The two gaps at the sides are equal and share what the picture leaves of the wall.",
     "check": "8 + 3 + 8.",
     "diagnostic": {
       "question": "Which step in taking off the picture needs practice?",
@@ -545178,7 +545178,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-11": {
     "practiceCard": "defined-operation",
-    "insight": "4, then 6.",
+    "insight": "The operation is the average of two numbers, so use it twice, starting in the bracket.",
     "check": "(4 + 8)/2.",
     "diagnostic": {
       "question": "Which step in working inside first needs practice?",
@@ -545208,7 +545208,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-12": {
     "practiceCard": "reading-graphs",
-    "insight": "2 + 4 + 5 + 1.",
+    "insight": "The same grade on both tests is on the diagonal of the table.",
     "check": "12/30.",
     "diagnostic": {
       "question": "Which step in finding equal grades needs practice?",
@@ -545238,7 +545238,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-13": {
     "practiceCard": "joined-shapes-perimeter",
-    "insight": "8 + 8 + 6 + 6.",
+    "insight": "The short horizontal pieces together are as long as the top, and the vertical ones as long as the side.",
     "check": "2 · 14 = 28.",
     "diagnostic": {
       "question": "Which step in moving the edges out needs practice?",
@@ -545267,7 +545267,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1986-ajhsme-14": {
-    "insight": "1200 over 200.",
+    "insight": "A quotient is largest with the largest top and the smallest bottom.",
     "check": "6 · 200 = 1200.",
     "diagnostic": {
       "question": "Which step in choosing both ends needs practice?",
@@ -545296,7 +545296,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-15": {
     "practiceCard": "percent-change",
-    "insight": "4/5 of 90.",
+    "insight": "Half the price is left, and then four fifths of that.",
     "check": "0.4 · 180.",
     "diagnostic": {
       "question": "Which step in taking steps needs practice?",
@@ -545326,7 +545326,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-16": {
     "practiceCard": "setting-up-proportions",
-    "insight": "16 - 13.5.",
+    "insight": "One known bar and its percent give the total, and the hidden bar is what the others leave.",
     "check": "4.5 + 5 + 4 + 2.5 = 16.",
     "diagnostic": {
       "question": "Which step in finding the total needs practice?",
@@ -545357,7 +545357,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-17": {
     "practiceCard": "modular-basics",
-    "insight": "o · (o + n).",
+    "insight": "Factor out the odd number o; then only o + n decides between even and odd.",
     "check": "o = 1, n = 2: 3.",
     "diagnostic": {
       "question": "Which step in trying small numbers needs practice?",
@@ -545387,7 +545387,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-18": {
     "practiceCard": "fencepost-counting",
-    "insight": "60 along the wall.",
+    "insight": "The long side along the wall saves the most fence, and corner posts serve two sides.",
     "check": "132/12 + 1 = 12.",
     "diagnostic": {
       "question": "Which step in using the wall needs practice?",
@@ -545416,7 +545416,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1986-ajhsme-19": {
-    "insight": "12 + 20.",
+    "insight": "The gas used is what was filled in again after the start, not the first 6 gallons.",
     "check": "860 of 32.",
     "diagnostic": {
       "question": "Which step in finding the gas used needs practice?",
@@ -545449,7 +545449,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-20": {
     "practiceCard": "estimating-answers",
-    "insight": "10 · (3/4)^4.",
+    "insight": "Round each number and group the powers, so that a fraction to the fourth is left.",
     "check": "10 · 0.32.",
     "diagnostic": {
       "question": "Which step in rounding each part needs practice?",
@@ -545479,7 +545479,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-21": {
     "practiceCard": "cube-nets",
-    "insight": "C and G cover a side twice.",
+    "insight": "The T folds into a box without one side, so the added square must land on the open side.",
     "check": "8 - 2.",
     "diagnostic": {
       "question": "Which step in folding the T needs practice?",
@@ -545509,7 +545509,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-22": {
     "practiceCard": "if-then-statements",
-    "insight": "A, B, C, D in a chain.",
+    "insight": "Each A forces the next one, so the chain can only start at the third person.",
     "check": "From Alan 4, from Beth 3, from Carlos 2.",
     "diagnostic": {
       "question": "Which step in following the chain needs practice?",
@@ -545539,7 +545539,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-23": {
     "practiceCard": "circle-basics",
-    "insight": "2 pi - pi.",
+    "insight": "The shaded part is half the large circle without two small half circles.",
     "check": "Half of 4 pi less two halves of pi.",
     "diagnostic": {
       "question": "Which step in taking halves needs practice?",
@@ -545570,7 +545570,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-24": {
     "practiceCard": "drawing-without-replacement",
-    "insight": "About 1/3 · 1/3.",
+    "insight": "The groups are large, so each friend lands in Al's group with a chance of about one third.",
     "check": "199 · 198 over 599 · 598 is 0.110.",
     "diagnostic": {
       "question": "Which step in fixing Al first needs practice?",
@@ -545600,7 +545600,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-ajhsme-25": {
     "practiceCard": "arithmetic-series",
-    "insight": "5 + 100.",
+    "insight": "The average of evenly spaced numbers is the average of the first and the last.",
     "check": "102, 102, 104, 105, 102.",
     "diagnostic": {
       "question": "Which step in using both ends needs practice?",
@@ -545630,7 +545630,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-1": {
     "practiceCard": "quadratic-formula",
-    "insight": "3 and 4.",
+    "insight": "Name the fourth root y; the equation then becomes a quadratic.",
     "check": "12/(7 - 3) = 3, 12/(7 - 4) = 4.",
     "diagnostic": {
       "question": "Which step in naming the root needs practice?",
@@ -545664,7 +545664,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-2": {
     "practiceCard": "difference-of-squares",
-    "insight": "120 - 16.",
+    "insight": "Pair the factors as sums and differences, and the roots turn into squares.",
     "check": "7 - (11 - 2 root 30) and (11 + 2 root 30) - 7.",
     "diagnostic": {
       "question": "Which step in pairing the factors needs practice?",
@@ -545698,7 +545698,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-3": {
     "practiceCard": "symmetric-polynomial-strategies",
-    "insight": "Product 5/6.",
+    "insight": "The sum of the cotangents is the sum of the tangents divided by their product.",
     "check": "25 · 6.",
     "diagnostic": {
       "question": "Which step in using both sums needs practice?",
@@ -545733,7 +545733,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-4": {
     "practiceCard": "add-all-equations",
-    "insight": "17 and 65.",
+    "insight": "Each equation is the whole sum plus one more copy of a single variable, so add all five.",
     "check": "51 + 130.",
     "diagnostic": {
       "question": "Which step in adding all five needs practice?",
@@ -545768,7 +545768,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-5": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "-900.",
+    "insight": "The remainder on division by n + 10 is the value at n = -10, so n + 10 divides 900.",
     "check": "890 + 10 = 900.",
     "diagnostic": {
       "question": "Which step in finding what is left needs practice?",
@@ -545798,7 +545798,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-6": {
     "practiceCard": "triangular-numbers",
-    "insight": "1953 + 33.",
+    "insight": "The correct sum is the largest triangular number that leaves an extra page within the book.",
     "check": "62 · 63/2.",
     "diagnostic": {
       "question": "Which step in finding the number of pages needs practice?",
@@ -545828,7 +545828,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-7": {
     "practiceCard": "base-conversion",
-    "insight": "100 = 64 + 32 + 4.",
+    "insight": "These are the numbers with only 0 and 1 in base 3, so write 100 in base 2 and read it in base 3.",
     "check": "729 + 243 + 9.",
     "diagnostic": {
       "question": "Which step in matching with base 2 needs practice?",
@@ -545859,7 +545859,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-8": {
     "practiceCard": "log-rules",
-    "insight": "147 - 6.",
+    "insight": "The logs add to the log of the product of the divisors, and divisors pair up to 10^6.",
     "check": "24 pairs of 6, and 3.",
     "diagnostic": {
       "question": "Which step in pairing divisors needs practice?",
@@ -545890,7 +545890,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-10": {
     "practiceCard": "digit-manipulation",
-    "insight": "222s - 3194.",
+    "insight": "All six arrangements add to 222 times the digit sum, so only a few digit sums need a check.",
     "check": "853 + 583 + 538 + 835 + 385 = 3194.",
     "diagnostic": {
       "question": "Which step in adding all six needs practice?",
@@ -545925,7 +545925,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-11": {
     "practiceCard": "geometric-series",
-    "insight": "18 choose 3.",
+    "insight": "The polynomial is a geometric series, and with y = x + 1 it becomes a single power over y.",
     "check": "18 · 17 · 16/6.",
     "diagnostic": {
       "question": "Which step in summing first needs practice?",
@@ -545960,7 +545960,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-12": {
     "practiceCard": "pigeonhole",
-    "insight": "8, 11, 13, 14, 15.",
+    "insight": "A set of six has too many subsets for so few sums, so it has five numbers, chosen from the top down.",
     "check": "31 different sums.",
     "diagnostic": {
       "question": "Which step in counting the sums needs practice?",
@@ -545995,7 +545995,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-13": {
     "practiceCard": "bijection-method",
-    "insight": "THTHTHTH.",
+    "insight": "The changes between heads and tails fix the pattern, and the other tosses only lengthen its runs.",
     "check": "8 + 2 + 5 = 15.",
     "diagnostic": {
       "question": "Which step in finding the runs needs practice?",
@@ -546030,7 +546030,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-14": {
     "practiceCard": "skew-lines-distance",
-    "insight": "5, 10, 15.",
+    "insight": "The distance from an edge to the diagonal is the height of a right triangle with the other two edges as legs.",
     "check": "1/25 + 1/100 = 1/20.",
     "diagnostic": {
       "question": "Which step in finding one distance needs practice?",
@@ -546065,7 +546065,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1986-aime-15": {
     "practiceCard": "centroid-division",
-    "insight": "ab = -800/3.",
+    "insight": "Shift the lines so that the medians meet at the origin; the third corner then follows from the other two.",
     "check": "3/2 · 800/3.",
     "diagnostic": {
       "question": "Which step in moving the center to (0, 0) needs practice?",
@@ -546100,7 +546100,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1985-ajhsme-1": {
-    "insight": "15/99 · 99/15 · 7/7.",
+    "insight": "Every factor on top also appears below in the other fraction, so everything cancels.",
     "check": "10395 over 10395.",
     "diagnostic": {
       "question": "Which step in cutting needs practice?",
@@ -546129,7 +546129,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-2": {
     "practiceCard": "arithmetic-series",
-    "insight": "5 · 189.",
+    "insight": "The numbers are evenly spaced, so the sum is ten times the average of the ends.",
     "check": "900 + 45.",
     "diagnostic": {
       "question": "Which step in adding tens needs practice?",
@@ -546159,7 +546159,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-3": {
     "practiceCard": "exponent-laws",
-    "insight": "1000 over 5.",
+    "insight": "Cancel the powers of 10 first, then divide by 5.",
     "check": "200 · 50000 = 10^7.",
     "diagnostic": {
       "question": "Which step in cutting powers needs practice?",
@@ -546189,7 +546189,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-4": {
     "practiceCard": "area-by-pieces",
-    "insight": "54 - 8.",
+    "insight": "See the figure as a rectangle with one corner cut out.",
     "check": "30 + 16.",
     "diagnostic": {
       "question": "Which step in taking off the corner needs practice?",
@@ -546219,7 +546219,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-5": {
     "practiceCard": "reading-graphs",
-    "insight": "15 of 20.",
+    "insight": "Add the bars of the passing grades and compare them with the whole class.",
     "check": "20 - 5.",
     "diagnostic": {
       "question": "Which step in counting all needs practice?",
@@ -546249,7 +546249,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-6": {
     "practiceCard": "setting-up-proportions",
-    "insight": "1.5 · 500.",
+    "insight": "The height is proportional to the number of sheets, so compare the two heights.",
     "check": "100 a centimeter.",
     "diagnostic": {
       "question": "Which step in finding one centimeter needs practice?",
@@ -546306,7 +546306,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1985-ajhsme-8": {
-    "insight": "6.",
+    "insight": "Put in -2 and watch the signs: a negative times a negative is positive.",
     "check": "6, -8, -12, 4, 1.",
     "diagnostic": {
       "question": "Which step in working out each needs practice?",
@@ -546335,7 +546335,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-9": {
     "practiceCard": "telescoping",
-    "insight": "1/2 · 2/3 · 3/4.",
+    "insight": "Each top cancels the bottom of the factor before it.",
     "check": "9! over 10!.",
     "diagnostic": {
       "question": "Which step in writing each factor needs practice?",
@@ -546364,7 +546364,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1985-ajhsme-10": {
-    "insight": "3/15 and 5/15.",
+    "insight": "Halfway between two numbers is their average, so write both with the same bottom.",
     "check": "1/15 from both.",
     "diagnostic": {
       "question": "Which step in using one bottom needs practice?",
@@ -546393,7 +546393,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-11": {
     "practiceCard": "cube-nets",
-    "insight": "V down, X front.",
+    "insight": "Choose one square as the bottom and fold the others up in turn.",
     "check": "U and W, V and Z, X and Y.",
     "diagnostic": {
       "question": "Which step in folding around V needs practice?",
@@ -546422,7 +546422,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1985-ajhsme-12": {
-    "insight": "24 around.",
+    "insight": "The equal perimeter gives the side of the square.",
     "check": "6 · 6.",
     "diagnostic": {
       "question": "Which step in finding the side needs practice?",
@@ -546455,7 +546455,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-13": {
     "practiceCard": "time-per-leg",
-    "insight": "3 + 5.",
+    "insight": "Write the minutes as parts of an hour and add the two distances.",
     "check": "3 + 5 = 8 in 75 minutes.",
     "diagnostic": {
       "question": "Which step in doing each part needs practice?",
@@ -546485,7 +546485,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-14": {
     "practiceCard": "percent-change",
-    "insight": "0.005 · 20.",
+    "insight": "Only the difference of the two rates matters, half a percent of the price.",
     "check": "1.30 - 1.20.",
     "diagnostic": {
       "question": "Which step in taking the difference first needs practice?",
@@ -546515,7 +546515,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-15": {
     "practiceCard": "pie",
-    "insight": "100 + 19 + 19.",
+    "insight": "Every number in the 200s counts; in the other hundreds count the last two digits, without counting 22 twice.",
     "check": "300 - 162 = 138.",
     "diagnostic": {
       "question": "Which step in splitting by the first digit needs practice?",
@@ -546545,7 +546545,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-16": {
     "practiceCard": "setting-up-proportions",
-    "insight": "12 and 18.",
+    "insight": "Two boys and three girls make groups of five, and each group has one girl more.",
     "check": "30/5.",
     "diagnostic": {
       "question": "Which step in counting groups of 5 needs practice?",
@@ -546575,7 +546575,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-17": {
     "practiceCard": "averages-to-totals",
-    "insight": "595 - 504.",
+    "insight": "The seventh score is the new total minus the old total.",
     "check": "85 + 6.",
     "diagnostic": {
       "question": "Which step in using the sums needs practice?",
@@ -546604,7 +546604,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1985-ajhsme-18": {
-    "insight": "Over 1.10 and under 1.112.",
+    "insight": "Each statement bounds the price from one side, so divide both and look in between.",
     "check": "9.99 and 11.10.",
     "diagnostic": {
       "question": "Which step in testing both ends needs practice?",
@@ -546633,7 +546633,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-19": {
     "practiceCard": "percent-change",
-    "insight": "1.1 of each side.",
+    "insight": "The perimeter grows with the same factor as both sides.",
     "check": "10 by 10: 40 and 44.",
     "diagnostic": {
       "question": "Which step in trying a rectangle needs practice?",
@@ -546663,7 +546663,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-20": {
     "practiceCard": "calendar-problems",
-    "insight": "Wednesday, Thursday, Friday.",
+    "insight": "With 31 days, the first three weekdays come five times, so Tuesday and Saturday aren't among them.",
     "check": "28 + 3.",
     "diagnostic": {
       "question": "Which step in counting the extra days needs practice?",
@@ -546693,7 +546693,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-21": {
     "practiceCard": "percent-change",
-    "insight": "1.1 four times.",
+    "insight": "Each raise is taken from the raised salary, so the factors 1.1 multiply.",
     "check": "1.21 · 1.21 = 1.4641.",
     "diagnostic": {
       "question": "Which step in raising step by step needs practice?",
@@ -546723,7 +546723,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-22": {
     "practiceCard": "constructive-counting",
-    "insight": "1/8 · 1/10.",
+    "insight": "The first digit has only eight choices and the last has ten; the others don't matter.",
     "check": "100000 of 8000000.",
     "diagnostic": {
       "question": "Which step in looking at both ends needs practice?",
@@ -546758,7 +546758,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-23": {
     "practiceCard": "double-counting",
-    "insight": "200 classes.",
+    "insight": "Count the filled seats of a day, which gives the number of classes and then the teachers.",
     "check": "50 · 4 · 30 = 6000.",
     "diagnostic": {
       "question": "Which step in counting seats needs practice?",
@@ -546792,7 +546792,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-ajhsme-24": {
     "practiceCard": "add-all-equations",
-    "insight": "75 + 42.",
+    "insight": "Adding the three sides counts each corner twice, so put the largest numbers in the corners.",
     "check": "117/3.",
     "diagnostic": {
       "question": "Which step in adding all sides needs practice?",
@@ -546856,7 +546856,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-1": {
     "practiceCard": "telescoping",
-    "insight": "2 · 4 · 6 · 8.",
+    "insight": "The rule says that two neighbors multiply to n, so pair the eight terms.",
     "check": "8 · 48 = 384.",
     "diagnostic": {
       "question": "Which step in pairing neighbors needs practice?",
@@ -546886,7 +546886,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-2": {
     "practiceCard": "prism-pyramid-volumes",
-    "insight": "10, 24, 26.",
+    "insight": "The two volumes differ only in which leg is squared, so their ratio is the ratio of the legs.",
     "check": "1920/800 = 24/10.",
     "diagnostic": {
       "question": "Which step in writing both volumes needs practice?",
@@ -546921,7 +546921,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-3": {
     "practiceCard": "complex-basics",
-    "insight": "b = 1, a = 6.",
+    "insight": "The imaginary part has the factor b, and 107 is prime.",
     "check": "108 - 1 = 107.",
     "diagnostic": {
       "question": "Which step in matching the i parts needs practice?",
@@ -546956,7 +546956,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-4": {
     "practiceCard": "trapezoid-parallelogram-areas",
-    "insight": "32 · 31 = 992.",
+    "insight": "Find the same strip's area in two ways, once with the side of the square as base and once with the cutting line.",
     "check": "1024 + 961 = 1985.",
     "diagnostic": {
       "question": "Which step in finding the strip needs practice?",
@@ -546992,7 +546992,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-5": {
     "practiceCard": "cycle-hunting",
-    "insight": "Six add to 0.",
+    "insight": "The sequence repeats every 6 terms, and six in a row cancel.",
     "check": "-999 + 493 + 1492 = 986.",
     "diagnostic": {
       "question": "Which step in writing the first ones needs practice?",
@@ -547028,7 +547028,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-6": {
     "practiceCard": "cevian-area-ratio",
-    "insight": "70 and 56.",
+    "insight": "Triangles on the same side of a line through a corner have areas in the ratio of their bases.",
     "check": "40/30 = 180/135.",
     "diagnostic": {
       "question": "Which step in comparing both sides of a line needs practice?",
@@ -547062,7 +547062,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-7": {
     "practiceCard": "exponent-tracking",
-    "insight": "100 - 81 = 19.",
+    "insight": "Equal powers mean fourth and fifth powers of one number, and squares and cubes of another; then factor the difference.",
     "check": "1000 - 243.",
     "diagnostic": {
       "question": "Which step in writing them as powers needs practice?",
@@ -547097,7 +547097,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-8": {
     "practiceCard": "floor-basics",
-    "insight": "Five 3s and two 2s.",
+    "insight": "Each number becomes 2 or 3, and the sum fixes how many of each there are.",
     "check": "15 + 4 = 19.",
     "diagnostic": {
       "question": "Which step in counting the 3s needs practice?",
@@ -547131,7 +547131,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-9": {
     "practiceCard": "chord-length",
-    "insight": "1 - 8 · 15/256.",
+    "insight": "Each chord is the diameter times the sine of half its angle, and the third angle is the sum of the others.",
     "check": "1 - 15/32 = 17/32.",
     "diagnostic": {
       "question": "Which step in writing half the angles needs practice?",
@@ -547167,7 +547167,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-11": {
     "practiceCard": "reflect-across-the-line",
-    "insight": "40 and 75.",
+    "insight": "The axis length is the sum of distances from both foci, and mirroring one focus makes the path straight.",
     "check": "5 · 8, 5 · 15, 5 · 17.",
     "diagnostic": {
       "question": "Which step in flipping a focus needs practice?",
@@ -547199,7 +547199,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-12": {
     "practiceCard": "states-recursion-prob",
-    "insight": "0, 1/3, 2/9, 7/27.",
+    "insight": "Only being at A or not matters, and from elsewhere one third of the moves lead to A.",
     "check": "182 of 729 is near 1/4.",
     "diagnostic": {
       "question": "Which step in using only A or not A needs practice?",
@@ -547234,7 +547234,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-13": {
     "practiceCard": "euclidean-algorithm",
-    "insight": "n^2 + 100 and 2n + 1.",
+    "insight": "Neighboring terms differ by 2n + 1, and multiplying by 4 makes n disappear from the remainder.",
     "check": "40100 and 40501 are 100 · 401 and 101 · 401.",
     "diagnostic": {
       "question": "Which step in taking the difference needs practice?",
@@ -547268,7 +547268,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-14": {
     "practiceCard": "handshakes-diagonals",
-    "insight": "15 and 10.",
+    "insight": "Count all points in two ways: games inside each group and games between the groups.",
     "check": "2 · 105 + 90 = 300 = 25 · 24/2.",
     "diagnostic": {
       "question": "Which step in counting points in two ways needs practice?",
@@ -547304,7 +547304,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1985-aime-15": {
     "practiceCard": "prism-pyramid-volumes",
-    "insight": "Half a cube.",
+    "insight": "Two copies of the solid fit together into a full cube.",
     "check": "1728/2.",
     "diagnostic": {
       "question": "Which step in seeing the cube needs practice?",
@@ -547338,7 +547338,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-1": {
     "practiceCard": "arithmetic-series",
-    "insight": "2E - 49 = 137.",
+    "insight": "Each odd-numbered term is 1 less than the next one, so the full sum is twice the wanted sum minus 49.",
     "check": "93 - 49 = 44 and 93 + 44 = 137.",
     "diagnostic": {
       "question": "Which step in pairing neighbors needs practice?",
@@ -547368,7 +547368,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-2": {
     "practiceCard": "divisibility-rules",
-    "insight": "8880.",
+    "insight": "15 needs a last digit 0 and a digit sum divisible by 3, so three 8s are the fewest.",
     "check": "592 · 15.",
     "diagnostic": {
       "question": "Which step in splitting 15 needs practice?",
@@ -547402,7 +547402,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-3": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "2 + 3 + 7.",
+    "insight": "The three small triangles are similar to the whole, and their sides add up to its side, so add the roots of the areas.",
     "check": "4 + 9 + 49 + 12 + 28 + 42 = 144.",
     "diagnostic": {
       "question": "Which step in taking roots needs practice?",
@@ -547436,7 +547436,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-4": {
     "practiceCard": "weighted-average",
-    "insight": "12 left, sum 660.",
+    "insight": "Turn both averages into sums, then make all other numbers 1 to get the largest one.",
     "check": "728 = 13 · 56.",
     "diagnostic": {
       "question": "Which step in writing sums needs practice?",
@@ -547470,7 +547470,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-5": {
     "practiceCard": "change-of-base",
-    "insight": "Exponents 6 and 3.",
+    "insight": "With logs to base 2, each equation tells which power of 2 a product is, and multiplying them gives ab.",
     "check": "6/3 + 3 = 5 and 3/3 + 6 = 7.",
     "diagnostic": {
       "question": "Which step in using base 2 needs practice?",
@@ -547505,7 +547505,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-6": {
     "practiceCard": "circle-basics",
-    "insight": "Through (16.5, 88).",
+    "insight": "A line through a center halves that circle, and the other two are balanced by the point between their centers.",
     "check": "12 over -1/2.",
     "diagnostic": {
       "question": "Which step in seeing which circle is halved needs practice?",
@@ -547540,7 +547540,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-7": {
     "practiceCard": "functional-substitution",
-    "insight": "185 times from 1004.",
+    "insight": "Every step adds 5 and one more f, so count the steps until the number passes 1000, then unwind them.",
     "check": "1004 = 84 + 5 · 184.",
     "diagnostic": {
       "question": "Which step in working near 1000 needs practice?",
@@ -547571,7 +547571,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-8": {
     "practiceCard": "roots-of-unity",
-    "insight": "9 steps of 40.",
+    "insight": "Multiplying by z^3 - 1 turns the left side into z^9 - 1, whose roots lie evenly on the circle.",
     "check": "3 · 160 = 480 = 360 + 120.",
     "diagnostic": {
       "question": "Which step in seeing ninth roots needs practice?",
@@ -547606,7 +547606,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-9": {
     "practiceCard": "triangle-area-standard",
-    "insight": "10 and 8 at 30 degrees.",
+    "insight": "Both faces share the edge AB, and the angle between them links the two heights to it.",
     "check": "1/3 · 12 · 5 = 20 as well.",
     "diagnostic": {
       "question": "Which step in finding the height of D needs practice?",
@@ -547642,7 +547642,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-11": {
     "practiceCard": "non-adjacent-selection",
-    "insight": "8 gaps, 5 birches.",
+    "insight": "Place the other trees first; the birches then go into different gaps.",
     "check": "56 of 792.",
     "diagnostic": {
       "question": "Which step in placing the others first needs practice?",
@@ -547677,7 +547677,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-12": {
     "practiceCard": "reflection-composition",
-    "insight": "0 and 4 in each 10.",
+    "insight": "Two mirrors, at 2 and 7, make a shift by 10, so the roots repeat.",
     "check": "2 · 200 + 1.",
     "diagnostic": {
       "question": "Which step in joining both mirrors needs practice?",
@@ -547712,7 +547712,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-13": {
     "practiceCard": "angle-addition",
-    "insight": "2, 8, 3/2.",
+    "insight": "Combine the angles in pairs with the cotangent of a sum, and the numbers stay simple.",
     "check": "20/10, 272/34, 15/10.",
     "diagnostic": {
       "question": "Which step in adding two at a time needs practice?",
@@ -547746,7 +547746,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-14": {
     "practiceCard": "modular-basics",
-    "insight": "9, 25, 35 and steps of 6.",
+    "insight": "Each even number differs from 9, 25 or 35 by an odd multiple of 3, which is composite from 9 on.",
     "check": "38 = 9 + 29 = 15 + 23.",
     "diagnostic": {
       "question": "Which step in sorting by 6 needs practice?",
@@ -547781,7 +547781,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1984-aime-15": {
     "practiceCard": "vietas-general",
-    "insight": "120 - 84.",
+    "insight": "The four equations say that one polynomial has the roots 4, 16, 36 and 64; compare one coefficient.",
     "check": "4 + 16 + 36 + 64 and 1 + 9 + 25 + 49.",
     "diagnostic": {
       "question": "Which step in seeing one equation needs practice?",
@@ -547816,7 +547816,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-1": {
     "practiceCard": "change-of-base",
-    "insight": "1/12 - 1/24 - 1/40.",
+    "insight": "Write all logs with base w: they become reciprocals, and those of x, y and z add up.",
     "check": "5 + 3 + 2 = 10.",
     "diagnostic": {
       "question": "Which step in turning the logs needs practice?",
@@ -547851,7 +547851,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-2": {
     "practiceCard": "median-minimizes-abs",
-    "insight": "30 - x.",
+    "insight": "In the interval each absolute value opens with a known sign, and p cancels.",
     "check": "15 - p and p.",
     "diagnostic": {
       "question": "Which step in opening the bars needs practice?",
@@ -547881,7 +547881,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-3": {
     "practiceCard": "substitute-repeated-block",
-    "insight": "x^2 + 18x + 20 = 0.",
+    "insight": "Both sides contain x^2 + 18x, so give that part one name.",
     "check": "10 = 2 · 5.",
     "diagnostic": {
       "question": "Which step in naming the repeated part needs practice?",
@@ -547917,7 +547917,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-4": {
     "practiceCard": "coordinate-bash",
-    "insight": "Center (-5, 1).",
+    "insight": "Put the right angle at the origin; the center is equally far from A and from C.",
     "check": "25 + 25 and 49 + 1.",
     "diagnostic": {
       "question": "Which step in placing B at (0, 0) needs practice?",
@@ -547952,7 +547952,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-5": {
     "practiceCard": "symmetric-polynomial-strategies",
-    "insight": "1, 4, -5.",
+    "insight": "Write both equations with the sum and the product of x and y, and remove the product.",
     "check": "64 - 84 + 20 = 0.",
     "diagnostic": {
       "question": "Which step in using sum and product needs practice?",
@@ -547987,7 +547987,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-6": {
     "practiceCard": "binomial-theorem",
-    "insight": "14 · 83.",
+    "insight": "6 and 8 are 7 - 1 and 7 + 1, so modulo 49 only two terms of each expansion remain.",
     "check": "1162 = 49 · 23 + 35.",
     "diagnostic": {
       "question": "Which step in writing 7 - 1 and 7 + 1 needs practice?",
@@ -548022,7 +548022,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-7": {
     "practiceCard": "complementary-counting",
-    "insight": "550 of 2300.",
+    "insight": "Count the choices without neighbors by placing three knights into the gaps between the others.",
     "check": "25 + 25 · 21 = 550.",
     "diagnostic": {
       "question": "Which step in counting apart or together needs practice?",
@@ -548057,7 +548057,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-8": {
     "practiceCard": "legendres-formula",
-    "insight": "3 above, 2 below.",
+    "insight": "A large prime appears in the top factorial by its multiples up to 200, and it must beat the two below.",
     "check": "61, 122, 183.",
     "diagnostic": {
       "question": "Which step in counting p above and below needs practice?",
@@ -548091,7 +548091,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-9": {
     "practiceCard": "am-gm",
-    "insight": "9y + 4/y.",
+    "insight": "The expression depends only on x sin x, and a number plus its counterpart is smallest when the two parts are equal.",
     "check": "y = 2/3: 6 + 6.",
     "diagnostic": {
       "question": "Which step in naming x sin x needs practice?",
@@ -548125,7 +548125,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-10": {
     "practiceCard": "casework-method",
-    "insight": "216 + 216.",
+    "insight": "Sort by whether the repeated digit is the leading 1 or another digit.",
     "check": "3 · 9 · 8, twice.",
     "diagnostic": {
       "question": "Which step in asking which digit is twice needs practice?",
@@ -548160,7 +548160,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-11": {
     "practiceCard": "coordinate-bash",
-    "insight": "s = 6 root 2, h = 6.",
+    "insight": "A slanted edge gives the height; the areas of the base and of the middle section then give the volume.",
     "check": "72 · 6 · 2/3.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
@@ -548195,7 +548195,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-12": {
     "practiceCard": "chord-length",
-    "insight": "65 and 56.",
+    "insight": "The difference of the squares is 99 times (x + y)(x - y), and it must be a square.",
     "check": "4225 - 3136 = 1089 = 33^2.",
     "diagnostic": {
       "question": "Which step in writing both with digits needs practice?",
@@ -548230,7 +548230,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-13": {
     "practiceCard": "bijection-method",
-    "insight": "64 pairs of 7.",
+    "insight": "Pair each subset without 7 with the same one plus 7; the two alternating sums always add to 7.",
     "check": "n = 2: 1 + 2 + 1 = 4.",
     "diagnostic": {
       "question": "Which step in pairing sets needs practice?",
@@ -548265,7 +548265,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-14": {
     "practiceCard": "intercept-theorem",
-    "insight": "MP^2 = 14.",
+    "insight": "Equal chords make the perpendicular from the middle between the centers land at P, and that segment is a median.",
     "check": "4 · 32.5 = 130.",
     "diagnostic": {
       "question": "Which step in using the middle of the centers needs practice?",
@@ -548302,7 +548302,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1983-aime-15": {
     "practiceCard": "thales-theorem",
-    "insight": "A = (-4, -3), B = (-3, -4).",
+    "insight": "The midpoints of all chords from A form a circle, and BC touches it because only one chord is bisected.",
     "check": "16 - 9 = 7 over 25.",
     "diagnostic": {
       "question": "Which step in finding where the middles lie needs practice?",

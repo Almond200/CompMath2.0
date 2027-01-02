@@ -17,7 +17,6 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | Technical audit of the app: find bugs, confirm them and fix them, key ideas that state no idea included (AUDITS.md, "The app") | `claude/project-thread-rgswsp` | 2027-01-02 | In progress |
 
 What is open but not being worked on is in [PLAN.md](PLAN.md), "What is left".
 
@@ -27,6 +26,7 @@ This month's work. Earlier work, and the earlier arrangements between Claude and
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Technical audit of the app: bugs found, confirmed and repaired, with 1,450 key ideas that stated no idea ([the record](docs/history/audits/app.md)) | [#1134](https://github.com/Almond200/CompMath2.0/pull/1134), CHANGELOG | 2027-01-02 |
 | Claude | Odd ratings, the missing 2026 papers (none posted), and Mark your mistake and key ideas for all 4,059 AMC and AIME problems (PLAN.md, "Asked for") | CHANGELOG | 2027-01-02 |
 | Claude | Key ideas written as questions, reworded: all 2,064 (PLAN.md, "Asked for", job 4) | CHANGELOG | 2027-01-02 |
 | Claude | A second solution for 2015 AIME I #12, by swapping the order of summation | CHANGELOG | 2027-01-02 |

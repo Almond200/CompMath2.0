@@ -98,4 +98,6 @@ assert.equal(first(A3, 'gf').group, 'Section A3.6.5', 'gf: generating function')
 assert(run(N3, 'crt').some(e => e.title === 'Chinese remainder theorem'), 'crt: Chinese remainder theorem');
 assert(run(N3, 'lte').some(e => e.title === 'lifting the exponent'), 'lte: lifting the exponent');
 assert(!run(C1, 'crt').some(e => e.kind === 'item'), 'an Example title is no acronym');
+// "no" before a number adds nothing
+for (const q of ['practice problem no 3.12', 'practice problem no. 3.12', 'practice problem #3.12']) assert.equal(first(A2, q).group, 'Practice Problem 3.12', q);
 console.log('Curriculum book search: labels, contest names, lessons by description, word families, acronyms, typos; loose core elements sink; at most 12 results.');

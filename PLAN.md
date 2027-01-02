@@ -19,8 +19,8 @@ The app is complete in its main parts, and everything on `main` is live. What th
 - **The problems** are all rated, and all but the calculus and physics questions of mixed rounds are filed in the topic tree. Every problem that isn't voided has a brief solution on its own page, the linked contests included (MATHCOUNTS, UKMT, Math Prize for Girls). All but a few dozen are graded automatically; those are left to self-check.
 - **Mark your mistake and the key idea:** every problem that isn't voided has both (since 2027-01-02).
 - **Quizzes and Flashcards** on Learn are final (owner, 2026-12-26). Start nothing more on them, new sets included, unless asked.
-- **Practice, Arena, the search and the rest of the app** work. Every audit of December 2026 is worked through, and nothing from them is open.
-- **GitHub's checks** were all green on `main` at pull request #1072 (2027-01-01).
+- **Practice, Arena, the search and the rest of the app** work. Every audit of December 2026 is worked through, and so is the technical audit of 2027-01-02 ([the record](docs/history/audits/app.md)); nothing from them is open.
+- **GitHub's checks** were all green on `main` at pull request #1134 (2027-01-02).
 
 ## What is left
 
