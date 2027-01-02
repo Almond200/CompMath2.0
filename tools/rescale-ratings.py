@@ -5,11 +5,17 @@
   python3 tools/rescale-ratings.py --apply    write the ratings (once; the old values stay in the data file)
   python3 tools/rescale-ratings.py --undo     put the old values back
 
+Since 2027-01-02 these contests stand 250 higher, with the AMC (tools/contest_levels.py), so --undo first needs
+tools/contest_levels.py --undo for them, and the error of the pairs is shown without that move.
+
 The rule, the re-solved problems, the test pairs and every old value are in
 tools/data/rating-scale-2026-12-24.json. DIFFICULTY-RATINGS.md explains the method.
 """
 import json, re, sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import contest_levels
 
 ROOT = Path(__file__).resolve().parents[1]
 SCALE = ROOT / 'tools/data/rating-scale-2026-12-24.json'
@@ -63,7 +69,8 @@ def main():
         for r in rs:
             new[r] = value
 
-    live = lambda r: rated[slug(r)][0]
+    levels = contest_levels.load()['moves']['AMC']
+    live = lambda r: rated[slug(r)][0] - (levels['points'][0][1] if levels['on'] else 0)
     pairs = [(old[r], rescaled(scale['rules'][rule_for(scale, r)], old[r]), live(m)) for r, m in scale['pairs'].items()]
     print(f"{len(pairs)} test pairs: median error {median([abs(a - t) for a, b, t in pairs])} before, "
           f"{median([abs(b - t) for a, b, t in pairs])} after; median shift {median([a - t for a, b, t in pairs])} before, "
@@ -79,6 +86,8 @@ def main():
         print(f'{k}: {len(rs)} problems, medians by quarter of the paper {line(old)} -> {line(new)}')
 
     if '--apply' in sys.argv or '--undo' in sys.argv:
+        if any(contest_levels.move_of(contest_levels.load(), r) for r in refs):
+            sys.exit('first take back the later move of these contests: tools/contest_levels.py --undo')
         values = old if '--undo' in sys.argv else new
         if '--apply' in sys.argv and not scale['before']:
             for r, v in old.items():

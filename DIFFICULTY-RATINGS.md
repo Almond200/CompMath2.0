@@ -228,6 +228,7 @@ SMT published how many students solved each problem of 2012. Slope 295, as for H
 |---|---:|---|
 | AMC 8, 10 and 12, with their older names AJHSME and AHSME | 5,535 | +250, every problem |
 | AIME | 1,065 | 100 down for a rating up to 2000, more and more above it, 500 down from 3300 on |
+| The ten contests matched to the AMC on 2026-12-24: Pascal, Cayley, Fermat, UKMT, MATHCOUNTS, Columbus State, Utah State, MBMT, BmMT, Calgary Junior | 6,403 | +250, every problem |
 
 **The AMC and the AIME** (the owner approved this move). By the 2010 results the AIME's problems stood 370, 580 and 880 points too high above the AMC's, for the first, the middle and the last third of the paper. The move takes back about two thirds of that:
 
@@ -241,6 +242,25 @@ SMT published how many students solved each problem of 2012. Slope 295, as for H
 - **Why by the rating and not by the question number.** The last questions of the 1980s are about as hard as a modern #7, and have about the same rating. By number they would have dropped 500 and a modern #7 only 300. So the older papers moved less: #11 to #15 went down by 275 on average in the 1980s and by 460 since 2020.
 - **The AMC 8 and the AHSME moved with the AMC 10 and 12,** because LIVE rates them all on one scale, and a problem of the same level should have the same rating in every one of them.
 - **The ratings from official AMC results** moved too. Their level had been set to the average that each paper had before.
+
+**How the other contests were measured** (the owner allowed a move wherever it makes the ratings fit together better). Contests use the same questions again, often with other numbers. A search over all statements and solutions gave about 1,000 candidates. Each pair was judged from the two texts, without its ratings: is it the same question, about equally hard? About 250 were. The gap is the rating of the problem less the rating of its match in the AMC or AIME, after their move.
+
+**The ten contests matched to the AMC on 2026-12-24** had been put on the AMC's old scale, and when the AMC rose they were left 250 behind. So they rose by the same 250:
+
+| Contest | Matches | Average gap before | Average size of the error, before | Now |
+|---|---:|---:|---:|---:|
+| Utah State | 36 | -300 | 320 | 170 |
+| Columbus State | 35 | -280 | 300 | 150 |
+| Cayley | 12 | -330 | 340 | 180 |
+| MATHCOUNTS | 12 | -250 | 250 | 110 |
+| UKMT | 11 | -190 | 330 | 260 |
+| BmMT | 10 | -280 | 360 | 240 |
+| Fermat | 9 | -310 | 310 | 140 |
+| MBMT | 8 | -370 | 400 | 240 |
+| Pascal | 5 | -180 | 200 | 180 |
+| Calgary Junior | 1 | -230 | 230 | 20 |
+
+Pascal, Cayley and Fermat share one scale by their official results, so they move together. Calgary Junior has one match only; it moved because it had been put on the AMC's scale with the others, by the same method.
 
 ## PUMaC from the official results (2027-01-01 and 02)
 

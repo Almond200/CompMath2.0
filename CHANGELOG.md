@@ -2,12 +2,16 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Ten more contests moved up with the AMC (Claude, 2027-01-02; asked for by the owner).** Pascal, Cayley, Fermat, UKMT, MATHCOUNTS, Columbus State, Utah State, MBMT, BmMT and Calgary Junior were put on the AMC's scale on 2026-12-24. When the AMC rose by 250 they were left behind, so their 6,403 problems rise by 250 too.
+- *Checked* on 139 problems that are nearly the same as an AMC or AIME problem: the average error fell from 310 to 170 points, in every one of the ten contests.
+- *Undo:* each contest by itself, for example `tools/contest_levels.py --undo UKMT` (the three Canadian contests together).
+- No answer, solution or tag changed.
+
 **The AMC moved up and the AIME down on the rating scale (Claude, 2027-01-02; asked for by the owner).** By the results of 2010, when the same students sat both, the two contests were 500 to 780 points too far apart. Now every AMC problem (AMC 8, 10 and 12, AJHSME and AHSME; 5,535) is rated 250 higher, and every AIME problem (1,065) lower: by 100 for the easiest and by up to 500 for the hardest, 274 on average.
 - *What is left of the gap in 2010:* nothing for AIME #1 to #10, and about 180 for #11 to #15, part of which comes from the time a question gets.
 - *Order:* no two problems of a contest changed places.
 - *Undo:* `tools/contest_levels.py --undo AMC AIME` puts every old rating back. `tools/import-live-ratings.py` applies the same move to LIVE's values, so an import doesn't bring the old ones back.
 - *Arena:* a saved answer keeps the rating its problem had then, so a reader's rating and history don't change. New problems come with the new ratings.
-- *Still to follow:* other contests that were matched to the AMC, the rating guide, the textbooks' rating bands.
 - No answer, solution or tag changed.
 
 **Pascal, Cayley and Fermat 2015 to 2026, and SMT 2012, rated from the official results (Claude, 2027-01-02; asked for by the owner).** With this, every problem whose contest published results for single problems is rated from them, as far as they could be found and opened. 890 more problems and 58 copies.
