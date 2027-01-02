@@ -495272,5 +495272,2700 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2008-amc-10b-10": {
+    "practiceCard": "chord-length",
+    "insight": "C is 1 above the middle of AB.",
+    "check": "9 + 1.",
+    "diagnostic": {
+      "question": "Which step in finding the distance to the chord needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Chord",
+          "task": "How far is it from the center?",
+          "card": "chord-length"
+        },
+        "concept": {
+          "label": "C",
+          "task": "How far is C from the chord?"
+        },
+        "connect": {
+          "label": "AC",
+          "task": "Find the long side.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Minor",
+          "task": "Is it 5 - 4 or 5 + 4?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare AC^2 with the radius times twice that height."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-11": {
+    "practiceCard": "linear-recurrence",
+    "insight": "With u4 = x: u6 is 5x + 18.",
+    "check": "9, 22, 53, 128.",
+    "diagnostic": {
+      "question": "Which step in naming u4 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "u5",
+          "task": "Write it with x.",
+          "card": "linear-recurrence"
+        },
+        "concept": {
+          "label": "u6",
+          "task": "Write it with x and solve."
+        },
+        "carelessness": {
+          "label": "Question",
+          "task": "22 or 53?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put u5 = y: u4 = (y - 9)/2. Solve with this."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-12": {
+    "practiceCard": "estimating-answers",
+    "insight": "4450000 steps.",
+    "check": "2472 · 1800 = 4449600.",
+    "diagnostic": {
+      "question": "Which step in finding the steps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "How many does each flip stand for?"
+        },
+        "concept": {
+          "label": "Miles",
+          "task": "Divide by 1800.",
+          "card": "estimating-answers"
+        },
+        "carelessness": {
+          "label": "50000",
+          "task": "Does it matter here?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Multiply the choices by 1800."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-13": {
+    "practiceCard": "averages-to-totals",
+    "insight": "The sum of n terms is n squared.",
+    "check": "1, 3, 5: averages 1, 2, 3.",
+    "diagnostic": {
+      "question": "Which step in finding the first terms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "Which are the first three terms?",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "Rule",
+          "task": "Which rule do you see?"
+        },
+        "connect": {
+          "label": "2008",
+          "task": "Use it."
+        },
+        "carelessness": {
+          "label": "Mean",
+          "task": "Is the term 2008 itself?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Subtract 2007^2 from 2008^2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-14": {
+    "practiceCard": "special-right-triangles",
+    "insight": "A is (5, 2.887); the turn gives (-2.887, 5).",
+    "check": "5/1.732 = 2.887 = 5 · 1.732/3.",
+    "diagnostic": {
+      "question": "Which step in finding A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "AB",
+          "task": "How long is it?",
+          "card": "special-right-triangles"
+        },
+        "concept": {
+          "label": "Turn",
+          "task": "Where does (x, y) go?",
+          "card": "rotation-90"
+        },
+        "carelessness": {
+          "label": "Sign",
+          "task": "Which one becomes negative?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In which quadrant is the image? Use the angle 120."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-15": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "a^2 = 2b + 1 is an odd square below 201.",
+    "check": "3, 5, 7, 9, 11, 13.",
+    "diagnostic": {
+      "question": "Which step in writing the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equation",
+          "task": "What is a^2?",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Odd",
+          "task": "Which a are possible?",
+          "card": "difference-of-squares"
+        },
+        "connect": {
+          "label": "Limit",
+          "task": "Which a keep b below 100?"
+        },
+        "carelessness": {
+          "label": "a = 1",
+          "task": "Why not?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List b: 4, 12, 24, ..."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-16": {
+    "practiceCard": "casework-method",
+    "insight": "With any die the chance is 1/2; 3/4 have a die.",
+    "check": "3/8.",
+    "diagnostic": {
+      "question": "Which step in splitting by the coins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coins",
+          "task": "How likely are 0, 1, 2 heads?",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "Odd",
+          "task": "How likely is an odd sum in each?"
+        },
+        "connect": {
+          "label": "Sum",
+          "task": "Add the products."
+        },
+        "carelessness": {
+          "label": "Zero",
+          "task": "Is 0 odd?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why is an odd sum of two dice 1/2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-17": {
+    "practiceCard": "binomial-probability",
+    "insight": "Three places for the one who approves.",
+    "check": "3 · 0.063.",
+    "diagnostic": {
+      "question": "Which step in writing one order needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One order",
+          "task": "How likely is yes, no, no?"
+        },
+        "concept": {
+          "label": "Orders",
+          "task": "How many are there?",
+          "card": "binomial-probability"
+        },
+        "carelessness": {
+          "label": "Exactly",
+          "task": "Is the other chance squared?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add all four cases: do they give 1?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-18": {
+    "practiceCard": "work-rates",
+    "insight": "5 hours: 5/9 + 5/10 of it less 50.",
+    "check": "100 + 90 - 10 = 180 an hour.",
+    "diagnostic": {
+      "question": "Which step in writing the hourly work needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Each",
+          "task": "How many bricks an hour for N?",
+          "card": "work-rates"
+        },
+        "concept": {
+          "label": "Together",
+          "task": "Take 10 away."
+        },
+        "connect": {
+          "label": "Solve",
+          "task": "5 hours give N."
+        },
+        "carelessness": {
+          "label": "10",
+          "task": "Per hour or in all?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Without talking they would have 50 more: which part of N is that?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-19": {
+    "practiceCard": "circular-segment",
+    "insight": "Cross section: a segment with 120 degrees.",
+    "check": "9 · (16.755 - 6.928) = 88.4.",
+    "diagnostic": {
+      "question": "Which step in drawing the cross section needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distance",
+          "task": "How far is the water from the center?"
+        },
+        "concept": {
+          "label": "Angle",
+          "task": "How large is the angle?"
+        },
+        "connect": {
+          "label": "Segment",
+          "task": "Sector minus triangle.",
+          "card": "circular-segment"
+        },
+        "carelessness": {
+          "label": "Length",
+          "task": "Multiply by 9 or 4?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is it more or less than a quarter of the tank?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-20": {
+    "practiceCard": "complementary-counting",
+    "insight": "Half the sums are odd; take away 3 and 11.",
+    "check": "18 - 4 = 14.",
+    "diagnostic": {
+      "question": "Which step in counting the odd sums needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd",
+          "task": "How many of 36 sums are odd?"
+        },
+        "concept": {
+          "label": "Others",
+          "task": "Which odd sums are not wanted?",
+          "card": "complementary-counting"
+        },
+        "connect": {
+          "label": "Count",
+          "task": "How often do they occur?"
+        },
+        "carelessness": {
+          "label": "Twice",
+          "task": "Did you count both 2s and both 3s?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Make the 6 by 6 table."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-22": {
+    "practiceCard": "casework-method",
+    "insight": "Place the reds first: four patterns.",
+    "check": "3 + 3 + 2 + 2 = 10 of 60.",
+    "diagnostic": {
+      "question": "Which step in placing the reds needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reds",
+          "task": "Which places keep them apart?",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "Others",
+          "task": "How many ways for white and blue each time?"
+        },
+        "connect": {
+          "label": "All",
+          "task": "How many orders are there?",
+          "card": "multiset-permutations"
+        },
+        "carelessness": {
+          "label": "Whites",
+          "task": "When are they neighbors?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count by the place of the blue bead."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-23": {
+    "practiceCard": "sfft",
+    "insight": "(a - 4)(b - 4) = 8.",
+    "check": "3 · 10 = 30 of 60; 4 · 6 = 24 of 48.",
+    "diagnostic": {
+      "question": "Which step in writing the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inner",
+          "task": "How large is the painted part?"
+        },
+        "concept": {
+          "label": "Half",
+          "task": "Write the equation."
+        },
+        "connect": {
+          "label": "Factor",
+          "task": "Add a number to factor it.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Negative",
+          "task": "Can both factors be negative?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve for b with a = 5, 6, 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-24": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "An equilateral triangle on BC makes all clear.",
+    "check": "85 + 60 + 35 = 180; 85 + 70 + 170 + 35 = 360.",
+    "diagnostic": {
+      "question": "Which step in adding a triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "Draw the equilateral triangle BCE. Which sides are equal?",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "Angles",
+          "task": "Find the angles at E."
+        },
+        "connect": {
+          "label": "Line",
+          "task": "Why are A, E, D on a line?"
+        },
+        "carelessness": {
+          "label": "Inside",
+          "task": "Where does E lie?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use coordinates with side 1 and compute the angle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-10b-25": {
+    "practiceCard": "simulate-the-process",
+    "insight": "In 50 seconds the gap grows by 100, then falls by 150.",
+    "check": "Gaps at leaving: 200, 150, 100, 50, 0, -50, -100.",
+    "diagnostic": {
+      "question": "Which step in following one round needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Round",
+          "task": "How long is one round of the truck?",
+          "card": "simulate-the-process"
+        },
+        "concept": {
+          "label": "Gap",
+          "task": "How does it change while driving and waiting?",
+          "card": "relative-motion"
+        },
+        "connect": {
+          "label": "Zeros",
+          "task": "When is the gap 0?"
+        },
+        "carelessness": {
+          "label": "Touch",
+          "task": "Do touches at 0 count once?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw both ways over time."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-2": {
+    "insight": "The sum is 7/6.",
+    "check": "7/6 · 6/7 = 1.",
+    "diagnostic": {
+      "question": "Which step in adding needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Add",
+          "task": "Use sixths."
+        },
+        "concept": {
+          "label": "Turn",
+          "task": "Turn it over."
+        },
+        "carelessness": {
+          "label": "Each",
+          "task": "Why not 2 + 3/2?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is the sum above 1? Then the answer is below 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-8": {
+    "practiceCard": "cube",
+    "insight": "Edge root 2.",
+    "check": "1.414^3 = 2.828.",
+    "diagnostic": {
+      "question": "Which step in finding the edge needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Surface",
+          "task": "How large is one face?",
+          "card": "cube"
+        },
+        "concept": {
+          "label": "Edge",
+          "task": "Take the root."
+        },
+        "connect": {
+          "label": "Volume",
+          "task": "Cube it."
+        },
+        "carelessness": {
+          "label": "Twice",
+          "task": "Is the volume twice as large?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Areas times 2: volumes times 2 to the 3/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-11": {
+    "practiceCard": "cube-nets",
+    "insight": "Hide the smallest: 4 + 8 twice, and 1 on top.",
+    "check": "3 · 63 - 12 - 12 - 1.",
+    "diagnostic": {
+      "question": "Which step in finding opposite faces needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Opposite",
+          "task": "Which numbers are opposite in the net?",
+          "card": "cube-nets"
+        },
+        "concept": {
+          "label": "Lower",
+          "task": "Which pair do you hide?"
+        },
+        "connect": {
+          "label": "Top",
+          "task": "Which face is hidden on the top cube?"
+        },
+        "carelessness": {
+          "label": "Table",
+          "task": "Is the lowest face visible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add all numbers and subtract the five hidden ones."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-12": {
+    "insight": "x + 1 from 0 to 2; 1 - f from 0 to 1.",
+    "check": "x = -1 and x = 1 work.",
+    "diagnostic": {
+      "question": "Which step in finding the domain needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Domain",
+          "task": "Which x make x + 1 allowed?"
+        },
+        "concept": {
+          "label": "Range",
+          "task": "What does 1 - f do to 0 and 1?"
+        },
+        "carelessness": {
+          "label": "Shift",
+          "task": "Left or right?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take f(x) = x/2. What is g?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-14": {
+    "practiceCard": "abs-value-relations",
+    "insight": "Diagonals 2 and 3.",
+    "check": "2 · 3/2.",
+    "diagnostic": {
+      "question": "Which step in finding the corners needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shape",
+          "task": "Which figure is |u| + |v| at most 3?",
+          "card": "abs-value-relations"
+        },
+        "concept": {
+          "label": "Lengths",
+          "task": "How wide and high is it in x and y?"
+        },
+        "connect": {
+          "label": "Area",
+          "task": "Half the product."
+        },
+        "carelessness": {
+          "label": "Stretch",
+          "task": "Multiply or divide by 3 and 2?",
+          "card": "linear-change-of-variables"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the four corners."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-16": {
+    "practiceCard": "log-rules",
+    "insight": "A = 2B: 13B, 22B, 31B.",
+    "check": "13 + 99.",
+    "diagnostic": {
+      "question": "Which step in writing with A and B needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Logs",
+          "task": "Write the terms with log a and log b.",
+          "card": "log-rules"
+        },
+        "concept": {
+          "label": "Steps",
+          "task": "What follows from equal steps?",
+          "card": "arithmetic-series"
+        },
+        "connect": {
+          "label": "12th",
+          "task": "How many steps?"
+        },
+        "carelessness": {
+          "label": "11 or 12",
+          "task": "Which one?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put a = b^2: which powers of b are they?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-17": {
+    "practiceCard": "casework-method",
+    "insight": "Only 3 mod 4 works.",
+    "check": "3, 7, ..., 2007: 502.",
+    "diagnostic": {
+      "question": "Which step in splitting even and odd needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even",
+          "task": "Why does it fail?"
+        },
+        "concept": {
+          "label": "Odd",
+          "task": "What are the second and third terms?",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "Third",
+          "task": "When is it odd?",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "1 mod 4",
+          "task": "Is the fourth term really smaller?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try 1 to 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-18": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The squares are 19, 6 and 30.",
+    "check": "19 + 6 = 25, 6 + 30 = 36, 30 + 19 = 49.",
+    "diagnostic": {
+      "question": "Which step in writing three equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sides",
+          "task": "Write the three sides with x, y, z.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Add",
+          "task": "What is the sum of the squares?"
+        },
+        "connect": {
+          "label": "Volume",
+          "task": "Use three right angles.",
+          "card": "prism-pyramid-volumes"
+        },
+        "carelessness": {
+          "label": "Sixth",
+          "task": "1/6 or 1/3?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Base with legs x, y and height z."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-19": {
+    "practiceCard": "coefficient-extraction",
+    "insight": "Each choice from the two short ones fits, but 0 and 0.",
+    "check": "225 - 1.",
+    "diagnostic": {
+      "question": "Which step in choosing b and c first needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choose",
+          "task": "How many pairs (b, c) are there?",
+          "card": "coefficient-extraction"
+        },
+        "concept": {
+          "label": "Rest",
+          "task": "What must a be?"
+        },
+        "connect": {
+          "label": "Allowed",
+          "task": "When is a above 27?"
+        },
+        "carelessness": {
+          "label": "Zero",
+          "task": "Can a be negative?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it with 1 + ... + x^3 and (1 + x + x^2)^2 for x^4. [stars-bars-upper-bound]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-20": {
+    "practiceCard": "angle-bisector-theorem",
+    "insight": "Inradius is area over half the perimeter, in both parts.",
+    "check": "0.6796/0.7388 = 0.9199.",
+    "diagnostic": {
+      "question": "Which step in finding AD and CD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "AD",
+          "task": "How is AB split?",
+          "card": "angle-bisector-theorem"
+        },
+        "concept": {
+          "label": "CD",
+          "task": "How long is it?",
+          "card": "angle-bisector-length"
+        },
+        "connect": {
+          "label": "Radii",
+          "task": "Use area and perimeter.",
+          "card": "inradius-area"
+        },
+        "timing": {
+          "label": "Ratio",
+          "task": "Clear the root below."
+        },
+        "carelessness": {
+          "label": "Which",
+          "task": "Is r_a the one at side 3?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the areas 3 : 4 and only the perimeters."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-21": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Swapping the ends pairs them; take away the ties.",
+    "check": "(120 - 24)/2.",
+    "diagnostic": {
+      "question": "Which step in using the swap needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Swap",
+          "task": "What does swapping both pairs do?",
+          "card": "symmetry-probability"
+        },
+        "concept": {
+          "label": "Ties",
+          "task": "When are both sums equal?",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "Count",
+          "task": "Halve the rest."
+        },
+        "carelessness": {
+          "label": "Ties",
+          "task": "How many orders has each tie?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Sort by the middle number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-23": {
+    "practiceCard": "binomial-theorem",
+    "insight": "It is (z + i)^4 = 1 + i: a square.",
+    "check": "2 · 1.1892 = 2.378.",
+    "diagnostic": {
+      "question": "Which step in seeing the fourth power needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Expand",
+          "task": "What is (z + i)^4?",
+          "card": "binomial-theorem"
+        },
+        "concept": {
+          "label": "Roots",
+          "task": "How do the four solutions lie?",
+          "card": "roots-of-unity"
+        },
+        "connect": {
+          "label": "Area",
+          "task": "Square with known half diagonal."
+        },
+        "carelessness": {
+          "label": "Size",
+          "task": "How large is 1 + i?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Does the shift by i change the area?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-24": {
+    "practiceCard": "tangent-facts",
+    "insight": "The circle through B and D touches the line CA.",
+    "check": "CA = 2.828; tangent 0.652.",
+    "diagnostic": {
+      "question": "Which step in moving A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A",
+          "task": "Where can A be?",
+          "card": "tangent-facts"
+        },
+        "concept": {
+          "label": "Largest",
+          "task": "Which circle through B and D gives the largest angle?"
+        },
+        "connect": {
+          "label": "CA",
+          "task": "Use 2 · 4.",
+          "card": "power-of-a-point"
+        },
+        "timing": {
+          "label": "Tangent",
+          "task": "Find it with coordinates."
+        },
+        "carelessness": {
+          "label": "C at 60",
+          "task": "On which ray is A?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the tangent with CA = t and find the least of t + 8/t."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12a-25": {
+    "practiceCard": "complex-modulus-argument",
+    "insight": "Each step doubles and turns by 30 degrees.",
+    "check": "99 steps: 8 turns and 90 degrees.",
+    "diagnostic": {
+      "question": "Which step in seeing the turn needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Step",
+          "task": "Which number multiplies a + bi?",
+          "card": "complex-modulus-argument"
+        },
+        "concept": {
+          "label": "99",
+          "task": "How large is the whole turn?",
+          "card": "de-moivre"
+        },
+        "connect": {
+          "label": "Back",
+          "task": "Undo it from (2, 4)."
+        },
+        "carelessness": {
+          "label": "99 or 100",
+          "task": "How many steps?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Apply the rule three times: what is the result?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12b-4": {
+    "practiceCard": "circle-basics",
+    "insight": "105 of 360.",
+    "check": "30 + 105 + 45 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "What is left of 180?"
+        },
+        "concept": {
+          "label": "Part",
+          "task": "Divide by 360.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "180",
+          "task": "Part of the circle or half?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Each 15 degrees is 1/24."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12b-11": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "An eighth of the volume is half the height.",
+    "check": "4000 above, 4000 below.",
+    "diagnostic": {
+      "question": "Which step in comparing both cones needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Top",
+          "task": "How is it related to the whole?",
+          "card": "similar-figures-ratios"
+        },
+        "concept": {
+          "label": "Height",
+          "task": "Which number cubed is 1/8?"
+        },
+        "carelessness": {
+          "label": "Question",
+          "task": "Height above or depth?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What part of the volume is above the middle?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12b-13": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Strip 1/3 minus the middle part of the triangle.",
+    "check": "0.3333 - 0.2406 = 0.0928.",
+    "diagnostic": {
+      "question": "Which step in drawing the strip needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Strip",
+          "task": "How large is it in the square?"
+        },
+        "concept": {
+          "label": "Triangle",
+          "task": "How high is it at 1/3 and 1/2?",
+          "card": "equilateral-triangle-facts"
+        },
+        "connect": {
+          "label": "Subtract",
+          "task": "Take the middle part away."
+        },
+        "carelessness": {
+          "label": "AD",
+          "task": "Is the strip upright or flat?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Triangle minus two small ones at the ends."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12b-14": {
+    "practiceCard": "circle-basics",
+    "insight": "4 log b = 4 pi log a.",
+    "check": "a = 10: radius 2, b = 10^pi.",
+    "diagnostic": {
+      "question": "Which step in writing the circumference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circle",
+          "task": "Circumference is 2 pi times the radius.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "Exponents",
+          "task": "Take 2 and 4 in front.",
+          "card": "log-rules"
+        },
+        "connect": {
+          "label": "Ratio",
+          "task": "Divide the logs."
+        },
+        "carelessness": {
+          "label": "Turned over",
+          "task": "log b over log a or the other way?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Choose a = 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12b-15": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Four gaps of 30 degrees between unit sides.",
+    "check": "4 · 1/4.",
+    "diagnostic": {
+      "question": "Which step in drawing the figure needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Corner",
+          "task": "Which angles meet at a corner of the square?",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "Gap",
+          "task": "What is left?"
+        },
+        "connect": {
+          "label": "Area",
+          "task": "Use the sine of 30.",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "Other places",
+          "task": "Is there a dent elsewhere?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the angles of the outer polygon: eight corners?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12b-17": {
+    "practiceCard": "vector-dot-product",
+    "insight": "The right angle is at C, one below AB.",
+    "check": "a · 1 = 2008.",
+    "diagnostic": {
+      "question": "Which step in placing the points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Points",
+          "task": "Write them with a and c."
+        },
+        "concept": {
+          "label": "Right angle",
+          "task": "Where must it be?",
+          "card": "vector-dot-product"
+        },
+        "connect": {
+          "label": "Height",
+          "task": "How far is C below AB?"
+        },
+        "timing": {
+          "label": "Digits",
+          "task": "Find 2008^2 - 1."
+        },
+        "carelessness": {
+          "label": "Question",
+          "task": "2008^2 or one less?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the circle with diameter AB."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12b-18": {
+    "practiceCard": "triangle-13-14-15",
+    "insight": "Cut through E: a triangle 13, 14, 15.",
+    "check": "196 · 12/3.",
+    "diagnostic": {
+      "question": "Which step in finding both face heights needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Faces",
+          "task": "How high are both triangles over their base 14?"
+        },
+        "concept": {
+          "label": "Cut",
+          "task": "Which triangle do you see from the side?",
+          "card": "triangle-13-14-15"
+        },
+        "connect": {
+          "label": "Volume",
+          "task": "Use the height 12.",
+          "card": "prism-pyramid-volumes"
+        },
+        "carelessness": {
+          "label": "Height",
+          "task": "Is it 13 or 15?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Call the foot's distance x: 15^2 - x^2 = 13^2 - (14 - x)^2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12b-19": {
+    "practiceCard": "complex-basics",
+    "insight": "The parts with i must vanish: a + d = 1, b + d = -1.",
+    "check": "d = 0: 1 - i.",
+    "diagnostic": {
+      "question": "Which step in finding the parts with i needs practice?",
+      "choices": {
+        "starting": {
+          "label": "f(1)",
+          "task": "Which part must be 0?",
+          "card": "complex-basics"
+        },
+        "concept": {
+          "label": "f(i)",
+          "task": "And here?"
+        },
+        "connect": {
+          "label": "Least",
+          "task": "Write the size with d alone."
+        },
+        "carelessness": {
+          "label": "gamma",
+          "task": "May it be 0?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Does a nonzero d help the first part?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12b-21": {
+    "practiceCard": "geometric-probability",
+    "insight": "|x - y| at most root 3 in a 2 by 2 square.",
+    "check": "1 - 0.0718/4 = 0.982.",
+    "diagnostic": {
+      "question": "Which step in writing the condition needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Meet",
+          "task": "How far apart may the centers be?"
+        },
+        "concept": {
+          "label": "Square",
+          "task": "Draw x and y.",
+          "card": "geometric-probability"
+        },
+        "connect": {
+          "label": "Corners",
+          "task": "How large are they?"
+        },
+        "carelessness": {
+          "label": "Inside",
+          "task": "Can one circle lie in the other?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why must the chance be close to 1? Which choice is?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12b-22": {
+    "practiceCard": "non-adjacent-selection",
+    "insight": "She can't park when the four empty ones are all apart.",
+    "check": "715/1820 = 11/28.",
+    "diagnostic": {
+      "question": "Which step in looking at the empty spaces needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Empty",
+          "task": "How many are there, in how many ways?"
+        },
+        "concept": {
+          "label": "Apart",
+          "task": "How many ways without neighbors?",
+          "card": "non-adjacent-selection"
+        },
+        "connect": {
+          "label": "Chance",
+          "task": "Subtract from 1.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Cars",
+          "task": "Does their order matter?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put 12 cars in a row: in how many gaps are single spaces?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12b-23": {
+    "practiceCard": "product-of-divisors",
+    "insight": "Divisors pair up to 10^n.",
+    "check": "11 · 144/2 = 792.",
+    "diagnostic": {
+      "question": "Which step in pairing the divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "What is d times 10^n/d?",
+          "card": "product-of-divisors"
+        },
+        "concept": {
+          "label": "Count",
+          "task": "How many divisors are there?",
+          "card": "number-of-divisors"
+        },
+        "connect": {
+          "label": "Solve",
+          "task": "n(n + 1)^2 = 1584.",
+          "card": "log-rules"
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "Did you halve?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for n = 1 and 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12b-24": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Sides 2/3, 4/3, 6/3, ...",
+    "check": "17 · 18/3 = 102; 16 · 17/3 = 90.7.",
+    "diagnostic": {
+      "question": "Which step in finding the first side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "Put the apex into y = root x.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "Second",
+          "task": "Do it again with the next one.",
+          "card": "first-order-recurrence"
+        },
+        "connect": {
+          "label": "Sum",
+          "task": "Which pattern do the sides have?"
+        },
+        "carelessness": {
+          "label": "100",
+          "task": "Is n = 16 enough?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Subtract the equations of two neighbors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-amc-12b-25": {
+    "practiceCard": "perp-to-angle-bisector",
+    "insight": "P and Q lie at half the height.",
+    "check": "12 · 4.33 = 51.96 = 30 · 1.732.",
+    "diagnostic": {
+      "question": "Which step in finding the height needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Height",
+          "task": "Move one leg: which triangle has 5, 7, 8?"
+        },
+        "concept": {
+          "label": "P",
+          "task": "How far is it from AB, AD and CD?",
+          "card": "perp-to-angle-bisector"
+        },
+        "connect": {
+          "label": "Subtract",
+          "task": "Take two triangles away.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "carelessness": {
+          "label": "Distance",
+          "task": "h or h/2?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Extend the bisectors to the bases and use rhombus halves."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-1": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "60 of 100 become 58 percent.",
+    "check": "348 of 600; 232 + 20.",
+    "diagnostic": {
+      "question": "Which step in writing the counts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Before",
+          "task": "Call the girls 3k. Who dances?"
+        },
+        "concept": {
+          "label": "After",
+          "task": "Write 58 percent.",
+          "card": "setting-up-proportions"
+        },
+        "connect": {
+          "label": "k",
+          "task": "Solve."
+        },
+        "carelessness": {
+          "label": "Dancers",
+          "task": "Did you add the 20?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The boys go from 40 to 42 percent."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-2": {
+    "practiceCard": "trapezoid-parallelogram-areas",
+    "insight": "The common part is a trapezoid with 10 and 6.",
+    "check": "15/25 = 6/10.",
+    "diagnostic": {
+      "question": "Which step in finding the common part needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Outside",
+          "task": "Why must G lie outside the square?"
+        },
+        "concept": {
+          "label": "Trapezoid",
+          "task": "How long is its upper side?",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "connect": {
+          "label": "Ratio",
+          "task": "Use the small triangle.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Height",
+          "task": "15 or 25?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In 10 the width falls by 4. When is it 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-3": {
+    "practiceCard": "modular-basics",
+    "insight": "Two equations leave 4j + 5s = 57; only s = 5 works.",
+    "check": "30 + 24 + 20 = 74; 60 + 16 + 15 = 91.",
+    "diagnostic": {
+      "question": "Which step in writing both equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equations",
+          "task": "Write Ed's and Sue's ways."
+        },
+        "concept": {
+          "label": "Remove",
+          "task": "Double one and subtract. What is left?"
+        },
+        "connect": {
+          "label": "Whole",
+          "task": "Which s leave a multiple of 4?",
+          "card": "modular-basics"
+        },
+        "timing": {
+          "label": "Test",
+          "task": "Which give a whole b?",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "Order",
+          "task": "Which hours belong to Sue's bike?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add both equations: 6b + 5j + 7s = 165. Use it as a check for each try."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-4": {
+    "practiceCard": "completing-the-square",
+    "insight": "244 is the product of two even numbers: 2 · 122.",
+    "check": "x = 18, y = 62: 324 + 1512 + 2008 = 3844 = 62^2.",
+    "diagnostic": {
+      "question": "Which step in completing the square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Write x^2 + 84x with a square.",
+          "card": "completing-the-square"
+        },
+        "concept": {
+          "label": "Factor",
+          "task": "Move it over and factor.",
+          "card": "difference-of-squares"
+        },
+        "connect": {
+          "label": "Pairs",
+          "task": "Which pairs of 244 are both even?",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Sum",
+          "task": "Is x + y 122 or 122 - 42?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put y = x + d and solve for x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-5": {
+    "practiceCard": "cone-formulas",
+    "insight": "The slant length is 17 radii.",
+    "check": "289 - 1 = 288 = 144 · 2.",
+    "diagnostic": {
+      "question": "Which step in comparing both circles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Circle",
+          "task": "Which radius has the circle on the table?",
+          "card": "cone-formulas"
+        },
+        "concept": {
+          "label": "Rolled",
+          "task": "How long is the path after 17 turns?",
+          "card": "rolling-without-slipping"
+        },
+        "connect": {
+          "label": "h",
+          "task": "Use the right triangle.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "17",
+          "task": "h or slant length over r?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for a cone that rolls round in 2 turns."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-6": {
+    "practiceCard": "modular-basics",
+    "insight": "Row n has the entries 2^(n-1)(n + 2k - 2).",
+    "check": "Odd rows 1, 3, ..., 33.",
+    "diagnostic": {
+      "question": "Which step in finding the pattern needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rows",
+          "task": "Take the power of 2 out of rows 2 and 3."
+        },
+        "concept": {
+          "label": "Rest",
+          "task": "Which numbers are left in row n?"
+        },
+        "connect": {
+          "label": "67",
+          "task": "When is one of them 67?",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "134",
+          "task": "Can it occur?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the array without powers of 2: which numbers stand in row n?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-7": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Up to 50^2 every set has one, then each square has its own set.",
+    "check": "26 + 266 = 292.",
+    "diagnostic": {
+      "question": "Which step in comparing the steps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Steps",
+          "task": "How far apart are neighboring squares?",
+          "card": "difference-of-squares"
+        },
+        "concept": {
+          "label": "Small",
+          "task": "Up to where is the step below 100?"
+        },
+        "connect": {
+          "label": "Large",
+          "task": "How many squares lie between 2600 and 99999?"
+        },
+        "timing": {
+          "label": "Subtract",
+          "task": "From 1000.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "S_25",
+          "task": "Is 2500 counted once?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the sets from 2000 to 3000 by hand."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-8": {
+    "practiceCard": "arctan-telescoping",
+    "insight": "Three angles add to the one with tangent 23/24.",
+    "check": "1/47 + 23/24 = 1105/1128 = 1 - 23/1128.",
+    "diagnostic": {
+      "question": "Which step in adding two angles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two",
+          "task": "Which tangent has the sum of the first two?",
+          "card": "arctan-telescoping"
+        },
+        "concept": {
+          "label": "Third",
+          "task": "Add the third."
+        },
+        "connect": {
+          "label": "Rest",
+          "task": "What is missing to 45 degrees?"
+        },
+        "carelessness": {
+          "label": "Minus",
+          "task": "Which sign is below the line?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Multiply (3 + i)(4 + i)(5 + i): which number comes out?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-9": {
+    "practiceCard": "casework-method",
+    "insight": "b + 3c = 11 with at most 10 crates: three cases.",
+    "check": "2520 + 2520 + 90 = 5130.",
+    "diagnostic": {
+      "question": "Which step in writing both equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counts",
+          "task": "Call the numbers of crates a, b, c."
+        },
+        "concept": {
+          "label": "Solve",
+          "task": "Which whole solutions are there?",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "Orders",
+          "task": "How many orders has each?",
+          "card": "multiset-permutations"
+        },
+        "timing": {
+          "label": "Simplify",
+          "task": "Divide by powers of 3."
+        },
+        "carelessness": {
+          "label": "c = 0",
+          "task": "Is b = 11 possible?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count ways by height crate by crate."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-10": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Both limits say AD = 20 root 7, so E is on the line.",
+    "check": "10 + 20 - 5 = 25.",
+    "diagnostic": {
+      "question": "Which step in comparing both limits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "At least",
+          "task": "What does triangle AED say about AD?",
+          "card": "triangle-inequality"
+        },
+        "concept": {
+          "label": "At most",
+          "task": "What does triangle ACD say?",
+          "card": "law-of-sines"
+        },
+        "connect": {
+          "label": "E",
+          "task": "Where must it lie?"
+        },
+        "timing": {
+          "label": "F",
+          "task": "How far is F from D?",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Side",
+          "task": "Is E beyond A or beyond D?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Call the legs c: find the diagonal with AD and c."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-11": {
+    "practiceCard": "restricted-sequences",
+    "insight": "Add AA, or B after A, or BB after B.",
+    "check": "172.",
+    "diagnostic": {
+      "question": "Which step in finding the last step needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ends",
+          "task": "How can a sequence end in A, and in B?",
+          "card": "restricted-sequences"
+        },
+        "concept": {
+          "label": "Rules",
+          "task": "Write the numbers for length n with earlier ones.",
+          "card": "recursive-counting"
+        },
+        "connect": {
+          "label": "Table",
+          "task": "Go up to 14."
+        },
+        "carelessness": {
+          "label": "BB",
+          "task": "May B follow B alone?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all for lengths 1 to 5 and check the rule."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-12": {
+    "practiceCard": "several-rates",
+    "insight": "At 15n km/h: 3750 n/(n + 1) an hour, and the eye can begin with a car.",
+    "check": "n = 1000: 3746.3; n = 10000: 3749.6.",
+    "diagnostic": {
+      "question": "Which step in writing the flow needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Speed",
+          "task": "Which speed is best with n lengths?",
+          "card": "several-rates"
+        },
+        "concept": {
+          "label": "Cars",
+          "task": "How many pass in an hour?",
+          "card": "average-speed"
+        },
+        "connect": {
+          "label": "Limit",
+          "task": "How large can it get?"
+        },
+        "carelessness": {
+          "label": "Whole",
+          "task": "Can 3750 cars be counted?",
+          "card": "bounding-diophantine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the time from one car to the next: 0.96(n + 1)/n seconds."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-13": {
+    "practiceCard": "linear-elimination",
+    "insight": "Two free cubics remain; find their other common point.",
+    "check": "2 · 5/19 - 3 · 16/19 + 2 = 0; 25 + 80 + 256 = 361.",
+    "diagnostic": {
+      "question": "Which step in using the eight points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Axes",
+          "task": "What follows from the points on both axes?",
+          "card": "linear-elimination"
+        },
+        "concept": {
+          "label": "Others",
+          "task": "Use (1, 1), (1, -1), (2, 2)."
+        },
+        "connect": {
+          "label": "Factor",
+          "task": "Write what is left as two factored cubics.",
+          "card": "functional-substitution"
+        },
+        "timing": {
+          "label": "Common",
+          "task": "Where are both 0?"
+        },
+        "carelessness": {
+          "label": "Known",
+          "task": "Which solutions are among the eight?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Look for cubics made of lines through the eight points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-14": {
+    "practiceCard": "triangle-similarity",
+    "insight": "With s = 9/OC: BP^2 = 405 + 162s - 243s^2.",
+    "check": "s = 1/3: 405 + 54 - 27.",
+    "diagnostic": {
+      "question": "Which step in choosing one unknown needs practice?",
+      "choices": {
+        "starting": {
+          "label": "OC",
+          "task": "Call it x. Which triangles are similar?",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "AP",
+          "task": "Write it with x.",
+          "card": "tangent-facts"
+        },
+        "connect": {
+          "label": "BP",
+          "task": "Use triangle BAP.",
+          "card": "law-of-cosines"
+        },
+        "timing": {
+          "label": "Largest",
+          "task": "Where is the quadratic largest?"
+        },
+        "carelessness": {
+          "label": "Angle",
+          "task": "Is the cosine at A negative?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use t as the angle TOB and coordinates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-i-15": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "X meets Y above the point (root 17, root 17).",
+    "check": "root 867 = 29.44; its root is 5.43.",
+    "diagnostic": {
+      "question": "Which step in finding the fold lines needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut",
+          "task": "Which triangle do both cuts make?",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "Fold",
+          "task": "How far is the fold line from the edge?",
+          "card": "special-right-triangles"
+        },
+        "connect": {
+          "label": "Turn",
+          "task": "How far from the fold is the meeting point seen from above?"
+        },
+        "timing": {
+          "label": "Height",
+          "task": "Use the right triangle.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Root",
+          "task": "Square root or fourth root?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the cut's length root 34 and its shadow."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-1": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Pair each with the one two below: twice the sum 1 to 100.",
+    "check": "10100.",
+    "diagnostic": {
+      "question": "Which step in pairing needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pair",
+          "task": "What is 100^2 - 98^2?",
+          "card": "difference-of-squares"
+        },
+        "concept": {
+          "label": "All",
+          "task": "Which numbers are added in the end?"
+        },
+        "connect": {
+          "label": "Sum",
+          "task": "Twice 5050.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "99",
+          "task": "With which one is it paired?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the value of four terms: 8k - 12 with k at the front."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-2": {
+    "practiceCard": "several-rates",
+    "insight": "Breaks 245 and 120; riding times as 3 : 4.",
+    "check": "375 : 500.",
+    "diagnostic": {
+      "question": "Which step in counting the breaks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Breaks",
+          "task": "How many has each before mile 50?"
+        },
+        "concept": {
+          "label": "Riding",
+          "task": "How do their riding times compare?",
+          "card": "several-rates"
+        },
+        "connect": {
+          "label": "Solve",
+          "task": "Same total time.",
+          "card": "time-per-leg"
+        },
+        "carelessness": {
+          "label": "End",
+          "task": "Is there a break at mile 50?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The riding times differ by 125: that is one part of four."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-3": {
+    "practiceCard": "am-gm",
+    "insight": "The sides always add to 27.",
+    "check": "9 · 9 · 9 with 1, 4, 5 cuts.",
+    "diagnostic": {
+      "question": "Which step in seeing what a cut does needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cut",
+          "task": "How does the sum of the sides change?"
+        },
+        "concept": {
+          "label": "Largest",
+          "task": "When is the product largest?",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "Possible",
+          "task": "Can all be 9?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Always cut to lose the least: which side first?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-4": {
+    "practiceCard": "base-conversion",
+    "insight": "2008 in base 3, with each 2 replaced by 3 - 1.",
+    "check": "2187 - 243 + 81 - 27 + 9 + 1.",
+    "diagnostic": {
+      "question": "Which step in writing it in base 3 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Base 3",
+          "task": "Write 2008.",
+          "card": "base-conversion"
+        },
+        "concept": {
+          "label": "Twos",
+          "task": "How can you replace a 2?"
+        },
+        "connect": {
+          "label": "Sum",
+          "task": "Add the exponents 7, 5, 4, 3, 2, 0."
+        },
+        "carelessness": {
+          "label": "Carry",
+          "task": "What if the next digit becomes 3?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take the nearest power of 3 each time."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-5": {
+    "practiceCard": "extend-sides-to-meet",
+    "insight": "37 and 53 make a right angle at E.",
+    "check": "1004 - 500.",
+    "diagnostic": {
+      "question": "Which step in extending the legs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "E",
+          "task": "How large is the angle there?",
+          "card": "extend-sides-to-meet"
+        },
+        "concept": {
+          "label": "Halves",
+          "task": "How far are M and N from E?",
+          "card": "median-to-hypotenuse"
+        },
+        "connect": {
+          "label": "Line",
+          "task": "Are E, M, N on one line?"
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "1008 or its half?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Move both legs to M: which triangle has base 1008?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-6": {
+    "practiceCard": "telescoping",
+    "insight": "The quotients of neighbors grow by 1.",
+    "check": "a: 1, 1, 2, 6, 24; b: 1, 3, 12, 60.",
+    "diagnostic": {
+      "question": "Which step in finding the first terms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First",
+          "task": "Compute four terms of both."
+        },
+        "concept": {
+          "label": "Quotient",
+          "task": "How does the quotient change?",
+          "card": "telescoping"
+        },
+        "connect": {
+          "label": "Ratio",
+          "task": "Write both with factorials."
+        },
+        "carelessness": {
+          "label": "Start",
+          "task": "Which quotient starts b?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "b_n/a_n: 1, 3, 6, 10. Which numbers are they?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-7": {
+    "practiceCard": "vietas-general",
+    "insight": "The sum of the zeros is 0: it is -3rst.",
+    "check": "3 · 251.",
+    "diagnostic": {
+      "question": "Which step in using the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sum",
+          "task": "What is r + s + t?",
+          "card": "vietas-general"
+        },
+        "concept": {
+          "label": "Replace",
+          "task": "What is r + s then?"
+        },
+        "connect": {
+          "label": "Cubes",
+          "task": "Which rule holds when the sum is 0?",
+          "card": "sum-zero-identities"
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "How many minus signs are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the equation: 8r^3 = -1001r - 2008."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-8": {
+    "practiceCard": "product-sum",
+    "insight": "It is sin(n(n + 1)a): 1004 must divide n(n + 1).",
+    "check": "251 · 252 = 1004 · 63.",
+    "diagnostic": {
+      "question": "Which step in using the product rule needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Product",
+          "task": "Write each term as a difference of sines.",
+          "card": "product-sum"
+        },
+        "concept": {
+          "label": "Sum",
+          "task": "What is left?",
+          "card": "telescoping"
+        },
+        "connect": {
+          "label": "Whole",
+          "task": "When is a sine whole?"
+        },
+        "timing": {
+          "label": "Least",
+          "task": "Which n works for 251 and 4?"
+        },
+        "carelessness": {
+          "label": "Steps",
+          "task": "Multiples of pi or of pi/2?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check n = 1 and n = 2 of the closed form."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-9": {
+    "practiceCard": "complex-bash",
+    "insight": "150 leaves 6 by 8; eight moves bring it back.",
+    "check": "7.07 + 5 + 7.07.",
+    "diagnostic": {
+      "question": "Which step in finding the repetition needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Move",
+          "task": "Write a move with complex numbers.",
+          "card": "complex-bash"
+        },
+        "concept": {
+          "label": "Repeat",
+          "task": "After how many moves is it back?"
+        },
+        "connect": {
+          "label": "Six",
+          "task": "Do the last six moves.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Order",
+          "task": "First turn, then shift?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the fixed point and turn around it by 270 degrees."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-11": {
+    "practiceCard": "half-angle",
+    "insight": "Parts of BC: 64/3, 8 root q and 4q/3.",
+    "check": "q = 8.504: 21.33 + 23.33 + 11.34 = 56.",
+    "diagnostic": {
+      "question": "Which step in finding the touching points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angle",
+          "task": "What is the tangent of half of C?",
+          "card": "half-angle"
+        },
+        "concept": {
+          "label": "P",
+          "task": "How far from C does it touch BC?"
+        },
+        "connect": {
+          "label": "Between",
+          "task": "How far apart are both touching points?",
+          "card": "common-tangent-lengths"
+        },
+        "timing": {
+          "label": "Solve",
+          "task": "Put w = root q."
+        },
+        "carelessness": {
+          "label": "Root",
+          "task": "Which sign does root 35 get?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the height 96 first and the sines. [pythagorean-theorem]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-12": {
+    "practiceCard": "non-adjacent-selection",
+    "insight": "An eleventh blue one divides both poles.",
+    "check": "220 · 11 - 110.",
+    "diagnostic": {
+      "question": "Which step in adding a divider needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Divider",
+          "task": "What can stand between the poles?",
+          "card": "non-adjacent-selection"
+        },
+        "concept": {
+          "label": "Gaps",
+          "task": "How many ways for the green ones?"
+        },
+        "connect": {
+          "label": "Which",
+          "task": "Which blue one is the divider?"
+        },
+        "timing": {
+          "label": "Empty",
+          "task": "When is a pole empty?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Across",
+          "task": "May green flags be on both sides of the divider?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count by the number of blue flags on the first pole."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-13": {
+    "practiceCard": "inversion-properties",
+    "insight": "Six unit circles around 0, their union.",
+    "check": "6.283 + 5.196 = 11.48.",
+    "diagnostic": {
+      "question": "Which step in turning one line needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Side",
+          "task": "What does 1/z make of the line at 1/2?",
+          "card": "inversion-properties"
+        },
+        "concept": {
+          "label": "Outside",
+          "task": "Which region belongs to it?",
+          "card": "complex-basics"
+        },
+        "connect": {
+          "label": "Union",
+          "task": "Draw the six circles. Which wedge repeats?"
+        },
+        "timing": {
+          "label": "Wedge",
+          "task": "Triangle plus segment.",
+          "card": "circular-segment"
+        },
+        "carelessness": {
+          "label": "Six or twelve",
+          "task": "How many equal parts are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the corners at distance root 3: a hexagon and six segments."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-14": {
+    "practiceCard": "trivial-inequality",
+    "insight": "x is at most a/2, so b^2 is at least 3/4 a^2.",
+    "check": "a = 1, x = 1/2, y = 0: 1 = 3/4 + 1/4.",
+    "diagnostic": {
+      "question": "Which step in expanding the third needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Expand",
+          "task": "What is left when you compare?",
+          "card": "trivial-inequality"
+        },
+        "concept": {
+          "label": "Limit",
+          "task": "How large can x be?"
+        },
+        "connect": {
+          "label": "Ratio",
+          "task": "What does this say about b?"
+        },
+        "carelessness": {
+          "label": "y = 0",
+          "task": "Is it allowed?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "It is an equilateral triangle in a rectangle: how long can the rectangle be?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-aime-ii-15": {
+    "practiceCard": "difference-of-squares",
+    "insight": "2n - 1 is a square a^2, and a^2 + 80 is one too.",
+    "check": "361 + 80 = 441.",
+    "diagnostic": {
+      "question": "Which step in writing the cubes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cubes",
+          "task": "Write n^2 with m.",
+          "card": "difference-of-squares"
+        },
+        "concept": {
+          "label": "Factors",
+          "task": "What do 2n - 1 and 2n + 1 multiply to?"
+        },
+        "connect": {
+          "label": "Which",
+          "task": "Why is 2n - 1 the square?",
+          "card": "squares-mod-small"
+        },
+        "timing": {
+          "label": "Pairs",
+          "task": "Which pairs give 80?",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Largest",
+          "task": "Did you take both pairs?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List n: 1, 13, 181. Which one fits the second condition?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-amc-8-1": {
+    "practiceCard": "averages-to-totals",
+    "insight": "60 hours are needed.",
+    "check": "48 + 12.",
+    "diagnostic": {
+      "question": "Which step in finding the total needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Goal",
+          "task": "How many hours in all?",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "So far",
+          "task": "Add five weeks."
+        },
+        "carelessness": {
+          "label": "10",
+          "task": "Is the last week 10?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the differences from 10: -2, 1, -3, 2, 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-amc-8-2": {
+    "practiceCard": "reading-graphs",
+    "insight": "250 to 100.",
+    "check": "2.5.",
+    "diagnostic": {
+      "question": "Which step in reading both bars needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Read",
+          "task": "How many for each?",
+          "card": "reading-graphs"
+        },
+        "concept": {
+          "label": "Ratio",
+          "task": "Divide."
+        },
+        "carelessness": {
+          "label": "Order",
+          "task": "Which comes first?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is it more than 2?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-amc-8-3": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "250 = 2 · 5^3.",
+    "check": "2 + 5.",
+    "diagnostic": {
+      "question": "Which step in factoring needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factor",
+          "task": "Write 250 with primes.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "concept": {
+          "label": "Two",
+          "task": "Which different primes occur?"
+        },
+        "carelessness": {
+          "label": "5 twice",
+          "task": "Does 5 count twice?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Is 250 divisible by 3?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-amc-8-4": {
+    "practiceCard": "constructive-counting",
+    "insight": "6 in, 5 out.",
+    "check": "30.",
+    "diagnostic": {
+      "question": "Which step in counting the ways in needs practice?",
+      "choices": {
+        "starting": {
+          "label": "In",
+          "task": "How many choices?"
+        },
+        "concept": {
+          "label": "Out",
+          "task": "How many are left?",
+          "card": "constructive-counting"
+        },
+        "carelessness": {
+          "label": "Order",
+          "task": "Does the direction matter?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "All 36 pairs minus the same window."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-amc-8-5": {
+    "insight": "400 are missing, 16 a week.",
+    "check": "25 · 16.",
+    "diagnostic": {
+      "question": "Which step in adding the gifts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Gifts",
+          "task": "How much does he get?"
+        },
+        "concept": {
+          "label": "Weeks",
+          "task": "Divide the rest."
+        },
+        "carelessness": {
+          "label": "500",
+          "task": "Did you subtract the gifts?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How much does he earn in 5 weeks?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-amc-8-6": {
+    "practiceCard": "percent-change",
+    "insight": "34 of 41.",
+    "check": "41 · 0.8 = 32.8.",
+    "diagnostic": {
+      "question": "Which step in finding the drop needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drop",
+          "task": "How many cents less?",
+          "card": "percent-change"
+        },
+        "concept": {
+          "label": "Part",
+          "task": "Divide by the old price."
+        },
+        "carelessness": {
+          "label": "Base",
+          "task": "41 or 7?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What is left is about a sixth."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-amc-8-7": {
+    "practiceCard": "averages-to-totals",
+    "insight": "150 - 18 = 132 for four.",
+    "check": "4 · 33.",
+    "diagnostic": {
+      "question": "Which step in finding the total needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Total",
+          "task": "How many years together?",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "Leave",
+          "task": "Take 18 away."
+        },
+        "carelessness": {
+          "label": "Four",
+          "task": "Divide by 4 or 5?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The leaver was 12 below the average: share 12 by four."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
