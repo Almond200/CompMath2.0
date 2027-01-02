@@ -267,7 +267,7 @@ tools/check-problems.sh        the thirteen quick checks for problem data, and t
 tools/import-live-ratings.py   takes LIVE's ratings for AMC, AIME and AHSME problems
 tools/hmmt-results.py          rates HMMT problems from the official solve counts
 tools/pumac-results.py         the same for PUMaC, 2015 to 2025 (--undo puts the old ratings back)
-tools/published-results.py    rates the papers that published the percent of right answers (AMC 2009 to 2011)
+tools/published-results.py    rates the papers that published percents or counts (AMC 2009 to 2011, Pascal/Cayley/Fermat from 2015, SMT 2012)
 tools/rescale-ratings.py       the one-time move of ten contests' estimates to the AMC scale (--undo puts them back)
 tools/fetch-live-statements.py fetches AMC and AIME statements and figures (with choice_layout.py and manual_statements.py)
 tools/fetch-answer-keys.py     imports the AMC and AIME answer keys, after matching the statements

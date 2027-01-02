@@ -15,10 +15,11 @@ its share is taken as the share of pure guesses on each choice:
 
     p = right - least popular wrong,    rating = a + b * ln((1 - p) / p),  rounded to the nearest 10
 
-with constants a and b of each paper. DIFFICULTY-RATINGS.md, "Contests with percent correct", says where they
+with constants a and b of each paper. Where the number of solvers was published instead ("solved"), nothing is taken
+off, and (1 - p) / p is (n - s + 1/2) / (s + 1/2) for s solvers among n students. DIFFICULTY-RATINGS.md, "Contests with percent correct", says where they
 come from. When the right answer was chosen hardly more than the average wrong one (less than 2 percent of the
 students more), the result only says "at least this hard": the rating goes up to that limit (p at least 0.02) but
-never down. A problem on two or three papers of the same day gets the average of what those papers give.
+never down. A share above 0.98 counts as 0.98, since the few others mostly slipped. A problem on two or three papers of the same day gets the average of what those papers give.
 """
 import json, math, re, sys
 from pathlib import Path
@@ -29,14 +30,17 @@ MANUAL = ROOT / 'tools/data/manual-difficulty-ratings.json'
 APP = ROOT / 'js/data/problems/difficulty-ratings.js'
 ALIASES = ROOT / 'js/data/problems/problem-aliases.json'
 REGISTER = ROOT / 'tools/data/diagnostic-reviews.json'
-LEAST, HARD = 0.02, 2
+LEAST, MOST, HARD = 0.02, 0.98, 2
 
 slug = lambda ref: re.sub(r'-problem-(?=\d+$)', '-', re.sub(r'[^a-z0-9]+', '-', ref.lower()).strip('-'))
 list_of = lambda xs: xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
 
 
 def one(paper, i):
-    """What one paper says about its question i: (rating before rounding, only a lower limit?, percent right)."""
+    """What one paper says about its question i: (rating before rounding, only a lower limit?, the result in words)."""
+    if 'solved' in paper:    # a count of solvers, for answers written out
+        n, s = paper['students'], paper['solved'][i]
+        return paper['a'] + paper['b'] * math.log((n - s + 0.5) / (s + 0.5)), False, f"solved by {s} of the {n} students on"
     right, guess = paper['right'][i], paper['guess'][i]
     if guess is None:      # a number had to be written, so nothing was guessed
         p, limit = right / 100, False
@@ -44,24 +48,24 @@ def one(paper, i):
         limit = right - (100 - right - paper['blank'][i]) / 4 < HARD
         p = (right - guess) / 100
         p = max(p, LEAST) if limit else p
-    return paper['a'] + paper['b'] * math.log((1 - p) / p), limit, right
+    p = min(p, MOST)
+    return paper['a'] + paper['b'] * math.log((1 - p) / p), limit, f'answered right by {right:g}% on'
 
 
 def targets(data, app_ratings, canon):
     """{main slug: (rating, reason, [refs on the papers])} from the papers; old ratings count only for lower limits."""
     found = {}
     for name, paper in data['papers'].items():
-        for i in range(len(paper['right'])):
+        for i in range(len(paper.get('right') or paper['solved'])):
             ref = f'{name}, Problem {i + 1}'
-            if paper['right'][i] is None:
+            if 'right' in paper and paper['right'][i] is None:
                 continue
             found.setdefault(canon.get(slug(ref), slug(ref)), []).append((name, ref) + one(paper, i))
     out = {}
     for main, rows in found.items():
         exact = [r for r in rows if not r[3]] or rows
         value = sum(r[2] for r in exact) / len(exact)
-        said = list_of([f"{r[4]:g}% on the {r[0]}" for r in rows])
-        reason = f'Official results: answered right by {said}.'
+        reason = 'Official results: ' + list_of([f'{r[4]} the {r[0]}' for r in rows]) + '.'
         if exact[0][3]:
             value = max(value, app_ratings[main])
             reason += ' Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher.'

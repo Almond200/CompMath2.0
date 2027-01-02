@@ -17,7 +17,6 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | Ratings from published results, every contest that has them (PLAN.md, "The ratings") | `claude/official-ratings` | 2027-01-02 | Running: PUMaC and AMC done; Pascal, Cayley and Fermat next |
 
 What is open but not being worked on is in [PLAN.md](PLAN.md), "What is left".
 
@@ -27,6 +26,7 @@ This month's work. Earlier work, and the earlier arrangements between Claude and
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Ratings from published results, every contest that has them: PUMaC, AMC, Pascal, Cayley, Fermat, SMT 2012 (PLAN.md, "The ratings") | CHANGELOG | 2027-01-02 |
 | Claude | PUMaC Division A, 2016 to 2018, rated from the official solve counts (PLAN.md, "The ratings") | CHANGELOG | 2027-01-01 |
 | Claude | 14 corrected problems from BmMT, MBMT, Lehigh and UMD compared with the official papers; two MBMT solutions still to read | CHANGELOG | 2027-01-01 |
 | Claude | The status files checked against the app: PLAN, README, this file, the changelog, the audits and the curriculum's page | CHANGELOG | 2027-01-01 |
