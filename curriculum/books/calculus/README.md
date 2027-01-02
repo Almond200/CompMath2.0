@@ -1,0 +1,23 @@
+<!-- nav --> [Curriculum](../../README.md) · [Tracker](../../TRACKER.md)
+
+# Calculus — Derivatives and Areas for Contest Problems
+
+**TEXTBOOK K1 · 1 teaching chapters · one volume**
+
+**Volume direction.** Teach a strong contest student who has never seen calculus the parts of it that solve ordinary contest problems: derivatives first, areas and series after them. The book is arranged by what calculus does in a problem (tangency, counting solutions, sums over roots, extreme values, estimates, averages, sums), not by the order of a school course.
+
+**Entry prerequisites.** Algebra II, and from Algebra III the chapters on polynomials and inequalities where a chapter names them. Binomial coefficients, lines and circles in the plane, and basic probability. No calculus.
+
+**Expected mastery.** See when a derivative or an area shortens a contest problem, carry it out exactly, check the ends and the other cases, and say when an algebraic method is faster.
+
+**Instructional approach.** A new tool appears as an answer to a question the reader can already ask. The derivative starts as a coefficient that can be multiplied out, and the word limit waits until Chapter 5, where it is first needed. Contest tools are used without teaching them again.
+
+**Architecture approved by the owner on 2027-01-02 (CR-21).** The other twelve books do not teach calculus and do not depend on this one. A problem that another book has may appear here too when calculus solves it in another way.
+
+## Chapter contents
+
+Basis says where the chapter's plan came from; *Proposed* means that no supplied lesson covers it.
+
+| **Chapter** | **Focus** | **Basis** |
+|---|---|---|
+| [K1.1](../../books/calculus/K1.01-the-derivative-of-a-polynomial.md) | The Derivative of a Polynomial | Proposed |

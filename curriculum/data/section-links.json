@@ -814,5 +814,11 @@
   "C3.11.1": {"cards":[],"topics":[],"needs":["C3.7.2","C3.9.1"],"needCards":["necklace-formula","conditional-probability","burnsides-lemma"]},
   "C3.11.2": {"cards":[],"topics":[],"needs":["C3.5.3","C3.5.5","C3.7.2"],"needCards":["transfer-matrix-method","burnsides-lemma","necklace-formula"]},
   "C3.11.3": {"cards":[],"topics":[],"needs":["C3.8.2","C3.2.1"],"needCards":["halls-marriage","inclusion-exclusion"]},
-  "C3.11.4": {"cards":[],"topics":[],"needs":["C3.11.1","C3.11.2","C3.11.3"],"needCards":["burnsides-lemma","indicator-variables","transfer-matrix-method","casework-method"]}
+  "C3.11.4": {"cards":[],"topics":[],"needs":["C3.11.1","C3.11.2","C3.11.3"],"needCards":["burnsides-lemma","indicator-variables","transfer-matrix-method","casework-method"]},
+  "K1.1.1": {"cards":[],"topics":["alg.fn.graph"],"needs":["C1.4.2","G1.8.2"],"needCards":["binomial-theorem"]},
+  "K1.1.2": {"cards":["derivative-rules"],"topics":["alg.poly.construct.coeff"],"needs":["K1.1.1"],"needCards":["binomial-theorem"]},
+  "K1.1.3": {"cards":["derivative-rules"],"topics":["alg.fn.graph.rational"],"needs":["K1.1.2"],"needCards":["difference-of-squares"]},
+  "K1.1.4": {"cards":["derivative-rules"],"topics":["geo.coord.line.slope","alg.poly.quad.disc"],"needs":["K1.1.2","A1.5.3"],"needCards":["vietas-quadratic"]},
+  "K1.1.5": {"cards":["polynomial-crt"],"topics":["alg.poly.remainder.thm","alg.poly.remainder"],"needs":["K1.1.2","A1.10.2"],"needCards":["factor-remainder-theorem","polynomial-division"]},
+  "K1.1.6": {"cards":["derivative-rules"],"topics":["alg.poly.construct.coeff"],"needs":["K1.1.2","K1.1.5"],"needCards":["binomial-theorem","hockey-stick"]}
 }

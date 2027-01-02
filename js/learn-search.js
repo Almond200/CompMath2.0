@@ -30,14 +30,15 @@ window.AppLearnSearch = function (app) {
   function textbookShelfHtml() {
     return `<section class="sh-section" id="learn-books">
         <h3>Textbooks</h3>
-        <p class="learn-note">Four subjects, each in three volumes. Volume I starts from the basics and fits the AMC 8 and the first half of the AMC 10. Volume II goes deeper, for the AMC 10 and 12 and the first AIME problems. Volume III takes on the AIME and harder contests. Open a book to see its chapters and sections.</p>
+        <p class="learn-note">Four subjects, each in three volumes. Volume I starts from the basics and fits the AMC 8 and the first half of the AMC 10. Volume II goes deeper, for the AMC 10 and 12 and the first AIME problems. Volume III takes on the AIME and harder contests. <a href="#/learn/calculus">Calculus</a> is one book for later: it starts from nothing and shows what slopes and areas can do in contest problems. Open a book to see its chapters and sections.</p>
         <p class="learn-note">New to contests? Start with <a href="${Textbooks.contentsHash(TEXTBOOKS[0])}">${escapeAttr(TEXTBOOKS[0].title)}</a>. Its first two chapters prepare you for the other Volume I books.</p>
         ${Textbooks.shelfHtml()}
         <button type="button" class="show-more-btn bk-more" id="bk-more" hidden></button>
       </section>`;
   }
   // Past two rows of books the rest fold behind a button (owner, 2026-10-31 and 2026-12-23). The rows are
-  // counted from where the tiles sit, so the cut follows the screen: a wide page shows all twelve.
+  // counted from where the tiles sit, so the cut follows the screen. One book
+  // alone in the third row stays, so a wide page shows all thirteen.
   let showAllBooks = false, shelfFit = null;
   function wireShelfMore(root) {
     const grid = root.querySelector("#learn-books .bk-shelf-m"), btn = root.querySelector("#bk-more");
@@ -49,6 +50,7 @@ window.AppLearnSearch = function (app) {
       tiles.forEach(t => { t.hidden = false; });
       const tops = [...new Set(tiles.map(t => t.offsetTop))].sort((a, b) => a - b);
       const extra = tops.length > 2 ? tiles.filter(t => t.offsetTop > tops[1]) : [];
+      if (extra.length === 1) extra.pop();
       btn.hidden = !extra.length;
       extra.forEach(t => { t.hidden = !showAllBooks; });
       btn.setAttribute("aria-expanded", String(showAllBooks));
@@ -452,7 +454,7 @@ window.AppLearnSearch = function (app) {
   // query says "lesson", "section" or "chapter"; otherwise at most three stand among the
   // cards (renderSearchResults orders them). A number ("A1.2.3", "A1.2", "geometry 2 lesson 4.1") finds
   // that lesson or chapter.
-  const SECTION_CODE = /^\s*[agnc][123]\.\d+(?:\.\d+)?\s*$/i;
+  const SECTION_CODE = /^\s*(?:[agnc][123]|k1)\.\d+(?:\.\d+)?\s*$/i;
   let lessonRows = null, lessonData = null;
   function lessonIndex() {
     if (lessonRows && lessonData === (window.MATH_LESSON_INDEX || null)) return lessonRows;
@@ -481,6 +483,8 @@ window.AppLearnSearch = function (app) {
     const rows = lessonIndex(), find = code => rows.filter(r => r.code.toLowerCase() === code.toLowerCase()).map(r => ({ x: r.x }));
     if (SECTION_CODE.test(q)) return find(q.trim());
     const m = q.toLowerCase().match(/^\s*(algebra|geometry|number theory|combinatorics|counting)(?: (?:and|&) probability)?\s+(iii|ii|i|[123])\s*,?\s*(?:lesson|section|chapter|ch\.?)\s*(\d+(?:\.\d+)?)\s*$/);
+    const one = q.toLowerCase().match(/^\s*calculus\s*,?\s*(?:lesson|section|chapter|ch\.?)\s*(\d+(?:\.\d+)?)\s*$/);
+    if (one) return find(`k1.${one[1]}`);
     return m ? find(`${m[1][0]}${{ i: 1, ii: 2, iii: 3 }[m[2]] || m[2]}.${m[3]}`) : null;
   }
   function lessonMatches(q, cards, ask) {
@@ -540,10 +544,11 @@ window.AppLearnSearch = function (app) {
     return ids.filter(id => app.TOPIC_NODES.has(id) && (!app.problemsReady || app.topicProblems(id).length)).slice(0, ask ? 3 : 1).map(id => app.TOPIC_NODES.get(id));
   }
   // A textbook named by its subject and volume ("Algebra II", "geometry 1", "number theory volume 3"),
-  // or by its subject with the word book ("combinatorics textbook"), is a result of its own.
+  // or by its subject with the word book ("combinatorics textbook"), is a result of its own. So is "calculus", a book of one volume.
   function bookMatches(q) {
     const words = String(q).toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
     const plain = words.replace(/\b(?:the|textbooks?|books?|volumes?|vol)\b/g, " ").replace(/\s+/g, " ").trim();
+    if (plain === "calculus") return TEXTBOOKS.filter(b => b.id === plain);
     const m = plain.match(/^(algebra|geometry|number theory|(?:combinatorics|counting)(?: and probability)?)(?: (1|2|3|i|ii|iii))?$/);
     if (!m || !m[2] && plain === words) return [];
     const subject = m[1].replace(" theory", "-theory").replace(/^(?:combinatorics|counting).*/, "combinatorics");

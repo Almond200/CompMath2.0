@@ -27,9 +27,9 @@ const topics = new Set(w.MATH_TOPIC_TREE.map(row => row[0]));
 ['algebra', 'geometry', 'counting', 'number-theory', 'patterns', 'new-cards'].forEach(name => load(`js/data/${name}.js`));
 const cardIds = new Set(w.MATH_SECTIONS.flatMap(s => s.subsections.flatMap(sub => (sub.formulas || []).map(f => f.id))));
 // Reading order inside a book, and a book's volume: a section needs only what comes before it in its
-// own book, or a section of another book of the same or an earlier volume.
+// own book, or a section of another book of the same or an earlier volume. Calculus comes after every volume.
 const place = new Map();
-for (const book of shelf.books) book.chapters.forEach((chapter, i) => chapter.sections.forEach((section, j) => place.set(section.id, { book: book.id, volume: +book.id.slice(-1), at: i * 100 + j, optional: /\(Optional\)$/.test(section.title) })));
+for (const book of shelf.books) book.chapters.forEach((chapter, i) => chapter.sections.forEach((section, j) => place.set(section.id, { book: book.id, volume: book.prefix[0] === 'K' ? 4 : +book.prefix[1], at: i * 100 + j, optional: /\(Optional\)$/.test(section.title) })));
 
 // The first plain paragraph: no heading, figure, statement block or displayed formula.
 function leadOf(body) {

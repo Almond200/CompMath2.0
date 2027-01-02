@@ -4,11 +4,12 @@
    page, numbered statements, a checkpoint's faint rule and answer row, the choices of a conceptual
    checkpoint, an example's given problem, tables, and the figures. */
 
-/* The four subjects' colours. */
+/* The four subjects' colours, and the book Calculus. */
 .cp-root.cp-algebra { --bk-a: #e0566a; --bk-b: #8f1f33; }
 .cp-root.cp-number-theory { --bk-a: #d6a021; --bk-b: #7a5508; --bk-button-mix: 30%; }
 .cp-root.cp-combinatorics { --bk-a: #2f9e8f; --bk-b: #145249; --bk-button-mix: 60%; }
 .cp-root.cp-geometry { --bk-a: #6c6fd8; --bk-b: #2f3187; }
+.cp-root.cp-calculus { --bk-a: #3f95d6; --bk-b: #124a78; }
 .cp-root { --cp-second: #c8711f; }
 :root[data-theme="dark"] .cp-root { --cp-second: #f0a35e; }
 
@@ -197,11 +198,12 @@ span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical
 .cp-missing { color: var(--danger); }
 
 /* Covers (owner, 2026-12-05): css/styles.css's .bk-cover in each subject's colours,
-   lighter for Volume I and darker for Volume III. */
+   lighter for Volume I and darker for Volume III; Calculus is one volume in its own blue. */
 .bk-cover.cp-bk-algebra { --bk-a: #e0566a; --bk-b: #8f1f33; }
 .bk-cover.cp-bk-number-theory { --bk-a: #d6a021; --bk-b: #7a5508; }
 .bk-cover.cp-bk-combinatorics { --bk-a: #2f9e8f; --bk-b: #145249; }
 .bk-cover.cp-bk-geometry { --bk-a: #6c6fd8; --bk-b: #2f3187; }
+.bk-cover.cp-bk-calculus { --bk-a: #3f95d6; --bk-b: #124a78; }
 .bk-cover.cp-bkv1 { background: linear-gradient(155deg, color-mix(in srgb, var(--bk-a) 86%, #fff), color-mix(in srgb, var(--bk-a) 62%, var(--bk-b))); }
 .bk-cover.cp-bkv3 { background: linear-gradient(155deg, color-mix(in srgb, var(--bk-a) 45%, var(--bk-b)), color-mix(in srgb, var(--bk-b) 72%, #000)); }
 .cp-shelf-grid { margin: 8px 0 26px; }

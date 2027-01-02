@@ -126,7 +126,7 @@
       }
       // A chapter has no cards or text of its own, so a title that names the query says it all. Of two
       // lessons that answer equally well, the one in the earlier volume comes first, and a required one.
-      const own = e.chapter ? (lex.score >= 1.05 ? 0.7 : lex.score >= 0.68 ? 0.38 : 0) : 0, late = 0.04 * (+e.code[1] - 1) + (e.optional ? 0.08 : 0);
+      const own = e.chapter ? (lex.score >= 1.05 ? 0.7 : lex.score >= 0.68 ? 0.38 : 0) : 0, late = 0.04 * (e.code[0] === "K" ? 3 : +e.code[1] - 1) + (e.optional ? 0.08 : 0);
       const score = lex.score - (lex.score || card || sim ? late : 0) + own + (opts.sure ? 0.35 : 0.3) * card + 0.6 * Math.max(0, sim - 0.25);
       return { x: e.x, chapter: e.chapter, code: e.code, score, lex: lex.score, card, sim, cardId: lex.why && lex.why !== "term" && lex.score >= 0.3 ? lex.why : name };
     }).filter(r => r.score > 0).sort((a, b) => b.score - a.score || (a.code < b.code ? -1 : 1));

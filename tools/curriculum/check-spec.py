@@ -4,7 +4,7 @@
 Reads the chapter files under curriculum/books/ as they now stand (they are edited under change
 control; tools/curriculum/build-curriculum.py only verifies the original import). Checks:
 
-  * 12 books, 139 chapters, 821 concept sections (CR-10, CR-11, CR-13 and CR-20); file names match chapter IDs; sections are
+  * 13 books, 148 chapters, 867 concept sections (CR-10, CR-11, CR-13, CR-20 and CR-21); file names match chapter IDs; sections are
     numbered 1, 2, 3, ... within each chapter;
   * every "Next in this volume" link points to the following chapter's file;
   * every curriculum ID cited in the books, spec, packets and authoring standard exists
@@ -15,7 +15,8 @@ control; tools/curriculum/build-curriculum.py only verifies the original import)
     its placement is a section of the packet's chapter or "forward → <existing ID>", and no
     canonical problem identity is placed twice across all packets (AMC 10/12 twins via
     js/data/problems/problem-aliases.json; other twins declared in the packet as
-    "Twin `slug` is not placed again");
+    "Twin `slug` is not placed again"). Calculus (K1) is checked by itself: it may solve again a
+    problem of another book;
   * curriculum/data/index.json matches the chapter files (rewrite it with --write).
 
 usage: python3 tools/curriculum/check-spec.py [--write]
@@ -26,7 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 CUR = ROOT / "curriculum"
 P = ROOT / "js" / "data" / "problems"
-ID = re.compile(r"(?<![\w.])([AGNC][1-3])\.(\d{1,2})(?:\.(\d{1,2}))?(?![\d])")
+ID = re.compile(r"(?<![\w.])([AGNC][1-3]|K1)\.(\d{1,2})(?:\.(\d{1,2}))?(?![\d])")
 STAGES = {"S0", "S1", "S2", "S3", "S4", "S5", "S6", "S7", "Deferred"}
 errors = []
 def err(m): errors.append(m)
@@ -40,12 +41,12 @@ for bdir in sorted((CUR / "books").iterdir()):
     for f in sorted(bdir.glob("*.md")):
         if f.name == "README.md": continue
         t = f.read_text(encoding="utf-8")
-        h = re.search(r"^## ((?:A|G|N|C)[1-3]\.\d+) — (.+)$", t, re.M)
+        h = re.search(r"^## ((?:[AGNC][1-3]|K1)\.\d+) — (.+)$", t, re.M)
         if not h: err(f"{f}: no chapter heading"); continue
         cid, title = h.group(1), h.group(2)
         want = f"{cid.split('.')[0]}.{int(cid.split('.')[1]):02d}-"
         if not f.name.startswith(want): err(f"{f.name}: file name does not match {cid}")
-        secs = [{"id": s.group(1), "title": s.group(2)} for s in re.finditer(r"^### ((?:A|G|N|C)[1-3]\.\d+\.\d+) (.+)$", t, re.M)]
+        secs = [{"id": s.group(1), "title": s.group(2)} for s in re.finditer(r"^### ((?:[AGNC][1-3]|K1)\.\d+\.\d+) (.+)$", t, re.M)]
         for i, s in enumerate(secs, 1):
             if s["id"] != f"{cid}.{i}": err(f"{cid}: section {i} is numbered {s['id']}")
         label = next((l.strip("*") for l in t.split("\n")[3:8] if l.startswith("**") and ("CHAPTER" in l or "ANCHOR" in l)), "")
@@ -58,14 +59,15 @@ for bdir in sorted((CUR / "books").iterdir()):
     chapters.sort(key=lambda c: int(c["id"].split(".")[1]))
     books.append({"prefix": chapters[0]["id"].split(".")[0] if chapters else "?", "id": bdir.name, "title": m.group(1) if m else bdir.name,
                   "file": f"curriculum/books/{bdir.name}/README.md", "chapters": chapters})
-order = {"A": 0, "G": 1, "N": 2, "C": 3}
+order = {"A": 0, "G": 1, "N": 2, "C": 3, "K": 4}
 books.sort(key=lambda b: (order[b["prefix"][0]], b["prefix"]))
 nb, nc, ns = len(books), sum(len(b["chapters"]) for b in books), sum(len(c["sections"]) for b in books for c in b["chapters"])
 # CR-10 (2026-12-12) added C2.6 States and Transitions: 137 chapters and 797 sections.
 # CR-11 splits G3.7, adds optimization and expands G3 by 26 sections overall.
 # CR-13 removes six standalone sections from Volume I, retaining all chapter IDs.
 # CR-20 (2026-12-24) adds C1.10.5, C2.4.7, N1.7.6 and N3.9.6.
-for k, v, want in (("books", nb, 12), ("chapters", nc, 139), ("sections", ns, 821)):
+# CR-21 (2027-01-02) adds Calculus, 9 chapters and 46 sections.
+for k, v, want in (("books", nb, 13), ("chapters", nc, 148), ("sections", ns, 867)):
     if v != want: err(f"{k}: {v}, expected {want}")
 chap = {c["id"]: c for b in books for c in b["chapters"]}
 sect = {s["id"] for c in chap.values() for s in c["sections"]}
@@ -96,7 +98,7 @@ for f in scan:
 
 # ---------- tracker ----------
 tracker = (CUR / "TRACKER.md").read_text(encoding="utf-8")
-rows = {m.group(1): m.group(2).strip() for m in re.finditer(r"^\| \[((?:A|G|N|C)[1-3]\.\d+)\]\([^)]*\) \|[^|]*\|[^|]*\|[^|]*\| ([^|]+) \|", tracker, re.M)}
+rows = {m.group(1): m.group(2).strip() for m in re.finditer(r"^\| \[((?:[AGNC][1-3]|K1)\.\d+)\]\([^)]*\) \|[^|]*\|[^|]*\|[^|]*\| ([^|]+) \|", tracker, re.M)}
 for cid, c in chap.items():
     if cid not in rows: err(f"TRACKER.md: no row for {cid}")
     elif rows[cid].split(" ")[0] not in STAGES: err(f"TRACKER.md: {cid} has unknown stage {rows[cid]!r}")
@@ -140,7 +142,7 @@ for pk in sorted((CUR / "packets").glob("*.md")):
             for x in tw + [s]: forwards.setdefault(canon(x), []).append((pk.name, rid, place.split("→")[-1].strip()))
         else:
             for x in tw + [s]:
-                k = canon(x)
+                k = ("calculus " if cid.startswith("K1") else "") + canon(x)
                 if k in placed and placed[k] != (pk.name, rid): err(f"{pk.name} {rid}: {x} is already placed as {placed[k]}")
                 placed[k] = (pk.name, rid)
         if place.startswith("forward"):

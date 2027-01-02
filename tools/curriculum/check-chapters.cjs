@@ -81,7 +81,7 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
   for (const id of have) if (!optional.has(id)) cites(id, data.sections[id].body);
   for (const [id, it] of Object.entries(data.items || {})) if (!optional.has(home[id])) {
     cites(id, [it.q, it.problem, it.solution].join("\n"));
-    if (!home[id]) for (const m of String(it.solution).matchAll(/\b[AGNC]\d\.\d+\.\d+\b/g)) if (OPTIONAL.has(m[0])) err(`${id} names the optional ${m[0]}`);
+    if (!home[id]) for (const m of String(it.solution).matchAll(/\b[AGNCK]\d\.\d+\.\d+\b/g)) if (OPTIONAL.has(m[0])) err(`${id} names the optional ${m[0]}`);
   }
   // texts and item uses
   const texts = [["opening", data.opening && data.opening.body], ...have.map(s => [s, data.sections[s].body]), ["close", data.close && data.close.body]];

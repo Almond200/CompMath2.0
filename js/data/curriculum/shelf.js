@@ -4326,6 +4326,45 @@ window.MATH_CURRICULUM_SHELF = {
      ]
     }
    ]
+  },
+  {
+   "id": "calculus",
+   "prefix": "K1",
+   "title": "Calculus",
+   "subtitle": "Derivatives and Areas for Contest Problems",
+   "chapters": [
+    {
+     "id": "K1.1",
+     "title": "The Derivative of a Polynomial",
+     "status": "core",
+     "sections": [
+      {
+       "id": "K1.1.1",
+       "title": "The Slope Hidden in P(a + h)"
+      },
+      {
+       "id": "K1.1.2",
+       "title": "Rules for Powers, Sums and Products"
+      },
+      {
+       "id": "K1.1.3",
+       "title": "Quotients and 1/x"
+      },
+      {
+       "id": "K1.1.4",
+       "title": "Tangent Lines"
+      },
+      {
+       "id": "K1.1.5",
+       "title": "Remainders on Division by (x − a)²"
+      },
+      {
+       "id": "K1.1.6",
+       "title": "The Second Derivative and Powers of x − a"
+      }
+     ]
+    }
+   ]
   }
  ],
  "written": [
@@ -4466,6 +4505,7 @@ window.MATH_CURRICULUM_SHELF = {
   "combinatorics-3/C3.8",
   "combinatorics-3/C3.9",
   "combinatorics-3/C3.10",
-  "combinatorics-3/C3.11"
+  "combinatorics-3/C3.11",
+  "calculus/K1.1"
  ]
 };

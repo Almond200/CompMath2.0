@@ -4632,6 +4632,47 @@
      "status": "core"
     }
    ]
+  },
+  {
+   "prefix": "K1",
+   "id": "calculus",
+   "title": "Calculus — Derivatives and Areas for Contest Problems",
+   "file": "curriculum/books/calculus/README.md",
+   "chapters": [
+    {
+     "id": "K1.1",
+     "title": "The Derivative of a Polynomial",
+     "file": "curriculum/books/calculus/K1.01-the-derivative-of-a-polynomial.md",
+     "sections": [
+      {
+       "id": "K1.1.1",
+       "title": "The Slope Hidden in P(a + h)"
+      },
+      {
+       "id": "K1.1.2",
+       "title": "Rules for Powers, Sums and Products"
+      },
+      {
+       "id": "K1.1.3",
+       "title": "Quotients and 1/x"
+      },
+      {
+       "id": "K1.1.4",
+       "title": "Tangent Lines"
+      },
+      {
+       "id": "K1.1.5",
+       "title": "Remainders on Division by (x − a)²"
+      },
+      {
+       "id": "K1.1.6",
+       "title": "The Second Derivative and Powers of x − a"
+      }
+     ],
+     "basis": "Proposed",
+     "status": "core"
+    }
+   ]
   }
  ]
 }

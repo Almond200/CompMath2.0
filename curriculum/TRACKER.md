@@ -246,3 +246,11 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [C3.9](books/combinatorics-3/C3.09-advanced-conditional-probability-and-distributions.md) | Advanced Conditional Probability and Distributions | Proposed | 5 | S5 | [Packet](packets/C3.9.md) · Written and checked in preview (2026-12-22); 15 archive problems, every key recomputed, none changed; 6 figures. |
 | [C3.10](books/combinatorics-3/C3.10-advanced-expectation-random-processes-and-games.md) | Advanced Expectation, Random Processes and Games | Proposed | 9 | S5 | [Packet](packets/C3.10.md) · Written and checked in preview (2026-12-22); Sections 7 and 8 a second pass; 11 archive problems, every key recomputed, none changed; 4 figures. |
 | [C3.11](books/combinatorics-3/C3.11-combinatorial-synthesis-late-aime-and-beyond.md) | Combinatorial Synthesis: Late AIME and Beyond | Proposed | 4 | S5 | [Packet](packets/C3.11.md) · Written and checked in preview (2026-12-22); 5 archive problems, every key recomputed, none changed; 2 figures. |
+
+## Calculus — Derivatives and Areas for Contest Problems
+
+[Volume file](books/calculus/README.md) · 1 chapters · 6 concept sections · One volume, begun on 2027-01-02 (CR-21). It is the only book that teaches calculus.
+
+| Chapter | Title | Basis | Sections | Stage | Notes |
+|---|---|---|---|---|---|
+| [K1.1](books/calculus/K1.01-the-derivative-of-a-polynomial.md) | The Derivative of a Polynomial | Proposed | 6 | S4 | [Packet](packets/K1.1.md) · Written and checked (2027-01); 16 archive problems, every key recomputed, none changed; 5 figures. |

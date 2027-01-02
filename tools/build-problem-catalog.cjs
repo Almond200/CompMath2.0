@@ -45,6 +45,8 @@ const places = new Map();
     const item = items[id], problem = item?.slug && (aliases[item.slug] || item.slug);
     if (!problem || !item.solution) return;
     if (item.kind === 'example') rank -= 1;
+    // Calculus solves again some problems of the other books. Those keep the solution without calculus.
+    if (page.startsWith('K1') || page === 'calculus') rank += 10;
     if (!places.has(problem) || places.get(problem).rank > rank) places.set(problem, { rank, at: `${page}#${id}` });
   };
   for (const book of window.MATH_CURRICULUM_SHELF.books) {
@@ -126,9 +128,10 @@ for (const [a, b] of splitCards) {
 }
 for (const positions of byPaper.values()) positions.sort((a, b) => rows[a][1] - rows[b][1]);
 const topicLessons = new Map(), cardLessons = new Map();
-// The textbook sections for each topic and card, Volume I first. A section names its topics most
+// The textbook sections for each topic and card, Volume I first and Calculus last. A section names its topics most
 // relevant first, so the sections mainly about a topic come before those that only touch it.
-const volumes = window.MATH_CURRICULUM_SHELF.books.slice().sort((a, b) => a.id.slice(-1) - b.id.slice(-1));
+const volume = code => code[0] === 'K' ? 4 : +code[1];
+const volumes = window.MATH_CURRICULUM_SHELF.books.slice().sort((a, b) => volume(a.prefix) - volume(b.prefix));
 const sections = volumes.flatMap(book => book.chapters.flatMap(chapter => chapter.sections.map(section => section.id)));
 for (const main of [true, false]) for (const id of sections) {
   window.MATH_TEXTBOOK_SUMMARY.sections[id][3].forEach((topic, i) => { if (!i === main) append(topicLessons, topic, id); });
@@ -149,8 +152,8 @@ for (const id of parents.keys()) if (!direct.has(id) && under(id).length) topicL
 const below = id => (children.get(id) || []).flatMap(child => [...(direct.get(child) || []), ...below(child)]);
 for (const [id, own] of direct) {
   const extra = [...new Set(below(id))];
-  topicLessons.set(id, [...own, ...[1, 2, 3].filter(v => !own.some(code => +code[1] === v))
-    .flatMap(v => extra.filter(code => +code[1] === v).slice(0, 3))]);
+  topicLessons.set(id, [...own, ...[1, 2, 3].filter(v => !own.some(code => volume(code) === v))
+    .flatMap(v => extra.filter(code => volume(code) === v).slice(0, 3))]);
 }
 const config = { families, papers, links, tags, rows, sourcesOfRating, aliases, splitCards, card: Object.fromEntries(byCard),
   topic: Object.fromEntries(byTopic), paper: Object.fromEntries(byPaper) };

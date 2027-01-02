@@ -1,4 +1,4 @@
-// The textbooks: the twelve books of the Learn section, at #/learn/<book> addresses.
+// The textbooks: the thirteen books of the Learn section, at #/learn/<book> addresses.
 // The shelf (js/data/curriculum/shelf.js) and the summary (js/data/textbook-summary.js) come with the
 // app and name every book, chapter, section and page; a chapter's own files (js/data/curriculum/<book>/)
 // load when one of its pages opens, and the whole book only for what needs all of it: the generated back
@@ -248,7 +248,7 @@
   // and "Section 3" to that section of the chapter (owner, 2026-12-23: references are linked). Text already inside a link is left alone, and so is a
   // code that names no page.
   const linkPlaces = html => html.split(/(<a [\s\S]*?<\/a>|<[^>]*>)/).map((piece, i) => i % 2 ? piece
-    : piece.replace(/\b(?:(?:Section|Chapter)\s)?([AGNC][123]\.\d+)(?:\.(\d+)(?:[–-]\d+)?)?(?![\d.]*\d)/g, (m, c, s) => {
+    : piece.replace(/\b(?:(?:Section|Chapter)\s)?((?:[AGNC][123]|K1)\.\d+)(?:\.(\d+)(?:[–-]\d+)?)?(?![\d.]*\d)/g, (m, c, s) => {
       const b = root.MATH_CURRICULUM_SHELF.books.find(x => x.chapters.some(y => y.id === c)), ch = b && b.chapters.find(y => y.id === c);
       return ch && (!s || ch.sections[+s - 1]) ? `<a class="cp-ref" ${lessonTo(b, ch, s ? String(+s) : "")}>${m}</a>` : m;
     }).replace(/\bSection (\d)\b(?!\.\d)(?![^<]*<\/a>)/g, (m, s) => chap && !chap.matter && chap.sections[+s - 1] ? `<a class="cp-ref" ${lessonTo(book, chap, s)}>${m}</a>` : m)).join("");
@@ -633,19 +633,23 @@
     // Pascal's triangle; a probability tree; three sets for inclusion and exclusion
     combinatorics: [[0, 1, 2, 3, 4].map(r => Array.from({ length: r + 1 }, (_, k) => dotAt([50 + (k - r / 2) * 15, 18 + r * 16], r === 4 && (k === 1 || k === 3) ? 4.6 : 3.2))).flat().join(""),
       `<path d="M14 50 L50 28 M14 50 L50 72 M50 28 L86 16 M50 28 L86 40 M50 72 L86 60 M50 72 L86 84" />${[[14, 50], [50, 28], [50, 72], [86, 16], [86, 40], [86, 60], [86, 84]].map(q => dotAt(q, 4)).join("")}`,
-      `<circle cx="38" cy="40" r="22" /><circle cx="62" cy="40" r="22" /><circle cx="50" cy="61" r="22" />`]
+      `<circle cx="38" cy="40" r="22" /><circle cx="62" cy="40" r="22" /><circle cx="50" cy="61" r="22" />`],
+    // the book of one volume: a curve, the line that touches it, and the area under it in strips
+    calculus: [`<path d="M12 86 H90" class="mg" /><path d="M22 86 V71.6 M30 86 V70.2 M38 86 V67.6 M46 86 V63.6 M54 86 V57.7 M62 86 V49.6 M70 86 V39.1 M78 86 V25.8" class="mg" /><path d="M14 72 C44 72 64 56 84 14" /><path d="M30 82.2 L88 23.7" stroke-width="2" />${dotAt([58.1, 53.9], 4.6)}`]
   };
   const ROMAN = ["I", "II", "III"];
-  const volumeOf = b => +b.id.slice(-1);
+  // A book of one volume (Calculus) has no number in its id. It comes after every volume and suits no level in particular.
+  const volumeOf = b => +(b.id.match(/-(\d)$/) || [])[1] || Infinity;
+  const oneVolume = b => volumeOf(b) === Infinity;
   // The volume that suits a rating, a student's or a problem's. The books' contest problems have
   // median ratings near 1620, 2010 and 2400, so the lines stand about halfway between them.
   const volumeFor = elo => !Number.isFinite(elo) ? null : elo < 1800 ? 1 : elo < 2200 ? 2 : 3;
   function coverHtml(b, size) {
-    const subject = b.id.replace(/-\d$/, ""), vol = volumeOf(b), roman = ROMAN[vol - 1], name = b.title.replace(/\s+[IV]+$/, "");
+    const subject = b.id.replace(/-\d$/, ""), vol = oneVolume(b) ? 1 : volumeOf(b), name = b.title.replace(/\s+[IV]+$/, "");
     const motif = (COVER_MOTIFS[subject] || COVER_MOTIFS.geometry)[vol - 1] || "";
     const sections = b.chapters.reduce((n, c) => n + pageCount(b, c), 0);
-    return `<span class="bk-cover cp-bk cp-bk-${subject} cp-bkv${vol} bk-${size}" aria-hidden="true">
-        <span class="bk-series">Volume ${roman}</span>
+    return `<span class="bk-cover cp-bk cp-bk-${subject} ${oneVolume(b) ? "" : `cp-bkv${vol} `}bk-${size}" aria-hidden="true">
+        <span class="bk-series">${oneVolume(b) ? "One volume" : `Volume ${ROMAN[vol - 1]}`}</span>
         <span class="bk-name${/ & /.test(name) ? " bk-name-amp" : ""}${/\S{12,}/.test(name) ? " bk-name-long" : ""}">${esc(name).replace(/ &amp; /g, " &amp;\u00a0")}</span>
         <svg class="bk-motif" viewBox="0 0 100 100">${motif}</svg>
         ${size !== "l" ? "" : `<span class="bk-size"><span>${b.chapters.length} chapters &middot;</span> <span>${sections} sections</span></span>`}
@@ -653,7 +657,7 @@
   }
   // The line above every page of a book: the way back to the other books (owner, 2026-12-23). Its text has
   // one length on every page, so the link is always in the same place.
-  const note = `<p class="cp-note">One of twelve textbooks in four subjects. Your answers and the pages you visited are saved in this browser. <a href="#/learn">All textbooks</a></p>`;
+  const note = `<p class="cp-note">One of thirteen textbooks. Your answers and the pages you visited are saved in this browser. <a href="#/learn">All textbooks</a></p>`;
 
   // The shelf on the Learn page: one row per subject, its three volumes side by side (owner, 2026-12-05).
   const shelfHtml = () => `<div class="bk-shelf bk-shelf-m cp-shelf-grid">${root.MATH_CURRICULUM_SHELF.books.map(b => `<a class="bk-tile" href="${contentsHash(b)}" aria-label="${esc(b.title)}">${coverHtml(b, "m")}<span class="bk-tile-role">${esc(b.subtitle)}.</span></a>`).join("")}</div>`;
@@ -704,7 +708,7 @@
         <h1 class="learn-h">${esc(b.title)}</h1>
         <p class="learn-note">${esc(b.subtitle || "")}</p>
         <p class="bk-stats">${b.chapters.length} chapters &middot; ${nSec} sections</p>
-        <p class="bk-level">${BOOK_LEVELS[volumeOf(b) - 1]}${guide ? ` <a href="${hashFor(b, guide, "how-to-use")}">Is this book for you?</a>` : ""}</p>
+        <p class="bk-level">${oneVolume(b) ? "For students who know the algebra of the AMC 12 and no calculus yet." : BOOK_LEVELS[volumeOf(b) - 1]}${guide ? ` <a href="${hashFor(b, guide, "how-to-use")}">Is this book for you?</a>` : ""}</p>
         <button type="button" class="bk-reset" data-cp-reset>Reset textbook</button>
         <a class="hp-btn bk-start" href="${start.href}">${esc(start.label)} ${kit.icon("arrow-right")}</a>
       </div></div>
