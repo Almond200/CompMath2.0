@@ -4,7 +4,7 @@ const fs=require('fs');const P=require('path').join(__dirname,'..','js','data','
 const edits=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));
 let lines=fs.readFileSync(P,'utf8').split('\n');
 const ORDER=['ref','cards','strategy','alternateStrategy','alternateCards'];
-const q=s=>'"'+s.replace(/\\/g,'\\\\').replace(/"/g,'\\"')+'"';
+const q=s=>'"'+s.replace(/\\/g,'\\\\').replace(/"/g,'\\"').replace(/\n/g,'\\n')+'"';
 const ser=v=>Array.isArray(v)?'['+v.map(q).join(', ')+']':typeof v==='string'?q(v):JSON.stringify(v);
 for(const ref of Object.keys(edits)){
   const i=lines.findIndex(l=>l.startsWith('  { ref: '+q(ref)+','));
