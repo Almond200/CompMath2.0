@@ -14,7 +14,7 @@ ans: 9/4                             a typed answer, or `letter: C` for a multip
 s: a brief solution                  may run over several lines and paragraphs
 figure: drawn                        for a geometry problem printed without a figure: `drawn` (it is in problem-diagrams.js),
                                      `not needed ; why`, or `not done ; why`. The script says so when a block needs this line
-i: the insight shown after an attempt
+i: the key idea shown after an attempt: it says the idea in one short sentence and never asks
 c: a check on the work
 q: using the intersection point      completes "Which step in ... needs practice?"
 C: label :: task [card]              one line per step that may need practice: C concept, S starting,
@@ -111,6 +111,7 @@ def parse(path):
     for b in blocks:
         for k, v in b.items():
             if isinstance(v, str): b[k] = v.strip()
+        if '?' in b.get('i', ''): raise SystemExit(f'{b["ref"]}: a key idea says the idea and does not ask for it (CONVENTIONS, section 16)')
     return blocks
 
 
