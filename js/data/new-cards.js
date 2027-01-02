@@ -102,5 +102,7 @@ window.NEW_CARD_BATCHES = [
   { label: "Owner request: Trigonometric Menelaus (P89)", date: "2026-12-27",
     ids: ["trig-menelaus"] },
   { label: "Overall audit: sums of consecutive integers (P90), surface area of prisms and cylinders (P91)", date: "2027-01-02",
-    ids: ["consecutive-sums", "prism-surface-area"] }
+    ids: ["consecutive-sums", "prism-surface-area"] },
+  { label: "Owner request: calculus techniques for contest problems (P92 to P98)", date: "2027-01-02",
+    ids: ["derivative-rules", "repeated-root-derivative", "logarithmic-derivative", "rise-and-fall-counting", "lagrange-multipliers", "area-under-curve", "comparing-ab-ba"] }
 ];

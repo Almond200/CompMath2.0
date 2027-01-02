@@ -697,8 +697,8 @@
   add("products-over-roots",
     { q: String.raw`The fifth roots of unity other than $1$ are $\omega^k$ for $k = 1, 2, 3, 4$, with $\omega = e^{2\pi i/5}$. Multiply together the four numbers $1 - \omega^k$.`,
       s: String.raw`The four numbers $\omega^k$ are the roots of $P(x) = \tfrac{x^5 - 1}{x - 1} = x^4 + x^3 + x^2 + x + 1$, so the product is $P(1) = 5$.` },
-    { q: String.raw`Without finding them, add up the reciprocals $\tfrac1{1 - r}$ over the three roots $r$ of $x^3 - 4x + 1$.`,
-      s: String.raw`With $P(x) = x^3 - 4x + 1$ the sum is $\tfrac{P'(1)}{P(1)}$. Here $P'(x) = 3x^2 - 4$, so $P'(1) = -1$, and $P(1) = -2$, giving $\tfrac12$.` }
+    { q: String.raw`The roots of $2x^3 - 5x + 1$ are $r$, $s$, and $t$. Evaluate $(3 - r)(3 - s)(3 - t)$.`,
+      s: String.raw`With $P(x) = 2x^3 - 5x + 1 = 2(x - r)(x - s)(x - t)$, the product is $\tfrac{P(3)}2 = \tfrac{54 - 15 + 1}2 = 20$.` }
   );
   add("function-symmetry-equation",
     { q: String.raw`For every real $x$, the values of $f$ at $x$ and at $4 - x$ add to $6$. If $f(1) = 2$, what is $f(3)$, and about which point is the graph symmetric?`,
@@ -2100,6 +2100,48 @@
       s: String.raw`Before: $\frac{2/1}{3/2} = \frac43$. After, the points are $1, \frac12, \frac13, \frac14$: $\frac{(-2/3)/(-1/6)}{(-3/4)/(-1/4)} = \frac{4}{3}$. The lengths changed, the cross-ratio did not.` },
     { q: String.raw`On a line, $A = 0$, $B = 6$, $C = 2$. Find $D$ with $(A, B; C, D) = -1$, and say what a projective map sending $D$ to infinity does to $C$.`,
       s: String.raw`$\frac{2/(2 - 6)}{d/(d - 6)} = -\frac12 \cdot \frac{d - 6}{d} = -1$ gives $d - 6 = 2d$, so $D = -6$. When $D$ goes to infinity the ratio reduces to $\frac{CA}{CB} = -1$, so $C$ lands on the midpoint of the images of $A$ and $B$.` }
+  );
+  add("derivative-rules",
+    { q: String.raw`At which points of $y = x^3 - 3x^2$ is the tangent line parallel to $y = 9x$?`,
+      s: String.raw`The slope is $3x^2 - 6x$, and $3x^2 - 6x = 9$ gives $(x - 3)(x + 1) = 0$. The points are $(3, 0)$ and $(-1, -4)$.` },
+    { q: String.raw`Which point of the parabola $y = x^2$ is closest to $(3, 0)$?`,
+      s: String.raw`The segment to the closest point $(a, a^2)$ is perpendicular to the tangent there, whose slope is $2a$. So $\tfrac{a^2}{a - 3} \cdot 2a = -1$, which is $2a^3 + a - 3 = (a - 1)(2a^2 + 2a + 3) = 0$. The quadratic has no real roots, so $a = 1$ and the point is $(1, 1)$, at distance $\sqrt5$.` }
+  );
+  add("repeated-root-derivative",
+    { q: String.raw`For which $a$ and $b$ is $x^4 + ax + b$ divisible by $(x - 1)^2$?`,
+      s: String.raw`With $P(x) = x^4 + ax + b$, $P'(1) = 4 + a = 0$ gives $a = -4$, and $P(1) = 1 + a + b = 0$ gives $b = 3$. Check: $x^4 - 4x + 3 = (x - 1)^2(x^2 + 2x + 3)$.` },
+    { q: String.raw`What is the remainder when $x^{50}$ is divided by $(x + 1)^2$?`,
+      s: String.raw`With $P(x) = x^{50}$, $P(-1) = 1$ and $P'(-1) = 50(-1)^{49} = -50$. The remainder is $1 - 50(x + 1) = -50x - 49$.` }
+  );
+  add("logarithmic-derivative",
+    { q: String.raw`Without finding them, add up the reciprocals $\tfrac1{1 - r}$ over the three roots $r$ of $x^3 - 4x + 1$.`,
+      s: String.raw`With $P(x) = x^3 - 4x + 1$ the sum is $\tfrac{P'(1)}{P(1)}$. Here $P'(x) = 3x^2 - 4$, so $P'(1) = -1$, and $P(1) = -2$, giving $\tfrac12$.` },
+    { q: String.raw`Show that the numbers $\tfrac1{r^2 + 1}$, taken over the three solutions $r$ of $x^3 + x = 1$, add up to $0$.`,
+      s: String.raw`With $P(x) = x^3 + x - 1$, $P(i) = -i + i - 1 = -1$ and $P'(i) = 3i^2 + 1 = -2$, so $\tfrac{P'(i)}{P(i)} = 2$. Its imaginary part is $0$, so the sum is $0$. This is possible because two of the roots are not real.` }
+  );
+  add("rise-and-fall-counting",
+    { q: String.raw`How many real solutions does $x^5 + x^3 + x = 100$ have?`,
+      s: String.raw`The left side is a sum of increasing functions, so it is increasing and takes the value $100$ at most once. It is $0$ at $x = 0$ and $273$ at $x = 3$, so it takes the value once. There is exactly one solution.` },
+    { q: String.raw`For which $c$ does $x^3 - 6x^2 + 9x = c$ have three different real solutions?`,
+      s: String.raw`The derivative is $3x^2 - 12x + 9 = 3(x - 1)(x - 3)$, so the left side rises to the height $4$ at $x = 1$, falls to $0$ at $x = 3$, and rises again. A height is taken on all three stretches when $0 \lt c \lt 4$.` }
+  );
+  add("lagrange-multipliers",
+    { q: String.raw`What is the largest value of $2x + 3y + 6z$ on the sphere $x^2 + y^2 + z^2 = 4$?`,
+      s: String.raw`The equations are $2 = 2\lambda x$, $3 = 2\lambda y$, and $6 = 2\lambda z$, so $(x, y, z)$ is a multiple of $(2, 3, 6)$, which has length $7$. The radius is $2$, so the point is $\tfrac27(2, 3, 6)$ and the value is $\tfrac27 \cdot 49 = 14$. The Cauchy–Schwarz Inequality confirms it: the value is at most $7 \cdot 2$.` },
+    { q: String.raw`Positive numbers satisfy $x^2y = 16$. Find the smallest value of $x + y$.`,
+      s: String.raw`The equations are $1 = 2\lambda xy$ and $1 = \lambda x^2$, so $2xy = x^2$ and $x = 2y$. Then $4y^3 = 16$, so $y = \sqrt[3]4$ and the sum is $3\sqrt[3]4$. AM–GM on $\tfrac x2, \tfrac x2, y$ gives the same bound, since $3\sqrt[3]{\tfrac{x^2y}4} = 3\sqrt[3]4$.` }
+  );
+  add("area-under-curve",
+    { q: String.raw`A rod $4$ units long is cut at a uniformly random point. What is the average product of the lengths of the two pieces?`,
+      s: String.raw`If one piece has length $x$, the product is $4x - x^2$. Its average over $[0, 4]$ is $$\tfrac14\int_0^4(4x - x^2)\,\mathrm{d}x = \tfrac14\left(32 - \tfrac{64}3\right) = \tfrac83.$$` },
+    { q: String.raw`A solid is $6$ units tall, and its cross-section at height $h$ is a square of side $\sqrt{6h - h^2}$. What is its volume?`,
+      s: String.raw`The cross-section has area $6h - h^2$, so the volume is $$\int_0^6(6h - h^2)\,\mathrm{d}h = 3 \cdot 36 - \tfrac{216}3 = 36.$$` }
+  );
+  add("comparing-ab-ba",
+    { q: String.raw`Which is larger, $\sqrt[7]{7}$ or $\sqrt[8]{8}$? Answer without a calculator.`,
+      s: String.raw`Both $7$ and $8$ are greater than $e$, where $x^{1/x}$ is falling, so the smaller number gives the larger root: $\sqrt[7]7$. Equivalently, $7^8 \gt 8^7$.` },
+    { q: String.raw`For how many positive integers $n$ is $n^{1/n} \gt \sqrt[6]{6}$?`,
+      s: String.raw`Past $e$ the values fall, so $3$, $4$, and $5$ qualify and no $n \ge 6$ does. The value at $2$ equals the one at $4$, so $2$ qualifies, and $1^{1/1} = 1$ does not. That makes $4$ integers.` }
   );
   add("derivative-extremum",
     { q: String.raw`Find the largest and smallest values of $f(x) = x^3 - 6x^2 + 9x + 1$ on $[0, 4]$.`,

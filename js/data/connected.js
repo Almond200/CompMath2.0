@@ -104,6 +104,16 @@ window.MATH_CONNECTED = {
     { id: "probability-generating-functions", note: "Distributions, encoded as $E[s^X]$." },
     { id: "partitions", note: "$\\prod \\frac{1}{1 - x^k}$ counts partitions." }
   ],
+  "derivative-rules": [
+    { id: "repeated-root-derivative", note: "A repeated root is a root of $P$ and of $P'$." },
+    { id: "logarithmic-derivative", note: "$\\frac{P'}{P}$ as a sum of reciprocals over the roots." },
+    { id: "rise-and-fall-counting", note: "The sign of $f'$ counts the real solutions of $f(x) = c$." },
+    { id: "derivative-extremum", note: "The largest or smallest value, where $f' = 0$ or at an end." },
+    { id: "lagrange-multipliers", note: "The same with several variables and a condition." },
+    { id: "area-under-curve", note: "The derivative undone: areas, averages, and volumes." },
+    { id: "comparing-ab-ba", note: "What the derivative of $\\frac{\\ln x}{x}$ says about $a^b$ and $b^a$." },
+    { id: "tangent-line-trick", note: "A tangent line used as a bound in an inequality." }
+  ],
   "odd-even-functions": [
     { id: "function-symmetry-equation", note: "Symmetry about an axis or a center other than $0$, and periods from two symmetries." },
     { id: "inverse-function-properties", note: "The symmetry between a function and its inverse across $y = x$." },

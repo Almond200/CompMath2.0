@@ -201,7 +201,7 @@ Divide $P(x)$ by $x - a$. The remainder has degree less than $1$, so it is a con
 The integer statement is the same theorem read over the integers. Apply the Factor Theorem to $P(x) - P(b)$: it vanishes at $x = b$, so $P(x) - P(b) = (x - b)Q(x)$ with $Q$ having integer coefficients whenever $P$ does. Substituting $x = a$ gives $P(a) - P(b) = (a - b)Q(a)$, and $Q(a)$ is an integer, so $(a - b) \mid P(a) - P(b)$. Equivalently, expand $P(a) - P(b) = \sum c_k(a^k - b^k)$ and note that every $a^k - b^k$ carries the factor $a - b$.
 
 ## Useful observations
-- For a remainder, evaluating beats dividing. Modulo a quadratic $(x - a)(x - b)$ the remainder is linear, so interpolate the line through the two values; modulo $(x - a)^2$ use $P(a) + P'(a)(x - a)$.
+- For a remainder, evaluating beats dividing. Modulo a quadratic $(x - a)(x - b)$ the remainder is linear, so interpolate the line through the two values; modulo $(x - a)^2$ [[repeated-root-derivative|the derivative]] gives the line $P(a) + P'(a)(x - a)$.
 - Divisibility questions reduce to evaluations at the roots of the divisor, complex ones included: $x^2 + 1 \mid P(x)$ exactly when $P(i) = 0$, and [[roots-of-unity|roots of unity]] handle $x^2 + x + 1$ and its relatives.
 - Over the integers, $a - b \mid P(a) - P(b)$ is a filter that settles most "can such a polynomial exist" questions by parity alone.
 - It also constrains fixed points and cycles: if $P(P(x)) = x$ on the integers, then $a - b \mid P(a) - P(b) \mid P(P(a)) - P(P(b)) = a - b$, which forces $|P(a) - P(b)| = |a - b|$, the key step in polynomial 2-cycle problems.
@@ -710,6 +710,7 @@ The same picture explains Pascal's triangle. Split off one bracket: $(x + y)^n =
 - Coefficient extraction is the everyday use: the coefficient of $x^2$ in $(2x - 3)^5$ is $\binom52 \cdot 2^2 \cdot (-3)^3$, read off by treating $2x$ and $-3$ as the two terms.
 - For remainders, write the base next to a round number: $9^{100} = (10 - 1)^{100}$, and modulo $1000$ every term containing $10^3$ or more vanishes, leaving three terms to compute.
 - Substituting values collapses whole rows: $x = y = 1$ gives the row sum $2^n$, and $x = 1$, $y = -1$ gives an alternating sum of $0$.
+- Writing $x = (x - a) + a$ and expanding turns a polynomial in $x$ into one in powers of $x - a$. Each new coefficient can also be read from [[repeated-root-derivative|a derivative]] at $a$.
 - It is the bridge between algebra and counting, since every $\binom nk$ in an expansion is a count of choices.
 
 ## Applications
@@ -908,7 +909,8 @@ For the squares, $T = \sum k^2x^k$ gives $T - xT = \sum \left(k^2 - (k-1)^2\righ
 
 ## Useful observations
 - The shift-subtract derivation is fast and safe under pressure, and it works for finite sums too: the leftover term at the end gives the $(n+1)x^n$ correction.
-- Each further factor of $k$ needs one more round of the derivation, or one more derivative, which is why $\sum k^2x^k$ has $(1-x)^3$ in the denominator.
+- The derivative gives the same sums in words that are easy to remember: differentiate, then multiply by $x$. [[derivative-rules|Differentiating]] $1 + x + x^2 + \cdots = \frac{1}{1-x}$ gives $1 + 2x + 3x^2 + \cdots = \frac{1}{(1-x)^2}$, and multiplying by $x$ puts back the lost power. Each round multiplies the coefficient of $x^k$ by $k$, for any polynomial or power series.
+- Each further factor of $k$ needs one more round of either derivation, which is why $\sum k^2x^k$ has $(1-x)^3$ in the denominator.
 - This is the standard closed form behind expected values of geometric-type random variables.
 
 ## Applications
@@ -3106,7 +3108,7 @@ Rare as a whole solution; it appears in rational-point and Pythagorean-triple pr
 Symmetric inequalities of the form $\sum f(x_i) \ge C$ or $\le C$ in which every term depends on one variable, a fixed sum such as $a + b + c = 3$ is given, and equality holds at $a = b = c$. It is the right tool when $f$ is not convex on the whole range, so that Jensen's Inequality does not apply directly, but each term still lies above its tangent at the equality point.
 
 ## How
-1. Find the equality point $t = \frac sn$ and compute $f(t)$ and $f'(t)$.
+1. Find the equality point $t = \frac sn$ and compute $f(t)$ and the slope $f'(t)$.
 2. Write the tangent line $L(x) = f(t) + f'(t)(x - t)$.
 3. Prove $f(x) \ge L(x)$ for every allowed $x$: the difference $f(x) - L(x)$ has a double root at $t$, so it factors as $(x - t)^2$ times something, and that something must be nonnegative on the range.
 4. Add the $n$ bounds: the linear terms sum to $nf(t) + f'(t)(s - nt) = nf(t)$.
@@ -3924,22 +3926,22 @@ Usually the whole problem on the AIME: a cubic with ugly roots and one symmetric
 `,
 "products-over-roots": String.raw`
 ## When to use
-Products in which every root of a known polynomial appears in the same factor, such as $(r + 1)(s + 1)(t + 1)$, $(2 - r)(2 - s)(2 - t)$ or $(r^2 + 1)(s^2 + 1)(t^2 + 1)$, and sums of reciprocals $\frac{1}{k - r}$ over all the roots. Expanding these in the elementary symmetric sums works but is long; one evaluation is enough.
+Products in which every root of a known polynomial appears in the same factor, such as $(r + 1)(s + 1)(t + 1)$, $(2 - r)(2 - s)(2 - t)$, or $(r^2 + 1)(s^2 + 1)(t^2 + 1)$. Expanding these in the elementary symmetric sums works but is long; one evaluation is enough.
+
+It is the wrong tool for a sum over the roots. Reciprocals of shifted roots are added with the logarithmic derivative, and powers of the roots with [[newtons-sums|Newton's Sums]].
 
 ## How
 1. Write the polynomial in factored form, $P(x) = a_n(x - r_1)\cdots(x - r_n)$.
 2. Match each factor of the product to $k - r_i$ for one number $k$, fixing signs: $r_i + 1 = -(-1 - r_i)$.
 3. For a quadratic factor such as $r^2 + c^2$, split it as $(r - ci)(r + ci)$ and evaluate at $ci$ and $-ci$.
-4. For $\sum \frac{1}{k - r_i}$, compute $\frac{P'(k)}{P(k)}$.
+4. Divide by the leading coefficient $a_n$ once for each evaluation.
 
-For the roots of $P(x) = x^3 - 2x^2 + 3x - 4$, putting $x = -1$ gives $P(-1) = (-1 - r)(-1 - s)(-1 - t) = -(r + 1)(s + 1)(t + 1)$, so the product is $-P(-1) = 10$. For the roots of $x^3 - 3x + 1$, $\sum \frac{1}{2 - r} = \frac{P'(2)}{P(2)} = \frac{9}{3} = 3$.
+For the roots of $P(x) = x^3 - 2x^2 + 3x - 4$, putting $x = -1$ gives $P(-1) = (-1 - r)(-1 - s)(-1 - t) = -(r + 1)(s + 1)(t + 1)$, so the product is $-P(-1) = 10$.
 
 {{figure:distances}}
 
 ## Why it works
 The factored form $P(x) = a_n\prod(x - r_k)$ is an identity: it holds for every number $x$, real or complex. Substituting one value turns the product over all the roots into a single value of $P$. Complex values extend the reach: $r^2 + c^2 = (r - ci)(r + ci)$, so $\prod(r_k^2 + c^2) = \frac{P(ci)P(-ci)}{a_n^2}$, and for real coefficients $P(-ci)$ is the conjugate of $P(ci)$, so the answer is $\frac{|P(ci)|^2}{a_n^2}$, as the figure shows with distances from $i$ to the roots.
-
-Reciprocal sums come from the same identity after taking a logarithm and differentiating: $\ln|P(x)| = \ln|a_n| + \sum\ln|x - r_k|$, so $\frac{P'(x)}{P(x)} = \sum\frac{1}{x - r_k}$.
 
 ## Formulas it uses
 - [[fundamental-theorem-algebra]]: the factored form $P(x) = a_n\prod(x - r_k)$, valid at every complex number.
@@ -5377,7 +5379,7 @@ An olympiad tool for polynomials that must take integer values; AIME problems th
 `,
 "partial-fractions": String.raw`
 ## When to use
-A sum of fractions such as $\frac{1}{k(k + 2)}$ or $\frac{1}{k^2 - 1}$ that should telescope once split. A generating function such as $\frac{1}{(1 - x)(1 - 2x)}$ whose coefficients are wanted. A sum over the roots of a polynomial of $\frac{1}{x - r}$, which partial fractions turn into $\frac{P'(x)}{P(x)}$.
+A sum of fractions such as $\frac{1}{k(k + 2)}$ or $\frac{1}{k^2 - 1}$ that should telescope once split. A generating function such as $\frac{1}{(1 - x)(1 - 2x)}$ whose coefficients are wanted. A sum over the roots of a polynomial of $\frac{1}{x - r}$, which the [[logarithmic-derivative|logarithmic derivative]] gives in one step.
 
 It is the wrong first move when the numerator's degree is at least the denominator's, where long division comes first, and when the denominator does not factor, where a quadratic factor with no real roots keeps a linear numerator $\frac{Bx + C}{x^2 + px + q}$.
 
@@ -5397,7 +5399,7 @@ Suppose $\frac{P(x)}{(x - a)R(x)} = \frac{A}{x - a} + T(x)$, where no term of $T
 For distinct linear factors, the split always exists and is unique: over the common denominator, the sum of the cover-up terms has a numerator of degree below that of the denominator that agrees with $P$ at every root, so it is $P$. The cover-up finds only the top power of a repeated factor, since the lower powers are not removed by multiplying by $(x - a)^2$ and setting $x = a$; those need step 5.
 
 ## Formulas it uses
-- [[lagrange-interpolation-formula]]: with $Q(x) = (x - a_1)\cdots(x - a_n)$ for distinct $a_i$ and $\deg P \lt n$, $\frac{P(x)}{Q(x)} = \frac{P(a_1)}{Q'(a_1)(x - a_1)} + \cdots + \frac{P(a_n)}{Q'(a_n)(x - a_n)}$, which is the cover-up written for every factor at once.
+- [[lagrange-interpolation-formula]]: with $Q(x) = (x - a_1)\cdots(x - a_n)$ for distinct $a_i$ and $\deg P \lt n$, $\frac{P(x)}{Q(x)} = \frac{P(a_1)}{Q'(a_1)(x - a_1)} + \cdots + \frac{P(a_n)}{Q'(a_n)(x - a_n)}$, which is the cover-up written for every factor at once. When $P(x) = 1$, the numerator over $x - a_i$ is simply $\frac{1}{Q'(a_i)}$.
 - [[geometric-series]]: each piece $\frac{A}{1 - rx}$ expands as $A(1 + rx + r^2x^2 + \cdots)$, so a split generating function gives its coefficients as sums of powers.
 
 ## Common traps
@@ -5616,7 +5618,7 @@ Object.assign(window.MATH_DETAILS, {
 "gauss-lucas": String.raw`
 ## Key forms
 - $P'(w) = 0 \implies w \in \operatorname{conv}\{z_1, \ldots, z_n\}$ — the critical points lie in the convex hull of the roots
-- $\frac{P'(w)}{P(w)} = \frac{1}{w - z_1} + \cdots + \frac{1}{w - z_n}$ — the logarithmic derivative behind the proof
+- $\frac{P'(w)}{P(w)} = \frac{1}{w - z_1} + \cdots + \frac{1}{w - z_n}$ — the [[logarithmic-derivative|logarithmic derivative]] behind the proof
 - for real roots, every root of $P'$ lies between the least and the greatest root — the real-line case, which Rolle's theorem sharpens to one root in each gap
 
 ## Conditions
@@ -5770,8 +5772,10 @@ A product or quotient changes by about the sum of the relative errors of its par
 
 Keeping track of directions turns an estimate into a bound: rounding every factor up gives an upper bound and every factor down a lower one. When both bounds lie nearer one choice than any other, the choice is certain, not just likely.
 
+Two rough values come from the graph of a function. Near a point where $f$ is known, [[derivative-rules|the tangent line]] gives $f(a + h) \approx f(a) + hf'(a)$. A long sum of a smooth function is close to [[area-under-curve|an area under a curve]]: $\sqrt1 + \sqrt2 + \cdots + \sqrt{100}$ is about $\frac23 \cdot 100^{3/2} \approx 667$, and the true value is $671.46\ldots$.
+
 ## Formulas it uses
-This method uses no particular formula card: it rests only on how relative errors combine in products and quotients.
+This method uses no particular formula card: most estimates rest only on how relative errors combine in products and quotients.
 
 ## Common traps
 - Rounding several factors the same way, so the errors add up instead of canceling.
@@ -5786,16 +5790,16 @@ An AMC 8 and early AMC 10 and 12 skill, behind every "closest to" question and m
 Object.assign(window.MATH_DETAILS, {
 "derivative-extremum": String.raw`
 ## When to use
-A quantity depends on one variable through a smooth formula, such as a polynomial, a product, or a quotient, and its maximum or minimum is asked for. On a multiple-choice or short-answer contest the derivative is a legitimate way to find the answer, and a fast check on an algebraic one. It needs a single variable: with two, eliminate one first. For a quadratic, the vertex formula is shorter.
+A quantity depends on one variable through a smooth formula, such as a polynomial, a product, or a quotient, and its maximum or minimum is asked for. On a multiple-choice or short-answer contest the derivative is a legitimate way to find the answer, and a fast check on an algebraic one. It needs a single variable. With two, eliminate one first, or use [[lagrange-multipliers|Lagrange multipliers]] when the condition cannot be solved for one of them. For a quadratic, the vertex formula is shorter.
 
 ## How
 1. Write the quantity as a function $f(x)$ of one variable, and find the interval it is allowed on.
-2. Differentiate, using the power, product, and quotient rules: $(x^n)' = nx^{n-1}$, $(uv)' = u'v + uv'$.
+2. Differentiate $f$.
 3. Solve $f'(x) = 0$ and keep the solutions inside the interval.
 4. Evaluate $f$ at those points and at the ends of the interval.
 5. Take the largest or smallest value.
 
-For $f(x) = x(10 - 2x)^2$ on $0 \lt x \lt 5$, $f'(x) = (10 - 2x)^2 - 4x(10 - 2x) = (10 - 2x)(10 - 6x)$, which vanishes inside the interval only at $x = \tfrac53$, where $f = \tfrac{2000}{27}$.
+For $f(x) = x + \frac{32}{x^2}$ on $x \gt 0$, $f'(x) = 1 - \frac{64}{x^3}$, which is $0$ only at $x = 4$. Since $f$ grows without bound at both ends of the interval, its smallest value is $f(4) = 6$.
 
 ## Why it works
 The derivative $f'(x)$ is the slope of the graph at $x$. At an interior maximum the function rises up to the point and falls after it, so the slope changes from positive to negative and is $0$ at the top; the same holds at a minimum with the signs reversed. So every interior extreme is a critical point.
@@ -5803,13 +5807,13 @@ The derivative $f'(x)$ is the slope of the graph at $x$. At an interior maximum 
 A continuous function on a closed interval has a largest and a smallest value, and they occur either at a critical point or at an end. Checking that finite list is therefore complete. On an open interval, or for a function that is not smooth (with a corner, like $\lvert x\rvert$), the ends and the corners must be examined separately.
 
 ## Formulas it uses
-This method uses no formula card of the library, which has no calculus cards; the power, product, and quotient rules are stated in How.
+- [[derivative-rules]]: the power, product, quotient, and chain rules give $f'$, and its sign says where $f$ rises and falls.
 
 ## Common traps
 - Forgetting the ends of the interval, where the extreme often is.
 - Keeping a critical point outside the allowed interval.
 - Taking $f'(x) = 0$ to mean a maximum when it is a minimum or a flat point; compare values.
-- Differentiating with respect to the wrong variable after a substitution.
+- Differentiating in the wrong variable after a substitution.
 
 ## Contest profile
 An occasional AIME shortcut for one-variable optimization, and a check on an algebraic answer from AM–GM or completing the square. Contest solutions usually present the algebraic proof; the derivative finds where to look.
@@ -6402,7 +6406,7 @@ For monotonicity, a strictly increasing function takes each value at most once, 
 
 ## Useful observations
 - The integer version, for a quantity that changes by at most $1$ at each step, is [[discrete-intermediate-value|Discrete Continuity]].
-- To count real solutions, split the line into intervals on which the function is monotonic: each interval with a sign change holds exactly one root, and an interval without one holds none.
+- To [[rise-and-fall-counting|count real solutions]], split the line into intervals on which the function is monotonic: each interval with a sign change holds exactly one root, and an interval without one holds none.
 - To show $a^x + b^x = c^x$ with $a, b \lt c$ has one solution, divide by $c^x$: the left side becomes strictly decreasing and passes through $1$ once.
 - A formula known to hold for $0 \lt x \lt \frac12$ can be evaluated at $x = 0$ or $x = \frac12$, where the figure degenerates and the answer is easy, which can fix unknown constants in the formula.
 
@@ -6594,5 +6598,299 @@ When one step rotates and shrinks a vector by a fixed factor $r$, the length of 
 Sum the displacement of a turning walk by putting the first displacement in a column vector and using one matrix for each turn and scale. For a recurrence $x_{n+1}=Mx_n+b$, the same formula gives its limit $(I-M)^{-1}b$ whenever $\rho(M)<1$. It is the matrix version of the [[geometric-series|geometric series]].
 
 ## Contest profile
+`
+});
+Object.assign(window.MATH_DETAILS, {
+"derivative-rules": String.raw`
+## Key forms
+- $y = f(a) + f'(a)(x - a)$ — the tangent line to $y = f(x)$ at $x = a$
+- $-\frac{1}{f'(a)}$ — the slope of the normal, the line perpendicular to the curve at that point, when $f'(a) \ne 0$
+- $(x^n)' = nx^{n-1}$ — for every real $n$, so $(\sqrt x)' = \frac{1}{2\sqrt x}$ and $\left(\frac1x\right)' = -\frac{1}{x^2}$
+- $(uv)' = u'v + uv'$ and $\left(\frac uv\right)' = \frac{u'v - uv'}{v^2}$ — a product and a quotient
+- $\bigl(f(g(x))\bigr)' = f'(g(x))\,g'(x)$ — the chain rule, for a function inside a function
+- $(\sin x)' = \cos x$, $(\cos x)' = -\sin x$, $(e^x)' = e^x$, and $(\ln x)' = \frac1x$ — with $x$ in radians for the sine and cosine
+- $f(a + h) \approx f(a) + h f'(a)$ — for small $h$, the tangent line used as an estimate
+
+## Conditions
+The graph needs one well-defined slope at the point, so a corner, such as $\lvert x \rvert$ at $0$, has no derivative. Sums and constant multiples are differentiated term by term, and the derivative of a constant is $0$. The quotient rule needs $v \ne 0$, and $\ln x$ needs $x \gt 0$.
+
+## Why it works
+A slope is a rise divided by a run, and the slope at one point is what the slope of a short chord settles to as the chord shrinks.
+
+The chord from $x = a$ to $x = a + h$ has slope $\frac{f(a + h) - f(a)}{h}$. The derivative $f'(a)$ is the number this approaches as $h$ approaches $0$, and the line through $(a, f(a))$ with that slope is the tangent line. Since the chord's slope is close to $f'(a)$ when $h$ is small, $f(a + h)$ is close to $f(a) + hf'(a)$, which is the estimate. The normal is perpendicular to the tangent, so the two slopes multiply to $-1$.
+
+{{figure:chords}}
+
+For a power with a whole exponent, factor the rise. With $x = a + h$,
+$$\frac{x^n - a^n}{x - a} = x^{n-1} + x^{n-2}a + \cdots + a^{n-1},$$
+which has $n$ terms, each approaching $a^{n-1}$, so the slope is $na^{n-1}$.
+
+For a product, split the rise into the part caused by $u$ and the part caused by $v$:
+$$u(x + h)v(x + h) - u(x)v(x) = \bigl(u(x + h) - u(x)\bigr)v(x + h) + u(x)\bigl(v(x + h) - v(x)\bigr).$$
+Dividing by $h$ and letting $h$ approach $0$ gives $u'v + uv'$.
+
+## Full proof
+The quotient rule. Let $q = \frac uv$, so $u = qv$. The product rule gives $u' = q'v + qv'$, so
+$$q' = \frac{u' - \frac uv v'}{v} = \frac{u'v - uv'}{v^2}.$$
+
+The chain rule. Write $b = g(x)$ and $k = g(x + h) - g(x)$. Since $f$ has slope $f'(b)$ at $b$, $f(b + k) - f(b) = \bigl(f'(b) + \varepsilon\bigr)k$, where $\varepsilon$ approaches $0$ as $k$ does, and $\varepsilon = 0$ when $k = 0$. Divide by $h$. The factor $\frac kh$ approaches $g'(x)$, and $\varepsilon$ approaches $0$, which leaves $f'(g(x))\,g'(x)$.
+
+The sine. By the sum-to-product identity, with $t = \frac h2$,
+$$\frac{\sin(x + h) - \sin x}{h} = \cos(x + t)\cdot\frac{\sin t}{t}.$$
+On the unit circle, comparing a sector with the triangles inside and outside it gives $\sin t \lt t \lt \tan t$ for $0 \lt t \lt \frac{\pi}{2}$, so $\cos t \lt \frac{\sin t}{t} \lt 1$ and $\frac{\sin t}{t}$ approaches $1$. The slope is $\cos x$. Since $\cos x = \sin\left(\frac{\pi}{2} - x\right)$, the chain rule gives $(\cos x)' = -\sin x$.
+
+The exponential and the logarithm. The number $e$ is the base for which $\frac{e^h - 1}{h}$ approaches $1$, so
+$$\frac{e^{x + h} - e^x}{h} = e^x\cdot\frac{e^h - 1}{h}$$
+approaches $e^x$. Differentiating $e^{\ln x} = x$ with the chain rule gives $x\,(\ln x)' = 1$, so $(\ln x)' = \frac1x$.
+
+Every real exponent. For $x \gt 0$, $x^n = e^{n\ln x}$, and the chain rule gives $x^n\cdot\frac nx = nx^{n-1}$. For $x \lt 0$, where $x^n$ is defined it is $\pm(-x)^n$, and the chain rule gives the same formula.
+
+## Useful observations
+- For a tangent from a point $(p, q)$ off the curve, name the unknown point of contact $a$ and solve $q = f(a) + f'(a)(p - a)$. Each real $a$ is one tangent line.
+- For a curve given by an equation in $x$ and $y$, differentiate both sides, treating $y$ as a function of $x$. From $x^2 + y^2 = r^2$ comes $2x + 2yy' = 0$, so the slope is $-\frac xy$, and from $xy = k$ it is $-\frac yx$.
+- Where a circle is tangent to a curve, the radius to that point lies along the normal. The point of a smooth curve nearest to an outside point is found the same way.
+- For conics there are [[conic-tangent-lines|ready-made tangent lines]], and a parabola can also be handled with a discriminant.
+
+## Applications
+Tangent lines to curves that are not circles, shortest distances to a curve, and estimates of a value close to a known one. The same rules drive the techniques for repeated roots, sums over roots, turning points, and areas.
+
+## Contest profile
+No AMC or AIME problem requires a derivative, but it is allowed and often shortens a tangency question about a parabola, a cubic, or a family of lines. Other tournaments ask for tangent lines directly.
+`
+});
+Object.assign(window.MATH_DETAILS, {
+"repeated-root-derivative": String.raw`
+## Key forms
+- $(x - a)^2 \mid P(x) \iff P(a) = P'(a) = 0$ — $a$ is a root of multiplicity at least $2$
+- $(x - a)^m \mid P(x) \iff P(a) = P'(a) = \cdots = P^{(m-1)}(a) = 0$ — multiplicity at least $m$
+- $P(a) + P'(a)(x - a)$ — the remainder when $P(x)$ is divided by $(x - a)^2$
+- $c_k = \frac{P^{(k)}(a)}{k!}$ — the coefficient of $(x - a)^k$ when $P(x)$ is written in powers of $x - a$
+
+## Conditions
+$P$ is a polynomial, and $a$ may be real or complex. $P^{(k)}$ means the derivative taken $k$ times, and $P^{(0)} = P$.
+
+## Why it works
+Everything follows from writing the polynomial in powers of $x - a$ instead of powers of $x$.
+
+Dividing by $x - a$ again and again gives
+$$P(x) = c_0 + c_1(x - a) + c_2(x - a)^2 + \cdots + c_n(x - a)^n.$$
+Differentiate $k$ times and put $x = a$. The terms of lower degree have become $0$, the terms of higher degree still contain $x - a$, and the $k$th term has become $k!\,c_k$. So $P^{(k)}(a) = k!\,c_k$.
+
+From the third term on, every term is divisible by $(x - a)^2$, so the remainder is $c_0 + c_1(x - a) = P(a) + P'(a)(x - a)$. It is $0$ exactly when $P(a) = 0$ and $P'(a) = 0$. In the same way, $(x - a)^m$ divides $P(x)$ exactly when $c_0, c_1, \ldots, c_{m-1}$ are all $0$.
+
+{{figure:touch}}
+
+On a graph, $P(a) = 0$ says that the curve reaches the axis at $a$, and $P'(a) = 0$ says that it is level there.
+
+## Useful observations
+- When the polynomial contains an unknown number, $P'(x) = 0$ often does not contain it. Solve that equation first, then use $P(x) = 0$ to find the number.
+- A line is tangent to $y = P(x)$ at $x = a$ exactly when $P(x)$ minus the line has $a$ as a repeated root. The remainder formula says that this line is the tangent line.
+- The number of real roots of a family of polynomials can change only when two roots meet, so the special values of the parameter are the ones that give a repeated root.
+- A real root of even multiplicity touches the axis, and one of odd multiplicity crosses it.
+
+## Applications
+Finding a parameter that gives a double root, divisibility by the square of a linear factor, remainders modulo $(x - a)^2$, and a coefficient after the shift $y = x - a$.
+
+## Contest profile
+It replaces comparing coefficients in questions about double roots and divisibility by a square. The remainder form is common on multiple-choice tests, and the coefficient form appears when a polynomial is rewritten in a shifted variable.
+`
+});
+Object.assign(window.MATH_DETAILS, {
+"logarithmic-derivative": String.raw`
+## Key forms
+- $\alt{\sum \frac{1}{k - r_i}}{\frac{1}{k - r_1} + \cdots + \frac{1}{k - r_n}} = \frac{P'(k)}{P(k)}$ — with $r_i - k$ in the denominators instead, the sign changes
+- $\alt{\sum \frac{1}{(k - r_i)^2}}{\frac{1}{(k - r_1)^2} + \cdots + \frac{1}{(k - r_n)^2}} = \left(\frac{P'(k)}{P(k)}\right)^2 - \frac{P''(k)}{P(k)}$ — the squares, where $P''$ is the derivative of $P'$
+- $\alt{\sum \frac{1}{r_i}}{\frac{1}{r_1} + \cdots + \frac{1}{r_n}} = -\frac{P'(0)}{P(0)}$ — the case $k = 0$
+- $\alt{\sum \frac{1}{r_i^2 + c^2}}{\frac{1}{r_1^2 + c^2} + \cdots + \frac{1}{r_n^2 + c^2}} = -\frac1c\operatorname{Im}\frac{P'(ci)}{P(ci)}$ — for real coefficients and $c \gt 0$, where $\operatorname{Im}$ is the imaginary part
+- $\alt{\sum_{\omega^n = 1} \frac{1}{k - \omega}}{\frac{1}{k - \omega_1} + \cdots + \frac{1}{k - \omega_n}} = \frac{nk^{n-1}}{k^n - 1}$ — over all the $n$th roots of unity
+
+## Conditions
+The sum runs over all $n$ complex roots, repeated ones included, and $k$ is not a root. The leading coefficient does not matter, because it cancels in $\frac{P'}{P}$. To leave out one root, subtract its term.
+
+## Why it works
+Differentiating a product gives one term for each factor, and dividing by the product leaves one fraction for each factor.
+
+Write $P(x) = a(x - r_1)(x - r_2)\cdots(x - r_n)$. By the product rule, $P'(x)$ is a sum of $n$ terms, and the $i$th one is $P(x)$ with the factor $x - r_i$ removed, that is, $\frac{P(x)}{x - r_i}$. Dividing by $P(x)$ gives
+$$\frac{P'(x)}{P(x)} = \frac{1}{x - r_1} + \frac{1}{x - r_2} + \cdots + \frac{1}{x - r_n}.$$
+The name comes from $\frac{P'}{P}$ being the derivative of $\ln\lvert P\rvert$, which turns the product into a sum.
+
+For the squares, differentiate both sides. The left side gives $\frac{P''P - (P')^2}{P^2}$ by the quotient rule, and the right side gives $-\frac{1}{(x - r_i)^2}$ for each root. Changing the signs gives the second form. Putting $x = 0$ gives the third.
+
+For $r^2 + c^2$, split the fraction:
+$$\frac{1}{r^2 + c^2} = \frac{1}{2ci}\left(\frac{1}{r - ci} - \frac{1}{r + ci}\right).$$
+Over all the roots, the two parts sum to $-\frac{P'(ci)}{P(ci)}$ and $-\frac{P'(-ci)}{P(-ci)}$. For real coefficients these are conjugates, so their difference is $-2i$ times the imaginary part of $\frac{P'(ci)}{P(ci)}$, and dividing by $2ci$ gives the fourth form. The last form is the first one for $P(x) = x^n - 1$.
+
+## Useful observations
+- A linear numerator reduces to the same sum: $\frac{r}{k - r} = \frac{k}{k - r} - 1$, so $\sum\frac{r_i}{k - r_i} = \frac{kP'(k)}{P(k)} - n$. This is also the sum of the geometric series $r + r^2 + \cdots$ over the roots when $k = 1$ and every root has absolute value less than $1$.
+- A denominator that factors, such as $1 - r^2$ or $r^2 - 3r + 2$, is split by [[partial-fractions|partial fractions]] first, and then each part is one evaluation.
+- When the polynomial has many terms, $P'(1)$ is easy: it is the sum of each coefficient times its exponent.
+- For a product over the roots instead of a sum, [[products-over-roots|evaluate the polynomial]] and no derivative is needed.
+
+## Applications
+Sums of $\frac{1}{k - r}$, $\frac{1}{(k - r)^2}$, or $\frac{1}{r^2 + c^2}$ over the roots of a polynomial that cannot be solved, and sums of cosine fractions that are real parts of $\frac{1}{k - \omega}$ over roots of unity.
+
+## Contest profile
+A tournament favorite for polynomials of high degree with few terms, and the quick route whenever reciprocals of shifted roots are added. For a cubic, shifting and reversing the polynomial also works but takes longer.
+`
+});
+Object.assign(window.MATH_DETAILS, {
+"rise-and-fall-counting": String.raw`
+## When to use
+Questions that ask only how many real solutions there are, or for which values of a parameter there are exactly two or three. Equations where one solution can be guessed and it must be shown to be the only one, such as an equation between sums of powers. Systems where two unknowns give the same value of an increasing function and so must be equal.
+
+If the graph is made of straight pieces, [[piecewise-graph-counting|drawing it]] and comparing corner heights is the same idea without a derivative. If the equation factors, factor it.
+
+## How
+1. Write the equation as $f(x) = c$, with everything that depends on $x$ on one side.
+2. Find the stretches where $f$ increases or decreases. Look at its parts first, and use the sign of $f'$ if they disagree.
+3. Compute the height of $f$ at each turning point, and what $f$ approaches at the two ends.
+4. Each stretch gives one solution if $c$ lies between the heights at its two ends, and none otherwise.
+5. Treat a $c$ that equals a turning height separately, since the two stretches there share that one solution.
+
+For $f(x) = x^3 - 3x$, $f'(x) = 3(x - 1)(x + 1)$. So $f$ rises to the height $2$ at $x = -1$, falls to $-2$ at $x = 1$, and then rises without end. The equation $x^3 - 3x = c$ has three solutions when $-2 \lt c \lt 2$, two when $c = \pm 2$, and one otherwise.
+
+{{figure:heights}}
+
+## Why it works
+If $f$ is increasing and $x \lt y$, then $f(x) \lt f(y)$, so two different numbers never give the same value. That is the "at most once". The "at least once" comes from continuity: between two heights a continuous graph takes every height in between.
+
+A function is increasing wherever $f'(x) \gt 0$ and decreasing wherever $f'(x) \lt 0$. This is a consequence of the Mean Value Theorem of calculus and is used here without proof. So the only places where the direction can change are the zeros of $f'$ and the points where $f$ is not smooth, and between them $f$ is a single stretch.
+
+As $c$ moves, the number of solutions changes only when $c$ passes a turning height. At that moment two solutions have met, and $f(x) - c$ has a repeated root.
+
+## Formulas it uses
+- [[derivative-rules]]: the sign of $f'$ tells where $f$ rises and where it falls.
+- [[intermediate-value-theorem]]: on a stretch whose end heights lie on the two sides of $c$, the value $c$ is taken.
+- [[repeated-root-derivative]]: the values of $c$ where the count changes are those that give a repeated root, a second way to find them.
+
+## Common traps
+- Comparing $c$ with the $x$-coordinate of a turning point instead of its height.
+- Taking every zero of $f'$ for a turning point: $x^3$ is level at $0$ and still increases throughout.
+- Forgetting the ends, where $f$ may approach a height without reaching it, or may be undefined.
+- Counting a double root twice when the question asks for different solutions.
+
+## Contest profile
+Used on the AMC and AIME to count the real solutions of a cubic or of an equation that mixes powers, and to show that a guessed solution is the only one. In the second role it is often one sentence inside a longer solution.
+`
+});
+Object.assign(window.MATH_DETAILS, {
+"lagrange-multipliers": String.raw`
+## When to use
+A maximum or minimum under one equation, such as $x^2 + y^2 + z^2 = 1$ or $xyz = 8$, where the variables play different roles and the best point is not the one with all variables equal. It also finds the right weights for a proof by [[weighted-am-gm|weighted AM–GM]] or the [[cauchy-schwarz|Cauchy–Schwarz Inequality]].
+
+It is the wrong first move when the expression and the condition are symmetric, where equal variables are the natural guess, or when one variable can be eliminated easily. With a single variable left, use [[derivative-extremum|an ordinary derivative]].
+
+## How
+1. Name the quantity $f$ and write the condition as $g = c$.
+2. For each variable, differentiate $f$ and $g$ with the other variables held fixed, and set the first equal to $\lambda$ times the second.
+3. Remove $\lambda$ by comparing the equations. For a condition on a product, multiply each equation by its own variable first.
+4. Put the resulting ratios into $g = c$ and compute $f$.
+5. Compare with the values where a variable is at the end of its allowed range, such as $0$.
+6. Confirm the value with an inequality whose equality case is the point found.
+
+To maximize $xy^2z^3$ over positive numbers with $x + y + z = 6$, the equations are $y^2z^3 = 2xyz^3 = 3xy^2z^2 = \lambda$. Dividing by $xy^2z^3$ gives $\frac1x = \frac2y = \frac3z$, so $(x, y, z) = (1, 2, 3)$ and the largest value is $108$.
+
+## Why it works
+Suppose $f$ is largest at some point among the points where $g = c$. Move a little along the condition, by $\mathrm{d}x$ and $\mathrm{d}y$. Staying on $g = c$ means $g_x\,\mathrm{d}x + g_y\,\mathrm{d}y = 0$, where $g_x$ and $g_y$ are the two derivatives of $g$.
+
+The change in $f$ is about $f_x\,\mathrm{d}x + f_y\,\mathrm{d}y$. If it were not $0$, either this step or the opposite one would increase $f$, so it must be $0$ for every step along the condition. Two such equations with the same solutions have proportional coefficients, so $(f_x, f_y) = \lambda(g_x, g_y)$. With more variables the argument is the same.
+
+On a picture, the curve $f = m$ for the best value $m$ only touches the curve $g = c$. If it crossed, a slightly better value of $f$ would cross as well.
+
+{{figure:touching}}
+
+The argument assumes that a largest value exists, that the best point is not at the end of a variable's range, and that the derivatives of $g$ are not all $0$ there. That is why the ends are checked and the value is confirmed.
+
+## Formulas it uses
+- [[derivative-rules]]: each equation is an ordinary derivative in one variable, with the others treated as constants.
+
+## Common traps
+- Stopping at the system and never checking points where a variable is $0$.
+- Calling the value found a maximum when it is a minimum. Compare it with any other allowed point.
+- Dividing by a variable that could be $0$.
+- Presenting it as a full proof, which it is only when the existence of the extreme is also shown.
+
+## Contest profile
+Never required on the AMC or AIME, where an inequality or a substitution does the same work. It helps on tournament problems whose equality case is uneven, as a way to find the point and the weights before writing the proof.
+`
+});
+Object.assign(window.MATH_DETAILS, {
+"area-under-curve": String.raw`
+## Key forms
+- $\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)$ — for any $F$ with $F' = f$
+- $\int_a^b x^n\,\mathrm{d}x = \frac{b^{n+1} - a^{n+1}}{n+1}$ — for $n \ne -1$, so the area under $y = x^2$ from $0$ to $1$ is $\frac13$
+- $\int_a^b \frac{\mathrm{d}x}{x} = \ln\frac ba$ — for $0 \lt a \lt b$, the area under a hyperbola
+- $\int_a^b \bigl(f(x) - g(x)\bigr)\,\mathrm{d}x$ — the area between two curves, with $f$ above $g$
+- $\frac{1}{b - a}\int_a^b f(x)\,\mathrm{d}x$ — the average of $f(x)$ when $x$ is uniform on $[a, b]$
+- $\int_0^H A(h)\,\mathrm{d}h$ — the volume of a solid whose cross-section at height $h$ has area $A(h)$
+- $\int_0^n f(x)\,\mathrm{d}x \le f(1) + f(2) + \cdots + f(n) \le \int_1^{n+1} f(x)\,\mathrm{d}x$ — for increasing $f$, so a long sum is close to an area
+
+## Conditions
+$f$ is continuous on $[a, b]$. Where $f$ is negative, the integral counts the area below the axis as negative. For $n \lt 0$ the interval must not contain $0$.
+
+## Why it works
+The area grows, as the right edge moves, at a rate equal to the height of the curve there. Undoing a derivative therefore gives the area.
+
+Let $S(x)$ be the area from $a$ to $x$. Moving the right edge from $x$ to $x + h$ adds a thin strip of width $h$, whose height is between the smallest and the largest value of $f$ on it. So $\frac{S(x + h) - S(x)}{h}$ lies between those two values, and both approach $f(x)$ as $h$ approaches $0$. That says $S'(x) = f(x)$.
+
+{{figure:strip}}
+
+If $F$ also has derivative $f$, then $F - S$ has derivative $0$ everywhere, so it is constant. Since $S(a) = 0$, that constant is $F(a)$, and
+$$S(b) = F(b) - F(a).$$
+The power rule gives $\left(\frac{x^{n+1}}{n+1}\right)' = x^n$, and $(\ln x)' = \frac1x$, which are the next two forms.
+
+Subtracting two areas gives the area between curves. The average of $f$ is the height of the rectangle on $[a, b]$ with the same area. For a volume, a slice of thickness $h$ adds about $A(h)$ times its thickness, so the volume grows at the rate $A(h)$, just as the area did.
+
+For the sum, put a rectangle of width $1$ and height $f(k)$ on the interval from $k - 1$ to $k$. Since $f$ increases, it covers the curve there. The same rectangle placed from $k$ to $k + 1$ lies under the curve. Adding for $k = 1, \ldots, n$ gives both inequalities.
+
+## Useful observations
+- In a [[geometric-probability|geometric probability]] question with two uniform numbers, one column at a time works: the chance is the average, over $x$, of the length of good $y$ values.
+- If a region is bounded by a parabola and a line, [[parabolic-segment-area|the parabolic segment]] gives the area without an integral, and a region below a hyperbola in the unit square is the case of [[product-of-uniforms|the product of two uniform numbers]].
+- Swapping the roles of $x$ and $y$ can remove a root: the area under $y = \sqrt x$ on $[0, 1]$ is $1$ minus the area under $y = x^2$.
+- A logarithm among the answer choices of a probability question hints at a region under a curve $y = \frac kx$.
+
+## Applications
+Probabilities with two or three random numbers, areas bounded by parabolas and hyperbolas, volumes with known slices, averages, and estimates of long sums.
+
+## Contest profile
+Late AMC 12 probability questions and some AIME solids use one short integral of a power or of $\frac1x$. Contest solutions often avoid it with a similar-figures or symmetry argument, but the integral is allowed and is usually the surer route.
+`
+});
+Object.assign(window.MATH_DETAILS, {
+"comparing-ab-ba": String.raw`
+## Key forms
+- $e \le a \lt b \implies a^b \gt b^a$ — the larger exponent wins
+- $0 \lt a \lt b \le e \implies a^b \lt b^a$ — below $e$ it is the other way around
+- $a^b \gt b^a \iff a^{1/a} \gt b^{1/b}$ — for positive $a$ and $b$, by taking the $ab$th root
+- $x^{1/x} \le e^{1/e}$ — for $x \gt 0$, with equality only at $x = e$
+- $3^{1/3} \gt 2^{1/2} = 4^{1/4} \gt 5^{1/5} \gt 6^{1/6} \gt \cdots$ — the order among whole numbers
+- $2^4 = 4^2$ — the only two different positive integers that can trade places
+
+## Conditions
+$a$, $b$, and $x$ are positive real numbers. When one of the two numbers is below $e$ and the other above, neither rule applies, and the pair has to be compared directly, as in $2^3 \lt 3^2$ but $2^5 \gt 5^2$.
+
+## Why it works
+Taking logarithms turns the comparison into a question about one function, $g(x) = \frac{\ln x}{x}$.
+
+Since $\ln(a^b) = b\ln a$ and $\ln(b^a) = a\ln b$, dividing by $ab$ shows that $a^b \gt b^a$ exactly when $g(a) \gt g(b)$. Also $\ln(x^{1/x}) = g(x)$, so $g$ and $x^{1/x}$ rise and fall together. By the [[derivative-rules|quotient rule]],
+$$g'(x) = \frac{1 - \ln x}{x^2},$$
+which is positive for $x \lt e$ and negative for $x \gt e$. So $g$ rises up to $x = e$ and falls after it, which gives the first four forms.
+
+{{figure:peak}}
+
+For whole numbers, $2$ is on the rising side and $3, 4, 5, \ldots$ are on the falling side, so $3^{1/3} \gt 4^{1/4} \gt 5^{1/5} \gt \cdots$, and $4^{1/4} = (2^2)^{1/4} = 2^{1/2}$ places $2$ level with $4$.
+
+If $a^b = b^a$ with $a \lt b$, then $g(a) = g(b)$, so $a \lt e \lt b$ and $a$ is $1$ or $2$. If $a = 1$, then $1 = b$, which is impossible. If $a = 2$, then $g(b) = g(2) = g(4)$, and $g$ takes each value only once past $e$, so $b = 4$.
+
+## Useful observations
+- The equation $a^b = b^a$ has other solutions in real numbers, one with each $a$ between $1$ and $e$, such as $a = \frac94$ and $b = \frac{27}{8}$.
+- If a total $s$ is split into equal parts of size $x$, their product is $x^{s/x} = \left(x^{1/x}\right)^s$. So the parts should be near $e$, which is why threes are best when [[max-product-fixed-sum|a whole number is split]].
+- For two or three small numbers it can be as quick to raise both to a common power.
+
+## Applications
+Ordering powers and roots with the base and exponent exchanged, finding the largest of several numbers $\sqrt[n]n$, and choosing how many equal parts give the largest product.
+
+## Contest profile
+It appears early on tournaments and older AMC-type tests as a question about which of several roots or powers is largest, and inside longer problems that count the solutions of an equation between a power and an exponential.
 `
 });

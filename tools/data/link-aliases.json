@@ -113,6 +113,9 @@
   "area-method": [
    "Area Ratio from Base Ratios"
   ],
+  "area-under-curve": [
+   "Area Under a Curve"
+  ],
   "arithmetic-series": [
    "Arithmetic Sequence",
    "Arithmetic Sequence & Series"
@@ -658,6 +661,10 @@
   ],
   "derivative-extremum": [
    "Using a Derivative to Find an Extremum"
+  ],
+  "derivative-rules": [
+   "Derivative Rules",
+   "Derivative Rules & Tangent Lines"
   ],
   "desargues-involution": [
    "Desargues Involution Theorem",
@@ -1380,6 +1387,9 @@
   "lagrange-interpolation-formula": [
    "Lagrange Interpolation Formula"
   ],
+  "lagrange-multipliers": [
+   "Lagrange Multipliers"
+  ],
   "lagrange-roots-mod-p": [
    "Lagrange's Theorem",
    "Polynomials mod p"
@@ -1489,6 +1499,9 @@
   ],
   "log-system": [
    "A System of Logarithmic Equations"
+  ],
+  "logarithmic-derivative": [
+   "Logarithmic Derivative: Sums over the Roots"
   ],
   "lte": [
    "LTE",
@@ -2180,6 +2193,9 @@
   "repeated-block-equation": [
    "An Equation with a Repeated Block"
   ],
+  "repeated-root-derivative": [
+   "Repeated Roots & the Derivative"
+  ],
   "repeating-decimals": [
    "Repeating Decimals to Fractions"
   ],
@@ -2196,6 +2212,9 @@
   "right-triangle-inradius": [
    "Right Triangle Inradius",
    "Right Triangle Inradius and Circumradius"
+  ],
+  "rise-and-fall-counting": [
+   "Counting Solutions from Rise and Fall"
   ],
   "rolling-without-slipping": [
    "Rolling Without Slipping"

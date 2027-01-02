@@ -3078,6 +3078,104 @@
     })()
   };
 
+  BODY["derivative-rules"] = {
+    // f(x) = x²/4 + 1/2 at a = 1: two chords turning into the tangent of slope 1/2.
+    chords: (() => {
+      const f = x => x * x / 4 + 0.5, a = 1, s = a / 2, m = frame(-0.4, 5, -0.4, 5.2, 40, 14, 330, 250);
+      const line = (sl, from, to, c, w, d = "") => seg(m.pt(from, f(a) + sl * (from - a)), m.pt(to, f(a) + sl * (to - a)), c, w, d);
+      const ch = b => (f(b) - f(a)) / (b - a), P = m.pt(a, f(a)), ok = Math.abs(ch(a + 1e-6) - s) < 1e-5;
+      return wrap(430, 290, [
+        axes(m), plot(f, m, -0.3, 4.3, 160, ACC, 2.4),
+        line(ch(4), 0.3, 4.5, FNT, 1.4, "5 4"), line(ch(2.6), 0, 4.7, FNT, 1.4, "5 4"), line(s, -0.3, 4.8, GLD, 2),
+        dot(m.pt(4, f(4)), DIM, 4), dot(m.pt(2.6, f(2.6)), DIM, 4), dot(P, GLD, 4.8),
+        seg(P, m.pt(a, 0), FNT, 1.2, "3 3"), txt(add(m.pt(a, 0), [0, 16]), "a", DIM, 13),
+        txt(add(m.pt(4, f(4)), [-9, -4]), "y = f(x)", ACC, 12.5, "end"), txt(add(m.pt(4.8, f(a) + s * 3.8), [-2, 40]), "tangent, slope f′(a)", GLD, 12.5, "end"),
+        cap(430, 290, "Chords from the gold point to points closer and closer to it (dashed) turn toward the tangent line. The slope of the tangent is the derivative f′(a)." + (ok ? "" : " MISMATCH"))
+      ]);
+    })()
+  };
+
+  BODY["repeated-root-derivative"] = {
+    // P(x) = (x + 1)²(2 − x)/2: a double root that touches and a simple root that crosses.
+    touch: (() => {
+      const P = x => (x + 1) * (x + 1) * (2 - x) / 2, dP = x => (P(x + 1e-5) - P(x - 1e-5)) / 2e-5;
+      const m = frame(-2.5, 3, -2.2, 3, 30, 14, 350, 220), ok = Math.abs(dP(-1)) < 1e-6 && Math.abs(dP(2)) > 1;
+      return wrap(410, 250, [
+        axes(m), plot(P, m, -2.2, 2.42, 180, ACC, 2.4), dot(m.pt(-1, 0), GLD, 5), dot(m.pt(2, 0), GRN, 5),
+        txt(add(m.pt(-1, 0), [0, 20]), "touches", GLD, 12.5), txt(add(m.pt(2, 0), [10, -9]), "crosses", GRN, 12.5, "start"),
+        txt(add(m.pt(-1, 0), [0, 36]), "P = P′ = 0", GLD, 12), txt(add(m.pt(2, 0), [-12, 20]), "P = 0 only", GRN, 12, "end"),
+        cap(410, 250, "At the repeated root the curve is level, so it touches the axis and turns back. At the single root the slope is not 0, and the curve crosses." + (ok ? "" : " MISMATCH"))
+      ]);
+    })()
+  };
+
+  BODY["rise-and-fall-counting"] = {
+    // f(x) = x³ − 3x with turning heights 2 and −2; the count is checked by sign changes on a grid.
+    heights: (() => {
+      const f = x => x * x * x - 3 * x, m = frame(-2.7, 2.7, -4.2, 4.2, 40, 12, 270, 236);
+      const count = c => { let n = 0; for (let k = -400; k < 400; k++) if ((f((k + 0.5) / 100) - c) * (f((k + 1.5) / 100) - c) < 0) n++; return n; };
+      const ok = f(-1) === 2 && f(1) === -2 && count(3.2) === 1 && count(0.9) === 3;
+      const level = (c, col, s) => seg(m.pt(-2.7, c), m.pt(2.7, c), col, 1.5, "5 4") + txt([m.sx(2.7) + 8, m.sy(c) + 4], s, col, 12, "start");
+      return wrap(440, 262, [
+        axes(m), plot(f, m, -2.27, 2.27, 200, ACC, 2.4),
+        level(3.2, DIM, "one solution"), level(2, GLD, "c = 2: two"), level(0.9, GRN, "three solutions"), level(-2, GLD, "c = −2: two"),
+        dot(m.pt(-1, 2), GLD, 5), dot(m.pt(1, -2), GLD, 5),
+        cap(440, 262, "The graph of x³ − 3x rises, falls, and rises again. A horizontal line between the two turning heights meets all three stretches, and a line above or below them meets one." + (ok ? "" : " MISMATCH"))
+      ]);
+    })()
+  };
+
+  BODY["lagrange-multipliers"] = {
+    // f = xy on the ellipse x² + 4y² = 8: the best level curve xy = 2 touches it at (2, 1).
+    touching: (() => {
+      const m = frame(0, 4.1, 0, 2.7, 40, 14, 340, 224), E = x => Math.sqrt(Math.max(0, 8 - x * x) / 4), A = Math.sqrt(8);
+      const H = c => x => c / x, ok = Math.abs(E(2) - 1) < 1e-12 && [0.5, 1, 1.5, 1.9, 2.1, 2.5].every(x => x * E(x) < 2);
+      const q = []; for (let k = 0; k <= 90; k++) q.push(m.pt(A * Math.cos(rad(k)), Math.SQRT2 * Math.sin(rad(k))));
+      return wrap(430, 268, [
+        axes(m), `<polyline points="${q.map(pf).join(" ")}" fill="none" stroke="${ACC}" stroke-width="2.4"/>`,
+        plot(H(1), m, 1 / 2.6, 4, 120, FNT, 1.5), plot(H(3), m, 3 / 2.6, 4, 120, FNT, 1.5), plot(H(2), m, 2 / 2.6, 4, 120, GLD, 2.2),
+        dot(m.pt(2, 1), GLD, 5),
+        txt(add(m.pt(4, 0.25), [6, 4]), "f = 1", FNT, 12, "start"), txt(add(m.pt(4, 0.5), [6, 4]), "f = 2", GLD, 12, "start"), txt(add(m.pt(4, 0.75), [6, 4]), "f = 3", FNT, 12, "start"),
+        txt(add(m.pt(0, Math.SQRT2), [8, -8]), "g = c", ACC, 12.5, "start"),
+        cap(430, 268, "The condition g = c is the blue curve. The level f = 1 crosses it, so a larger value is possible. The level f = 3 misses it. The best level, f = 2, only touches it, so the two curves share a tangent line there." + (ok ? "" : " MISMATCH"))
+      ]);
+    })()
+  };
+
+  BODY["area-under-curve"] = {
+    // f(x) = 1 + x²/6 from a = 0.6: the area so far and one thin strip of width h.
+    strip: (() => {
+      const f = x => 1 + x * x / 6, a = 0.6, x0 = 3, h = 0.45, m = frame(-0.3, 4.4, -0.3, 4, 40, 12, 330, 220);
+      const region = (p, q) => { const r = [m.pt(p, 0)]; for (let k = 0; k <= 60; k++) { const x = p + (q - p) * k / 60; r.push(m.pt(x, f(x))); } r.push(m.pt(q, 0)); return r; };
+      const F = x => x + x * x * x / 18, s = F(x0 + h) - F(x0), ok = s > h * f(x0) && s < h * f(x0 + h);
+      return wrap(410, 272, [
+        poly(region(a, x0), "none", 0, ACCS), poly(region(x0, x0 + h), GLD, 1.4, GLDS),
+        axes(m), plot(f, m, -0.2, 4.1, 120, ACC, 2.4),
+        seg(m.pt(a, 0), m.pt(a, f(a)), DIM, 1.4),
+        txt(add(m.pt(a, 0), [0, 16]), "a", DIM, 13), txt(add(m.pt(x0, 0), [-2, 16]), "x", DIM, 13), txt(add(m.pt(x0 + h, 0), [8, 16]), "x + h", DIM, 13, "middle"),
+        txt(m.pt(1.8, 0.7), "S(x)", ACC, 14), txt(add(m.pt(x0, f(x0)), [-8, -10]), "height f(x)", GLD, 12.5, "end"),
+        cap(410, 272, "Moving the right edge from x to x + h adds the gold strip, which is nearly a rectangle of width h and height f(x). So the area S grows at the rate f(x)." + (ok ? "" : " MISMATCH"))
+      ]);
+    })()
+  };
+
+  BODY["comparing-ab-ba"] = {
+    // y = x^(1/x) with its peak at e; 2 and 4 are level.
+    peak: (() => {
+      const f = x => Math.pow(x, 1 / x), m = frame(0.8, 8.4, 1, 1.5, 46, 16, 350, 200), e = Math.E;
+      const ok = Math.abs(f(2) - f(4)) < 1e-12 && f(3) > f(2) && f(4) > f(5) && f(e) > f(3);
+      const P = n => m.pt(n, f(n));
+      return wrap(430, 258, [
+        seg(m.pt(0.8, 1), m.pt(8.4, 1), FNT, 1.2), seg(P(2), P(4), GRN, 1.4, "5 4"),
+        plot(f, m, 1, 8.3, 200, ACC, 2.4), seg(m.pt(e, 1), P(e), GLD, 1.3, "4 3"),
+        ...[2, 3, 4, 5, 6, 7, 8].map(n => dot(P(n), n === 2 || n === 4 ? GRN : DIM, 4)), dot(P(e), GLD, 4.8),
+        ...[1, 2, 4, 5, 6, 7, 8].map(n => txt(add(m.pt(n, 1), [0, 16]), String(n), DIM, 12)), txt(add(m.pt(3, 1), [4, 16]), "3", DIM, 12), txt(add(m.pt(e, 1), [-3, 16]), "e", GLD, 13),
+        txt(add(P(e), [0, -10]), "peak at x = e", GLD, 12.5), txt(add(P(6.4), [0, -14]), `y = x<tspan dy="-5" font-size="9.5">1/x</tspan>`, ACC, 12.5, "start"),
+        cap(430, 258, "The curve takes x to the power 1/x. It rises until x = e and falls after it. The dots at 2 and 4 are level, and the dot at 3 is the highest of the whole numbers." + (ok ? "" : " MISMATCH"))
+      ]);
+    })()
+  };
+
   // A ratio of differences read as a slope: the circle x^2 + y^2 = 4 seen from (3, 1); the two tangent slopes are checked.
   DIAGRAMS["slope-to-a-point"] = [(() => {
     const sc = 48, ox = 120, oy = 150, px = (x, y) => [ox + sc * x, oy - sc * y], R = 2, P = [3, 1];
