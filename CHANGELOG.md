@@ -2,13 +2,17 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
-**Technical audit of the app (Claude, started 2027-01-02; asked for by the owner).** Every problem's statement, solution, answer and follow-up was checked by program, and about 870 pages were opened on a phone and a laptop, light and dark. The findings are in [the app's audits](docs/history/audits/app.md). Repaired so far:
+**Technical audit of the app (Claude, 2027-01-02; asked for by the owner).** Every problem's statement, solution, answer and follow-up was checked by program, and about 870 pages were opened on a phone and a laptop, light and dark. The findings are in [the app's audits](docs/history/audits/app.md). Repaired:
 - *Practice and the home page downloaded the key ideas and follow-ups of all 19,677 problems.* That file had grown from 2.4 to 18 MB since December 26, so opening Practice took 6.6 MB compressed. The follow-ups are now also written one file per contest year, and a page loads only the years of the problems it shows: opening Practice takes 3.5 MB. If such a file is slow or missing, a review opens without it after 1.5 seconds, and the key idea and questions join when it arrives.
 - *A choice marked under Mark your mistake could lose its follow-ups* when the page opened before that file was there. Saved marks now stay as they are.
 - *The home page could suggest from unfinished data,* since it read the marked mistakes before the answers and follow-ups had loaded.
 - *Typed formulas:* about 4,450 lines in the key ideas and follow-ups showed `x^2`, `a_{n-1}` or `sqrt(3)` as typed. They now show raised and lowered characters and a root sign, in grading notes too (`js/plain-math.js`).
 - *220 follow-up tasks ended with a card's internal name,* such as "[law-of-cosines]". They now link to the card. `tools/add-problems.py` stores the card properly and refuses a name in the text.
 - *Small mistakes:* "the the" in six statements, two solutions that stopped before the answer (2018 CMIMC Computer Science 8 and 2019 CMIMC Combinatorics and Computer Science 8), ten follow-ups with two choices of the same name, and number boxes without a name for screen readers in two card tools.
+- *1,450 key ideas of AMC and AIME problems that stated no idea.* Most were written in the last days and gave only a number or a fragment, such as "Each crawls 9." or "Legs 8 and 10.". Each now says the idea in one sentence, written from the problem's statement and solution. Ratings, tags, answers and the Mark your mistake questions are unchanged. CONVENTIONS §16 now says that a key idea names the step and is never only a number.
+- *A very long search word* made the results page wider than the screen; it now breaks.
+- *Search this book* found nothing for "practice problem no 3.12"; "no" before a number is now passed over.
+- *The A to Z list of Number Theory II's theorems* had two groups A, because a title that starts with φ went under its first Latin letter. It has its own group at the end.
 
 **Key ideas that asked a question now say the idea (Claude, started 2027-01-02; asked for by the owner).** The key idea stands at the top of Next steps after an attempt, and 2,064 of them asked something ("Which small power of 2 leaves 1?"). All 2,064 are reworded, each after reading the problem and working through its solution again. No rating, tag or Mark your mistake question changed.
 - *Rule:* a key idea says the idea and doesn't ask for it (CONVENTIONS §16). `tools/add-problems.py` refuses one with a question mark.

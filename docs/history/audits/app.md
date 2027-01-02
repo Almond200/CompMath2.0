@@ -9,12 +9,21 @@ Asked for by the owner once the last large pieces of work were finished: find wh
 **Checked, and in order**
 - All 19,677 problem records: the formulas in the solutions, notes and 18,152 statements draw without errors, and 19,590 answers were compared with the end of their solutions. 22 didn't match at first sight; 20 are only written differently, and two solutions stopped before the answer (finished now).
 - About 870 pages (hubs, cards, topics, contests, problems) at 375 and 1512 px, light and dark: no page error, nothing wider than the screen, no formula error, no doubled id. On long card lists a formula is drawn only when it comes near the screen, so raw `$` further down is not a fault.
-- The code that loads files, Practice's review and results, Arena's pages and recommendations, and every change to the scripts since December 27.
+- The code that loads files, Practice's review and results, Arena's pages and recommendations, the quizzes and flashcards, and every change to the scripts since December 27. Most of `js/textbooks.js` was read.
+- Every page of the twelve textbooks at 375 px in light and 1440 px in dark, 1,488 pages each time: no page error, no formula error, nothing wider than the screen.
+- The answer checker: 6,838 short answer keys, each typed in 13 ways (spaces, LaTeX, root signs, "x =", unreduced fractions and so on), were all graded right, and values close to the key were graded wrong.
+- The 580 quiz and flashcard items: four different answers each, every figure there, no doubles.
+- Nine runs of pressing random buttons, links and menus, about half an hour in all, on a laptop and a phone width: no error.
+- 31 unusual searches (signs, LaTeX, misspelled names, a 400-letter word).
 
 **Found and repaired**
 - The follow-ups of all problems were loaded at once; the file had grown eightfold in a week. They are split by contest year.
 - Two cases where a page read saved data before the file it depends on had loaded (the choices under Mark your mistake, and the home page's suggestions).
 - Typed formulas and internal card names shown to the reader, and the small mistakes in the data.
+- 1,450 key ideas of AMC and AIME problems that gave only a number or a fragment. They were found by counting words, then read one by one. Short ones that do name the step ("Complete the square.") stayed, mostly in the AHSME.
+- A very long search word widened the results page, "no 3.12" found nothing in a textbook's search, and a theorem list had two groups A.
+
+**Not checked:** Safari and Firefox, printing, and a real phone. Everything ran in Chromium.
 
 ## December 18 progress and grading audit
 

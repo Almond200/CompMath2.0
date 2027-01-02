@@ -876,7 +876,7 @@ html[data-text="large"] .card-crumb { font-size: 13px; }
 
 /* ---------- Search results ---------- */
 
-.results-meta { font-weight: 400; color: var(--text-dim); font-size: var(--fs-ui); margin: 0 0 var(--sp-4); }
+.results-meta { font-weight: 400; color: var(--text-dim); font-size: var(--fs-ui); margin: 0 0 var(--sp-4); overflow-wrap: anywhere; }
 .results-meta strong { color: var(--text); }
 
 .empty-state {
