@@ -167,13 +167,18 @@ const contrast = (a, b) => (Math.max(luminance(a), luminance(b)) + .05) / (Math.
       if (artifactDir) await page.screenshot({ path:path.join(artifactDir, `sidebar-${control===link?'topic':'edge'}-${theme}-${width}.png`) });
     }
     if (width === 1280) {
-      // GitHub's browser has twice lost this click on a page where nothing covered the link (2026-12-26), so it gets a second try.
-      const openTab = async () => (await Promise.all([context.waitForEvent('page', { timeout:10000 }).catch(() => null), link.click({ modifiers:['Control'] })]))[0];
-      const popup = await openTab() || await openTab();
-      assert.ok(popup, 'Ctrl+click on a sidebar topic opens a tab; the click landed on ' + await link.evaluate(el => { const r = el.getBoundingClientRect(); return document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)?.outerHTML.slice(0, 120); }));
-      // A new tab starts on a blank page, whose load state is already done, so wait for the link's own address (2026-12-29).
-      await popup.waitForURL(url => url.hash === target, { timeout:10000 }).catch(() => {});
-      assert.equal(new URL(popup.url()).hash, target, 'the new tab opens the topic; it is at ' + popup.url()); await popup.close();
+      // The app's part is to leave a Ctrl+click on the link to the browser and to stay where it is. GitHub's browser
+      // sometimes opens no tab for such a click (2026-12-26, 12-31, 2027-01-02), so the click itself is checked,
+      // and the tab when there is one.
+      await page.evaluate(() => { window.ctrlClick = null; window.addEventListener('click', e => setTimeout(() => {
+        window.ctrlClick = { href: e.target.closest('a')?.getAttribute('href'), ctrl: e.ctrlKey, leftToBrowser: !e.defaultPrevented }; }), { capture:true, once:true }); });
+      const popup = (await Promise.all([context.waitForEvent('page', { timeout:10000 }).catch(() => null), link.click({ modifiers:['Control'] })]))[0];
+      assert.deepEqual(await page.evaluate(() => window.ctrlClick), { href:target, ctrl:true, leftToBrowser:true }, 'the app leaves a Ctrl+click on a sidebar topic to the browser');
+      if (popup) {
+        // A new tab starts on a blank page, whose load state is already done, so wait for the link's own address (2026-12-29).
+        await popup.waitForURL(url => url.hash === target, { timeout:10000 }).catch(() => {});
+        assert.equal(new URL(popup.url()).hash, target, 'the new tab opens the topic; it is at ' + popup.url()); await popup.close();
+      }
       assert.equal(new URL(page.url()).hash, '#/formulas/geometry');
     }
     await link.focus(); await link.press('Enter'); await page.waitForURL(url => url.hash === target);

@@ -7,6 +7,7 @@ This month's changes, newest first. Earlier: [December 2026](docs/history/change
 - *App:* it points a reader rated 1800 or more to Volume II and 2200 or more to Volume III (before: 1600 and 2100). In Arena, a problem gets 4 minutes from 1250, 6 from 1850 and 10 from 2250 (before: 1000, 1600 and 2200), so that nine problems in ten keep the minutes they had.
 - *Rule changed:* the ratings from which a star is considered are now about 2100, 2400 and 2650 for Volumes I, II and III (before: 1900, 2300 and 2800; Authoring Standard, §13). No star was changed.
 - *Guide:* the ranges, usual places, examples and medians in DIFFICULTY-RATINGS.md.
+- *Checks:* `check-browse` reads a rating from the data instead of a fixed number. The pages of changed chapters are checked in parts of 20 chapters. `check-accessibility` no longer fails when GitHub's browser opens no tab for a Ctrl+click; it checks that the app leaves the click to the browser.
 
 **Seven more contests moved up at the easy end (Claude, 2027-01-02; asked for by the owner).** Lehigh, UMD, Duke Math Meet, Math Prize for Girls, ARML Local, BMT and SMT: 3,408 problems rise by 250 up to a rating of 1700, then by less, and not at all from 2400 on. The papers of SMT 2012, rated from their results, rise by 130 each.
 - *Checked* on 86 problems that are nearly the same as an AMC or AIME problem: 74 of them are closer now, and in each of the seven contests the average error fell (before 410 to 530 points, now 210 to 350).
