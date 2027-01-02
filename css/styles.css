@@ -2352,6 +2352,7 @@ body[data-space="patterns"] .space-ref-menu [data-space-go="patterns"] { backgro
 .hp-panel > .rc-row { border-bottom: none; }
 .daily-title { display: inline-block; font-size: var(--fs-3xl); font-weight: 800; color: var(--text); text-decoration: none; letter-spacing: -0.01em; }
 .daily-title:hover { color: var(--accent); }
+.daily-answer { margin-top: var(--sp-1); }
 .daily-note { margin: var(--sp-2) 0; font-size: var(--fs-ui); color: var(--text-dim); }
 .daily-st { margin: var(--sp-3) 0 var(--sp-1); }
 /* No outline: a soft tint between white and the panel's hover blue, so it sits inside the panel
@@ -2586,6 +2587,14 @@ body.is-landing .layout { max-width: none; }
 .cards > .card .formula-display { overflow: hidden; margin: 8px 0 10px; padding: 10px 12px; }
 .cards > .card .formula-display.fd-scroll { overflow-x: auto; overflow-y: hidden; }
 .cards > .card .formula-display.fd-scroll .katex-display { text-align: left; }
+/* A card's main formula that is still too long scrolls inside its box, with a soft edge on the
+   right until its end is in view, so it never looks complete when it is cut (owner, 2027-01-02). */
+.detail-formula.fd-scroll { overflow: hidden; }
+.detail-formula.fd-scroll .katex-display { overflow-x: auto; overflow-y: hidden; text-align: left; padding-bottom: 4px; }
+.detail-formula.fd-scroll .katex-display:not(.fd-end) {
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 44px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 44px), transparent);
+}
+@media print { .detail-formula.fd-scroll .katex-display:not(.fd-end) { -webkit-mask-image: none; mask-image: none; } }
 .cards > .card .card-desc { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 .cards > .card .more-hint { margin-top: auto; padding-top: var(--sp-2); }
 .more-forms { margin: -4px 0 8px; font-size: var(--fs-xs); color: var(--text-faint); text-align: center; }
@@ -3377,12 +3386,11 @@ html[data-text="larger"] .try-block .try-sub, html[data-text="larger"] .detail-b
 .dyk-foot { display: flex; justify-content: space-between; align-items: center; gap: var(--sp-3); font-size: var(--fs-ui); }
 .dyk-foot a { color: var(--accent); }
 .pg-list { display: flex; flex-direction: column; }
-.pg-row { display: grid; grid-template-columns: 90px 1fr auto; gap: 10px; align-items: baseline; padding: 7px 0; border-top: 1px solid var(--border); text-decoration: none; color: var(--text); font-size: var(--fs-md); }
+.pg-row { display: grid; grid-template-columns: 90px 1fr; gap: 10px; align-items: baseline; padding: 7px 0; border-top: 1px solid var(--border); text-decoration: none; color: var(--text); font-size: var(--fs-md); }
 .pg-row:first-child { border-top: 0; }
 .pg-row:hover .pg-fam { color: var(--accent); }
 .pg-fam { font-weight: 700; }
 .pg-n { color: var(--text-dim); font-size: var(--fs-ui); }
-.pg-done { color: var(--text-faint); font-size: var(--fs-sm); }
 @media (max-width: 560px) { .pg-row { grid-template-columns: 1fr; gap: 2px; } }
 /* Page tools (a setting): a Wikipedia-style column on the right of a card's page. */
 .detail-with-tools { display: grid; grid-template-columns: minmax(0, 1fr) 236px; gap: 28px; align-items: stretch; }
@@ -3860,6 +3868,7 @@ body[data-space="practice"] .practice-panel-intro, .pv-inner[data-space="practic
 .practice-prob-link:hover { color: var(--space, var(--c-practice)); }
 .practice-explanation h4, .lp-sol h4 { margin: 0 0 10px; font-size: calc(var(--fs-body) * var(--tx)); font-weight: 700; }
 .practice-result { font-size: calc(var(--fs-md) * var(--tx)); margin: 10px 0 20px; }
+.prob-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .practice-solution-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: var(--sp-4); }
 .practice-explanation .chain-strategy { margin-top: 0; }
 .review-mistake { margin: 0 0 20px; font-size: calc(var(--fs-md) * var(--tx)); }

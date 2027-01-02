@@ -2,6 +2,19 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**All 14 suggestions of the polish audit (Claude, 2027-01-02; asked for by the owner).** The audit looked for small things that would make the app nicer to use, and for formulas that were missing.
+- *Answer a problem where you read it.* A problem's page and the Problem of the day have an "Answer this problem" button, which opens the problem in Practice. An unfinished one is opened again instead of a second copy.
+- *Built and removed the same day:* a button on a finished set that made a new set of the missed problems. The owner found that it doesn't do much (2027-01-02).
+- *Main formulas on a phone.* A formula with several parts side by side now stacks them, and one that is still too long gets smaller, then scrolls with a fade at its edge. Before, 47 of 159 cards looked at were cut off.
+- *Home Screen.* The app has icons and a manifest, so it can be put on a phone's Home Screen and opens without the browser's bars. Settings says how, beside Export.
+- *The theme can follow the device* (Settings, "Match device").
+- *Leftover wording and empty sections.* Nothing says any more that a card is not "written up", and a card's Related sections are left out when they would be empty.
+- *Missing key forms* on 24 cards, each proved on its card: the square root form of Cauchy–Schwarz, perpendicular medians, a belt around equal circles, the reciprocal version of the committee–chair identity, pairs of people, the tangent of three angles and more. The five formula cards that had no Key forms section have one.
+- *Two new cards:* Sums of Consecutive Integers (P90) and Surface Area of Prisms and Cylinders (P91), both AMC, medium. 22 problems cite them, one copy included. Eleven more problems, and one copy, got a card whose new form their solution uses.
+- *Two merges.* Pick's Theorem with Holes is now part of Pick's Theorem, and Product of Pairwise Sums part of More Factorizations Worth Knowing. Old links, stars and lists lead to the new place.
+- *Searches.* "3-4-5 triangle", "odds", "permutations with repetition", "crossing ladders" and thirteen others now find their card first. Each formula in a card's box is compared with a typed formula separately, and a keyword also counts as it was typed. The older 247 searches keep their first places (227); one moved from third to fourth.
+- *Not tried:* a real phone, and Safari itself.
+
 **Technical audit of the app (Claude, 2027-01-02; asked for by the owner).** Every problem's statement, solution, answer and follow-up was checked by program, and about 870 pages were opened on a phone and a laptop, light and dark. The findings are in [the app's audits](docs/history/audits/app.md). Repaired:
 - *Practice and the home page downloaded the key ideas and follow-ups of all 19,677 problems.* That file had grown from 2.4 to 18 MB since December 26, so opening Practice took 6.6 MB compressed. The follow-ups are now also written one file per contest year, and a page loads only the years of the problems it shows: opening Practice takes 3.5 MB. If such a file is slow or missing, a review opens without it after 1.5 seconds, and the key idea and questions join when it arrives.
 - *A choice marked under Mark your mistake could lose its follow-ups* when the page opened before that file was there. Saved marks now stay as they are.

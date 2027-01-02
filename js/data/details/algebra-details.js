@@ -58,6 +58,7 @@ The reason a symmetric expression in the roots is computable at all; on contests
 "quadratic-formula": String.raw`
 ## Key forms
 - $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ — the solutions of $ax^2 + bx + c = 0$
+- $x = \frac{-k \pm \sqrt{k^2 - ac}}{a}$ — the solutions of $ax^2 + 2kx + c = 0$, a shorter form when the middle coefficient is even
 - $\Delta = b^2 - 4ac$ — the discriminant, the number under the square root
 - $\Delta > 0$: two distinct real roots; $\Delta = 0$: one repeated real root; $\Delta < 0$: two complex conjugate roots
 - integer coefficients: the roots are rational exactly when $\Delta$ is a perfect square
@@ -75,6 +76,8 @@ Divide $ax^2 + bx + c = 0$ by $a$, which is allowed because $a \ne 0$, to get $x
 The figure shows where the name comes from. The expression $x^2 + px$ is a square of side $x$ with two strips, $x$ by $\frac p2$, attached along two sides. Filling the missing corner, a square of area $\frac{p^2}{4}$, completes a square of side $x + \frac p2$. In the derivation above, $p = \frac ba$.
 
 The discriminant is the numerator on the right-hand side. A square of a real number cannot be negative, so real solutions need $b^2 - 4ac \ge 0$; when it is $0$ both signs give the same root, and when it is positive they give two different ones.
+
+When $b = 2k$, the discriminant is $4k^2 - 4ac = 4(k^2 - ac)$, so its root is $2\sqrt{k^2 - ac}$, and a factor $2$ cancels from the whole fraction.
 
 ## Useful observations
 - If the quadratic factors, the roots are immediate, and if only the sum or product of the roots is asked, Vieta's Formulas give them from the coefficients: $r_1 + r_2 = -\frac ba$ and $r_1r_2 = \frac ca$. The formula is for when neither shortcut applies.
@@ -606,7 +609,7 @@ Which rectangles with whole-number sides have area equal to perimeter? From $xy 
 
 The unit-fraction equation $\frac1x + \frac1y = \frac1n$ clears to $xy - nx - ny = 0$, and adding $n^2$ gives $(x - n)(y - n) = n^2$. Both factors are positive in a solution: if both were negative, each would lie between $-n$ and $0$, and their product would be less than $n^2$.
 
-So the ordered solutions in positive integers match the divisors of $n^2$, and there are $d(n^2)$ of them. For $n = 6$ that is $d(36) = 9$, from $(7, 42)$, the splitting $\frac1n = \frac1{n+1} + \frac1{n(n+1)}$, through $(12, 12)$ to $(42, 7)$.
+So the ordered solutions in positive integers match the divisors of $n^2$, and there are $d(n^2)$ of them. In all integers the factors may also both be negative, except $-n$ and $-n$, which would make $x$ and $y$ zero, so there are $2d(n^2) - 1$ ordered solutions. For $n = 6$ that is $d(36) = 9$, from $(7, 42)$, the splitting $\frac1n = \frac1{n+1} + \frac1{n(n+1)}$, through $(12, 12)$ to $(42, 7)$.
 
 ## Why it works
 Expanding $(x + b)(y + a) = xy + ax + by + ab$ shows that the left side of $xy + ax + by = c$ is this product without its constant term, so adding $ab$ to both sides completes it. With integer unknowns, $x + b$ and $y + a$ are integers whose product is the known number $c + ab$, so they are a factor pair, and each factor pair gives back exactly one solution.
@@ -1064,9 +1067,12 @@ AMC comparison problems and AIME bounding steps.
 - $\alt{\sum \frac{x_i^2}{y_i} \ge \frac{\left(\sum x_i\right)^2}{\sum y_i}}{\frac{x_1^2}{y_1} + \cdots + \frac{x_n^2}{y_n} \ge \frac{(x_1 + \cdots + x_n)^2}{y_1 + \cdots + y_n}}$ — Titu's lemma, also called the Engel form, for squares over positive denominators
 - $|\mathbf a \cdot \mathbf b| \le \lVert\mathbf a\rVert\,\lVert\mathbf b\rVert$ — the vector reading: the [[vector-dot-product|dot product]] carries a $\cos\theta$ that never exceeds $1$
 - $a_i = \sqrt{w_i}\cdot\frac{a_i}{\sqrt{w_i}}$ — the weighting trick: splitting each term this way before applying the inequality gives a weighted version for free
+- $\sqrt{ac} + \sqrt{bd} \le \sqrt{(a + b)(c + d)}$ — the square root form, for nonnegative numbers, with equality when $ad = bc$
+- $(a_1 + a_2 + \cdots + a_n)^2 \le n(a_1^2 + a_2^2 + \cdots + a_n^2)$ — a sum against its sum of squares, with equality when all the numbers are equal
+- $(a_1 + a_2 + \cdots + a_n)\left(\frac1{a_1} + \frac1{a_2} + \cdots + \frac1{a_n}\right) \ge n^2$ — positive numbers against their reciprocals, with equality when all are equal
 
 ## Conditions
-The numbers are real. Titu's lemma needs every $y_i > 0$. Equality holds exactly when the two sequences are proportional (for Titu: when $\frac{x_i}{y_i}$ is the same for every $i$).
+The numbers are real. Titu's lemma needs every $y_i > 0$, the square root form needs nonnegative numbers, and the form with reciprocals needs positive ones. Equality holds exactly when the two sequences are proportional (for Titu: when $\frac{x_i}{y_i}$ is the same for every $i$).
 
 ## Why it works
 A quadratic that is never negative cannot have two real roots, and that is the whole inequality.
@@ -1077,11 +1083,14 @@ For every real $t$, $\sum_i (a_it + b_i)^2 = \left(\sum a_i^2\right)t^2 + 2\left
 
 Titu's lemma is the plain form with $a_i = \frac{x_i}{\sqrt{y_i}}$ and $b_i = \sqrt{y_i}$: then $\sum a_ib_i = \sum x_i$, and the inequality reads $\left(\sum x_i\right)^2 \le \left(\sum \frac{x_i^2}{y_i}\right)\left(\sum y_i\right)$.
 
+The last three forms are the plain form with the sequences chosen. The pairs $\left(\sqrt a, \sqrt b\right)$ and $\left(\sqrt c, \sqrt d\right)$ give $\left(\sqrt{ac} + \sqrt{bd}\right)^2 \le (a + b)(c + d)$, and proportional pairs means $ad = bc$. Setting every $b_i = 1$ gives the bound on a sum by its sum of squares. The sequences $\sqrt{a_i}$ and $\frac{1}{\sqrt{a_i}}$ have products that are all $1$, so $n^2 \le \left(\sum a_i\right)\left(\sum \frac1{a_i}\right)$.
+
 ## Useful observations
 - Choosing the two sequences is the art. To bound a linear sum under a constraint on squares, the sum's coefficients form one sequence and the constraint's variables the other: $(x + 2y + 2z)^2 \le (1^2 + 2^2 + 2^2)(x^2 + y^2 + z^2)$, so if $x^2 + y^2 + z^2 = 1$ the sum is at most $3$, reached at $(x, y, z) = \left(\frac13, \frac23, \frac23\right)$, where the two sequences are proportional.
 - Titu's lemma handles squares over positive denominators directly. Given $a + b = 1$, $\frac1a + \frac4b = \frac{1^2}{a} + \frac{2^2}{b} \ge \frac{(1 + 2)^2}{a + b} = 9$, with equality when $\frac1a = \frac2b$, at $a = \frac13$ and $b = \frac23$.
 - Tracking the equality case is what locates the extreme point.
-- With the weights $b_i = 1$ it proves that the quadratic mean is at least the arithmetic mean.
+- The form with $n$ on the right, divided by $n^2$, says that the quadratic mean is at least the arithmetic mean.
+- A sum of two square roots is the sign of the square root form: $\sqrt{x + 3} + \sqrt{5 - x} \le \sqrt{(1 + 1)(x + 3 + 5 - x)} = 4$, reached at $x = 1$.
 
 ## Applications
 Bounds on linear sums under a constraint on squares, minima of sums of fractions with squared numerators, and the vector inequality.
@@ -1619,6 +1628,7 @@ Routine simplification on the AMC and AIME, and the key to symmetric trigonometr
 - $\sin(a \pm b) = \sin a\cos b \pm \cos a\sin b$ — the sine of a sum or difference
 - $\cos(a \pm b) = \cos a\cos b \mp \sin a\sin b$ — the cosine, with the sign flipped
 - $\tan(a \pm b) = \frac{\tan a \pm \tan b}{1 \mp \tan a\tan b}$ and $\cot(a \pm b) = \frac{\cot a\cot b \mp 1}{\cot b \pm \cot a}$
+- $\tan(a + b + c) = \frac{\tan a + \tan b + \tan c - \tan a\tan b\tan c}{1 - \tan a\tan b - \tan b\tan c - \tan c\tan a}$ — the tangent of a sum of three angles
 
 ## Conditions
 The formulas hold for all real angles $a$, $b$. The tangent and cotangent forms need the denominators and the tangents to exist.
@@ -1633,6 +1643,10 @@ Without complex numbers, draw it. Put a right triangle $OQP$ with hypotenuse $OP
 {{figure:stacked}}
 
 The difference formulas follow by replacing $b$ with $-b$, using $\cos(-b) = \cos b$ and $\sin(-b) = -\sin b$. Dividing the sine formula by the cosine formula, then dividing the top and bottom by $\cos a\cos b$, gives the tangent formula.
+
+For three angles, use the tangent formula on $a + b$ and $c$. With $x$, $y$, $z$ for the three tangents,
+$$\tan(a + b + c) = \frac{\frac{x + y}{1 - xy} + z}{1 - \frac{x + y}{1 - xy} \cdot z} = \frac{x + y + z - xyz}{1 - xy - yz - zx},$$
+multiplying the top and bottom by $1 - xy$.
 
 ## Useful observations
 - Nearly everything else in trigonometry is downstream. Double angle is the case $a = b$, half angle is double angle read backwards, and shifts like $\sin(\theta + 90^\circ) = \cos\theta$ are the case $b = 90^\circ$.
@@ -2576,7 +2590,7 @@ Symmetric systems on the AMC and AIME constantly hide the "equals zero forces eq
 ## Key forms
 - $a^4 + a^2b^2 + b^4 = (a^2 + ab + b^2)(a^2 - ab + b^2)$ — the $x^4 + x^2 + 1$ family
 - $(a + b + c)^3 - a^3 - b^3 - c^3 = 3(a + b)(b + c)(c + a)$
-- $(a + b)(b + c)(c + a) = (a + b + c)(ab + bc + ca) - abc$ — converting between products of pairwise sums and symmetric sums
+- $(a + b)(b + c)(c + a) = (a + b + c)(ab + bc + ca) - abc$ — with $e_1$, $e_2$, $e_3$ for the three symmetric sums, this is $e_1e_2 - e_3$
 
 ## Conditions
 All three are identities in any commutative setting. The first is a disguised difference of squares, which is why it factors over the integers even though $a^2 + ab + b^2$ looks irreducible.
@@ -2590,39 +2604,15 @@ For the last identity, both sides expand to $a^2b + a^2c + b^2a + b^2c + c^2a + 
 
 ## Useful observations
 - $x^4 + x^2 + 1$ and its iterate $x^8 + x^4 + 1$ show up in telescoping products and "factor this large number" problems. For example $n^4 + n^2 + 1 = (n^2 + n + 1)(n^2 - n + 1)$, with the bonus that $n^2 - n + 1 = (n - 1)^2 + (n - 1) + 1$, chaining consecutive values into telescoping fractions.
-- The identity $(a + b)(b + c)(c + a) = (a + b + c)(ab + bc + ca) - abc$ converts products of pairwise sums into elementary symmetric data, which is Vieta-ready; it has [[pairwise-sum-product|its own card]].
+- When $a + b + c$, $ab + bc + ca$, and $abc$ are known, most often from a cubic's coefficients by [[vietas-general|Vieta's Formulas]], the product $(a + b)(b + c)(c + a)$ is $e_1e_2 - e_3$ with no expansion. Read backward, the identity turns a product of three sums into symmetric sums.
 
 ## Applications
-Telescoping products with quartic factors, factoring large numbers, and systems that give $a + b + c$, $ab + bc + ca$, and $abc$.
+Telescoping products with quartic factors, factoring large numbers, products of pairwise sums of the roots of a cubic, and systems that give $a + b + c$, $ab + bc + ca$, and $abc$.
 
 ## Contest profile
-The telescoping product of quartic factors is a recurring AIME construction, in the same family as the Sophie Germain Identity. The pairwise-sum identity resolves systems giving $a + b + c$, $ab + bc + ca$, $abc$ and asking for $(a + b)(b + c)(c + a)$ in one line.
+The telescoping product of quartic factors is a recurring AIME construction, in the same family as the Sophie Germain Identity. The pairwise-sum identity resolves systems giving $a + b + c$, $ab + bc + ca$, $abc$ and asking for $(a + b)(b + c)(c + a)$ in one line, and a cubic whose roots are $a$, $b$, $c$ hands over the same three sums.
 `,
 
-"pairwise-sum-product": String.raw`
-## Key forms
-- $(x + y)(y + z)(z + x) = (x + y + z)(xy + yz + zx) - xyz$, that is $e_1e_2 - e_3$ in the elementary symmetric polynomials
-- $(x + y + z)^3 - x^3 - y^3 - z^3 = 3(x + y)(y + z)(z + x)$ — the companion identity
-
-## Conditions
-The identities hold for all numbers or expressions $x$, $y$, $z$. They convert a product of binomials into Vieta-ready symmetric-sum data, and back.
-
-## Why it works
-Expand $(x + y)(y + z)(z + x)$: the degree-$3$ terms are all six $x^2y$-type monomials plus $2xyz$. Meanwhile $(x + y + z)(xy + yz + zx)$ produces those same six monomials but with $3xyz$. Subtracting one $xyz$ makes them agree, so $(x + y)(y + z)(z + x) = e_1e_2 - e_3$.
-
-For the companion, the left side vanishes when $x = -y$, so $x + y$ is a factor, and likewise $y + z$ and $z + x$. Both sides have degree $3$, and comparing the coefficient of $x^2y$, which is $3$ on the left, fixes the constant $3$.
-
-## Useful observations
-- When $x + y + z$, $xy + yz + zx$, and $xyz$ are known, most often as $-\frac ba$, $\frac ca$, $-\frac da$ from a cubic's coefficients via [[vietas-general|Vieta's Formulas]], any product of the pairwise sums is just $e_1e_2 - e_3$, with no expansion.
-- Read backward, it simplifies a stubborn product of three binomials into symmetric-sum arithmetic.
-- The companion identity turns a difference of cubes of three variables into the same product.
-
-## Applications
-Products of pairwise sums of the roots of a cubic, and symmetric systems asking for $(x + y)(y + z)(z + x)$.
-
-## Contest profile
-The signature AIME setup hands over the three symmetric sums, or a cubic whose roots are $x$, $y$, $z$, and asks for $(x + y)(y + z)(z + x)$ or an equivalent product: one substitution and the answer is done, with no messy expansion under time pressure.
-`,
 
 "antisymmetric-factorization": String.raw`
 ## Key forms
@@ -2689,6 +2679,8 @@ An AIME tool, never the whole solution. The usual trigger is a cubic with no $x^
 ## Key forms
 - $s_n = t\,s_{n-1} - s_{n-2}$ with $s_0 = 2$ and $s_1 = t$, where $t = x + \frac1x$ and $s_n = x^n + \frac1{x^n}$ — the recurrence that generates every power at once
 - $s_2 = t^2 - 2$, $s_3 = t^3 - 3t$, $s_4 = t^4 - 4t^2 + 2$ — the first few, worth having ready
+- $x^2 + \frac1{x^2} = u^2 + 2$ and $x^3 - \frac1{x^3} = u^3 + 3u$, where $u = x - \frac1x$ — the same with a difference, where the signs change
+- $u^2 = t^2 - 4$ — passing between the difference $u = x - \frac1x$ and the sum $t$
 - $s_n = 2\cos n\theta$ when $x = e^{i\theta}$ — on the unit circle these are the [[chebyshev-polynomials|Chebyshev polynomials]], which is why the recurrence looks like theirs
 
 ## Conditions
@@ -2700,6 +2692,8 @@ Multiply $s_{n-1} = x^{n-1} + x^{-(n-1)}$ by $t = x + x^{-1}$: the cross terms g
 Starting from $s_0 = 2$ and $s_1 = t$, this produces each $s_n$ as a degree-$n$ polynomial in $t$, the Chebyshev and Dickson polynomials:
 $$s_2 = t^2 - 2, \qquad s_3 = t(t^2 - 2) - t = t^3 - 3t, \qquad s_4 = t(t^3 - 3t) - (t^2 - 2) = t^4 - 4t^2 + 2.$$
 With $x = e^{i\theta}$, $x^n + x^{-n} = 2\cos n\theta$ by [[de-moivre|De Moivre's Theorem]].
+
+For the difference $u = x - \frac1x$, squaring gives $u^2 = x^2 - 2 + \frac1{x^2}$, which is $s_2 - 2 = t^2 - 4$. Cubing gives $u^3 = x^3 - \frac1{x^3} - 3\left(x - \frac1x\right)$, so $x^3 - \frac1{x^3} = u^3 + 3u$.
 
 ## Useful observations
 - Given $x + \frac1x$, any $x^n + \frac1{x^n}$ is reached with the two-term recurrence, with no need to solve for $x$.
@@ -2970,7 +2964,7 @@ For the remaining bars, $|x - a| + |y - b| = c$ is a square on its corner center
 
 ## Common traps
 - Reflecting across an axis whose variable has no bar, such as reflecting $|x| + y \le 1$ across the $x$-axis.
-- Double counting lattice points or boundary segments on the axes when multiplying by four.
+- Double counting lattice points or boundary segments on the axes when multiplying by four. ([[picks-theorem|Pick's Theorem]] gives the count for $|x| + |y| \le n$ at once.)
 - Forgetting the fold lines of a mixed term such as $|x - y|$, and drawing a square where the region is a hexagon.
 - Mistaking the diagonal of a tilted square for its side when computing area.
 
@@ -3012,6 +3006,7 @@ Most often a setup step rather than the answer: pulling the coefficient out conv
 - $|xy| = |x||y|$, and $|x| = |y| \iff x = \pm y$
 - $\sqrt{x^2} = |x|$ — not $x$, since the square root symbol means the nonnegative root
 - $|x + y| \le |x| + |y|$ — the triangle inequality, with equality when $x$ and $y$ have the same sign
+- $\max(a, b) = \frac{a + b + |a - b|}{2}$ and $\min(a, b) = \frac{a + b - |a - b|}{2}$ — the larger and the smaller of two numbers
 
 ## Conditions
 The inequalities with $d \lt 0$ are either empty or everything, so $d$ is taken positive. Squaring both sides of an equation preserves $|x| = |y|$ but needs care for inequalities that mix signs.
@@ -3026,6 +3021,8 @@ $|x - c| \lt d$ says $x$ is less than $d$ away from $c$, so it lies strictly bet
 The product rule holds sign by sign: both sides are $\pm xy$ with the sign that makes them nonnegative, so they agree. Then $|x| = |y|$ means $x^2 = y^2$, that is $(x - y)(x + y) = 0$. For the triangle inequality,
 $$|x + y|^2 = x^2 + 2xy + y^2 \le x^2 + 2|x||y| + y^2 = (|x| + |y|)^2,$$
 with equality exactly when $xy \ge 0$. For the sum of distances, a point between $a$ and $b$ splits the segment, so $|x - a| + |x - b| = |a - b|$, and a point a distance $t$ beyond one end adds $2t$, since both distances include that stretch.
+
+The larger and the smaller of $a$ and $b$ add up to $a + b$ and differ by $|a - b|$, so half the sum of these two numbers is the larger one and half their difference is the smaller.
 
 ## Useful observations
 - Each absolute value is turned into a distance or into two cases. To solve $|2x - 1| \lt 5$, divide by $2$ to get $\left|x - \frac12\right| \lt \frac52$: $x$ is within $\frac52$ of $\frac12$, so $-2 \lt x \lt 3$. For an equation $|A| = |B|$, the two equations $A = B$ and $A = -B$ are solved separately.
@@ -5199,6 +5196,7 @@ Parity usually appears as a quiet step rather than a headline: the problem suppl
 - $(f \circ g)^{-1} = g^{-1} \circ f^{-1}$, the last step undone first
 - If $f$ is strictly increasing then so is $f^{-1}$, and $f(x) = f^{-1}(x)$ holds exactly where $f(x) = x$
 - The inverse of $f(x) = \frac{ax + b}{cx + d}$ with $ad - bc \ne 0$ is $f^{-1}(x) = \frac{dx - b}{-cx + a}$
+- $f(x) = \frac{ax + b}{cx + d}$ with $a + d = 0$ and $ad - bc \ne 0$ is its own inverse, and so $f(f(x)) = x$
 
 ## Conditions
 $f$ must be one-to-one on the domain used: no horizontal line meets its graph twice. When it is not, a piece of the domain on which it is one-to-one is chosen first, and the inverse belongs to that piece alone. The statement about $f(x) = f^{-1}(x)$ needs $f$ strictly increasing; a decreasing function can meet its inverse away from the line $y = x$.
@@ -5212,10 +5210,12 @@ If $f$ is increasing and $f^{-1}$ were not, there would be $u < v$ with $f^{-1}(
 
 For the fraction, solve $y = \frac{ax + b}{cx + d}$ for $x$: $$y(cx + d) = ax + b \ \Longrightarrow \ x(cy - a) = b - dy \ \Longrightarrow \ x = \frac{dy - b}{-cy + a}.$$ The condition $ad - bc \ne 0$ is what keeps $f$ from being constant.
 
+When $d = -a$, that inverse is $\frac{-ax - b}{-cx + a} = \frac{ax + b}{cx - a}$, which is $f$ itself. For $c \ne 0$ nothing else does this: $f^{-1} = f$ needs $\frac{dx - b}{-cx + a}$ and $\frac{ax + b}{cx + d}$ to have proportional coefficients, and the coefficients of $x$ below, $-c$ and $c$, fix the factor as $-1$, so $d = -a$.
+
 ## Useful observations
 - To find $f^{-1}(b)$ without finding $f^{-1}$, solve $f(x) = b$. A one-to-one function has at most one solution, so a solution found by inspection is the answer.
 - Exponentials and logarithms with the same base are inverses, which is the content of $b^{\log_b x} = x$ and $\log_b b^x = x$ in [[log-rules|Logarithm Rules]].
-- A function equal to its own inverse satisfies $f(f(x)) = x$, and its graph is symmetric in $y = x$. The maps $x \mapsto c - x$ and $x \mapsto \frac{k}{x}$ are examples, and such symmetries are read off an equation as in [[function-symmetry-equation|Writing a Function's Symmetry as an Equation]].
+- A function equal to its own inverse satisfies $f(f(x)) = x$, and its graph is symmetric in $y = x$. The maps $x \mapsto c - x$ and $x \mapsto \frac{k}{x}$ are the simplest examples of the form with $a + d = 0$, and such symmetries are read off an equation as in [[function-symmetry-equation|Writing a Function's Symmetry as an Equation]].
 - For a decreasing $f$, any pair with $f(p) = q$ and $f(q) = p$ makes $f(x) = f^{-1}(x)$ true at both $x = p$ and $x = q$, even when $p \ne q$.
 - Differentiating $f(f^{-1}(x)) = x$ gives $f'(f^{-1}(x))\,(f^{-1})'(x) = 1$, so the slope of $f^{-1}$ at $b$ is the reciprocal of the slope of $f$ at the point $a$ with $f(a) = b$.
 
@@ -6555,8 +6555,9 @@ A sum with symmetrically placed angles can reveal a common factor in a trigonome
 Object.assign(window.MATH_DETAILS, {
 "fibonacci-doubling": String.raw`
 ## Key forms
-$$F_{2n}=F_n(2F_{n+1}-F_n),\qquad F_{2n+1}=F_n^2+F_{n+1}^2.$$
-In addition form, $F_{m+n}=F_mF_{n+1}+F_{m-1}F_n$ for $m\ge 1$ and $n\ge 0$.
+- $F_{2n} = F_n(2F_{n+1} - F_n)$ — the even index, from two consecutive terms
+- $F_{2n+1} = F_n^2 + F_{n+1}^2$ — the odd index, from the same two terms
+- $F_{m+n} = F_mF_{n+1} + F_{m-1}F_n$ — the addition formula, for $m \ge 1$ and $n \ge 0$
 
 ## Conditions
 Use the Fibonacci sequence with $F_0=0$, $F_1=1$ and $F_{n+2}=F_{n+1}+F_n$. The doubling identities hold for every integer $n\ge 0$.
@@ -6576,14 +6577,15 @@ To find a far-off term, first compute the consecutive pair at half the index and
 Object.assign(window.MATH_DETAILS, {
 "matrix-geometric-series": String.raw`
 ## Key forms
-$$S_N=I+M+\cdots+M^N,\qquad (I-M)S_N=I-M^{N+1}.$$
-If the series converges, its sum is $(I-M)^{-1}$. For the sum of the vectors $v,Mv,M^2v,\ldots$, solve $(I-M)x=v$.
+- $I + M + M^2 + \cdots = (I - M)^{-1}$ — the infinite sum, when every eigenvalue of $M$ has modulus below $1$
+- $(I - M)(I + M + \cdots + M^N) = I - M^{N+1}$ — the finite sum, for every square matrix
+- $(I - M)x = v$ — the equation for the total $x = v + Mv + M^2v + \cdots$ of the steps of a walk
 
 ## Conditions
 The matrix $M$ must be square, and $I$ is the identity of the same size. The series converges exactly when the spectral radius $\rho(M)$, the largest modulus of an eigenvalue of $M$, is below $1$. A convenient sufficient test is that the maximum absolute row sum is below $1$.
 
 ## Why it works
-Left-multiplying $S_N$ by $I-M$ telescopes to $I-M^{N+1}$. If every eigenvalue has modulus below $1$, then $M^{N+1}$ tends to zero: in complex Jordan form each nonzero-eigenvalue block has entries in its powers that are polynomial factors in $N$ times powers of the eigenvalue, and zero-eigenvalue blocks become zero after finitely many powers. Also, $1$ is not an eigenvalue, so $I-M$ is invertible. Multiplying the finite identity by $(I-M)^{-1}$ and taking the limit gives the claim. Conversely, convergence forces $M^N\to 0$, and applying $M^N$ to an eigenvector shows that its eigenvalue must have modulus below $1$.
+Write $S_N = I + M + \cdots + M^N$. Left-multiplying $S_N$ by $I-M$ telescopes to $I-M^{N+1}$. If every eigenvalue has modulus below $1$, then $M^{N+1}$ tends to zero: in complex Jordan form each nonzero-eigenvalue block has entries in its powers that are polynomial factors in $N$ times powers of the eigenvalue, and zero-eigenvalue blocks become zero after finitely many powers. Also, $1$ is not an eigenvalue, so $I-M$ is invertible. Multiplying the finite identity by $(I-M)^{-1}$ and taking the limit gives the claim. Applying both sides to $v$ shows that the total of the vectors $v, Mv, M^2v, \ldots$ is $x = (I-M)^{-1}v$, the solution of $(I-M)x=v$. Conversely, convergence forces $M^N\to 0$, and applying $M^N$ to an eigenvector shows that its eigenvalue must have modulus below $1$.
 
 ## Useful observations
 When one step rotates and shrinks a vector by a fixed factor $r$, the length of $M^Nv$ is $|r|^N\lVert v\rVert$. This checks convergence directly. Invertibility of $I-M$ by itself is insufficient: $M=2I$ has an inverse for $I-M$, but its powers grow.

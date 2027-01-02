@@ -9,7 +9,7 @@ window.AppSettingsPage = function (app) {
     $content, BY_ID, getRoute, pullLists, starBtnHtml, addListBtnHtml, toast, sectionCount, renderMath, impBadgeHtml,
     tagRowHtml, kindBadgeHtml, cardHtml, fitBatch, leadBoxHtml, contestHtml, linkifyCards, pageToolsHtml,
     cardSections, cardExplanationHtml, escapeAttr, sectionHeaderHtml, subjectGroups, alphaKey, spaceHeadHtml,
-    currentTheme, applyTheme, applyLayout, latexFor
+    applyTheme, applyLayout, latexFor
   } = app;
 
   // ---------- Settings page ----------
@@ -40,7 +40,7 @@ window.AppSettingsPage = function (app) {
   // `opened`: the page was just opened, so an address naming a section scrolls to it; a change of setting stays put.
   function renderSettingsPage(opened = false) {
     app.shownIds = [];
-    const theme = currentTheme();
+    const theme = app.themeChoice;
     const anchor = getRoute().anchor;
     $content.innerHTML = `
       <div class="settings-layout">
@@ -56,7 +56,7 @@ window.AppSettingsPage = function (app) {
       <div class="settings-page">
         <section class="set-panel">
           <h3 class="set-panel-title">Appearance</h3>
-          ${settingRow("Theme", "Light or dark. Dark is easier at night.", "theme", theme, [["light", "Light"], ["dark", "Dark"]], PV_ALL)}
+          ${settingRow("Theme", "Light, dark, or the same as your device. Dark is easier at night.", "theme", theme, [["light", "Light"], ["dark", "Dark"], ["device", "Match device"]], PV_ALL)}
           ${settingRow("Density", "How tightly the whole app is spaced: page margins, the gaps between cards and sections, and the padding inside panels. Spacious gives everything more room; Compact fits more on each screen. Neither changes text size or card size.", "density", state.density, [["comfortable", "Comfortable"], ["spacious", "Spacious"], ["compact", "Compact"]], PV_ALL)}
           ${settingRow("Study sidebars", "Show section navigation beside Learn, Practice, and Arena.", "studySidebars", state.studySidebars, [["show", "Show"], ["hide", "Hide"]], "space")}
           ${settingRow("Card size", "How big each card is while browsing. Large cards are wider, so fewer fit across.", "cols", state.cols, [["regular", "Regular"], ["spacious", "Large"]], "browse subject search")}
@@ -115,7 +115,7 @@ window.AppSettingsPage = function (app) {
         <section class="set-panel" id="set-progress">
           <h3 class="set-panel-title">Your progress</h3>
           <div class="set-row">
-            <div class="set-text"><div class="set-name">Export progress</div><div class="set-desc">Back up textbook work, settings, lists, study activity, Practice sets and Arena ratings as one file, or move them to another browser.</div><p class="settings-hint progress-kept" hidden></p></div>
+            <div class="set-text"><div class="set-name">Export progress</div><div class="set-desc">Back up textbook work, settings, lists, study activity, Practice sets and Arena ratings as one file, or move them to another browser.</div><p class="settings-hint progress-kept" hidden></p><p class="settings-hint">On an iPhone or iPad, Safari deletes what a site has saved once you have used Safari for seven days without opening the site. Adding this app to your Home Screen (Share, then Add to Home Screen) prevents that. The app there starts empty, so export your progress in Safari and import it in the app.</p></div>
             <div class="set-btns"><button type="button" class="hp-btn hp-btn-soft progress-export">Export</button></div>
           </div>
           <div class="set-row">
@@ -229,7 +229,7 @@ window.AppSettingsPage = function (app) {
       const box = $content.querySelector(".set-find-input"), list = $content.querySelector(".set-find-list");
       if (!box || !list) return;
       const ALSO = {
-        theme: "dark mode, light mode, night mode, dark theme, light theme, mode, colors, colours, color scheme, black background, white background, appearance, eyes, contrast, night",
+        theme: "match device, system theme, automatic theme, auto, follow system, dark mode, light mode, night mode, dark theme, light theme, mode, colors, colours, color scheme, black background, white background, appearance, eyes, contrast, night",
         density: "spacing, space, compact, spacious, padding, margins, crowded, cramped, roomy, whitespace, layout, tight, dense, gaps",
         cols: "card size, bigger cards, larger cards, smaller cards, card width, columns, grid, wide cards",
         text: "font size, font, fonts, bigger text, larger text, small text, text size, zoom, readability, letters, type size, words",

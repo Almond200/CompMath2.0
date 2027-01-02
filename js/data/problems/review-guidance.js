@@ -27600,7 +27600,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2002-cayley-contest-22": {
-    "practiceCard": "arithmetic-series",
+    "practiceCard": "consecutive-sums",
     "insight": "The sum is the number of terms times their average. An odd number of terms has a whole average, and an even number has an average that ends in one half.",
     "check": "37 + 38, 24 + 25 + 26, 13 to 17, 10 to 15 and 3 to 12 are the five ways.",
     "diagnostic": {
@@ -27613,7 +27613,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "concept": {
           "label": "Writing the sum with n terms",
           "task": "Write 75 as n times the average of the first and last term.",
-          "card": "arithmetic-series"
+          "card": "consecutive-sums"
         },
         "recognition": {
           "label": "Knowing where to stop",
@@ -39407,7 +39407,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2026-hmmt-february-algebra-and-number-theory-7": {
-    "practiceCard": "pairwise-sum-product",
+    "practiceCard": "useful-factorizations",
     "insight": "The ratios y/x, z/y and x/z have known symmetric sums, so they are the roots of one cubic.",
     "check": "x is about 0.568. The three ratios 3, 1.816 and 0.184 have product 1 and sum 5.",
     "diagnostic": {
@@ -39416,7 +39416,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Expanding both products",
           "task": "Expand (x+y)(y+z)(z+x) and (x-y)(y-z)(z-x), and compare the terms.",
-          "card": "pairwise-sum-product"
+          "card": "useful-factorizations"
         },
         "recognition": {
           "label": "Changing to ratios",
@@ -225800,7 +225800,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1997-ahsme-20": {
-    "practiceCard": "arithmetic-series",
+    "practiceCard": "consecutive-sums",
     "insight": "Write the 100 numbers with the first one.",
     "check": "100 times 16273800 + 4950 = 1627384950.",
     "diagnostic": {
@@ -225809,7 +225809,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Sum",
           "task": "What is the sum with the first number a?",
-          "card": "arithmetic-series"
+          "card": "consecutive-sums"
         },
         "carelessness": {
           "label": "Ending",
@@ -229133,7 +229133,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2019-pumac-division-b-number-theory-4": {
-    "practiceCard": "arithmetic-series",
+    "practiceCard": "consecutive-sums",
     "insight": "Write the sum of consecutive integers as a product.",
     "check": "n = 3: 1 + 2, 0 + 1 + 2 and −2 − 1 + 0 + 1 + 2 + 3, so 2 · 2 − 1 = 3 ways.",
     "diagnostic": {
@@ -229142,7 +229142,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "The sum",
           "task": "Twice the sum is k(2a + k − 1).",
-          "card": "arithmetic-series"
+          "card": "consecutive-sums"
         },
         "recognition": {
           "label": "Odd divisors",
@@ -305054,7 +305054,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2023-bmmt-individual-4": {
-    "practiceCard": "pairwise-sum-product",
+    "practiceCard": "sfft",
     "insight": "Multiply out the new area.",
     "check": "2 times 6 = 12 and 4 times 8 = 32. The perimeter is 16.",
     "diagnostic": {
@@ -305067,7 +305067,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "recognition": {
           "label": "Expand",
           "task": "Multiply out. What is a + b?",
-          "card": "pairwise-sum-product"
+          "card": "sfft"
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -342980,7 +342980,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2018-columbus-state-tournament-6": {
-    "practiceCard": "arithmetic-series",
+    "practiceCard": "consecutive-sums",
     "insight": "Write the sum with the first number a.",
     "check": "1 + 2 + … + 9 = 45.",
     "diagnostic": {
@@ -342989,7 +342989,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Sum",
           "task": "n(2a + n − 1) = 90.",
-          "card": "arithmetic-series"
+          "card": "consecutive-sums"
         },
         "recognition": {
           "label": "Bound",
@@ -350913,7 +350913,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2011-columbus-state-tournament-26": {
-    "practiceCard": "arithmetic-series",
+    "practiceCard": "consecutive-sums",
     "insight": "Write the sum with the number of terms.",
     "check": "From −1004 to 1006 there are 2011 numbers.",
     "diagnostic": {
@@ -350922,7 +350922,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Sum",
           "task": "k(2a + k − 1) = 4022.",
-          "card": "arithmetic-series"
+          "card": "consecutive-sums"
         },
         "recognition": {
           "label": "Divisor",
@@ -366028,7 +366028,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2012-umd-hsmc-part-i-18": {
-    "practiceCard": "arithmetic-series",
+    "practiceCard": "consecutive-sums",
     "insight": "Write both sums as products.",
     "check": "11 + ... + 19 = 9 times 15 = 135 and 9 + ... + 18 = 5 times 27 = 135.",
     "diagnostic": {
@@ -366037,7 +366037,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Nine",
           "task": "What form has a sum of 9 consecutive integers?",
-          "card": "arithmetic-series"
+          "card": "consecutive-sums"
         },
         "recognition": {
           "label": "Ten",
@@ -461789,7 +461789,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2016-amc-10b-18": {
-    "practiceCard": "arithmetic-series",
+    "practiceCard": "consecutive-sums",
     "insight": "k terms from a on give k(2a + k - 1) = 690.",
     "check": "Lengths 2, 3, 5, 6, 10, 15, 23: 7.",
     "diagnostic": {
@@ -461798,7 +461798,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Sum",
           "task": "Write it with first term and number of terms.",
-          "card": "arithmetic-series"
+          "card": "consecutive-sums"
         },
         "concept": {
           "label": "Factors",
@@ -537088,7 +537088,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1993-aime-6": {
-    "practiceCard": "arithmetic-series",
+    "practiceCard": "consecutive-sums",
     "insight": "A sum of consecutive integers is a multiple of their count when it is odd, so each sum gives a remainder condition.",
     "check": "9 · 55 and 11 · 45.",
     "diagnostic": {
@@ -537097,7 +537097,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Odd",
           "task": "What is the sum of 9 or 11 in a row?",
-          "card": "arithmetic-series"
+          "card": "consecutive-sums"
         },
         "concept": {
           "label": "Ten",
@@ -544711,7 +544711,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "1987-aime-11": {
-    "practiceCard": "arithmetic-series",
+    "practiceCard": "consecutive-sums",
     "insight": "Twice the sum is k times a larger number, so k is the largest divisor of 2 · 3^11 below its square root.",
     "check": "486 · 364.5 = 177147.",
     "diagnostic": {
@@ -544720,7 +544720,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Sum",
           "task": "Write it with first and length.",
-          "card": "arithmetic-series"
+          "card": "consecutive-sums"
         },
         "concept": {
           "label": "Product",

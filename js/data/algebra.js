@@ -16,7 +16,7 @@ window.MATH_SECTIONS.push({
           name: "Quadratic Formula & Discriminant",
           latex: String.raw`x = \frac{-b \pm \sqrt{\Delta}}{2a}, \quad \Delta = b^2 - 4ac, \qquad \Delta > 0,\ \Delta = 0,\ \Delta < 0 \implies 2,\ 1,\ 0 \text{ real roots}`,
           description: String.raw`The quadratic formula gives the solutions of any quadratic equation $ax^2 + bx + c = 0$ with $a \ne 0$: $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$. The number under the square root, the discriminant $\Delta = b^2 - 4ac$, decides what kind of roots there are without finding them: two real roots if $\Delta \gt 0$, one repeated root if $\Delta = 0$, and two complex conjugate roots if $\Delta \lt 0$. For a quadratic with integer coefficients the roots are rational exactly when $\Delta$ is a perfect square. Before using the formula, check whether the quadratic factors, or whether [[vietas-quadratic|Vieta's Formulas]] already answer the question.`,
-          keywords: ["roots", "discriminant", "real solutions", "perfect square"],
+          keywords: ["roots", "discriminant", "real solutions", "perfect square", "even middle coefficient"],
           importance: "high",
           tier: "AMC",
           level: ["MATHCOUNTS", "AMC10"]
@@ -288,7 +288,7 @@ window.MATH_SECTIONS.push({
           name: "Properties of Inverse Functions",
           latex: String.raw`f(f^{-1}(x)) = x, \quad f^{-1}(f(x)) = x \qquad f(a) = b \iff f^{-1}(b) = a`,
           description: String.raw`The inverse of a function $f$ undoes it: $f^{-1}(b) = a$ exactly when $f(a) = b$. It exists when $f$ never takes the same value twice, which for a continuous function on an interval means $f$ is strictly increasing or strictly decreasing; a function that fails this has an inverse only after its domain is restricted, as $\sqrt{x}$ inverts $x^2$ only on $x \ge 0$. The graph of $f^{-1}$ is the graph of $f$ reflected in the line $y = x$, so the domain and range trade places, and evaluating $f^{-1}(b)$ comes down to solving $f(x) = b$. The notation $f^{-1}(x)$ never means the reciprocal $\frac{1}{f(x)}$.`,
-          keywords: ["function", "inverse function", "f inverse", "one-to-one", "horizontal line test", "reflection in y=x", "undo a function", "compose inverse"],
+          keywords: ["function", "inverse function", "f inverse", "one-to-one", "horizontal line test", "reflection in y=x", "undo a function", "compose inverse", "self-inverse", "its own inverse", "f of f of x equals x", "ax+b over cx+d"],
           importance: "medium",
           tier: "AMC",
           level: ["AMC10", "AMC12"]
@@ -503,22 +503,12 @@ window.MATH_SECTIONS.push({
         {
           id: "useful-factorizations",
           name: "More Factorizations Worth Knowing",
-          latex: String.raw`a^4 + a^2b^2 + b^4 = (a^2+ab+b^2)(a^2-ab+b^2), \qquad (a+b+c)^3 - a^3 - b^3 - c^3 = 3(a+b)(b+c)(c+a)`,
-          description: String.raw`Two expressions that look as if they do not factor, $a^4 + a^2b^2 + b^4$ and $(a+b+c)^3 - a^3 - b^3 - c^3$, factor neatly. The first is a disguised [[difference-of-squares|difference of squares]]: $(a^2+b^2)^2 - (ab)^2$, the $x^4+x^2+1$ family. The second pairs with the [[pairwise-sum-product|product of pairwise sums]], which writes $(a+b)(b+c)(c+a)$ through the symmetric sums, so together they convert between products and symmetric sums.`,
-          keywords: ["x4 x2 1", "hidden difference of squares", "cube of sum minus cubes", "product of pairwise sums", "weird factorizations"],
+          latex: String.raw`a^4 + a^2b^2 + b^4 = (a^2+ab+b^2)(a^2-ab+b^2), \qquad (a+b+c)^3 - a^3 - b^3 - c^3 = 3(a+b)(b+c)(c+a), \qquad (a+b)(b+c)(c+a) = (a+b+c)(ab+bc+ca) - abc`,
+          description: String.raw`Two expressions that look as if they do not factor, $a^4 + a^2b^2 + b^4$ and $(a+b+c)^3 - a^3 - b^3 - c^3$, factor neatly. The first is a disguised [[difference-of-squares|difference of squares]]: $(a^2+b^2)^2 - (ab)^2$, the $x^4+x^2+1$ family. The third identity writes the product of pairwise sums through $a+b+c$, $ab+bc+ca$, and $abc$, so together they convert between products and symmetric sums.`,
+          keywords: ["x4 x2 1", "hidden difference of squares", "cube of sum minus cubes", "product of pairwise sums", "elementary symmetric polynomials", "x+y y+z z+x", "weird factorizations"],
           importance: "medium",
           tier: "AMC",
           level: ["AMC12", "AIME"]
-        },
-        {
-          id: "pairwise-sum-product",
-          name: "Product of Pairwise Sums",
-          latex: String.raw`(x+y)(y+z)(z+x) = (x+y+z)(xy+yz+zx) - xyz`,
-          description: String.raw`The product of the three pairwise sums collapses onto the elementary symmetric polynomials: with $e_1 = x+y+z$, $e_2 = xy+yz+zx$, $e_3 = xyz$, it is exactly $e_1 e_2 - e_3$. Its companion, the cube of a sum minus the three cubes, is on [[useful-factorizations|More Factorizations Worth Knowing]]. Both convert a product of binomials into Vieta-ready symmetric-sum data, and back.`,
-          keywords: ["pairwise sums", "elementary symmetric polynomials", "product of sums", "vieta", "x+y y+z z+x", "symmetric"],
-          importance: "low",
-          tier: "AMC",
-          level: ["AMC10", "AMC12", "AIME"]
         },
         {
           id: "antisymmetric-factorization",
@@ -545,7 +535,7 @@ window.MATH_SECTIONS.push({
           name: "Powers of $x + 1/x$",
           latex: String.raw`x^2 + \tfrac{1}{x^2} = t^2 - 2, \qquad x^3 + \tfrac{1}{x^3} = t^3 - 3t \qquad (t = x + \tfrac{1}{x})`,
           description: String.raw`With $t = x + \frac{1}{x}$, every symmetric power $s_n = x^n + \frac{1}{x^n}$ is a polynomial in $t$ from the recurrence $s_n = t\,s_{n-1} - s_{n-2}$ (with $s_0 = 2,\; s_1 = t$): $s_2 = t^2 - 2$, $s_3 = t^3 - 3t$, $s_4 = t^4 - 4t^2 + 2$. The identical recurrence produces $2\cos n\theta$ from $2\cos\theta$ and $a^n + b^n$ whenever $ab = 1$.`,
-          keywords: ["x plus 1 over x", "reciprocal power", "recurrence", "chebyshev", "x^n + 1/x^n", "symmetric power"],
+          keywords: ["x plus 1 over x", "reciprocal power", "recurrence", "chebyshev", "x^n + 1/x^n", "symmetric power", "x minus 1 over x"],
           importance: "low",
           tier: "AMC",
           level: ["AMC12", "AIME"]
@@ -738,7 +728,7 @@ window.MATH_SECTIONS.push({
           latex: String.raw`\left(\sum a_i b_i\right)^2 \le \left(\sum a_i^2\right)\left(\sum b_i^2\right), \qquad \sum \frac{x_i^2}{y_i} \ge \frac{\left(\sum x_i\right)^2}{\sum y_i}`,
           latexPlain: String.raw`(a_1b_1 + a_2b_2 + \cdots + a_nb_n)^2 \le (a_1^2 + a_2^2 + \cdots + a_n^2)(b_1^2 + b_2^2 + \cdots + b_n^2), \qquad \frac{x_1^2}{y_1} + \frac{x_2^2}{y_2} + \cdots + \frac{x_n^2}{y_n} \ge \frac{(x_1 + x_2 + \cdots + x_n)^2}{y_1 + y_2 + \cdots + y_n}`,
           description: String.raw`The Cauchy–Schwarz Inequality says that $\left(\sum a_ib_i\right)^2 \le \left(\sum a_i^2\right)\left(\sum b_i^2\right)$ for real numbers, with equality exactly when the two sequences are proportional. It is the default tool for bounding a sum of products, or a linear sum under a constraint on squares, and in vector language it is the bound $|\mathbf a \cdot \mathbf b| \le \lVert\mathbf a\rVert\,\lVert\mathbf b\rVert$. Its Engel form, Titu's lemma, handles squares over positive denominators: $\sum \frac{x_i^2}{y_i} \ge \frac{\left(\sum x_i\right)^2}{\sum y_i}$.`,
-          keywords: ["cauchy", "titu", "engel form", "dot product", "vectors"],
+          keywords: ["cauchy", "titu", "engel form", "dot product", "vectors", "square root form", "sum of square roots", "sum times sum of reciprocals", "square of a sum at most n times sum of squares"],
           importance: "high",
           tier: "AMC",
           level: ["AMC12", "AIME", "Olympiad"]
@@ -1076,7 +1066,7 @@ window.MATH_SECTIONS.push({
           name: "Angle Addition & Subtraction",
           latex: String.raw`\sin(a \pm b) = \sin a \cos b \pm \cos a \sin b, \qquad \cos(a \pm b) = \cos a \cos b \mp \sin a \sin b, \qquad \tan(a \pm b) = \frac{\tan a \pm \tan b}{1 \mp \tan a \tan b}, \qquad \cot(a \pm b) = \frac{\cot a \cot b \mp 1}{\cot b \pm \cot a}`,
           description: String.raw`The angle-addition formulas expand the sine and cosine of a sum of two angles, or of their difference, in terms of the sines and cosines of the two angles: $\sin(a \pm b) = \sin a\cos b \pm \cos a\sin b$ and $\cos(a \pm b) = \cos a\cos b \mp \sin a\sin b$, with $\tan(a \pm b) = \frac{\tan a \pm \tan b}{1 \mp \tan a\tan b}$ following from them. Almost every other trigonometric identity comes from these: setting $a = b$ gives the [[double-angle|double-angle formula]]s, and the half-angle and product-to-sum formulas follow. They give exact values at angles like $15^\circ$ and $75^\circ$, and read backwards they combine a sine and a cosine of the same angle into a single wave, which is [[harmonic-addition|harmonic addition]].`,
-          keywords: ["sum formula", "sin a plus b", "cos a plus b", "tan a plus b", "cot a plus b", "tan a minus b", "tangent of a sum", "tan sum formula", "sine addition", "cosine addition", "tangent addition"],
+          keywords: ["sum formula", "sin a plus b", "cos a plus b", "tan a plus b", "cot a plus b", "tan a minus b", "tangent of a sum", "tan sum formula", "sine addition", "cosine addition", "tangent addition", "tangent of three angles"],
           importance: "high",
           tier: "AMC",
           level: ["AMC12", "AIME"]
@@ -1317,7 +1307,7 @@ window.MATH_SECTIONS.push({
           name: "Absolute Value Rules",
           latex: String.raw`|x| < a \iff -a < x < a, \qquad |x| > a \iff x < -a \text{ or } x > a, \qquad \sqrt{x^2} = |x|`,
           description: String.raw`The absolute value $|x|$ is the distance from $x$ to $0$ on the number line, so $|x - c|$ is the distance from $x$ to $c$. That one reading gives the rules: a bound $|x - c| \lt d$ is the interval of radius $d$ around $c$, a bound $|x - c| \gt d$ is the two rays outside it, and $|x - c| = d$ is the two points $c \pm d$. The algebraic rules follow as well: $|xy| = |x||y|$, $|x| = |y|$ exactly when $x = \pm y$, the square root of $x^2$ is $|x|$ rather than $x$, and the triangle inequality $|x + y| \le |x| + |y|$.`,
-          keywords: ["absolute value", "distance on number line", "split cases", "sqrt x squared", "modulus"],
+          keywords: ["absolute value", "distance on number line", "split cases", "sqrt x squared", "modulus", "maximum of two numbers", "minimum of two numbers"],
           importance: "medium",
           tier: "AMC",
           level: ["MATHCOUNTS", "AMC10", "AMC12"]

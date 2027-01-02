@@ -5588,7 +5588,7 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The weighted sum of j times C(2018−j,999) for j from 1 through 1019 divided by C(2018,1000) reduces exactly to 2019/1001.",
+    "verification": "The weighted sum of j times C(2018−j,999) for j from 1 through 1019 divided by C(2018,1000) reduces exactly to 2019/1001. The solution was read again on 2027-01-02 and Order Statistics added to its cards, since the route uses it.",
     "sources": [
       "https://www.stanfordmathtournament.com/pdfs/smt2018/discrete-solutions.pdf"
     ],
@@ -13099,7 +13099,7 @@
   },
   "2002-cayley-contest-22": {
     "subject": "number theory",
-    "verification": "A computer listed all sums: 5.",
+    "verification": "A computer listed all sums: 5. The solution was read again on 2027-01-02 and Sums of Consecutive Integers added to its cards, since the route uses it.",
     "ratingReview": {
       "previous": 600,
       "elo": 1900,
@@ -17789,7 +17789,7 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "112 - 96 = 16.",
+    "verification": "112 - 96 = 16. The solution was read again on 2027-01-02 and Surface Area of Prisms and Cylinders added to its cards, since the route uses it.",
     "sources": [
       "https://berkeley.mt/archives/bmt-2016/GeoS2016.pdf"
     ],
@@ -27594,7 +27594,7 @@
       "followup": "done",
       "figure": "done"
     },
-    "verification": "For n = 13 the share was computed: 182/520 = 0.35.",
+    "verification": "For n = 13 the share was computed: 182/520 = 0.35. The solution was read again on 2027-01-02 and Surface Area of Prisms and Cylinders added to its cards, since the route uses it.",
     "sources": [
       "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/thm/problems.pdf"
     ],
@@ -29532,7 +29532,7 @@
       "followup": "done",
       "figure": "not needed: not geometry"
     },
-    "verification": "h_0 to h_1 checked by hand, and the partial sums tend to e^3 - e, about 17.367.",
+    "verification": "h_0 to h_1 checked by hand, and the partial sums tend to e^3 - e, about 17.367. The solution was read again on 2027-01-02 and the Committee–Chair Identity added to its cards, since the route uses it.",
     "ratingReview": {
       "judged": false,
       "previous": 2260,
@@ -30864,7 +30864,7 @@
       "followup": "done",
       "figure": "not needed: one simple shape with nothing to construct"
     },
-    "verification": "With 2, 5.23607, 0.76393: volume 8, surface 32, edges 32."
+    "verification": "With 2, 5.23607, 0.76393: volume 8, surface 32, edges 32. The solution was read again on 2027-01-02 and Surface Area of Prisms and Cylinders added to its cards, since the route uses it."
   },
   "1984-ahsme-9": {
     "subject": "algebra",
@@ -69500,7 +69500,7 @@
   },
   "2009-arml-individual-9": {
     "subject": "geometry",
-    "verification": "Checked by hand by dividing the two formulas term by term.",
+    "verification": "Checked by hand by dividing the two formulas term by term. The solution was read again on 2027-01-02 and Surface Area of Prisms and Cylinders added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -77415,7 +77415,7 @@
   },
   "2019-fermat-contest-23": {
     "subject": "number theory",
-    "verification": "By computer: 63.",
+    "verification": "By computer: 63. The solution was read again on 2027-01-02 and Sums of Consecutive Integers added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -79856,7 +79856,7 @@
   },
   "2012-bmmt-individual-12": {
     "subject": "geometry",
-    "verification": "Checked by hand: both are 64 pi for r = 4.",
+    "verification": "Checked by hand: both are 64 pi for r = 4. The solution was read again on 2027-01-02 and Surface Area of Prisms and Cylinders added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -89419,7 +89419,7 @@
   },
   "2017-calgary-junior-math-contest-8": {
     "subject": "geometry",
-    "verification": "Checked by hand: the angles of the arcs add up to 360 degrees.",
+    "verification": "Checked by hand: the angles of the arcs add up to 360 degrees. The solution was read again on 2027-01-02 and Common Tangents Between Two Circles added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -96493,7 +96493,7 @@
   },
   "2013-lehigh-math-contest-22": {
     "subject": "geometry",
-    "verification": "Checked by hand: the turns are 60 + 120 + 60 + 120 = 360 degrees.",
+    "verification": "Checked by hand: the turns are 60 + 120 + 60 + 120 = 360 degrees. The solution was read again on 2027-01-02 and Common Tangents Between Two Circles added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -97512,7 +97512,7 @@
   },
   "2019-utah-state-math-contest-senior-13": {
     "subject": "geometry",
-    "verification": "By computer: 0.5419.",
+    "verification": "By computer: 0.5419. The solution was read again on 2027-01-02 and Surface Area of Prisms and Cylinders added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -136145,7 +136145,7 @@
   },
   "1997-ahsme-20": {
     "subject": "algebra",
-    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key. The solution was read again on 2027-01-02 and Sums of Consecutive Integers added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -136417,7 +136417,7 @@
   },
   "1996-ahsme-23": {
     "subject": "geometry",
-    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key. The solution was read again on 2027-01-02 and Surface Area of Prisms and Cylinders added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -137978,7 +137978,7 @@
   },
   "2019-pumac-division-b-number-theory-4": {
     "subject": "number theory",
-    "verification": "A computer counted the ways for small n: always 2t − 1.",
+    "verification": "A computer counted the ways for small n: always 2t − 1. The solution was read again on 2027-01-02 and Sums of Consecutive Integers added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -138584,7 +138584,7 @@
   },
   "2017-pumac-division-a-combinatorics-6": {
     "subject": "combinatorics",
-    "verification": "A computer tested the formula: 13446 is the first n.",
+    "verification": "A computer tested the formula: 13446 is the first n. The solution was read again on 2027-01-02 and the Committee–Chair Identity added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -144454,7 +144454,7 @@
   },
   "1980-ahsme-14": {
     "subject": "algebra",
-    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key. The solution was read again on 2027-01-02 and Properties of Inverse Functions added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -176335,7 +176335,7 @@
   },
   "2019-cayley-contest-17": {
     "subject": "geometry",
-    "verification": "Checked by hand in two ways: 150.",
+    "verification": "Checked by hand in two ways: 150. The solution was read again on 2027-01-02 and Surface Area of Prisms and Cylinders added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -182043,7 +182043,7 @@
   },
   "2023-bmmt-individual-4": {
     "subject": "algebra",
-    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key. Its card was compared with the solution again on 2027-01-02, when Product of Pairwise Sums was merged: the solution completes a product of two sides, so it cites Simon's Favorite Factoring Trick.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -184851,7 +184851,7 @@
   },
   "2022-fermat-contest-17": {
     "subject": "geometry",
-    "verification": "Checked by hand: E = M = 150.",
+    "verification": "Checked by hand: E = M = 150. The solution was read again on 2027-01-02 and Surface Area of Prisms and Cylinders added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -206125,7 +206125,7 @@
   },
   "2020-columbus-state-tournament-24": {
     "subject": "algebra",
-    "verification": "Checked by hand with (x + 1)/(x − 1).",
+    "verification": "Checked by hand with (x + 1)/(x − 1). The solution was read again on 2027-01-02 and Properties of Inverse Functions added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -206866,7 +206866,7 @@
   },
   "2018-columbus-state-tournament-6": {
     "subject": "number theory",
-    "verification": "A computer tested all n: 9 is the largest.",
+    "verification": "A computer tested all n: 9 is the largest. The solution was read again on 2027-01-02 and Sums of Consecutive Integers added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -212190,7 +212190,7 @@
   },
   "2011-columbus-state-tournament-26": {
     "subject": "number theory",
-    "verification": "A computer tested all k: only 2011.",
+    "verification": "A computer tested all k: only 2011. The solution was read again on 2027-01-02 and Sums of Consecutive Integers added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -212988,7 +212988,7 @@
   },
   "2009-columbus-state-tournament-13": {
     "subject": "geometry",
-    "verification": "Checked by hand: the arcs have the angles 180° minus each angle, together 360°.",
+    "verification": "Checked by hand: the arcs have the angles 180° minus each angle, together 360°. The solution was read again on 2027-01-02 and Common Tangents Between Two Circles added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -215445,7 +215445,7 @@
   },
   "2008-columbus-state-tournament-40": {
     "subject": "number theory",
-    "verification": "A computer tested all lengths: only 118 to 133.",
+    "verification": "A computer tested all lengths: only 118 to 133. The solution was read again on 2027-01-02 and Sums of Consecutive Integers added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -218919,7 +218919,7 @@
   },
   "2021-columbus-state-tournament-29": {
     "subject": "number theory",
-    "verification": "A computer tested all lengths: 3.",
+    "verification": "A computer tested all lengths: 3. The solution was read again on 2027-01-02 and Sums of Consecutive Integers added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -222457,7 +222457,7 @@
   },
   "2012-umd-hsmc-part-i-18": {
     "subject": "number theory",
-    "verification": "A computer tried all sums: 135 is the first.",
+    "verification": "A computer tried all sums: 135 is the first. The solution was read again on 2027-01-02 and Sums of Consecutive Integers added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -237946,7 +237946,7 @@
   },
   "2014-mathcounts-national-sprint-28": {
     "subject": "algebra",
-    "verification": "Checked by hand with one example: f(3) = 7 and f(7) = 3.",
+    "verification": "Checked by hand with one example: f(3) = 7 and f(7) = 3. The solution was read again on 2027-01-02 and Properties of Inverse Functions added to its cards, since the route uses it.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -259623,7 +259623,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. The solution was read again on 2027-01-02 and Permutations & Combinations added to its cards, since the route uses it.",
     "sources": []
   },
   "2025-aime-i-8": {
@@ -275753,7 +275753,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. The solution was read again on 2027-01-02 and Sums of Consecutive Integers added to its cards, since the route uses it.",
     "sources": []
   },
   "2016-amc-10b-19": {
@@ -307090,7 +307090,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. The solution was read again on 2027-01-02 and Properties of Inverse Functions added to its cards, since the route uses it.",
     "sources": []
   },
   "1997-aime-13": {
@@ -309232,7 +309232,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. The solution was read again on 2027-01-02 and Sums of Consecutive Integers added to its cards, since the route uses it.",
     "sources": []
   },
   "1993-aime-7": {
@@ -312606,7 +312606,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. The solution was read again on 2027-01-02 and Sums of Consecutive Integers added to its cards, since the route uses it.",
     "sources": []
   },
   "1987-aime-12": {

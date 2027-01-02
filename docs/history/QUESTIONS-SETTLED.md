@@ -120,10 +120,12 @@ A kind of problem the tree has no node for, seen in several problems (the archet
 
 ### Card candidates from the tagging pass
 
-New rows go at the top of this table, as the next P-number. The next is P89. For this pass a somewhat fringe pattern or method is listed too, with every problem that needs it (owner, 2026-11-06). Answer per row: yes, no, or a different rating.
+New rows go at the top of this table, as the next P-number. The next is P92. For this pass a somewhat fringe pattern or method is listed too, with every problem that needs it (owner, 2026-11-06). Answer per row: yes, no, or a different rating.
 
 | # | Card | Kind, subject / subsection | Proposed tier, importance | Needed by | Answer |
 |---|---|---|---|---|---|
+| P91 | Surface Area of Prisms and Cylinders (`prism-surface-area`) | formula, geometry / Solid Geometry (3D) | AMC, medium | Nine problems cite it, among them 1996 AHSME #23, 2019 Cayley #17 and 2022 Fermat #17 | **Approved** (owner, 2027-01-02) from the polish audit; added the same day. |
+| P90 | Sums of Consecutive Integers (`consecutive-sums`) | formula, number theory / Diophantine & Additive | AMC, medium | Twelve problems and one AMC 12 copy cite it, among them 2016 AMC 10B #18, 1987 AIME #11 and 1993 AIME #6 | **Approved** (owner, 2027-01-02) from the polish audit; added the same day. |
 | P89 | Trigonometric Menelaus (`trig-menelaus`) | formula, geometry / Advanced Triangle Theorems | Olympiad, lower | No archive problem has it as its route (statements searched); textbook section G3.5.3 states it in one sentence; two supplementary exercises | Requested and added on 2026-12-27. |
 | P88 | Landau's Theorem (`landaus-theorem`) | formula, counting / Graph Theory | Olympiad, lower | No archive problem needs the full theorem; textbook section C3.8.6 proves it; two supplementary exercises | Requested and added on 2026-12-26. |
 | P87 | Matrix Geometric Series (`matrix-geometric-series`) | formula, algebra / Matrices, Determinants & Linear Systems | AIME Late, low | 2020 AIME I #8, matrix displacement solution | Requested and added on 2026-11-26. |

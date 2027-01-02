@@ -248,7 +248,7 @@ pattern         ## Distinguishing clues, ## Methods and Formulas to Try,
                 ## Common traps, ## Contest profile
 ```
 
-The denesting-radicals method also has a Key forms section for the general two-root identity. Key forms is optional on a formula card (all but three have it). `## Full proof` renders collapsed behind a "Show
+The denesting-radicals method also has a Key forms section for the general two-root identity. Every formula card has a Key forms section (since 2027-01-02). `## Full proof` renders collapsed behind a "Show
 full proof" button. "Pattern and method anatomy" below says what each section holds.
 
 - **Why it works explains; Full proof proves.** Open Why it works with the idea in one plain
@@ -726,13 +726,14 @@ python3 tools/build-cross-links.py --seed && python3 tools/build-cross-links.py 
 python3 tools/build-search-index.py      # in the environment described in §13
 ```
 
-The search index is rebuilt once at the end of a step that changed cards, not after each card (owner, 2026-10-25). **Last rebuild and warm benchmark, 2026-12-26, 794 cards:**
-- *The original 187 searches:* 167/187 top-1, 181/187 top-3, MRR 0.931.
+The search index is rebuilt once at the end of a step that changed cards, not after each card (owner, 2026-10-25). **Last full rebuild 2026-12-26; last warm benchmark 2027-01-02, 795 cards:**
+- *The original 187 searches:* 167/187 top-1, 180/187 top-3, MRR 0.930.
+- *The 17 added on 2027-01-02* (numbers, formulas and everyday words the audit found missing): 17/17 top-1. Before the keywords and cards were added they scored 5/17 top-1, 8/17 top-3, MRR 0.373.
 - *The 60 added in December 2026:* 60/60 top-1. On their first run, before 12 cards gained everyday keywords for the 11 that missed, they scored 49/60 top-1, 53/60 top-3, MRR 0.862. That first run is the fair measure of how a new search does: the cards have been adjusted to these 60 since. They cover mostly cards added since the benchmark was last extended, and were written before any of them was tried.
-- The 187 were at 167 and 181 before and after both rebuilds of that day. These figures are in `tools/eval-baseline.json`.
+- The 187 were at 167 and 181 until 2027-01-02. On that day `js/app.js` began to read each formula in a card's box separately and to match a keyword as it was typed ("3-4-5"), which moved one search from third to fourth place. These figures are in `tools/eval-baseline.json`.
 - *Earlier runs of the 187:* 165 (2026-12-24, in jsdom, after nine cards gained everyday keywords; 158 before), 160 (2026-11-12, 779 cards; the same on 2026-11-08), 157 (2026-10-30, 765 cards).
 
-`trig-menelaus` (2026-12-27, card 795) was added without a rebuild, since the model's host was blocked: its vectors were computed from the index's own word vectors. The next rebuild replaces them.
+**Cards changed since without a rebuild,** because the model's host was blocked: `trig-menelaus` (2026-12-27), and the two new and 33 edited cards of 2027-01-02. Their vectors were computed from the index's own word vectors. On 40 unchanged cards this gives the model's vectors almost exactly (cosine 0.99 or more). The next rebuild replaces them.
 
 A later batch of searches goes at the end of `tools/eval-queries.json` with the month as its fourth item, and the page scores it on its own. Never change or drop a search because it fails. A miss is not a bug by itself: mend what is off by a lot or helps many searches, not one phrase (owner, 2026-12-25).
 
@@ -942,8 +943,8 @@ This table is the one list of what a problem needs when it is added or edited (o
 
 `js/data/connected.js` gives a few broad cards a curated row of the cards that are part of the
 same idea. On the page the row is headed Related formulas, Related methods or Related patterns,
-after the kind of the card. It stands after Practice Problems on every card, with "None yet." where
-nothing is listed, as blue card links that open the hover preview (owner, 2026-10-23). It is
+after the kind of the card. It stands after Practice Problems, as blue card links that open the hover preview (owner, 2026-10-23),
+and a card with nothing listed has no such section (owner, 2027-01-02; until then it said "None yet."). It is
 hand-written and means "these belong to this card". 18 hubs carry 96 links (2026-10-23).
 
 - **Only broad cards get one**: a card whose topic is an umbrella over other cards
@@ -1144,6 +1145,8 @@ Exceptions that stand with their own subject: the covers' gradients ("The look")
 - **Wide screens and phones are separate.** A phone change sits inside a phone media query and never alters the wide layout. Sticky elements need `overflow-x: clip`, never `hidden`, on `html` and `body`.
 - **In a textbook on a phone, the app's top bar scrolls away; the page menu (with its arrows) and the book's search stay at the top** (owner, 2026-12-23). A jump inside the page stops 120px down, below them (`scroll-margin-top` on the page's content); the window's own `scroll-padding-top` stays 0 there, or a tap in the pinned search would move the page.
 - **A jump to a place lands there the first time, however slow the connection** (owner, 2026-12-28). Every jump into a textbook goes through `landOn` in `js/textbooks.js`: it puts the target back in place while the page above it is still loading, and stops for good as soon as the reader scrolls, taps or presses a key. It never opens a closed solution; a target inside one brings the reader to its problem. A link names its target in the address (`?at=p-brick`), so a new tab and a copied link land there too. `tools/check-jumps.cjs` tests this on a slow connection.
+- **A card's main formula on a phone** (owner, 2027-01-02) never looks complete when it is cut. Statements that stand side by side move one below the other, then the formula shrinks as far as it stays readable, and one that is still too long scrolls inside its box with a soft edge on the right until its end is in view (`stackMain` and `fitBatch` in `js/card-face.js`).
+- **On a phone's Home Screen** (owner, 2027-01-02) the app has its own icon and window: `manifest.webmanifest` and `icons/`, linked with relative addresses, since the app is published under two. Safari deletes a site's saved data after seven days of use without a visit, which a Home Screen app is spared; Settings says so beside Export progress.
 - **Printing** typesets every card first (`prepareMathForPrint`). Anything that floats or only works on screen is hidden in `@media print`: toasts, menus, drawers, card buttons. A new floating control joins that list.
 
 ### The main search
@@ -1156,6 +1159,7 @@ Exceptions that stand with their own subject: the covers' gradients ("The look")
 ### Settings and lists
 
 - **The Settings preview is drawn by the pages' own code** (`problemDetailHtml`, `problemResultHtml`, `spaceHeadHtml`, `Textbooks.previewHtml`, `ArenaView.settingsPreview`), so it can never drift from the pages. No screen repeats another's content. Each screen carries its area (`.pv-inner[data-space]`), and its colors come from that area, never from the Settings page (owner, 2026-12-14). Every setting names in `settingRow`'s last argument the screens it changes, all of them and no others (owner, 2026-12-25); `tools/check-settings-preview.cjs` presses every option and compares the pictures. Only Scroll speed has none, since no still picture can show it. The Arena screen draws its recommendations from a made-up history of three missed problems, one each from Arena, a mock contest and a Practice set, so the two recommendation settings add their row. The arrows turn to a whole new set of three of the nine screens, never by one, and pointing at a setting turns to the set that holds its screen (owner, 2026-12-24).
+- **Theme** is Light (the default), Dark or Match device, which follows the device's own theme, also when it changes while the app is open (owner, 2027-01-02). The choice is `themeChoice` in `js/app.js`; `data-theme` on the page is always light or dark. The script at the top of `index.html` and `lab/lab-common.js` read the choice too.
 - **Every setting lists its default option first.** `SETTING_DEFAULTS` holds the defaults, and they are the loader's fallbacks.
 - **The settings search** finds a setting from its name, its everyday words (the `ALSO` map), its options and its description. A new setting gets its everyday words there.
 - Creating a list without a name (empty or whitespace-only) uses the next available `Untitled list`, `Untitled list 2`, etc., through the shared `createList` fallback. The add-to-list popup adds its current card and closes as usual. Explicit names remain trimmed and unchanged; Learn’s blank-list action uses the same numbering (owner, 2026-11-09).
@@ -1187,6 +1191,7 @@ Exceptions that stand with their own subject: the covers' gradients ("The look")
   - The paper field starts empty and shows suggestions only once something is typed; no paper is chosen beforehand.
   - A generated mock is headed Mock set · Generated AIME (or its family), saved ones included. During the mock a question says only Problem N; the review adds its source beside the number.
   - MOCK-CONTESTS.md has the source window, the formats, the HMMT exception, the durations and the scoring.
+- **Answer this problem** (owner, 2027-01-02) is the main button on a problem's own page, beside the soft button to its source, and stands under the problem of the day. It opens a set of that one problem (`#/practice/retry/<slug>`), and an unfinished set of it is opened again instead of a second one. A problem that can't be graded or checked by the student has no such button.
 - **Results and review:**
   - A finished set opens a results overview: score, counts of outcomes, and a link to the review of each problem. Results tint Correct green and Incorrect red. Score and time stand only there.
   - A problem's review has "← Back to Results overview" above it. No second button does the same.

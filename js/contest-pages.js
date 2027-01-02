@@ -1108,7 +1108,8 @@ window.AppContestPages = function (app) {
 
         </section>` : ""}
         <p class="prob-note" data-statement-fallback>${p.sourceMirror ? `The round's original paper is hosted by an external archive${p.num ? `; this is problem ${p.num}` : ""}.` : p.urlLabel === "archive" ? (/^ARML/.test(p.fam) ? `The statement is in the contest's official booklet, open at the Individual round${p.num ? `; this is problem I-${p.num}` : ""}.` : `The statement is in the round's official paper, as one PDF${p.num ? `; this is problem ${p.num}` : ""}.`) : "&copy; Mathematical Association of America"}</p>
-        ${p.url ? `<a class="hp-btn aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${problemSourceLabel(p)} <span aria-hidden="true">${uiIcon("arrow-up-right")}</span></a>` : ""}
+        <div class="prob-actions">${practiceEligible(p) ? `<a class="hp-btn prob-answer" href="#/practice/retry/${p.slug}">Answer this problem</a>` : ""}
+        ${p.url ? `<a class="hp-btn hp-btn-soft aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${problemSourceLabel(p)} <span aria-hidden="true">${uiIcon("arrow-up-right")}</span></a>` : ""}</div>
         ${chainHtml}
         ${SOLUTION_YEARS.has(String(p.year)) ? `<section class="prob-chain prob-solution${pv ? " pv-sol" : ""}"${pv ? "" : ` id="prob-sol"`} data-slug="${p.slug}" hidden>
           <h4>Solution</h4>

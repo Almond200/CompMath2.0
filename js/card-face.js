@@ -4,7 +4,7 @@
 window.AppCardFace = function (app) {
   const {
     uiIcon, tierKey, state, $content, wordsOf, starBtnHtml, addListBtnHtml, splitLatexParts,
-    renderMath, fitInlineMath, cardLeadHtml, fillContestProblemRows, firstSentences, escapeAttr, latexFor
+    renderMath, fitInlineMath, cardLeadHtml, fillContestProblemRows, firstSentences, escapeAttr, latexFor, toDisplayLatex
   } = app;
 
   // ---------- Diagram legibility pass ----------
@@ -463,14 +463,40 @@ window.AppCardFace = function (app) {
   // Fit a batch of formula boxes in a fixed number of layout passes: clear, read, write;
   // the few still too wide get a scrollbar. Fitting card by card forced a fresh layout of the
   // whole page per card.
+  // On a phone, a card's main formula that holds several statements side by side stands them one
+  // below the other when they would not fit in a row (owner, 2027-01-02).
+  const PHONE = window.matchMedia("(max-width: 640px)");
+  function stackMain(el) {
+    const row = el.dataset.latex;
+    if (el.dataset.stacked) { delete el.dataset.stacked; typeset(el, row); }
+    const d = el.querySelector(".katex-display"), cs = getComputedStyle(el);
+    const room = el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    if (!PHONE.matches || !d || room <= 0 || d.scrollWidth <= room * 1.25) return;
+    const rows = formulaRows(row);
+    if (rows.length < 2) return;
+    el.dataset.stacked = "1";
+    typeset(el, "\\begin{gathered}" + rows.join(" \\\\[0.7em] ") + "\\end{gathered}");
+  }
+  function typeset(el, latex) {
+    try { katex.render(toDisplayLatex(latex), el, { throwOnError: false, displayMode: true }); } catch (err) { /* keep what is there */ }
+  }
+  // The soft edge of a formula that still runs past its box goes once it is scrolled to its end.
+  function markEnd(el) {
+    const d = el.querySelector(".katex-display");
+    const mark = () => d.classList.toggle("fd-end", d.scrollLeft + d.clientWidth >= d.scrollWidth - 2);
+    d.addEventListener("scroll", mark, { passive: true }); mark();
+  }
   function fitBatch(els) {
     if (!els.length) return;
     // The formula at the top of a card's own page is larger, and only its width is fitted.
     const isMain = el => el.classList.contains("detail-formula"), size = el => isMain(el) ? 1.45 : 1.18;
+    // On a phone its smallest size is a little under the browsing cards' own.
+    const least = el => isMain(el) && PHONE.matches ? 0.56 : CARD_FORMULA_MIN;
     els.forEach(el => {
       el.classList.remove("fd-scroll");
       const k = el.querySelector(".katex");
       if (k) k.style.fontSize = "";
+      if (isMain(el)) stackMain(el);
     });
     // The box's own padding does not scale with the formula, so it comes off both widths.
     const cs = getComputedStyle(els[0]);
@@ -492,9 +518,10 @@ window.AppCardFace = function (app) {
     // A formula that would have to shrink below a readable size stays at that size and gets a
     // horizontal scrollbar instead of being cut short. Thumbnails are written to fit, so this
     // is a fallback.
-    first.filter(x => x.scale < CARD_FORMULA_MIN && !x.el.dataset.full).forEach(x => {
-      x.k.style.fontSize = (size(x.el) * CARD_FORMULA_MIN).toFixed(3) + "em";
+    first.filter(x => x.scale < least(x.el) && !x.el.dataset.full).forEach(x => {
+      x.k.style.fontSize = (size(x.el) * least(x.el)).toFixed(3) + "em";
       x.el.classList.add("fd-scroll");
+      if (isMain(x.el)) markEnd(x.el);
     });
   }
   // Cards are fitted as they come near the screen, so a subject of two hundred cards opens

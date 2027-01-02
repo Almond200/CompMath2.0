@@ -497,7 +497,7 @@ README, "The parts of the app", describes the pages and addresses; CONVENTIONS Â
   polynomials, inversion, Lagrange): a problem tagged on either half lists on both, and neither
   counts its twin as a statistical neighbour.
 - **Hand-picked and statistical lists are labelled apart.** "Related formulas / methods /
-  patterns" (hand-picked, `connected.js`) shows on every card, "None yet" when empty; the
+  patterns" (hand-picked, `connected.js`) shows only on a card that has some; the
   contest profile's "Related Methods" and "Related Patterns" rows are co-occurrence, and its note
   says "(Statistically generated)". "Used by methods" reads "Methods that name it as a formula".
 - **Problem hints stay in the data** (`hints` on 28 problem-db entries) but are not shown or

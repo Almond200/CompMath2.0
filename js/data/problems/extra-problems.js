@@ -318,7 +318,11 @@
     { q: String.raw`Show that $n^4 + n^2 + 1$ is composite for every integer $n \ge 2$.`,
       s: String.raw`The first identity with $a = n$, $b = 1$ gives $n^4 + n^2 + 1 = (n^2 + n + 1)(n^2 - n + 1)$. For $n \ge 2$ the smaller factor is $n^2 - n + 1 = n(n - 1) + 1 \ge 3$, so both factors exceed $1$. For example, $n = 2$ gives $21 = 7\cdot3$.` },
     { q: String.raw`Compute $(2 + 3 + 5)^3 - 2^3 - 3^3 - 5^3$ by factoring.`,
-      s: String.raw`The second identity gives $3(2 + 3)(3 + 5)(5 + 2) = 3\cdot5\cdot8\cdot7 = 840$. Check: $1{,}000 - 8 - 27 - 125 = 840$.` }
+      s: String.raw`The second identity gives $3(2 + 3)(3 + 5)(5 + 2) = 3\cdot5\cdot8\cdot7 = 840$. Check: $1{,}000 - 8 - 27 - 125 = 840$.` },
+    { q: String.raw`The roots of $t^3 - 3t^2 + 5t - 7$ are $x$, $y$, $z$. Find $(x + y)(y + z)(z + x)$.`,
+      s: String.raw`By Vieta, $x + y + z = 3$, $xy + yz + zx = 5$ and $xyz = 7$, so the product is $3\cdot5 - 7 = 8$.` },
+    { q: String.raw`Show that if $a + b + c = 0$, then $(a + b)(b + c)(c + a) = -abc$.`,
+      s: String.raw`The identity gives $(a + b + c)(ab + bc + ca) - abc = 0 - abc$. Directly: $a + b = -c$ and so on, so the product is $(-c)(-a)(-b)$.` }
   );
   add("bernoulli-inequality",
     { q: String.raw`Show that $\left(1 - \tfrac1{2n}\right)^n \ge \tfrac12$ for every positive integer $n$.`,
@@ -855,12 +859,6 @@
     { q: String.raw`Show that for any numbers $y_1$, $y_2$, $y_3$ there is exactly one polynomial $c_0 + c_1x + c_2x^2$ with values $y_1, y_2, y_3$ at $x = 1, 2, 3$.`,
       s: String.raw`The conditions are a linear system in $c_0, c_1, c_2$ whose matrix has rows $(1, x_i, x_i^2)$, a Vandermonde matrix with determinant $(2 - 1)(3 - 1)(3 - 2) = 2 \ne 0$. A nonzero determinant means exactly one solution.` }
   );
-  add("pairwise-sum-product",
-    { q: String.raw`The roots of $t^3 - 3t^2 + 5t - 7$ are $x$, $y$, $z$. Find $(x + y)(y + z)(z + x)$.`,
-      s: String.raw`By Vieta, $x + y + z = 3$, $xy + yz + zx = 5$ and $xyz = 7$, so the product is $3\cdot5 - 7 = 8$.` },
-    { q: String.raw`Show that if $a + b + c = 0$, then $(a + b)(b + c)(c + a) = -abc$.`,
-      s: String.raw`The identity gives $(a + b + c)(ab + bc + ca) - abc = 0 - abc$. Directly: $a + b = -c$ and so on, so the product is $(-c)(-a)(-b)$.` }
-  );
   add("antisymmetric-factorization",
     { q: String.raw`Evaluate $a^2(b - c) + b^2(c - a) + c^2(a - b)$ at $a = 1$, $b = 2$, $c = 3$ with the factorization, and check directly.`,
       s: String.raw`The factored form gives $-(1 - 2)(2 - 3)(3 - 1) = -2$. Directly: $1\cdot(-1) + 4\cdot2 + 9\cdot(-1) = -2$.` },
@@ -1209,7 +1207,7 @@
     { q: String.raw`On the triangular lattice of unit equilateral triangles, find the area of a lattice triangle with no interior points and only its three vertices on the boundary.`,
       s: String.raw`The cell spanned by two unit vectors at $60^\circ$ has area $d = \tfrac{\sqrt3}2$, so the area is $\tfrac{\sqrt3}2\left(0 + \tfrac32 - 1\right) = \tfrac{\sqrt3}4$: a single unit triangle.` }
   );
-  add("picks-with-holes",
+  add("picks-theorem",
     { q: String.raw`A $4\times4$ lattice square has a $1\times1$ lattice square removed from its middle. Check the formula on it.`,
       s: String.raw`The boundary has $16$ outer and $4$ inner points, $B = 20$. Of the $9$ points strictly inside the big square, $4$ are on the hole's edge, so $I = 5$. With $h = 1$, $A = 5 + 10 + 1 - 1 = 15$, which is $16 - 1$.` },
     { q: String.raw`A lattice polygon with $2$ holes has $10$ interior and $20$ boundary lattice points. Find its area.`,

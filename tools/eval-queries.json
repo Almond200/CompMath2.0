@@ -247,6 +247,23 @@
   ["when is a polynomial greater than zero", "sign-chart", "concept", "2026-12"],
   ["number of edges in a tree", "tree-basics", "concept", "2026-12"],
   ["chance the product of two random numbers is less than a half", ["product-of-uniforms", "geometric-probability"], "concept", "2026-12"],
-  ["number that leaves the same remainder when divided into three numbers", "subtract-equal-remainders", "concept", "2026-12"]
+  ["number that leaves the same remainder when divided into three numbers", "subtract-equal-remainders", "concept", "2026-12"],
+  ["3-4-5 triangle", "pythagorean-triples", "jargon", "2027-01"],
+  ["odds in favor to probability", "basic-probability", "concept", "2027-01"],
+  ["permutations with repeated letters", "multiset-permutations", "name", "2027-01"],
+  ["crossing ladders", "trapezoid-special-segments", "jargon", "2027-01"],
+  ["cauchy schwarz with square roots", "cauchy-schwarz", "jargon", "2027-01"],
+  ["ways to split people into pairs", "permutations-combinations", "paraphrase", "2027-01"],
+  ["1/x + 1/y = 1/n", "sfft", "concept", "2027-01"],
+  ["length of a belt around circles", "common-tangent-lengths", "paraphrase", "2027-01"],
+  ["write a number as a sum of consecutive integers", "consecutive-sums", "paraphrase", "2027-01"],
+  ["surface area of a box", "prism-surface-area", "name", "2027-01"],
+  ["surface area of a cylinder", "prism-surface-area", "name", "2027-01"],
+  ["lateral area of a frustum", "frustum-volume", "concept", "2027-01"],
+  ["triangle with perpendicular medians", "centroid-division", "concept", "2027-01"],
+  ["a function that is its own inverse", "inverse-function-properties", "paraphrase", "2027-01"],
+  ["count tilted squares in a grid of dots", "rectangles-in-grid", "paraphrase", "2027-01"],
+  ["pick's theorem for a polygon with holes", "picks-theorem", "name", "2027-01"],
+  ["(a+b)(b+c)(c+a)", "useful-factorizations", "concept", "2027-01"]
  ]
 }
