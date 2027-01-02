@@ -10,7 +10,7 @@ This is the whole rule (owner, 2026-12-27; points 3 and 4 changed 2027-01-01). I
 2. **Solve the problem first.** Then compare it with problems whose routes ask for about as much: what must be known, the hardest step to find, and the work after it. A loose description of a range ("What each range is like" below) helps when a comparison is vague. It never decides alone.
 3. **A judgment alone never changes a rating, not even two that agree.** Claude's judgments come out too low, the more so the harder the problem, and the one correction tried so far failed its test ("How far off judgments are" below). A solved problem looks easier than it was to find, and real ratings also count the students who ran out of time. A rating is changed only on evidence:
    - published solve counts of that contest, or
-   - a way of judging that first passed a test against real results, on problems it was not fitted to and at the same level. None has passed yet.
+   - a method that first passed a test against real results, on problems it was not fitted to and at the same level. Judging alone has not passed. Pulling an outlier toward its place has ("Odd ratings settled by their place" below).
 
    Anything else that looks way off goes on the list in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md). Work on the ratings starts only when the owner asks. Once asked for, the agent decides by this rule and doesn't send a list first (owner, 2026-12-27). Record the old number, the new one and why, on every copy of the problem.
 4. **LIVE's ratings can be changed too, by the same rule** (owner, 2026-12-27; approved again 2027-01-01). The owner found AMC problems rated too low and late AIME problems too high, and the 2010 results agree ("Is the AMC too low beside the AIME?" below), so both contests were moved as a whole. Changed one by one so far: the 203 problems of the AMC 10 and 12 of 2010 and 2011 and the AMC 8 of 2009 and 2010, from their official results ("Contests with published percents or counts" below). `tools/import-live-ratings.py` keeps such a rating over LIVE's, and moves LIVE's other values by the rule of their contest. **Ratings from official results stay fixed** (HMMT from 2010 on, Lehigh's years with counts, PUMaC from 2015 on, and the papers in `tools/data/published-results.json`: AMC, Pascal, Cayley, Fermat and SMT). LIVE's values are refreshed only when the owner asks, and what would change is shown first.
@@ -313,6 +313,21 @@ for $s$ solvers among the $n$ students who solved at least one problem of the ro
 - Some problems are self-check in the app, because their statements leave something open. Their counts are for the official reading.
 - 17 shared problems where the two divisions disagree by 300 or more are in [PUBLISHED-RESULTS.md](docs/PUBLISHED-RESULTS.md).
 - 2014 and earlier years list only total scores, so those rounds keep their estimates.
+
+## Odd ratings settled by their place (2027-01-02)
+
+Almost all PUMaC ratings of 2015 to 2025 were estimates until the official results replaced them, so the old estimates can be tested. `python3 tools/rating-by-place.py` prints the tests. "Place" is the median real rating at the same division and question number in the other years, so no problem helps to predict itself. 77 ratings were changed, copies included; every old and new number is in [the data file](tools/data/rating-by-place.json).
+
+| Test, against the official results | Problems | Off by, before | After | Lean, before | After |
+|---|---:|---:|---:|---:|---:|
+| Estimates of 3000 or more that stood 400 or more above their place, 2015 to 2020: keep three tenths of the distance | 29 | 456 | 248 | +435 | -8 |
+| The November 2026 cuts, taken back | 238 | 588 | 267 | -575 | -19 |
+| Papers estimated by judgment when they were new, 2022 to 2025: move the whole paper to its place | 254 | 276 to 584 | 189 to 328 | -239 to -570 | -209 to +72 |
+
+- **The 19 PUMaC ratings of 2008 to 2014 that looked too high** went to their place plus three tenths of what they stood above it, for example 4000 to 3540 and 3450 to 2800. The share was fitted on one half of the years and tested on the other, both ways round (0.29 each time). It brought 20 of the 29 test problems closer, 7 of 13 in the weaker half, so a single one can still be off by 250 or more.
+- **The ratings left out when the November cuts were taken back** now have the value from before the cut too, where there are no official results: 11 PUMaC problems, and the 2019 and 2022 BMT Geometry 10. Where that value would again stand far above the place, the first rule was used (2014 PUMaC Combinatorics A 7, 2017 BMT Geometry 8 and 9). Left alone: 2014 BMT Geometry 4 and 2017 BMT Geometry 6, already far above their place; 2015 BMT Analysis 9, where the printed question is easy; 2020 SMT Geometry 4 and 2024 SMT Discrete 2, which fit their neighbors; and the voided 2018 SMT General 25.
+- **2026 BMT** rose as a whole, so the order inside each test stays: Algebra by 260, Discrete Math by 220, Geometry by 360. Its first estimates came from judgment alone, which comes out too low. Their average was 1910, against about 2170 for 2018 to 2025.
+- **What the tests can't show:** BMT publishes no results, so its changes lean on a test made with PUMaC.
 
 ## Selection
 

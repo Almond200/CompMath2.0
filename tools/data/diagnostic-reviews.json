@@ -6467,9 +6467,9 @@
       "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1150,
-      "reason": "First rating, 900: substitute the point into both lines and add.",
-      "contestMove": 250
+      "previous": 1150,
+      "elo": 1410,
+      "reason": "1150 to 1410. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-algebra-2": {
@@ -6482,9 +6482,9 @@
       "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1330,
-      "reason": "First rating, 1080: multiply the equations and recognize a perfect square.",
-      "contestMove": 250
+      "previous": 1330,
+      "elo": 1590,
+      "reason": "1330 to 1590. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-algebra-3": {
@@ -6497,9 +6497,9 @@
       "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1600,
-      "reason": "First rating, 1350: three legs with two walkers, simplified by a symmetry between Jessica and Jonathan.",
-      "contestMove": 250
+      "previous": 1600,
+      "elo": 1860,
+      "reason": "1600 to 1860. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-algebra-4": {
@@ -6512,9 +6512,9 @@
       "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1800,
-      "reason": "First rating, 1550: a sum of two geometric sequences satisfies a second-order recurrence fixed by the four given terms.",
-      "contestMove": 250
+      "previous": 1800,
+      "elo": 2060,
+      "reason": "1800 to 2060. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-algebra-5": {
@@ -6527,9 +6527,9 @@
       "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1900,
-      "reason": "First rating, 1650: both given and wanted quantities reduce to the same expression in a.",
-      "contestMove": 250
+      "previous": 1900,
+      "elo": 2160,
+      "reason": "1900 to 2160. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-algebra-6": {
@@ -6542,9 +6542,9 @@
       "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2050,
-      "reason": "First rating, 1850: write n between consecutive squares and compare both sides by the size of the remainder.",
-      "contestMove": 200
+      "previous": 2050,
+      "elo": 2310,
+      "reason": "2050 to 2310. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-algebra-7": {
@@ -6557,9 +6557,9 @@
       "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1850,
-      "reason": "First rating, 1600: one finite-difference identity turns the constant term into a linear expression in the three digits.",
-      "contestMove": 250
+      "previous": 1850,
+      "elo": 2110,
+      "reason": "1850 to 2110. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-algebra-8": {
@@ -6572,9 +6572,9 @@
       "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2140,
-      "reason": "First rating, 2000: Cauchy-Schwarz with weights chosen so that the weighted sum is a multiple of a+b+c.",
-      "contestMove": 140
+      "previous": 2140,
+      "elo": 2400,
+      "reason": "2140 to 2400. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-algebra-9": {
@@ -6587,9 +6587,9 @@
       "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2400,
-      "reason": "First rating, 2400: the quadratic solution must be found, then shown to be the only one up to powers.",
-      "contestMove": 0
+      "previous": 2400,
+      "elo": 2660,
+      "reason": "2400 to 2660. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-algebra-10": {
@@ -6602,9 +6602,9 @@
       "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2600,
-      "reason": "First rating, 2600: a self-similar set of reals must be described, with the area found from an equation in itself.",
-      "contestMove": 0
+      "previous": 2600,
+      "elo": 2860,
+      "reason": "2600 to 2860. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-discrete-math-1": {
@@ -6617,9 +6617,9 @@
       "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1100,
-      "reason": "First rating, 850: count how the number of letters showing can stay at two.",
-      "contestMove": 250
+      "previous": 1100,
+      "elo": 1320,
+      "reason": "1100 to 1320. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-discrete-math-2": {
@@ -6632,9 +6632,9 @@
       "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1500,
-      "reason": "First rating, 1250: the unpaired prime must divide one of the two sums, which leaves little to test.",
-      "contestMove": 250
+      "previous": 1500,
+      "elo": 1720,
+      "reason": "1500 to 1720. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-discrete-math-3": {
@@ -6647,9 +6647,9 @@
       "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1700,
-      "reason": "First rating, 1450: remove the sum from the set and count zero-sum subsets.",
-      "contestMove": 250
+      "previous": 1700,
+      "elo": 1920,
+      "reason": "1700 to 1920. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-discrete-math-4": {
@@ -6662,9 +6662,9 @@
       "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1800,
-      "reason": "First rating, 1550: translate the walk into a word in three letters with no two equal neighbors.",
-      "contestMove": 250
+      "previous": 1800,
+      "elo": 2020,
+      "reason": "1800 to 2020. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-discrete-math-5": {
@@ -6677,9 +6677,9 @@
       "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2240,
-      "reason": "First rating, 2150: the bound comes from the answer 1 repeated for every large prime, and a matching strategy must be found.",
-      "contestMove": 90
+      "previous": 2240,
+      "elo": 2460,
+      "reason": "2240 to 2460. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-discrete-math-6": {
@@ -6692,9 +6692,9 @@
       "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1750,
-      "reason": "First rating, 1500: inclusion-exclusion over which cards of the last draw were never noted.",
-      "contestMove": 250
+      "previous": 1750,
+      "elo": 1970,
+      "reason": "1750 to 1970. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-discrete-math-7": {
@@ -6707,9 +6707,9 @@
       "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2110,
-      "reason": "First rating, 1950: bound the number of primes first, then solve an SFFT equation and compare the results.",
-      "contestMove": 160
+      "previous": 2110,
+      "elo": 2330,
+      "reason": "2110 to 2330. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-discrete-math-8": {
@@ -6722,9 +6722,9 @@
       "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2340,
-      "reason": "First rating, 2300: a three-state recurrence on columns, where the hard part is choosing the states.",
-      "contestMove": 40
+      "previous": 2340,
+      "elo": 2560,
+      "reason": "2340 to 2560. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-discrete-math-9": {
@@ -6737,9 +6737,9 @@
       "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2370,
-      "reason": "First rating, 2350: one residue class comes from inverses, and the binomial expansion decides the other.",
-      "contestMove": 20
+      "previous": 2370,
+      "elo": 2590,
+      "reason": "2370 to 2590. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-discrete-math-10": {
@@ -6752,9 +6752,9 @@
       "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2700,
-      "reason": "First rating, 2700: two binary counters that always decrease, with an off-center split that makes the bound sharp.",
-      "contestMove": 0
+      "previous": 2700,
+      "elo": 2920,
+      "reason": "2700 to 2920. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-geometry-1": {
@@ -6767,9 +6767,9 @@
       "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1050,
-      "reason": "First rating, 800: subtract the opening from the outer rectangle.",
-      "contestMove": 250
+      "previous": 1050,
+      "elo": 1410,
+      "reason": "1050 to 1410. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-geometry-2": {
@@ -6782,9 +6782,9 @@
       "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1400,
-      "reason": "First rating, 1150: three cases for the right angle, one of which is easy to overlook.",
-      "contestMove": 250
+      "previous": 1400,
+      "elo": 1760,
+      "reason": "1400 to 1760. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-geometry-3": {
@@ -6797,9 +6797,9 @@
       "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1450,
-      "reason": "First rating, 1200: one right triangle from the center.",
-      "contestMove": 250
+      "previous": 1450,
+      "elo": 1810,
+      "reason": "1450 to 1810. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-geometry-4": {
@@ -6812,9 +6812,9 @@
       "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1700,
-      "reason": "First rating, 1450: reduce to one small triangle, then push the point along an angle bisector to the side.",
-      "contestMove": 250
+      "previous": 1700,
+      "elo": 2060,
+      "reason": "1700 to 2060. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-geometry-5": {
@@ -6827,9 +6827,9 @@
       "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 1980,
-      "reason": "First rating, 1750: the diameter is irrational, and it cancels when the tangency is written with sines.",
-      "contestMove": 230
+      "previous": 1980,
+      "elo": 2340,
+      "reason": "1980 to 2340. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-geometry-6": {
@@ -6842,9 +6842,9 @@
       "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2110,
-      "reason": "First rating, 1950: translate the chord into a condition on its midpoint, then find an area made of circular arcs.",
-      "contestMove": 160
+      "previous": 2110,
+      "elo": 2470,
+      "reason": "2110 to 2470. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-geometry-7": {
@@ -6857,9 +6857,9 @@
       "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2140,
-      "reason": "First rating, 2000: find how far a tilted circle reaches in one coordinate direction.",
-      "contestMove": 140
+      "previous": 2140,
+      "elo": 2500,
+      "reason": "2140 to 2500. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-geometry-8": {
@@ -6872,9 +6872,9 @@
       "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2370,
-      "reason": "First rating, 2350: recognize a symmedian so that the bisector becomes the bisector of angle QPR.",
-      "contestMove": 20
+      "previous": 2370,
+      "elo": 2730,
+      "reason": "2370 to 2730. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-geometry-9": {
@@ -6887,9 +6887,9 @@
       "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2450,
-      "reason": "First rating, 2450: the tangent length from A links the two given distances, and the arbelos circle gives the ratio of radii.",
-      "contestMove": 0
+      "previous": 2450,
+      "elo": 2810,
+      "reason": "2450 to 2810. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2026-bmt-geometry-10": {
@@ -6902,9 +6902,9 @@
       "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
     ],
     "ratingReview": {
-      "elo": 2340,
-      "reason": "First rating, 2300: two right angles and an isosceles triangle must be turned into equations for one angle.",
-      "contestMove": 40
+      "previous": 2340,
+      "elo": 2700,
+      "reason": "2340 to 2700. Moved with the whole paper: new papers estimated by judgment came out too low (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2024-pumac-division-a-algebra-1": {
@@ -9492,8 +9492,8 @@
     },
     "ratingReview": {
       "previous": 2370,
-      "elo": 2370,
-      "reason": "Keep 2370: a region bounded by a hyperbola, and a line that has to avoid two parts of it."
+      "elo": 2750,
+      "reason": "2370 to 2750. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2008-pumac-division-a-geometry-9": {
@@ -9514,8 +9514,8 @@
     },
     "ratingReview": {
       "previous": 2560,
-      "elo": 2560,
-      "reason": "Keep 2560: the view along AB turns the space problem into one chord of a circle."
+      "elo": 2900,
+      "reason": "2560 to 2900. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2008-pumac-division-a-number-theory-2": {
@@ -9560,8 +9560,8 @@
     },
     "ratingReview": {
       "previous": 2060,
-      "elo": 2060,
-      "reason": "Keep 2060: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2450,
+      "reason": "2060 to 2450. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2008-pumac-division-a-number-theory-10": {
@@ -9606,8 +9606,8 @@
     },
     "ratingReview": {
       "previous": 1590,
-      "elo": 1590,
-      "reason": "Keep 1590: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2820,
+      "reason": "1590 to 2820. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2009-pumac-division-a-geometry-3": {
@@ -9629,8 +9629,8 @@
     },
     "ratingReview": {
       "previous": 1760,
-      "elo": 1760,
-      "reason": "Keep 1760: it needs a proof that rotations are impossible, with two ways to count the symmetries."
+      "elo": 1920,
+      "reason": "1760 to 1920. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2009-pumac-division-a-number-theory-4": {
@@ -9697,8 +9697,8 @@
     },
     "ratingReview": {
       "previous": 2660,
-      "elo": 2660,
-      "reason": "Keep 2660: Three divisibility conditions with few divisors. In line with its round, next to Problem 7 (2820).."
+      "elo": 3080,
+      "reason": "2660 to 3080. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2010-pumac-division-a-geometry-2": {
@@ -9720,8 +9720,8 @@
     },
     "ratingReview": {
       "previous": 1710,
-      "elo": 1710,
-      "reason": "Keep 1710: Two geometric series after three right triangles. In line with its round, next to Problem 1 (1820) and Problem 3 (1850).."
+      "elo": 1980,
+      "reason": "1710 to 1980. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2010-pumac-division-a-geometry-8": {
@@ -9742,8 +9742,8 @@
     },
     "ratingReview": {
       "previous": 2860,
-      "elo": 2860,
-      "reason": "Keep 2860: A short proof that three are too few and an example with a tetrahedron. In line with its round, next to Problem 7 (2680).."
+      "elo": 3360,
+      "reason": "2860 to 3360. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2010-pumac-division-a-number-theory-7": {
@@ -9764,8 +9764,8 @@
     },
     "ratingReview": {
       "previous": 3450,
-      "elo": 3450,
-      "reason": "Keep 3450: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 3170,
+      "reason": "3450 to 3170. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2010-duke-math-meet-individual-9": {
@@ -9995,8 +9995,8 @@
     },
     "ratingReview": {
       "previous": 3450,
-      "elo": 3450,
-      "reason": "Keep 3450: The paths split into blocks, and two recurrences follow. In line with its round, next to Problem 6 (2450) and Problem 8 (3360).."
+      "elo": 3170,
+      "reason": "3450 to 3170. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2012-pumac-division-a-geometry-1": {
@@ -10129,8 +10129,8 @@
     },
     "ratingReview": {
       "previous": 1570,
-      "elo": 1570,
-      "reason": "Keep 1570: A trapezoid with one law of cosines and one circumradius. In line with its round, next to Problem 7 (3650).."
+      "elo": 2250,
+      "reason": "1570 to 2250. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2012-pumac-division-b-number-theory-1": {
@@ -10151,8 +10151,8 @@
     },
     "ratingReview": {
       "previous": 1220,
-      "elo": 1220,
-      "reason": "Keep 1220: A perfect square in every base, with two readings of the question. In line with its round, next to Problem 2 (2250).."
+      "elo": 1650,
+      "reason": "1220 to 1650. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2013-bmmt-individual-18": {
@@ -10569,8 +10569,8 @@
     },
     "ratingReview": {
       "previous": 4000,
-      "elo": 4000,
-      "reason": "Keep 4000: It needs the automorphisms of the permutations of six objects, with their exceptional ones. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
+      "elo": 3540,
+      "reason": "4000 to 3540. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2013-pumac-division-a-combinatorics-6": {
@@ -10592,8 +10592,8 @@
     },
     "ratingReview": {
       "previous": 2040,
-      "elo": 2040,
-      "reason": "Keep 2040: Extra edges give loops, and an example with triangles reaches the bound. In line with its round, next to Problem 5 (2350) and Problem 7 (2250).."
+      "elo": 2680,
+      "reason": "2040 to 2680. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2013-pumac-division-a-combinatorics-7": {
@@ -10702,8 +10702,8 @@
     },
     "ratingReview": {
       "previous": 3650,
-      "elo": 3650,
-      "reason": "Keep 3650: Kronecker's theorem on roots of unity, and then a count of products. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
+      "elo": 3110,
+      "reason": "3650 to 3110. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2014-chmmc-individual-3": {
@@ -10793,8 +10793,8 @@
     },
     "ratingReview": {
       "previous": 2290,
-      "elo": 2290,
-      "reason": "Keep 2290: A cyclic construction and a proof with Hall's theorem. In line with its round, next to Problem 6 (2820) and Problem 8 (2820).."
+      "elo": 3170,
+      "reason": "2290 to 3170. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2014-pumac-division-a-number-theory-6": {
@@ -11248,11 +11248,9 @@
       "https://oss.linstitute.net/wechatimg/2019/10/bmt2017geometry.pdf"
     ],
     "ratingReview": {
-      "judged": false,
       "previous": 2940,
-      "elo": 2940,
-      "reason": "Not judged yet: the earlier estimate stays until it is.",
-      "contestMove": 0
+      "elo": 3020,
+      "reason": "2940 to 3020. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2017-bmt-geometry-9": {
@@ -11263,7 +11261,12 @@
     "verification": "(AB/AC)^2 = 4/5 and sin C = (2/sqrt 5) sin B <= 2/sqrt 5, reached for B = 90 degrees.",
     "sources": [
       "https://berkeley.mt/archives/bmt-2017/GeoS2017A.pdf"
-    ]
+    ],
+    "ratingReview": {
+      "previous": 2710,
+      "elo": 3240,
+      "reason": "2710 to 3240. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
+    }
   },
   "2017-pumac-division-a-algebra-6": {
     "subject": "algebra",
@@ -11629,7 +11632,12 @@
     "verification": "(h^2 - 1260)(h^2 + 20) = 0 gives h = 6 sqrt 35 and the area 36 sqrt 35.",
     "sources": [
       "https://berkeley.mt/archives/bmt-2019/geometry-solutions.pdf"
-    ]
+    ],
+    "ratingReview": {
+      "previous": 2860,
+      "elo": 3280,
+      "reason": "2860 to 3280. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
+    }
   },
   "2020-bmt-geometry-2": {
     "subject": "geometry",
@@ -11837,11 +11845,9 @@
       "https://berkeley.mt/archives/bmt-2022/geometry-problems.pdf"
     ],
     "ratingReview": {
-      "judged": false,
       "previous": 2870,
-      "elo": 2870,
-      "reason": "Not judged yet: the earlier estimate stays until it is.",
-      "contestMove": 0
+      "elo": 3220,
+      "reason": "2870 to 3220. Its cut of November 2026 was taken back, as for the others (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2023-bmt-geometry-1": {
@@ -39925,8 +39931,8 @@
     ],
     "ratingReview": {
       "previous": 3080,
-      "elo": 3080,
-      "reason": "Keep 3080: The rule has to be read as keeping divisibility, and then primes are sorted by their multiples. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
+      "elo": 2780,
+      "reason": "3080 to 2780. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2013-pumac-division-a-algebra-6": {
@@ -39946,8 +39952,8 @@
     ],
     "ratingReview": {
       "previous": 3270,
-      "elo": 3270,
-      "reason": "Keep 3270: The nested root and the rule have to be recognized as cosines, and a product over a period is computed. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
+      "elo": 2910,
+      "reason": "3270 to 2910. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2013-pumac-division-b-algebra-2": {
@@ -40072,8 +40078,8 @@
     ],
     "ratingReview": {
       "previous": 3500,
-      "elo": 3500,
-      "reason": "Keep 3500: A good position in space and a maximum of one variable. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
+      "elo": 2910,
+      "reason": "3500 to 2910. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2013-pumac-division-b-geometry-8": {
@@ -40333,8 +40339,8 @@
     },
     "ratingReview": {
       "previous": 3450,
-      "elo": 3450,
-      "reason": "Keep 3450: Unfolding, remainders modulo 3 and a parity condition are three linked steps. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
+      "elo": 2970,
+      "reason": "3450 to 2970. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2012-pumac-division-a-geometry-8": {
@@ -40375,8 +40381,8 @@
     ],
     "ratingReview": {
       "previous": 3650,
-      "elo": 3650,
-      "reason": "Keep 3650: The three time differences have to be combined so that the positions cancel. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
+      "elo": 2950,
+      "reason": "3650 to 2950. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2012-pumac-division-a-number-theory-5": {
@@ -40396,8 +40402,8 @@
     ],
     "ratingReview": {
       "previous": 3450,
-      "elo": 3450,
-      "reason": "Keep 3450: The answer is short, and it needs the density of the multiples of an irrational number. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
+      "elo": 2800,
+      "reason": "3450 to 2800. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2012-pumac-division-a-number-theory-7": {
@@ -40477,8 +40483,8 @@
     ],
     "ratingReview": {
       "previous": 3450,
-      "elo": 3450,
-      "reason": "Keep 3450: It asks which permutations keep all relations, an idea from Galois theory, with a short count. In line with its round, next to Problem 6 (2250) and Problem 8 (4000).."
+      "elo": 3170,
+      "reason": "3450 to 3170. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2011-pumac-division-a-algebra-8": {
@@ -40498,8 +40504,8 @@
     ],
     "ratingReview": {
       "previous": 4000,
-      "elo": 4000,
-      "reason": "Keep 4000: A quadratic Gauss sum has to be recognized behind the number -11. It is high for its place in the round, and it is already on the owner's list of restored ratings that may be too high.."
+      "elo": 3540,
+      "reason": "4000 to 3540. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2011-pumac-division-b-algebra-1": {
@@ -41599,8 +41605,8 @@
     ],
     "ratingReview": {
       "previous": 3360,
-      "elo": 3360,
-      "reason": "Keep 3360: one symmetry gives the volume, but it lies in four dimensions."
+      "elo": 3040,
+      "reason": "3360 to 3040. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2008-pumac-division-a-geometry-10": {
@@ -41620,8 +41626,8 @@
     ],
     "ratingReview": {
       "previous": 3500,
-      "elo": 3500,
-      "reason": "Keep 3500: it needs the area formula for spherical triangles, one angle between planes and a triple angle."
+      "elo": 3390,
+      "reason": "3500 to 3390. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2008-pumac-division-b-geometry-1": {
@@ -147309,8 +147315,8 @@
     ],
     "ratingReview": {
       "previous": 3500,
-      "elo": 3500,
-      "reason": "Keep 3500: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 3190,
+      "reason": "3500 to 3190. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2013-pumac-division-b-number-theory-3": {
@@ -147816,8 +147822,8 @@
     ],
     "ratingReview": {
       "previous": 3500,
-      "elo": 3500,
-      "reason": "Keep 3500: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2980,
+      "reason": "3500 to 2980. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2012-pumac-division-b-number-theory-2": {
@@ -151701,8 +151707,8 @@
     ],
     "ratingReview": {
       "previous": 3180,
-      "elo": 3180,
-      "reason": "Keep 3180: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2970,
+      "reason": "3180 to 2970. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2009-pumac-division-a-algebra-1": {
@@ -151776,8 +151782,8 @@
     },
     "ratingReview": {
       "previous": 3180,
-      "elo": 3180,
-      "reason": "Keep 3180: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2620,
+      "reason": "3180 to 2620. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2009-pumac-division-a-algebra-5": {
@@ -151980,8 +151986,8 @@
     ],
     "ratingReview": {
       "previous": 3270,
-      "elo": 3270,
-      "reason": "Keep 3270: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2750,
+      "reason": "3270 to 2750. It stood far above the usual rating at its place (DIFFICULTY-RATINGS.md, \"Odd ratings settled by their place\")."
     }
   },
   "2009-pumac-division-a-combinatorics-8": {

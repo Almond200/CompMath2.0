@@ -2,6 +2,13 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The odd ratings are settled (Claude, 2027-01-02; asked for by the owner).** 77 ratings changed, copies included.
+- *19 PUMaC problems of 2008 to 2014 that looked too high* came down by 110 to 740. Their new number is the usual real rating at their place in the round, plus three tenths of what they stood above it. On 29 problems of the same kind with official results, this halved the error (456 to 248).
+- *13 problems of PUMaC and BMT that were cut in November* and left out when the other cuts were taken back have their older, higher rating again or one near it, and so do 2014 PUMaC Combinatorics A 7 and 2017 BMT Geometry 8 and 9. On 238 problems with official results, those cuts were 575 too low on average.
+- *2026 BMT* rose by 220 to 360 a test. The order inside each test stays.
+- *New tool:* `tools/rating-by-place.py` prints the tests. *Rule:* DIFFICULTY-RATINGS.md, rule 3, now names this method as one that passed. Every old and new number is in `tools/data/rating-by-place.json`.
+- One practice list in Combinatorics II (C2.10.2) has a new order. No answer, solution or tag changed.
+
 **The books, the guide and Arena's minutes brought in line with the moved ratings (Claude, 2027-01-02; asked for by the owner).**
 - *Books:* 184 practice lists and 75 Challenge sets are in a new order, because a problem stood before one that is now more than 250 easier. The rule is the old one (Authoring Standard, §15.4). No problem was added or taken out. Two sentences in Geometry II, Chapter 2, that name a problem by its place were corrected. The rating bands on "How to Use This Book" follow the books' problems, in all twelve books.
 - *App:* it points a reader rated 1800 or more to Volume II and 2200 or more to Volume III (before: 1600 and 2100). In Arena, a problem gets 4 minutes from 1250, 6 from 1850 and 10 from 2250 (before: 1000, 1600 and 2200), so that nine problems in ten keep the minutes they had.

@@ -159,13 +159,13 @@ Solving gives $E[T]=\frac1p$, in one line. There is one gap. The equation was so
 
 ### Practice
 
-{{item:p-pumac09}}
-
 {{item:p-hmmt07}}
 
 {{item:p-smt13}}
 
-{{item:p-smt19}}`
+{{item:p-smt19}}
+
+{{item:p-pumac09}}`
     },
     "C2.10.3": {
       body: String.raw`A frog hops between lily pads; a game is at deuce; a walker wanders on a grid. In each case the future depends on the past only through a __state__: the pad, the score difference, the square. These are the states of Chapter C2.6, now with probabilities on the transitions.
