@@ -2594,7 +2594,12 @@ body.is-landing .layout { max-width: none; }
 .detail-formula.fd-scroll .katex-display:not(.fd-end) {
   -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 44px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 44px), transparent);
 }
-@media print { .detail-formula.fd-scroll .katex-display:not(.fd-end) { -webkit-mask-image: none; mask-image: none; } }
+/* A displayed formula in the text that is wider than a phone does the same (fitDisplayMath, js/app.js). */
+.katex-display.math-scroll { overflow-x: auto; overflow-y: hidden; padding-bottom: 4px; }
+.katex-display.math-scroll:not(.fd-end) {
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 44px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 44px), transparent);
+}
+@media print { .detail-formula.fd-scroll .katex-display:not(.fd-end), .katex-display.math-scroll:not(.fd-end) { -webkit-mask-image: none; mask-image: none; } }
 .cards > .card .card-desc { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 .cards > .card .more-hint { margin-top: auto; padding-top: var(--sp-2); }
 .more-forms { margin: -4px 0 8px; font-size: var(--fs-xs); color: var(--text-faint); text-align: center; }
@@ -3036,6 +3041,8 @@ html[data-text="large"] .card-lead p { font-size: 15px; }
   .pf-stat.pf-odds .pf-odd b { flex: none; }
   .pf-table .pf-meter-cell { display: none; }
   .pf-table th, .pf-table td { padding-left: var(--sp-3); }
+  /* Names and headings break over two lines rather than push the last column off the screen, as they did at larger text sizes. */
+  .pf-table thead th, .pf-table:not(.pf-topics) tbody th { white-space: normal; }
   .pf-long { display: none; }
   .pf-short { display: inline; }
   .pf-eras { gap: 2px; }
@@ -3449,10 +3456,14 @@ html[data-density="spacious"] .page-tools { margin: -24px 0 -140px; padding-top:
   .toast, #mq-toast, .space-ref-menu, .book-search, .set-find-list, .nav-backdrop, .bk-mnav, .pv-nav, .lp-drawer,
   .star-btn, .addlist-btn, .copy-btn, .more-hint, .chain-toggle, .pl-new-btn, .toc-tool, .skip-link,
   .qf-options, .qf-start, .qf-turner, .qf-tip, .qf-rate, .qf-steps, .qf-on, .qf-actions, .qf-list header .hp-btn { display: none !important; }
+  /* A browser leaves backgrounds off paper. The bars of a chart, its key and the colored squares
+     beside contest names are nothing but background, so they must be printed. */
+  :is(i, b, span):empty, .pf-meter { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .layout, .detail-with-tools { display: block; }
   .content { max-width: none; margin: 0; }
   .problem-sol[hidden] { display: block !important; }
   .contest-refs .prob-extra { display: flex !important; }
+  .contest-refs [data-fam-extra][hidden] { display: block !important; }   /* the contests folded under Show more */
 }
 /* Angle-chasing puzzle (js/geo-interactive.js) */
 .ac-intro { font-size: var(--fs-ui); color: var(--text-dim); margin: 0 0 10px; line-height: 1.55; }

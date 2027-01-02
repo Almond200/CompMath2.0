@@ -20,7 +20,7 @@ The app is complete in its main parts, and everything on `main` is live. What th
 - **Mark your mistake and the key idea:** every problem that isn't voided has both (since 2027-01-02).
 - **Quizzes and Flashcards** on Learn are final (owner, 2026-12-26). Start nothing more on them, new sets included, unless asked.
 - **The polish audit of 2027-01-02** is built (CHANGELOG). Two things in it were not tried on a real device: the app's Home Screen icon and the phone layout of the main formulas.
-- **Practice, Arena, the search and the rest of the app** work. Every audit of December 2026 is worked through, and so is the technical audit of 2027-01-02 ([the record](docs/history/audits/app.md)); nothing from them is open.
+- **Practice, Arena, the search and the rest of the app** work. Every audit of December 2026 is worked through, and so are the two technical audits of 2027-01-02 ([the record](docs/history/audits/app.md)); nothing from them is open.
 - **GitHub's checks** were all green on `main` at pull request #1134 (2027-01-02).
 
 ## What is left

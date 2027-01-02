@@ -2,6 +2,29 @@
 
 Interface, accessibility and Arena reviews, and the audits of the whole app. Moved here from [AUDITS.md](../../../AUDITS.md) on 2026-12-26, unchanged. Counts and "now" are of each entry's date.
 
+## Second technical audit (2027-01-02)
+
+Asked for by the owner the same day as the first one below, and aimed at what that one left out. What was repaired is in the changelog of 2027-01-02.
+
+**Checked, and in order**
+- Every calculation written out in the textbooks, cards, statements and solutions, recomputed by program: about 81,000 numeric relations and 52,000 steps of algebra. Three slips, all repaired.
+- The 116 tools on the cards: none shows NaN or an error, and the recurrence solver, the mass balance and the typed calculators not named below are right.
+- The app with storage blocked, storage full, no database, and damaged saved records: every page opens. One warning was lost (repaired).
+- Random pressing of buttons on a laptop, a tablet and a phone, about 1,100 presses: no error. Twelve unusual searches.
+- All kinds of pages at 344, 375 and 820 px, and with every setting that makes things larger.
+- The polish changes merged the same day.
+- Safari's and Firefox's engines: the run on GitHub over all kinds of pages was still going when this was written.
+
+**Found and repaired**
+- Displayed formulas in the cards' explanations ran off a phone's screen: 48 of 265 cards looked at. `fitDisplayMath` in `js/app.js` fits them now, and `tools/check-devices.cjs` looks for it.
+- At the largest text size on a phone, 28 of 88 cards, and the topic and contest pages, had a table wider than the screen.
+- Draggable figures whose caption became false in some position: Ptolemy, the cyclic quadrilateral, Brahmagupta, Pick, the tangent and chord, the isogonal conjugate, the butterfly, Ceva, the Fermat point, and the angle of two chords or secants. `tools/check-math-tools.cjs` now drags these ten at random and compares the numbers.
+- The absolute value tool, the function grapher, the reflection principle, Fermat's little theorem and the modular inverse.
+- On paper: empty charts on topic and contest pages, pale text when printing from the dark theme, and folded contests missing from a printed card.
+- The storage warning, the date of an exported file, and the theme of the search engines' index page under "Match device".
+
+**Not checked:** a real phone, and real Safari (its engine was).
+
 ## Technical audit (2027-01-02)
 
 Asked for by the owner once the last large pieces of work were finished: find what doesn't work as intended, confirm it, and fix it. What was repaired is in the changelog of 2027-01-02.
@@ -23,7 +46,7 @@ Asked for by the owner once the last large pieces of work were finished: find wh
 - 1,450 key ideas of AMC and AIME problems that gave only a number or a fragment. They were found by counting words, then read one by one. Short ones that do name the step ("Complete the square.") stayed, mostly in the AHSME.
 - A very long search word widened the results page, "no 3.12" found nothing in a textbook's search, and a theorem list had two groups A.
 
-**Not checked:** Safari and Firefox, printing, and a real phone. Everything ran in Chromium.
+**Not checked:** Safari and Firefox, printing, and a real phone. Everything ran in Chromium. The second audit above covers the first two.
 
 ## December 18 progress and grading audit
 

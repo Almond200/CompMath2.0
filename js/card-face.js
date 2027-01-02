@@ -562,6 +562,19 @@ window.AppCardFace = function (app) {
     if (waiting.length) fitBatch(waiting.flatMap(c => [...c.querySelectorAll(".formula-display[data-latex]")]));
   }
   window.addEventListener("beforeprint", prepareMathForPrint);
+  // Paper is white: the dark theme's pale text would print gray, so a print is always in the light
+  // theme, and the reader's own theme comes back afterwards.
+  let printedFrom = "";
+  window.addEventListener("beforeprint", () => {
+    const root = document.documentElement;
+    if (root.dataset.theme !== "dark") return;
+    printedFrom = root.dataset.theme;
+    root.dataset.theme = "light";
+  });
+  window.addEventListener("afterprint", () => {
+    if (printedFrom) document.documentElement.dataset.theme = printedFrom;
+    printedFrom = "";
+  });
   if (window.matchMedia) {
     const pm = window.matchMedia("print");
     if (pm.addEventListener) pm.addEventListener("change", e => { if (e.matches) prepareMathForPrint(); });
