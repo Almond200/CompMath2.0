@@ -13,7 +13,7 @@ This is the whole rule (owner, 2026-12-27; points 3 and 4 changed 2027-01-01). I
    - a way of judging that first passed a test against real results, on problems it was not fitted to and at the same level. None has passed yet.
 
    Anything else that looks way off goes on the list in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md). Work on the ratings starts only when the owner asks. Once asked for, the agent decides by this rule and doesn't send a list first (owner, 2026-12-27). Record the old number, the new one and why, on every copy of the problem.
-4. **LIVE's ratings can be changed too, by the same rule** (owner, 2026-12-27; approved again 2027-01-01). The owner finds AMC problems rated too low and late AIME problems too high; that is a direction to test, not a number. None has been changed so far. `tools/import-live-ratings.py` still puts LIVE's value over any other, so teach it to keep a corrected rating before changing the first one. **Ratings from official solve counts stay fixed** (HMMT from 2010 on, and Lehigh's years with counts). LIVE's values are refreshed only when the owner asks, and what would change is shown first.
+4. **LIVE's ratings can be changed too, by the same rule** (owner, 2026-12-27; approved again 2027-01-01). The owner finds AMC problems rated too low and late AIME problems too high; that is a direction to test, not a number. None has been changed so far. `tools/import-live-ratings.py` still puts LIVE's value over any other, so teach it to keep a corrected rating before changing the first one. **Ratings from official solve counts stay fixed** (HMMT from 2010 on, Lehigh's years with counts, and PUMaC Division A from 2016 to 2018 with its copies in Division B). LIVE's values are refreshed only when the owner asks, and what would change is shown first.
 5. **Moving a whole contest is the owner's decision.**
 
 A new problem has no old number: place it by step 2, close to trusted ratings at a similar place in a similar contest, since a number guessed from the solution alone comes out too low. Give a one-line reason. A rating that nobody has judged is recorded as not judged (CONVENTIONS §11, "Finishing a problem").
@@ -77,7 +77,7 @@ PUMaC, BMT and SMT are left out on purpose: they carry author estimates, and man
 
 On 2026-12-27 Claude rated ten recent AMC and AIME problems twice, from the bare text, each time without seeing the contest, the rating or the other judgment. The first judgments were 300 points below LIVE's ratings on average and the second 450. Up to about 1250 the gap was at most 200; from about 2100 up it was mostly 400 to 650. For five of the ten both judgments were more than 300 too low, so a rule of "two judgments that agree" would have lowered five sound ratings. The same test on the 2013 Duke Math Meet came out 190 and 315 below the current ratings, so that set stays as it is. Ten problems are a small sample, but every hard one went the same way.
 
-**The test of 2027-01-01: the corrected judgments failed, and no rating was changed.** Two judges rated 78 problems, each from the problem and its solution only. Their numbers were corrected by 24 HMMT February problems with official solve counts, then tested on 25 hard problems (#5 to #8) of PUMaC Division A, 2016 to 2018, whose official results also give real ratings. The PUMaC field is taken to be as strong as HMMT February's, because the current ratings of its easy problems fit that.
+**The test of 2027-01-01: the corrected judgments failed, and no rating was changed.** Two judges rated 78 problems, each from the problem and its solution only. Their numbers were corrected by 24 HMMT February problems with official solve counts, then tested on 25 hard problems (#5 to #8) of PUMaC Division A, 2016 to 2018, whose official results also give real ratings. The PUMaC field was taken to be as strong as HMMT February's, because the ratings of its easy problems fitted that. **That was wrong** ("PUMaC Division A from the official results" below), so the leans in this table are about 170 off. The method fails with the corrected constant too: 306 against 227 for the ratings of that day, and again 5 of 13.
 
 | On the 25 test problems | Average error | Lean |
 |---|---:|---:|
@@ -87,8 +87,8 @@ On 2026-12-27 Claude rated ten recent AMC and AIME problems twice, from the bare
 
 - **Against the pass marks:** the method was less accurate than the current ratings, 5 of the 13 ratings it would have moved ended closer instead of 8 in 10, and its lean was over the limit of 75. It failed below 2700 and above it.
 - **Why, as far as the numbers show:** on HMMT the judges were 450 too low, on PUMaC only 194. A correction learned on one contest went too far on the other.
-- **PUMaC's hard problems do look too high,** by about 260 on average in the three rounds of 2016, two of 2017 and two of 2018 that were read.
-- **Worth trying next:** below 2700 the uncorrected judgments were off by 156, and the current ratings by 339. This was seen only after the test, so it needs a test of its own on problems not used here, such as 2016 Combinatorics, 2017 Geometry and Combinatorics, and 2018 Algebra and Number Theory.
+- **PUMaC's hard problems seemed about 260 too high** on average. Most of that came from the wrong constant: with PUMaC's own it is about 90.
+- **Worth trying next:** below 2700 the uncorrected judgments were off by 156, and the current ratings by 339. This was seen only after the test, so it needs a test of its own on problems not used here, and with PUMaC's own constant the uncorrected judgments are 360 too low as well. All rounds of Division A from 2016 to 2018 are read now, so the results of Division B or of another contest would be needed.
 
 Every number is in [the test's file](tools/data/rating-test-2027-01-01.json), with the solve counts of those seven PUMaC rounds.
 
@@ -164,6 +164,33 @@ The author estimates of Pascal, Cayley, Fermat, UKMT, Calgary Junior, Columbus S
 *Arena.* A saved Arena answer keeps the rating the problem had when it was answered, so a reader's rating, history and graphs do not change. New rounds use the new ratings.
 
 *The books.* Practice lists and Challenge sets were put in order again by the rule in the Authoring Standard, §15.4, where the new ratings broke it, and the rating bands of the Volume I books rose with their problems.
+
+## PUMaC Division A from the official results (2027-01-01)
+
+PUMaC's results pages for 2016, 2017 and 2018 show each student's eight marks in a round and a score that weighs a problem by $1-\ln(\text{share of the field that solved it})$. So the share, and the number of students who solved each problem, can be worked back. For all 96 problems it comes out as a whole number to within 0.07, and the marks themselves give the same counts. Each problem is now rated by
+
+$$2200+295\ln\frac{n-s+1/2}{s+1/2}$$
+
+for $s$ solvers among the $n$ students who solved at least one problem of the round: half the room is 2200, one in six about 2670. `python3 tools/pumac-results.py` does it, `--check` (in `gates.sh` and `check-problems.sh`) compares the ratings with [the counts](tools/data/pumac-solve-counts.json), and `--undo` puts back the old ratings, which are in the same file with their reasons.
+
+**The slope, 295, is HMMT's.** It depends on how far apart the students of a field are. That was measured from the marks of eight PUMaC rounds and nine HMMT February rounds of the same years, without using a rating, and it is the same: 228 and 221 on that measure, with a spread of 15 and 9 between rounds.
+
+**The constant is not HMMT's 2030.** The easy problems fit 2030 only because the estimates of 2026-11-20 had been set to lie "just below HMMT February". Three checks that don't rest on PUMaC's old ratings all say that a given share of solvers means a harder problem at PUMaC:
+
+| Check | Constant it gives |
+|---|---:|
+| The blind judgments of 2027-01-01, PUMaC beside HMMT | 2300 to 2450 |
+| A simple model of a problem's text and solution, trained on the AMC and AIME or on HMMT, never on PUMaC | 2310 to 2400, give or take 50 |
+| 12 problems with a close match that has a LIVE or HMMT rating | 2280, give or take 130 |
+
+**2200 keeps the level these rounds had.** It is the average that the old ratings give (2205, over the problems with at least three solvers), fitted the way HMMT's constant was. So the counts put the 95 problems in the right order and at the right distance, and the average rating stays. By the three checks the whole set may still be about 100 too low. Raising it would move a whole contest, which is the owner's decision (rule 5).
+
+**What changed.** 95 problems and their 72 copies in Division B; 47 went up and 48 down, by 245 on average. Three cases by judgment:
+- 2017 Number Theory Problem 7 keeps its estimate, because its official answer was wrong.
+- With none to three solvers, a rating can be off by a few hundred points: one solver more or less moves it that far. 2016 Combinatorics Problem 8, which nobody solved, gets 3860 by the rule, as unsolved HMMT problems do.
+- Problems 5 and 7 of 2016 Combinatorics and Problem 3 of 2018 Combinatorics are self-check in the app, because their statements leave something open. Their counts are for the official reading.
+
+Not covered: Division B's own problems, and every other year.
 
 ## Selection
 
