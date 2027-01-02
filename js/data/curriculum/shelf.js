@@ -4502,6 +4502,29 @@ window.MATH_CURRICULUM_SHELF = {
        "title": "When an Inequality Is Faster"
       }
      ]
+    },
+    {
+     "id": "K1.7",
+     "title": "Estimates and Convexity",
+     "status": "core",
+     "sections": [
+      {
+       "id": "K1.7.1",
+       "title": "Small Changes"
+      },
+      {
+       "id": "K1.7.2",
+       "title": "Bounding a Function by Its Slope"
+      },
+      {
+       "id": "K1.7.3",
+       "title": "Convex Functions and Jensen's Inequality"
+      },
+      {
+       "id": "K1.7.4",
+       "title": "The Tangent Line Trick"
+      }
+     ]
     }
    ]
   }
@@ -4650,6 +4673,7 @@ window.MATH_CURRICULUM_SHELF = {
   "calculus/K1.3",
   "calculus/K1.4",
   "calculus/K1.5",
-  "calculus/K1.6"
+  "calculus/K1.6",
+  "calculus/K1.7"
  ]
 };

@@ -846,5 +846,9 @@
   "K1.6.4": {"cards":["derivative-extremum"],"topics":["alg.ineq.optimize.constraint"],"needs":["K1.6.1","K1.5.2"],"needCards":["log-rules","am-gm"]},
   "K1.6.5": {"cards":["lagrange-multipliers"],"topics":["alg.ineq.optimize.constraint","alg.ineq.means"],"needs":["K1.6.4"],"needCards":["cauchy-schwarz","holders-inequality","vietas-general"]},
   "K1.6.6": {"cards":["derivative-extremum"],"topics":["geo.comb.extreme.maxmin","alg.ineq.optimize"],"needs":["K1.6.2","K1.5.5"],"needCards":["product-sum","herons-formula","angle-addition","trig-area","inscribed-angle-theorem","angle-bisector-theorem"]},
-  "K1.6.7": {"cards":[],"related":["weighted-am-gm"],"topics":["alg.ineq.means.amgm","alg.ineq.means.cs","alg.ineq.optimize.constraint"],"needs":["K1.6.5","A2.11.1","A2.12.1"],"needCards":["am-gm","cauchy-schwarz","law-of-cosines"]}
+  "K1.6.7": {"cards":[],"related":["weighted-am-gm"],"topics":["alg.ineq.means.amgm","alg.ineq.means.cs","alg.ineq.optimize.constraint"],"needs":["K1.6.5","A2.11.1","A2.12.1"],"needCards":["am-gm","cauchy-schwarz","law-of-cosines"]},
+  "K1.7.1": {"cards":["sqrt-approximation"],"related":["estimating-answers"],"topics":["alg.word.compute.estimate"],"needs":["K1.1.4","K1.5.2","K1.4.2"],"needCards":["binomial-theorem","rationalizing"]},
+  "K1.7.2": {"cards":[],"related":["abs-triangle-inequality"],"topics":["alg.word.compute.estimate","alg.fn.basic.compose"],"needs":["K1.4.1","K1.5.3"],"needCards":["abs-triangle-inequality","lagrange-interpolation"]},
+  "K1.7.3": {"cards":["jensens-inequality"],"topics":["alg.ineq.means","alg.ineq.optimize.constraint"],"needs":["K1.7.1","K1.5.3","K1.5.5"],"needCards":["am-gm","power-mean-inequality","pythagorean-identities","trig-area-circumradius"]},
+  "K1.7.4": {"cards":["tangent-line-trick"],"topics":["alg.ineq.optimize.constraint","alg.ineq.means"],"needs":["K1.7.3","K1.2.1"],"needCards":["factor-remainder-theorem"]}
 }

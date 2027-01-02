@@ -4820,6 +4820,31 @@
      ],
      "basis": "Proposed",
      "status": "core"
+    },
+    {
+     "id": "K1.7",
+     "title": "Estimates and Convexity",
+     "file": "curriculum/books/calculus/K1.07-estimates-and-convexity.md",
+     "sections": [
+      {
+       "id": "K1.7.1",
+       "title": "Small Changes"
+      },
+      {
+       "id": "K1.7.2",
+       "title": "Bounding a Function by Its Slope"
+      },
+      {
+       "id": "K1.7.3",
+       "title": "Convex Functions and Jensen's Inequality"
+      },
+      {
+       "id": "K1.7.4",
+       "title": "The Tangent Line Trick"
+      }
+     ],
+     "basis": "Proposed",
+     "status": "core"
     }
    ]
   }
