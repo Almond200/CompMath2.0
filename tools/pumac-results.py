@@ -22,6 +22,9 @@ A Division B copy of a Division A problem gets the rating that Division A's resu
 import json, math, re, sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import contest_levels
+
 ROOT = Path(__file__).resolve().parents[1]
 COUNTS = ROOT / 'tools/data/pumac-solve-counts.json'
 MANUAL = ROOT / 'tools/data/manual-difficulty-ratings.json'
@@ -92,6 +95,7 @@ def main():
                 sys.exit('no manual rating in the app file for ' + r)
         MANUAL.write_text(json.dumps(manual, indent=2, ensure_ascii=False) + raw[len(raw.rstrip()):])
         APP.write_text(app)
+        contest_levels.follow({r: v[0] for r, v in values.items()})
         print(len(values), 'ratings written')
 
     if '--check' in sys.argv:

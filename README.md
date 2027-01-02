@@ -263,11 +263,12 @@ tools/practice-set.js          writes problem entries from a JSON file of edits
 tools/add-tag.js               adds a card to problems and to their AMC 10/12 twins
 tools/few-tags.js              problems by number of cards cited, with strategies and LIVE hints
 tools/practice-gaps.js         cards under two practice problems (--check is a gate)
-tools/check-problems.sh        the thirteen quick checks for problem data, and that textbook math fits a phone; run it before merging problem data
-tools/import-live-ratings.py   takes LIVE's ratings for AMC, AIME and AHSME problems
+tools/check-problems.sh        the quick checks for problem data, and that textbook math fits a phone; run it before merging problem data
+tools/import-live-ratings.py   takes LIVE's ratings for AMC, AIME and AHSME problems, moved by tools/contest_levels.py
 tools/hmmt-results.py          rates HMMT problems from the official solve counts
 tools/pumac-results.py         the same for PUMaC, 2015 to 2025 (--undo puts the old ratings back)
 tools/published-results.py    rates the papers that published percents or counts (AMC 2009 to 2011, Pascal/Cayley/Fermat from 2015, SMT 2012)
+tools/contest_levels.py        moves a whole contest on the rating scale, with its old ratings kept (--undo NAME)
 tools/rescale-ratings.py       the one-time move of ten contests' estimates to the AMC scale (--undo puts them back)
 tools/fetch-live-statements.py fetches AMC and AIME statements and figures (with choice_layout.py and manual_statements.py)
 tools/fetch-answer-keys.py     imports the AMC and AIME answer keys, after matching the statements

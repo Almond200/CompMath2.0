@@ -17611,8 +17611,9 @@
     "sources": [],
     "ratingReview": {
       "previous": 1200,
-      "elo": 830,
-      "reason": "1200 to 830. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+      "elo": 1080,
+      "reason": "1200 to 830. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale.",
+      "contestMove": 250
     }
   },
   "2014-utah-state-math-contest-junior-19": {
@@ -115295,8 +115296,8 @@
       "figure": "not needed: the statement prints one"
     },
     "ratingReview": {
-      "previous": 1470,
-      "elo": 1520,
+      "previous": 1720,
+      "elo": 1770,
       "reason": "Official results: answered right by 18.86% on the 2009 AMC 8. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
     }
   },
@@ -119095,8 +119096,8 @@
       "figure": "not needed: not geometry"
     },
     "ratingReview": {
-      "previous": 2390,
-      "elo": 2050,
+      "previous": 2640,
+      "elo": 2300,
       "reason": "Official results: answered right by 8.15% on the 2010 AMC 10A and answered right by 8.53% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
     }
   },
@@ -119113,8 +119114,8 @@
       "figure": "not needed: not geometry"
     },
     "ratingReview": {
-      "previous": 2000,
-      "elo": 2080,
+      "previous": 2250,
+      "elo": 2330,
       "reason": "Official results: answered right by 5.28% on the 2010 AMC 10B and answered right by 7.47% on the 2010 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
     }
   },
@@ -119131,8 +119132,8 @@
       "figure": "not needed: not geometry"
     },
     "ratingReview": {
-      "previous": 1830,
-      "elo": 1980,
+      "previous": 2080,
+      "elo": 2230,
       "reason": "Official results: answered right by 7.49% on the 2011 AMC 10A and answered right by 8.11% on the 2011 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
     }
   },
@@ -119149,8 +119150,8 @@
       "figure": "not needed: not geometry"
     },
     "ratingReview": {
-      "previous": 2220,
-      "elo": 2220,
+      "previous": 2470,
+      "elo": 2470,
       "reason": "Official results: answered right by 4.98% on the 2011 AMC 10B and answered right by 6.38% on the 2011 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
     }
   },
@@ -124043,8 +124044,8 @@
       "figure": "not needed: not geometry"
     },
     "ratingReview": {
-      "previous": 2460,
-      "elo": 2460,
+      "previous": 2710,
+      "elo": 2710,
       "reason": "Official results: answered right by 4.19% on the 2010 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
     }
   },
