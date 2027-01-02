@@ -4,6 +4,7 @@ Moved here from [WHO-DOES-WHAT.md](../../WHO-DOES-WHAT.md) on 2027-01-01, unchan
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | The rules for working on a problem put straight, and the repairs of the rules audit | [#908](https://github.com/Almond200/CompMath2.0/pull/908) | 2026-12-27 |
 | Claude | The text inside the boxes of saved sets (Resume a set, Finished sets) | CHANGELOG | 2026-12-30 |
 | Claude | One rule for the hover boxes, boxes on links to textbook sections, rows of links as bullet lists | CHANGELOG | 2026-12-30 |
 | Claude | The accessibility check on GitHub, which failed now and then because it read a new tab too early | CHANGELOG | 2026-12-29 |
