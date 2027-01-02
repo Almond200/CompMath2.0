@@ -443306,5 +443306,2652 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2020-amc-8-3": {
+    "insight": "Go step by step: square feet, then plants, then strawberries.",
+    "check": "48 · 40 = 1920.",
+    "diagnostic": {
+      "question": "Which step in following the steps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Area",
+          "task": "How many square feet has the garden?"
+        },
+        "concept": {
+          "label": "Plants",
+          "task": "How many plants grow there, and how many berries do they give?"
+        },
+        "carelessness": {
+          "label": "Per plant",
+          "task": "Is 10 per plant or per square foot?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many strawberries come from one square foot?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-4": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Each new band has 6 dots more than the last one: 6, 12, 18.",
+    "check": "By rows: 4 + 5 + 6 + 7 + 6 + 5 + 4 = 37.",
+    "diagnostic": {
+      "question": "Which step in counting the new band needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Three numbers",
+          "task": "How many dots have the three hexagons?"
+        },
+        "concept": {
+          "label": "The bands",
+          "task": "How many dots were added each time, and how many come next?",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "The question",
+          "task": "The new band or all dots?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the next hexagon row by row."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-5": {
+    "insight": "Share 75 percent among 5 cups.",
+    "check": "5 · 15 = 75.",
+    "diagnostic": {
+      "question": "Which step in sharing the juice needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Percent",
+          "task": "How many percent of the pitcher is filled?"
+        },
+        "concept": {
+          "label": "Five cups",
+          "task": "What does each get?"
+        },
+        "carelessness": {
+          "label": "The whole",
+          "task": "Is it a part of the juice or of the pitcher?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Suppose the pitcher holds 20 cups of juice when full."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-6": {
+    "practiceCard": "truth-tellers-logic",
+    "insight": "Maren is fixed at the end; move the block Sharon-Aaron through the other cars.",
+    "check": "Darren, Sharon, Aaron, Karen, Maren meets all four conditions.",
+    "diagnostic": {
+      "question": "Which step in placing the block needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixed",
+          "task": "Who has a fixed place?"
+        },
+        "concept": {
+          "label": "The block",
+          "task": "In which cars can Sharon and Aaron sit next to each other?",
+          "card": "truth-tellers-logic"
+        },
+        "carelessness": {
+          "label": "Behind",
+          "task": "Who of the two is in front?"
+        },
+        "connect": {
+          "label": "The gap",
+          "task": "Where do Karen and Darren stay apart?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Begin with Karen and Darren: which places keep one person between them?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-7": {
+    "practiceCard": "permutations-combinations",
+    "insight": "The number must start with 23; the other two digits are any two larger ones, in one order.",
+    "check": "5 + 4 + 3 + 2 + 1 = 15.",
+    "diagnostic": {
+      "question": "Which step in choosing the digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The start",
+          "task": "Which second digits are possible below 2400?"
+        },
+        "concept": {
+          "label": "The last two",
+          "task": "Which digits may follow, and in how many orders?",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Increasing",
+          "task": "Why isn't 15 doubled?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the numbers that start with 234, 235 and so on."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-8": {
+    "practiceCard": "coins-and-prices",
+    "insight": "Each penny exchanged for a nickel adds 4 cents, and 2018 coins can be exchanged.",
+    "check": "2018 · 4 = 8072.",
+    "diagnostic": {
+      "question": "Which step in comparing the two extremes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Extremes",
+          "task": "How many nickels are there at most and at least?",
+          "card": "coins-and-prices"
+        },
+        "concept": {
+          "label": "The change",
+          "task": "What does one exchange of a penny for a nickel add?"
+        },
+        "carelessness": {
+          "label": "At least one",
+          "task": "Can all coins be nickels?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute both amounts and subtract."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-9": {
+    "practiceCard": "painted-cubes",
+    "insight": "Two iced sides occur on the edges of the cake: the top edges, and the upright edges below the top.",
+    "check": "8 + 12 = 20.",
+    "diagnostic": {
+      "question": "Which step in finding the pieces on edges needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Where",
+          "task": "Where do two iced faces meet?",
+          "card": "painted-cubes"
+        },
+        "concept": {
+          "label": "Top edges",
+          "task": "How many pieces on a top edge have exactly two iced sides?"
+        },
+        "connect": {
+          "label": "Upright edges",
+          "task": "How many on each upright edge, with the bare bottom?"
+        },
+        "carelessness": {
+          "label": "Corners",
+          "task": "How many iced sides has a top corner, and a bottom corner?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Go layer by layer: top layer 8, each other layer 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-10": {
+    "practiceCard": "complementary-counting",
+    "insight": "Count all orders and subtract those with the two together.",
+    "check": "24 - 12 = 12.",
+    "diagnostic": {
+      "question": "Which step in counting the orders together needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All",
+          "task": "How many orders have four marbles?"
+        },
+        "concept": {
+          "label": "Together",
+          "task": "Treat the two as one piece. How many orders are there?",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Two ways",
+          "task": "In how many ways can the pair stand?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place the Steelie and the Tiger first: which pairs of places are not neighbors?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-11": {
+    "practiceCard": "reading-graphs",
+    "insight": "Read both arrival times from the graph and turn them into miles per hour.",
+    "check": "36 - 12 = 24.",
+    "diagnostic": {
+      "question": "Which step in reading the speeds needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The graph",
+          "task": "After how many minutes does each reach 6 miles?",
+          "card": "reading-graphs"
+        },
+        "concept": {
+          "label": "Per hour",
+          "task": "How far would each get in 60 minutes?"
+        },
+        "carelessness": {
+          "label": "Who is who",
+          "task": "Which line belongs to the bus?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the minutes as parts of an hour and divide."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-12": {
+    "practiceCard": "factor-out-factorial",
+    "insight": "Write 5! as 12 times 10, and the 10 continues 9!.",
+    "check": "120 = 12 · 10 and 10 · 9! = 10!.",
+    "diagnostic": {
+      "question": "Which step in splitting 120 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The factor 12",
+          "task": "What is 5! divided by 12?"
+        },
+        "concept": {
+          "label": "Joining",
+          "task": "What is 10 · 9!?",
+          "card": "factor-out-factorial"
+        },
+        "carelessness": {
+          "label": "N or N!",
+          "task": "What is asked for?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Divide both sides by 9!: which N makes N!/9! = 10?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-13": {
+    "practiceCard": "basic-probability",
+    "insight": "The 18 other socks stay and must become 40 percent of all.",
+    "check": "27 of 45 is 60 percent.",
+    "diagnostic": {
+      "question": "Which step in using the other socks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Not purple",
+          "task": "How many socks are not purple, and what percent are they afterwards?"
+        },
+        "concept": {
+          "label": "The total",
+          "task": "18 is 40 percent of which number?",
+          "card": "basic-probability"
+        },
+        "carelessness": {
+          "label": "Added",
+          "task": "How many purple socks were there before?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the choices: (18 + p)/(36 + p)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-14": {
+    "practiceCard": "reading-graphs",
+    "insight": "Total is average times number, and the average can be read from the dashed line.",
+    "check": "20 · 4750 = 95000; 20 · 5000 = 100000 is a bit too much.",
+    "diagnostic": {
+      "question": "Which step in reading the average needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The line",
+          "task": "Between which marks does it lie, and nearer to which?",
+          "card": "reading-graphs"
+        },
+        "concept": {
+          "label": "The total",
+          "task": "What do you multiply?",
+          "card": "averages-to-totals"
+        },
+        "carelessness": {
+          "label": "Close choices",
+          "task": "Is the line above or below 5000?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Divide the choices by 20 and compare with the line."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-15": {
+    "insight": "Choose x = 100: then 15 is 20 percent of y.",
+    "check": "15 percent of 100 is 15, and 20 percent of 75 is 15.",
+    "diagnostic": {
+      "question": "Which step in choosing a number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "x = 100",
+          "task": "What is 15 percent of it?"
+        },
+        "concept": {
+          "label": "y",
+          "task": "15 is a fifth of which number?"
+        },
+        "carelessness": {
+          "label": "Which way",
+          "task": "y as a percent of x, or x of y?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Divide 15 by 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-16": {
+    "practiceCard": "double-counting",
+    "insight": "Count on how many lines each point lies; only B lies on three.",
+    "check": "2 · 21 = 42 and 42 + 5 = 47.",
+    "diagnostic": {
+      "question": "Which step in counting the lines through a point needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One point",
+          "task": "Through how many lines does each letter go?",
+          "card": "double-counting"
+        },
+        "concept": {
+          "label": "The total",
+          "task": "What would the sum be if each point were on two lines?"
+        },
+        "carelessness": {
+          "label": "B",
+          "task": "How often is B counted more?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the five sums with letters and add them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-17": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Take away the few factors with at most three factors: 1, the primes and 4.",
+    "check": "12 - 1 - 3 - 1 = 7.",
+    "diagnostic": {
+      "question": "Which step in finding the small ones needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Primes",
+          "task": "What is the prime factorization of 2020?"
+        },
+        "concept": {
+          "label": "All factors",
+          "task": "How many factors does it have?",
+          "card": "number-of-divisors"
+        },
+        "connect": {
+          "label": "At most three",
+          "task": "Which numbers have 1, 2 or 3 factors?"
+        },
+        "carelessness": {
+          "label": "Squares",
+          "task": "Which factor of 2020 is the square of a prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the factors: 1, 2, 4, 5, 10, 20, 101, ..."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-18": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The radius to an upper corner is the hypotenuse of a right triangle with the leg 8.",
+    "check": "8^2 + 15^2 = 17^2.",
+    "diagnostic": {
+      "question": "Which step in finding the triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The radius",
+          "task": "How long are the diameter and the radius?"
+        },
+        "concept": {
+          "label": "The center",
+          "task": "How far is a corner of the rectangle from the middle of the diameter?"
+        },
+        "connect": {
+          "label": "The height",
+          "task": "Which side is missing?",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Area",
+          "task": "Which two sides do you multiply?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The height squared is 9 · 25. Why?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-19": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The number ends like it starts, so the repeated digit is 5; the digit sum decides the rest.",
+    "check": "50505, 53535, 56565, 59595.",
+    "diagnostic": {
+      "question": "Which step in using both tests needs practice?",
+      "choices": {
+        "starting": {
+          "label": "By 5",
+          "task": "What are the possible last digits, and which fits?",
+          "card": "divisibility-rules"
+        },
+        "concept": {
+          "label": "By 3",
+          "task": "What is the digit sum of 5b5b5?"
+        },
+        "carelessness": {
+          "label": "b = 0",
+          "task": "Is 50505 allowed?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write down 5b5b5 for all b and test."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-20": {
+    "practiceCard": "casework-method",
+    "insight": "Half of 11 is not whole, so both neighbors are 22; go on with the two cases.",
+    "check": "22 + 11 + 22 + 44 + 22 = 121 and 121/5 = 24.2.",
+    "diagnostic": {
+      "question": "Which step in going through the cases needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Neighbors of 11",
+          "task": "Which whole numbers can they be?"
+        },
+        "concept": {
+          "label": "Going on",
+          "task": "Which heights can T4 and T5 have?",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "The average",
+          "task": "What must the sum be when the average ends in .2?"
+        },
+        "carelessness": {
+          "label": "Last digit",
+          "task": "Which sum ends in 1 or 6?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The sum must leave 1 by 5. Test the three sums."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-21": {
+    "practiceCard": "grid-paths",
+    "insight": "Write in each square the number of ways to reach it, row by row, and mind the edge.",
+    "check": "35 - 7 = 28.",
+    "diagnostic": {
+      "question": "Which step in counting row by row needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first rows",
+          "task": "How many ways lead to each white square in the second and third row?",
+          "card": "grid-paths"
+        },
+        "concept": {
+          "label": "The rule",
+          "task": "How does a square's number come from the row below?"
+        },
+        "carelessness": {
+          "label": "The edge",
+          "task": "How many squares lead to one at the edge?"
+        },
+        "connect": {
+          "label": "Shortcut",
+          "task": "How many paths would there be without the edge, and how many leave it?",
+          "card": "reflection-principle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Start at Q and go down instead."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-22": {
+    "practiceCard": "working-backwards",
+    "insight": "Go backwards: each number comes from its double, and sometimes also from an odd number.",
+    "check": "64 + 10 + 8 + 1 = 83.",
+    "diagnostic": {
+      "question": "Which step in going backwards needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One step back",
+          "task": "Which inputs give the output 1?",
+          "card": "working-backwards"
+        },
+        "concept": {
+          "label": "The odd way",
+          "task": "When can m come from 3N + 1?"
+        },
+        "connect": {
+          "label": "Six steps",
+          "task": "Write the set after each step."
+        },
+        "carelessness": {
+          "label": "Must be odd",
+          "task": "Why does 3N + 1 = 16 work but 3N + 1 = 2 or 8 not?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the results: does 10 give 1 after six steps?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-23": {
+    "practiceCard": "surjections",
+    "insight": "Count all ways and repair those in which a student gets nothing.",
+    "check": "3 · 20 + 3 · 30 = 150.",
+    "diagnostic": {
+      "question": "Which step in removing the bad ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All ways",
+          "task": "In how many ways can five awards go to three students?"
+        },
+        "concept": {
+          "label": "Nobody left out",
+          "task": "In how many ways does a certain student get nothing?",
+          "card": "surjections"
+        },
+        "carelessness": {
+          "label": "Twice",
+          "task": "Which ways were subtracted twice?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the splits 3-1-1 and 2-2-1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-24": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "64 percent of the area means 80 percent of the side; one more border than tiles.",
+    "check": "d/s = 6/25: 24 + 6 = 30 and 24/30 = 0.8.",
+    "diagnostic": {
+      "question": "Which step in comparing the sides needs practice?",
+      "choices": {
+        "starting": {
+          "label": "From area to side",
+          "task": "Which part of the side do the tiles take?",
+          "card": "similar-figures-ratios"
+        },
+        "concept": {
+          "label": "Borders",
+          "task": "How many borders stand in a row of 24 tiles?",
+          "card": "fencepost-counting"
+        },
+        "carelessness": {
+          "label": "The ratio",
+          "task": "d : s or s : d?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take s = 1: how long is the whole side?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-8-25": {
+    "practiceCard": "linear-elimination",
+    "insight": "Across, S1 + S2 + S3 is 3322; the heights say S1 + S3 - S2 = 2020.",
+    "check": "(3322 - 2020)/2 = 651.",
+    "diagnostic": {
+      "question": "Which step in writing two equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Across",
+          "task": "Which three sides add to the width?"
+        },
+        "concept": {
+          "label": "Up",
+          "task": "How do S1 and S3 overlap in height?",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Half",
+          "task": "Did you divide the difference by 2?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Choose sizes that fit and see what changes when S2 grows."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-1": {
+    "insight": "Work out the right side, then add 3/4.",
+    "check": "5/6 - 3/4 = 1/12 and 5/12 - 4/12 = 1/12.",
+    "diagnostic": {
+      "question": "Which step in using twelfths needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The right side",
+          "task": "Write both fractions with denominator 12."
+        },
+        "concept": {
+          "label": "Solving",
+          "task": "What do you add to both sides?"
+        },
+        "carelessness": {
+          "label": "The sign",
+          "task": "Plus or minus 3/4?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Multiply the equation by 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-2": {
+    "practiceCard": "averages-to-totals",
+    "insight": "The five numbers add to 75; take away the known ones.",
+    "check": "(3 + 5 + 7 + 60)/5 = 15.",
+    "diagnostic": {
+      "question": "Which step in finding the total needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Total",
+          "task": "What do all five add to?",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "The rest",
+          "task": "What do a and b add to?"
+        },
+        "carelessness": {
+          "label": "Average",
+          "task": "60 or half of it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "3, 5, 7 are 12, 10, 8 below 15. Who makes up for that?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-3": {
+    "insight": "Each factor on top has its negative below.",
+    "check": "a = 4, b = 5, c = 6: 1/(-1) · 1/(-1) · 1/(-1) = -1.",
+    "diagnostic": {
+      "question": "Which step in pairing the factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairs",
+          "task": "Which denominator belongs to a - 3?"
+        },
+        "concept": {
+          "label": "The value",
+          "task": "What is (a - 3)/(3 - a)?"
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "How many factors -1 are there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put in simple numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-4": {
+    "insight": "Work out the gain per mile, or for the whole trip, and divide by the hours.",
+    "check": "30 dollars per hour earned, 2 gallons cost 4: 26.",
+    "diagnostic": {
+      "question": "Which step in finding the cost per hour needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One hour",
+          "task": "How far does she drive, and what does she earn?"
+        },
+        "concept": {
+          "label": "Gasoline",
+          "task": "How much does she use in an hour, and what does it cost?"
+        },
+        "carelessness": {
+          "label": "Two hours",
+          "task": "Is your result for one hour?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What does the gasoline for one mile cost?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-5": {
+    "practiceCard": "absolute-value-rules",
+    "insight": "An absolute value of 2 means the inside is 2 or -2; solve both.",
+    "check": "4, 8: 16 - 48 + 34 = 2. 6: 36 - 72 + 34 = -2.",
+    "diagnostic": {
+      "question": "Which step in splitting into two equations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two equations",
+          "task": "What can be inside the bars?",
+          "card": "absolute-value-rules"
+        },
+        "concept": {
+          "label": "First",
+          "task": "What do the roots add to?",
+          "card": "vietas-quadratic"
+        },
+        "carelessness": {
+          "label": "A double root",
+          "task": "How often is 6 counted?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Complete the square: |(x - 6)^2 - 2| = 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-6": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The last digit must be 0; then count the choices for the other places.",
+    "check": "4 · 5 · 5 = 100.",
+    "diagnostic": {
+      "question": "Which step in choosing the digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The last digit",
+          "task": "Which digit is even and fits a multiple of 5?",
+          "card": "divisibility-rules"
+        },
+        "concept": {
+          "label": "The first digit",
+          "task": "Which even digits are allowed there?"
+        },
+        "carelessness": {
+          "label": "The middle",
+          "task": "How many choices has each middle place?",
+          "card": "constructive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Divide by 10: how many three-digit numbers have only even digits?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-7": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The five rows share the sum of all numbers equally.",
+    "check": "25 · 2 = 50 and 50/5 = 10.",
+    "diagnostic": {
+      "question": "Which step in using the sum of all needs practice?",
+      "choices": {
+        "starting": {
+          "label": "All numbers",
+          "task": "What do -10 to 14 add to?",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "The rows",
+          "task": "How many rows share this sum?",
+          "card": "magic-squares"
+        },
+        "carelessness": {
+          "label": "The whole",
+          "task": "50 or a fifth of it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What cancels in -10 + ... + 14?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-8": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Add all numbers and take the multiples of 4 away twice, or add groups of four.",
+    "check": "Groups: 2, 10, 18, ..., 394: 50 groups with the mean 198 give 9900.",
+    "diagnostic": {
+      "question": "Which step in grouping the terms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One group",
+          "task": "What is 1 + 2 + 3 - 4, and the next group?"
+        },
+        "concept": {
+          "label": "The groups",
+          "task": "How many groups are there, and how do they grow?",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Twice",
+          "task": "Why are the multiples of 4 taken away twice from the full sum?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write a group as 4k - 3 + 4k - 2 + 4k - 1 - 4k."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-9": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "One adult and one child take 18/77 of a section, so N must be a multiple of 18.",
+    "check": "77 adults need 11 sections and 77 children 7.",
+    "diagnostic": {
+      "question": "Which step in adding the shares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Shares",
+          "task": "Which part of a section does an adult take, and a child?",
+          "card": "setting-up-proportions"
+        },
+        "concept": {
+          "label": "Equal numbers",
+          "task": "How much do x of each take?"
+        },
+        "carelessness": {
+          "label": "Least N",
+          "task": "Is 77 the number of people or of sections?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many people of each kind fill 18 sections? Why can it not be fewer?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-10": {
+    "practiceCard": "power-sums",
+    "insight": "The sides of all cubes show; from above and below you see just the largest square.",
+    "check": "560 + 98 = 658.",
+    "diagnostic": {
+      "question": "Which step in counting the faces needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Side faces",
+          "task": "How many side faces has each cube, and how large?",
+          "card": "power-sums"
+        },
+        "concept": {
+          "label": "From above",
+          "task": "What do all visible top parts add to?",
+          "card": "cube"
+        },
+        "carelessness": {
+          "label": "The bottom",
+          "task": "Is it included?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add all surfaces and take away the covered parts twice."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-11": {
+    "practiceCard": "mean-median-mode",
+    "insight": "The squares up to 2020 push the middle back by 44 places.",
+    "check": "1976 + 44 = 2020 numbers are at most 1976.",
+    "diagnostic": {
+      "question": "Which step in finding the middle place needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The middle",
+          "task": "Which places decide the median of 4040 numbers?",
+          "card": "mean-median-mode"
+        },
+        "concept": {
+          "label": "Squares",
+          "task": "How many squares are at most 2020?"
+        },
+        "carelessness": {
+          "label": "Above 1936",
+          "task": "Is the 44th square below the middle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many numbers are larger than 1976? Count 1977 to 2020 and the squares."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-12": {
+    "practiceCard": "centroid-division",
+    "insight": "The centroid cuts the medians 2 : 1, and the triangle at the base is a third of the whole.",
+    "check": "3 · 8 · 8/2 = 96.",
+    "diagnostic": {
+      "question": "Which step in using the centroid needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The parts",
+          "task": "How long are the two parts of a median of 12?",
+          "card": "centroid-division"
+        },
+        "concept": {
+          "label": "A third",
+          "task": "Which triangle has the legs 8 and 8?"
+        },
+        "carelessness": {
+          "label": "The whole",
+          "task": "By what do you multiply?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The quadrilateral MUVC has perpendicular diagonals 12 and 12. What part of the triangle is it?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-13": {
+    "practiceCard": "symmetry-probability",
+    "insight": "On the diagonals of the square the chance is 1/2 by symmetry, so one jump is enough.",
+    "check": "1/4 + 3/4 · 1/2 = 5/8.",
+    "diagnostic": {
+      "question": "Which step in using the symmetry needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One jump",
+          "task": "Where can the frog be after the first jump?"
+        },
+        "concept": {
+          "label": "Diagonals",
+          "task": "What is the chance from a point on a diagonal?",
+          "card": "symmetry-probability"
+        },
+        "connect": {
+          "label": "Putting together",
+          "task": "Average over the four jumps.",
+          "card": "states-recursion-prob"
+        },
+        "carelessness": {
+          "label": "The side",
+          "task": "Which jump ends at once, and on which kind of side?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Are all three other points on a diagonal? Check their coordinates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-14": {
+    "practiceCard": "newtons-sums",
+    "insight": "Everything depends on x + y and xy, so bring the fractions together.",
+    "check": "x^5 + y^5 = 1744 and 1744/4 = 436.",
+    "diagnostic": {
+      "question": "Which step in combining the fractions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One fraction",
+          "task": "What is x^3/y^2 + y^3/x^2 over a common denominator?"
+        },
+        "concept": {
+          "label": "Powers",
+          "task": "Find x^2 + y^2, then x^3 + y^3.",
+          "card": "newtons-sums"
+        },
+        "connect": {
+          "label": "The fifth",
+          "task": "How do you get it from the second and the third?"
+        },
+        "carelessness": {
+          "label": "The sign of xy",
+          "task": "What is (xy)^2, and what sign has xy in the recursion?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write it as (x^3 + y^3)(1/x^2 + 1/y^2) and check by expanding."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-15": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Count divisors by exponents; squares use even exponents only.",
+    "check": "6 · 3 · 2/(11 · 6 · 3 · 2 · 2) = 36/792 = 1/22.",
+    "diagnostic": {
+      "question": "Which step in counting the divisors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "What is the prime factorization of 12!?"
+        },
+        "concept": {
+          "label": "All divisors",
+          "task": "How many are there?",
+          "card": "number-of-divisors"
+        },
+        "connect": {
+          "label": "Squares",
+          "task": "How many even exponents are possible for each prime?",
+          "card": "perfect-square-divisors"
+        },
+        "carelessness": {
+          "label": "Reducing",
+          "task": "What is 36/792?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Multiply the chances prime by prime: 6/11 · 3/6 · 2/3 · 1/2 · 1/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-16": {
+    "practiceCard": "geometric-probability",
+    "insight": "One unit square is enough: four quarter disks make one disk of area 1/2.",
+    "check": "3.14 · 0.16 = 0.503.",
+    "diagnostic": {
+      "question": "Which step in working in one unit square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One square",
+          "task": "Which points of a unit square are near a corner?"
+        },
+        "concept": {
+          "label": "The area",
+          "task": "What do the quarter disks add to?",
+          "card": "geometric-probability"
+        },
+        "carelessness": {
+          "label": "Overlap",
+          "task": "Do the disks overlap when d is 0.4?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the choices 0.3, 0.4 and 0.5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-17": {
+    "practiceCard": "sign-chart",
+    "insight": "Count the negative factors: P is negative between an odd square and the next square.",
+    "check": "2 + 6 + 10 + ... + 198 = 5000, and 100 zeros.",
+    "diagnostic": {
+      "question": "Which step in finding the sign needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Zeros",
+          "task": "For which integers is P(n) = 0?"
+        },
+        "concept": {
+          "label": "Between",
+          "task": "How many factors are negative between 1 and 4, and between 4 and 9?",
+          "card": "sign-chart"
+        },
+        "connect": {
+          "label": "Counting",
+          "task": "How many integers lie strictly between k^2 and (k + 1)^2?"
+        },
+        "carelessness": {
+          "label": "Zero counts",
+          "task": "Are the squares included?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try it with three factors: (n - 1)(n - 4)(n - 9)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-18": {
+    "practiceCard": "casework-method",
+    "insight": "Exactly one of the two products must be odd.",
+    "check": "2 · 4 · 12 = 96, or 256 · 2 · 1/4 · 3/4 = 96.",
+    "diagnostic": {
+      "question": "Which step in using even and odd needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Odd difference",
+          "task": "What must hold for ad and bc?"
+        },
+        "concept": {
+          "label": "One product",
+          "task": "How many of the 16 pairs have an odd product?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Both ways",
+          "task": "Which of the two may be odd?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use chances: an odd product has the chance 1/4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-19": {
+    "practiceCard": "constructive-counting",
+    "insight": "Go stage by stage: enter the upper ring, walk in it, go down, walk in the lower ring.",
+    "check": "5 · 9 · 2 · 9 = 810.",
+    "diagnostic": {
+      "question": "Which step in counting stage by stage needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first move",
+          "task": "How many faces touch the top?"
+        },
+        "concept": {
+          "label": "Walking in a ring",
+          "task": "How many ways are there to walk on without repeating, staying included?",
+          "card": "constructive-counting"
+        },
+        "connect": {
+          "label": "Down",
+          "task": "How many lower faces touch one upper face?"
+        },
+        "carelessness": {
+          "label": "Both directions",
+          "task": "Is a full walk of 4 in both directions counted twice rightly?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "How many ways are there when no walking in a ring is allowed?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-20": {
+    "practiceCard": "coordinate-bash",
+    "insight": "B lies on the circle over AC and on the line DE, so coordinates give it directly.",
+    "check": "B = (2, -6): (2)(-18) + 36 = 0, and 6/3 = 30/15.",
+    "diagnostic": {
+      "question": "Which step in placing B needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coordinates",
+          "task": "Put C, A and D on a grid. Where is E?",
+          "card": "coordinate-bash"
+        },
+        "concept": {
+          "label": "The right angle",
+          "task": "On which circle does B lie?",
+          "card": "thales-theorem"
+        },
+        "connect": {
+          "label": "Crossing",
+          "task": "Where does the line DE meet the circle?"
+        },
+        "carelessness": {
+          "label": "Two solutions",
+          "task": "Which one is on the other side of AC?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Let the height from B be h; its foot is h/2 from E. Use the right angle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-21": {
+    "practiceCard": "geometric-series",
+    "insight": "The quotient is an alternating sum of powers of 2^17; each pair gives 17 neighboring powers.",
+    "check": "Small case: (2^9 + 1)/(2^3 + 1) = 57 = 32 + 16 + 8 + 1: 3 + 1 = 4 terms.",
+    "diagnostic": {
+      "question": "Which step in dividing out needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The quotient",
+          "task": "Write it with u = 2^17.",
+          "card": "geometric-series"
+        },
+        "concept": {
+          "label": "One pair",
+          "task": "What is 2^34 - 2^17 as a sum of powers of 2?",
+          "card": "base-conversion"
+        },
+        "connect": {
+          "label": "Counting",
+          "task": "How many pairs are there?"
+        },
+        "carelessness": {
+          "label": "The last 1",
+          "task": "Is the term 1 counted?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try (2^9 + 1)/(2^3 + 1) by hand."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-22": {
+    "practiceCard": "floor-basics",
+    "insight": "The three values are equal unless n divides 999 or 1000, so count those divisors.",
+    "check": "1000 has 16 divisors, 999 has 8; without n = 1: 15 + 7 = 22.",
+    "diagnostic": {
+      "question": "Which step in finding when a value changes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Small example",
+          "task": "Compute the three values for n = 2, 3, 7.",
+          "card": "floor-basics"
+        },
+        "concept": {
+          "label": "A jump",
+          "task": "When is the value for 1000 larger than that for 999?"
+        },
+        "connect": {
+          "label": "Counting",
+          "task": "How many divisors have 999 and 1000?",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "n = 1",
+          "task": "What happens there?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why is a divisor of 998 no problem?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-23": {
+    "practiceCard": "composing-transformations",
+    "insight": "The triangle has no symmetry, so the three moves together must do nothing; the number of reflections is then even.",
+    "check": "3 orders of 90, 90, 180, 3 of 270, 270, 180, and 6 with two reflections: 12.",
+    "diagnostic": {
+      "question": "Which step in sorting by reflections needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Doing nothing",
+          "task": "Why must the three moves cancel completely?"
+        },
+        "concept": {
+          "label": "Turns only",
+          "task": "Which three turns add to a full turn?",
+          "card": "composing-transformations"
+        },
+        "connect": {
+          "label": "Two reflections",
+          "task": "What do the reflections in the two axes give together?",
+          "card": "reflection-composition"
+        },
+        "carelessness": {
+          "label": "Orders",
+          "task": "In how many orders does each choice occur?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show that the first two moves decide the third, and count the pairs for which it is allowed."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-24": {
+    "practiceCard": "crt",
+    "insight": "Turn each gcd into a remainder for n, and mind what the gcd must not contain.",
+    "check": "1917 + 120 = 2037 = 21 · 97 and 1917 + 63 = 1980 = 60 · 33.",
+    "diagnostic": {
+      "question": "Which step in turning gcds into remainders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First gcd",
+          "task": "n + 120 is a multiple of 21 but not of what?"
+        },
+        "concept": {
+          "label": "Second gcd",
+          "task": "n + 63 is a multiple of 60 but not of 120. What does n leave by 120?"
+        },
+        "connect": {
+          "label": "Together",
+          "task": "Which n fit both remainders?",
+          "card": "crt"
+        },
+        "carelessness": {
+          "label": "The first one",
+          "task": "1077 fits the remainders. Why does it fail?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the numbers 1077, 1197, 1317, ... and test 21."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10a-25": {
+    "practiceCard": "casework-method",
+    "insight": "Compare the best chances: one die is rerolled if two dice add to at most 6; two dice if only a small one helps.",
+    "check": "3 + 12 + 27 = 42 of 216.",
+    "diagnostic": {
+      "question": "Which step in comparing the choices needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rerolling one",
+          "task": "When can one new die reach 7, and with what chance?"
+        },
+        "concept": {
+          "label": "Rerolling two",
+          "task": "Keep a. How many rolls of two dice add to 7 - a?",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "All three",
+          "task": "Which chance has the sum 7 with three dice?"
+        },
+        "timing": {
+          "label": "The good rolls",
+          "task": "For a = 1, 2, 3, how large must the other two be?"
+        },
+        "carelessness": {
+          "label": "Order",
+          "task": "Are equal dice counted rightly, as in 1, 6, 6?",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What does Jason do with the roll 4, 4, 4?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-1": {
+    "insight": "Taking away a negative number adds it.",
+    "check": "3 - 3 + 4 - 5 + 6 = 5.",
+    "diagnostic": {
+      "question": "Which step in writing the signs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Signs",
+          "task": "Rewrite the line without double signs."
+        },
+        "concept": {
+          "label": "Order",
+          "task": "Add from left to right. What do you get after each step?"
+        },
+        "carelessness": {
+          "label": "Three numbers",
+          "task": "Which numbers are really subtracted?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add 1, 2, 4, 6 and take away 3 and 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-2": {
+    "practiceCard": "cube",
+    "insight": "Doubling the side makes the volume eight times as large.",
+    "check": "5 + 40 = 45.",
+    "diagnostic": {
+      "question": "Which step in finding one large cube's volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One cube",
+          "task": "What is the volume of a cube of side 2?",
+          "card": "cube"
+        },
+        "concept": {
+          "label": "All",
+          "task": "What do five small and five large ones add to?"
+        },
+        "carelessness": {
+          "label": "2 to the third",
+          "task": "Is it 6 or 8?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put one small and one large cube together: 9. How many such pairs?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-3": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Choose a number for x that fits both ratios with x, and work along the chain.",
+    "check": "w = 16, x = 12, z = 2, y = 3: 16 : 12 = 4 : 3, 3 : 2 and 2 : 12 = 1 : 6.",
+    "diagnostic": {
+      "question": "Which step in linking the ratios needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A good number",
+          "task": "x belongs to 3 and to 6. Which value is handy?",
+          "card": "setting-up-proportions"
+        },
+        "concept": {
+          "label": "The chain",
+          "task": "What are w, z and y then?"
+        },
+        "carelessness": {
+          "label": "The order",
+          "task": "z to x is 1 : 6. Which one is larger?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Multiply the fractions w/x · x/z · z/y."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-4": {
+    "practiceCard": "divisibility-rules",
+    "insight": "The two primes add to 90; try the small primes for b in turn.",
+    "check": "90 - 7 = 83 is prime; 88, 87 and 85 are not.",
+    "diagnostic": {
+      "question": "Which step in testing the small primes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The sum",
+          "task": "What do the two acute angles add to?"
+        },
+        "concept": {
+          "label": "Testing",
+          "task": "Is 90 - b prime for b = 2, 3, 5?",
+          "card": "divisibility-rules"
+        },
+        "carelessness": {
+          "label": "87",
+          "task": "Why isn't it prime?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why must both primes be odd?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-5": {
+    "practiceCard": "multiset-permutations",
+    "insight": "Arrange seven tiles and divide by the orders of equal ones.",
+    "check": "7 · 6 · C(5, 2) = 420.",
+    "diagnostic": {
+      "question": "Which step in dividing out equal tiles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Seven tiles",
+          "task": "How many orders would seven different tiles have?"
+        },
+        "concept": {
+          "label": "Equal ones",
+          "task": "By what do you divide for the green and for the yellow tiles?",
+          "card": "multiset-permutations"
+        },
+        "carelessness": {
+          "label": "3!",
+          "task": "Is it 3 or 6?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Choose places: for the yellow tiles, then the green ones."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-6": {
+    "practiceCard": "palindromes",
+    "insight": "The middle digit is already 9, so the second and fourth digits must grow.",
+    "check": "16061 - 15951 = 110.",
+    "diagnostic": {
+      "question": "Which step in finding the next palindrome needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Same start",
+          "task": "Is there a larger palindrome that begins with 15?",
+          "card": "palindromes"
+        },
+        "concept": {
+          "label": "The next start",
+          "task": "Which palindrome begins with 16 and is the smallest?"
+        },
+        "carelessness": {
+          "label": "Speed",
+          "task": "Did you divide by 2 hours?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare with three-digit palindromes: which one follows 191?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-7": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "The square is divisible by 36, so its root is a multiple of 6.",
+    "check": "42^2 = 1764 and 48^2 = 2304.",
+    "diagnostic": {
+      "question": "Which step in finding the roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Even and by 3",
+          "task": "What must the root be divisible by?",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "concept": {
+          "label": "Counting",
+          "task": "Which multiples of 6 have squares below 2020?"
+        },
+        "carelessness": {
+          "label": "Positive",
+          "task": "Is 0 counted?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The root of 2020 is about 44.9. How often does 6 go into it?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-8": {
+    "practiceCard": "thales-theorem",
+    "insight": "The height over PQ is 3; go through the three places of the right angle.",
+    "check": "2 + 2 + 4 = 8.",
+    "diagnostic": {
+      "question": "Which step in sorting by the right angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The height",
+          "task": "Which distance has R from line PQ?"
+        },
+        "concept": {
+          "label": "Right angle at P or Q",
+          "task": "How many points are there?"
+        },
+        "connect": {
+          "label": "Right angle at R",
+          "task": "On which circle does R lie, and does it reach height 3?",
+          "card": "thales-theorem"
+        },
+        "carelessness": {
+          "label": "Both sides",
+          "task": "Did you count above and below the line?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What would change for area 16, and for area 20?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-9": {
+    "practiceCard": "completing-the-square",
+    "insight": "Completing the square gives two nonnegative integers with the sum 1.",
+    "check": "(0, 0), (0, 2), (1, 1), (-1, 1).",
+    "diagnostic": {
+      "question": "Which step in completing the square needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Square",
+          "task": "Add 1 to both sides. What do you see?",
+          "card": "completing-the-square"
+        },
+        "concept": {
+          "label": "Two cases",
+          "task": "Which of the terms is 1 and which 0?"
+        },
+        "carelessness": {
+          "label": "Signs",
+          "task": "Which x have x^2020 = 1?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Which values of y allow 2y - y^2 to be at least 0?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-10": {
+    "practiceCard": "cone-formulas",
+    "insight": "The radius of the sector becomes the slant height, and its arc the base circle.",
+    "check": "3^2 + 7 = 16; volume 1/3 · 9 pi · root 7.",
+    "diagnostic": {
+      "question": "Which step in reading the cone's sizes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Slant height",
+          "task": "Which length of the cone is 4?",
+          "card": "cone-formulas"
+        },
+        "concept": {
+          "label": "Base",
+          "task": "How long is the arc, and which radius has a circle of that length?"
+        },
+        "connect": {
+          "label": "Height",
+          "task": "Which right triangle gives it?",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "The third",
+          "task": "Did you use the factor 1/3?",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The base radius is three quarters of 4. Why?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-11": {
+    "practiceCard": "hypergeometric",
+    "insight": "Fix Harold's books; Betty takes 2 of them and 3 of the others.",
+    "check": "1 + 25 + 100 + 100 + 25 + 1 = 252.",
+    "diagnostic": {
+      "question": "Which step in counting Betty's choices needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Harold",
+          "task": "Why can his five books be fixed?"
+        },
+        "concept": {
+          "label": "Betty",
+          "task": "In how many ways does she take exactly 2 of his?",
+          "card": "hypergeometric"
+        },
+        "carelessness": {
+          "label": "All choices",
+          "task": "How many choices has she in all?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Why is the chance for exactly 3 the same?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-12": {
+    "practiceCard": "exponent-laws",
+    "insight": "Split off 10 to the 20th; then only the size of 1/2^20 matters.",
+    "check": "1/1048576 is 0.00000095..., with 6 zeros; 20 + 6 = 26.",
+    "diagnostic": {
+      "question": "Which step in splitting the power needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting",
+          "task": "Write 20^20 with 2 and 10.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "The small part",
+          "task": "About how large is 2^20, and how does its reciprocal begin?"
+        },
+        "carelessness": {
+          "label": "Zeros or places",
+          "task": "Is the 9 in the 27th place? How many zeros are before it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count for 1/20: 0.05 and 1/400 = 0.0025."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-13": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Four moves together always shift the ant by 2 left and 2 down.",
+    "check": "505 groups: -20 - 1010 and 20 - 1010.",
+    "diagnostic": {
+      "question": "Which step in grouping four moves needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first four",
+          "task": "Where is the ant after the moves 1, 2, 3, 4?",
+          "card": "periodic-sequences"
+        },
+        "concept": {
+          "label": "The next four",
+          "task": "Is the shift the same?"
+        },
+        "carelessness": {
+          "label": "How many groups",
+          "task": "How many groups have 2020 moves?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add east minus west separately: 1 - 3 + 5 - 7 + ..."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-14": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "Each half disk lies in one of six triangles around the center; what it leaves uncovered repeats six times.",
+    "check": "5.196 - 3.142 = 2.05; the hexagon has 10.39 and the six half disks cover 8.34.",
+    "diagnostic": {
+      "question": "Which step in cutting the region needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Neighbors",
+          "task": "Where do two neighboring half circles meet again?"
+        },
+        "concept": {
+          "label": "The inner hexagon",
+          "task": "Which hexagon do the six meeting points form?",
+          "card": "regular-hexagon-area"
+        },
+        "connect": {
+          "label": "Caps",
+          "task": "How much does each half disk reach into it?",
+          "card": "circular-segment"
+        },
+        "carelessness": {
+          "label": "Overlap",
+          "task": "Why can't you just subtract six half disks?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cover one large triangle: the half disk consists of a 60 degree sector and two small triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-15": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Each erasing keeps a repeating pattern; find the last pattern and its length.",
+    "check": "12 · 168 = 2016, and terms 3, 4, 5 of the pattern are 4, 2, 5.",
+    "diagnostic": {
+      "question": "Which step in finding the last pattern needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First erasing",
+          "task": "Write 15 digits and erase each third. When does it repeat?",
+          "card": "periodic-sequences"
+        },
+        "concept": {
+          "label": "Next ones",
+          "task": "How many digits are needed so that each pattern comes out even?"
+        },
+        "connect": {
+          "label": "Far places",
+          "task": "Which remainder has 2019 by the last period?"
+        },
+        "carelessness": {
+          "label": "Starting place",
+          "task": "Does your pattern count from 1?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Work backwards: which place in the first list had the 2019th digit at the end?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-16": {
+    "practiceCard": "strategy-stealing",
+    "insight": "Bela takes the middle and then mirrors each of Jenn's choices.",
+    "check": "After Jenn's x, the mirror n - x is free, as x was and the distance is more than 2.",
+    "diagnostic": {
+      "question": "Which step in finding the mirror needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Symmetry",
+          "task": "Is there a point where the interval has a center?",
+          "card": "strategy-stealing"
+        },
+        "starting": {
+          "label": "The first move",
+          "task": "What should Bela choose so that each later choice has a partner?"
+        },
+        "concept": {
+          "label": "Always possible",
+          "task": "Why is the mirror point far enough from Jenn's number?"
+        },
+        "carelessness": {
+          "label": "n even or odd",
+          "task": "Does the middle have to be a whole number?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Play with n = 5: what can Jenn do?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-17": {
+    "practiceCard": "casework-method",
+    "insight": "Sort by the number of pairs across the circle; the arcs between them must have even length.",
+    "check": "2 + 5 + 0 + 5 + 0 + 1 = 13.",
+    "diagnostic": {
+      "question": "Which step in sorting by pairs across needs practice?",
+      "choices": {
+        "starting": {
+          "label": "No pair across",
+          "task": "In how many ways do neighbors pair up?"
+        },
+        "concept": {
+          "label": "One pair across",
+          "task": "How many people are left on each side, and in how many ways can they pair?",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "Two or more",
+          "task": "Which gaps between the diameters are allowed?"
+        },
+        "carelessness": {
+          "label": "All five",
+          "task": "Is this way counted?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve it for 6 people first."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-18": {
+    "practiceCard": "basic-probability",
+    "insight": "Every order with two red and two blue draws has the same chance.",
+    "check": "All numbers of red balls from 1 to 5 are equally likely: 1/5.",
+    "diagnostic": {
+      "question": "Which step in finding one order's chance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Draws",
+          "task": "How many red draws lead to three of each?"
+        },
+        "concept": {
+          "label": "One order",
+          "task": "What is the chance of red, red, blue, blue?",
+          "card": "basic-probability"
+        },
+        "connect": {
+          "label": "Other orders",
+          "task": "Compare with red, blue, red, blue. How many orders are there?",
+          "card": "polya-urn"
+        },
+        "carelessness": {
+          "label": "Denominators",
+          "task": "How many balls are in the urn before each draw?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Make a table: after one step and two steps, how likely is each number of red balls?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-20": {
+    "practiceCard": "steiner-neighborhood",
+    "insight": "The set is the box with slabs on the faces, quarter cylinders on the edges and pieces of a ball at the corners.",
+    "check": "8 pi · 38/(4/3 pi · 12) = 304/16 = 19.",
+    "diagnostic": {
+      "question": "Which step in cutting the set into pieces needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Flat example",
+          "task": "What does a rectangle look like with everything within r added?",
+          "card": "steiner-neighborhood"
+        },
+        "concept": {
+          "label": "Faces and edges",
+          "task": "Which pieces lie on a face, and which along an edge?"
+        },
+        "connect": {
+          "label": "Corners",
+          "task": "What do the eight corner pieces make?",
+          "card": "sphere-formulas"
+        },
+        "carelessness": {
+          "label": "Quarter cylinders",
+          "task": "How long are all edges together?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check for a cube of side 1 with b = 3 pi and c = 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-21": {
+    "practiceCard": "special-right-triangles",
+    "insight": "The square has side 2; continuing FI gives right isosceles triangles whose difference is the area 1.",
+    "check": "FI^2 = 2.343, FI = 1.531: q = 0.702, f = 1.579, and 1.246 - 0.247 = 1.",
+    "diagnostic": {
+      "question": "Which step in extending FI needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sizes",
+          "task": "How long are the side, AE and EH?"
+        },
+        "concept": {
+          "label": "Angles",
+          "task": "At which angle does FI meet AB and BC?",
+          "card": "special-right-triangles"
+        },
+        "connect": {
+          "label": "Extending",
+          "task": "Extend FI to line AB. Which two triangles appear?",
+          "card": "triangle-area-standard"
+        },
+        "carelessness": {
+          "label": "Difference",
+          "task": "Which one is taken away?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cut along the diagonal from C: compare the pentagon with the triangle C makes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-22": {
+    "practiceCard": "difference-of-squares",
+    "insight": "2^202 + 1 is a square completed: it splits into two factors, and one is the divisor.",
+    "check": "Small case: 2^6 + 1 = 65 = 5 · 13 with 13 = 2^3 + 2^2 + 1.",
+    "diagnostic": {
+      "question": "Which step in factoring 2^202 + 1 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Completing",
+          "task": "Write 2^202 + 1 as (2^101 + 1)^2 minus something.",
+          "card": "difference-of-squares"
+        },
+        "concept": {
+          "label": "Factors",
+          "task": "Is the part taken away a square? Which factors follow?",
+          "card": "sophie-germain"
+        },
+        "carelessness": {
+          "label": "Rest",
+          "task": "202 is 1 and how much more?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try 2^6 + 6 divided by 2^3 + 2^2 + 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-23": {
+    "practiceCard": "reflection-composition",
+    "insight": "The first 19 moves decide whether the last can repair everything; count by pairs of moves.",
+    "check": "For 2 moves: LR, RL, HH, VV: 4 = 2^(2 · 2 - 2).",
+    "diagnostic": {
+      "question": "Which step in looking at pairs of moves needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two moves",
+          "task": "Which results can two moves have? List all 16 pairs.",
+          "card": "reflection-composition"
+        },
+        "concept": {
+          "label": "Equally often",
+          "task": "How often does each result occur?"
+        },
+        "connect": {
+          "label": "Ten pairs",
+          "task": "Why is the whole result still equally spread over four positions?"
+        },
+        "carelessness": {
+          "label": "Power of 2",
+          "task": "What is a quarter of 4^20?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "After 19 moves: which positions are possible, and how many last moves bring each back?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-24": {
+    "practiceCard": "floor-equation",
+    "insight": "Call the whole root k; then n = 70k - 1000, and two inequalities bound k.",
+    "check": "400, 470, 2290, 2360, 2430, 2500 have the roots 20, 21.7, 47.9, 48.6, 49.3, 50.",
+    "diagnostic": {
+      "question": "Which step in writing n with k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One letter",
+          "task": "Let k be the whole part of the root. What is n?",
+          "card": "floor-equation"
+        },
+        "concept": {
+          "label": "Two bounds",
+          "task": "Between which squares must n lie?"
+        },
+        "connect": {
+          "label": "Solving",
+          "task": "Which k satisfy both?"
+        },
+        "carelessness": {
+          "label": "Between 22 and 46",
+          "task": "Why do these k fail?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test k = 20, 21, 22 and then from the top k = 50, 49, ..."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-10b-25": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Write 32 as an ordered product first, and then put the 3 in.",
+    "check": "3 + 20 + 42 + 36 + 11 = 112.",
+    "diagnostic": {
+      "question": "Which step in placing the 3 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Powers of 2",
+          "task": "In how many ways is 32 an ordered product of k factors?",
+          "card": "stars-and-bars"
+        },
+        "concept": {
+          "label": "The 3",
+          "task": "It multiplies a factor or stands alone. How many ways?"
+        },
+        "connect": {
+          "label": "Sum",
+          "task": "Add over k from 1 to 5."
+        },
+        "carelessness": {
+          "label": "Gaps",
+          "task": "How many places are there for a new factor among k others?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check with D(12) = 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-12a-1": {
+    "practiceCard": "percent-change",
+    "insight": "Two thirds of the remaining 30 percent stay.",
+    "check": "70 + 10 + 20 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Carlos",
+          "task": "How much does he leave?",
+          "card": "percent-change"
+        },
+        "concept": {
+          "label": "Maria",
+          "task": "Which part of that stays?"
+        },
+        "carelessness": {
+          "label": "A third of what",
+          "task": "Of the pie or of the rest?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cut the pie into 10 pieces."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-12a-2": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Read each stroke from the grid: straight ones have length 1 or 2, slanted ones root 2 per square.",
+    "check": "13 + 4 · 1.414 is about 18.7.",
+    "diagnostic": {
+      "question": "Which step in reading the strokes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Straight",
+          "task": "How long are all strokes along grid lines?"
+        },
+        "concept": {
+          "label": "Slanted",
+          "task": "How long is the diagonal of one square?",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "The A",
+          "task": "Is its slanted side one or two diagonals long?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Go letter by letter and write the lengths down."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-12a-6": {
+    "practiceCard": "figure-symmetries",
+    "insight": "Both mirror lines go through the middle of the grid; reflect each shaded square in both.",
+    "check": "4 + 2 + 4 - 3 = 7.",
+    "diagnostic": {
+      "question": "Which step in reflecting the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The lines",
+          "task": "Where must the two lines of symmetry of the grid be?",
+          "card": "figure-symmetries"
+        },
+        "concept": {
+          "label": "One square",
+          "task": "How many squares belong together under both reflections?"
+        },
+        "carelessness": {
+          "label": "The middle column",
+          "task": "Why does a square there have only one partner?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Shade the missing squares for one line first, then for the other."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-12a-9": {
+    "practiceCard": "piecewise-graph-counting",
+    "insight": "Draw both graphs: each branch of the tangent crosses the falling cosine once.",
+    "check": "Five branches: one before pi/4, three full ones, one after 7 pi/4.",
+    "diagnostic": {
+      "question": "Which step in drawing both graphs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The tangent",
+          "task": "Where are its jumps from 0 to a full turn?"
+        },
+        "concept": {
+          "label": "The cosine",
+          "task": "How does cos(x/2) run there?"
+        },
+        "connect": {
+          "label": "Crossings",
+          "task": "How often does each branch meet it?",
+          "card": "piecewise-graph-counting"
+        },
+        "carelessness": {
+          "label": "The end pieces",
+          "task": "Do the first and the last piece also cross?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the signs of the difference near each jump."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-12a-10": {
+    "practiceCard": "change-of-base",
+    "insight": "Write both sides with base 2 and one letter for log_2 n.",
+    "check": "n = 256: log_16 n = 2 and log_4 n = 4; log_2 2 = 1 = log_4 4.",
+    "diagnostic": {
+      "question": "Which step in using one base needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Inside",
+          "task": "With L = log_2 n, what are log_16 n and log_4 n?",
+          "card": "change-of-base"
+        },
+        "concept": {
+          "label": "Outside",
+          "task": "Write log_4 as half of log_2.",
+          "card": "log-rules"
+        },
+        "carelessness": {
+          "label": "L = 0",
+          "task": "Why is this solution excluded?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test powers of 4 for log_4 n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-12a-12": {
+    "practiceCard": "angle-addition",
+    "insight": "The center of the turn lies on the line, so only the slope changes, by 45 degrees.",
+    "check": "(0, 0) to (5, 3) and (1, 4): 5 + 12 = 17 = root 34 · root 17 · root 2/2.",
+    "diagnostic": {
+      "question": "Which step in finding the new slope needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The center",
+          "task": "Is (20, 20) on the line?"
+        },
+        "concept": {
+          "label": "The slope",
+          "task": "Which slope has the line after 45 degrees?",
+          "card": "angle-addition"
+        },
+        "carelessness": {
+          "label": "The intercept",
+          "task": "y drops from 20 to 0. How far does x go back?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Turn the direction (5, 3) by 45 degrees: add it to itself turned by 90. [rotated-line-angle]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-12a-13": {
+    "practiceCard": "exponent-laws",
+    "insight": "Only the exponents count: 1/a + 1/(ab) + 1/(abc) = 25/36 with small whole numbers.",
+    "check": "1/2 + 1/6 + 1/36 = 25/36.",
+    "diagnostic": {
+      "question": "Which step in writing the exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Exponents",
+          "task": "Which power of N is the inner root, and then each layer?",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "a",
+          "task": "The other terms are smaller. Between which bounds is 1/a?"
+        },
+        "connect": {
+          "label": "b",
+          "task": "What remains for 1/b + 1/(bc)?"
+        },
+        "carelessness": {
+          "label": "Which letter",
+          "task": "b is asked for, not c."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write 25/36 = 18/36 + 6/36 + 1/36."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-12a-14": {
+    "practiceCard": "regular-polygon-area",
+    "insight": "Cut both figures from the center of their circle.",
+    "check": "With R = 1: 2 and 2.828, ratio 0.707.",
+    "diagnostic": {
+      "question": "Which step in cutting from the center needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The square",
+          "task": "Which quadrilateral is ACEG, and how long is its diagonal?"
+        },
+        "concept": {
+          "label": "The octagon",
+          "task": "What is the area of one of its eight triangles?",
+          "card": "regular-polygon-area"
+        },
+        "carelessness": {
+          "label": "m to n",
+          "task": "Which one is smaller?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare half of one kite: triangle OAC with OABC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-12a-15": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Find all six points and compare distances from the far point 8.",
+    "check": "9^2 + 3 = 84.",
+    "diagnostic": {
+      "question": "Which step in finding the points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "First set",
+          "task": "What are the three cube roots of 8?",
+          "card": "roots-of-unity"
+        },
+        "concept": {
+          "label": "Second set",
+          "task": "Factor by grouping.",
+          "card": "difference-of-squares"
+        },
+        "connect": {
+          "label": "Distances",
+          "task": "Which pair is farthest apart?",
+          "card": "distance-midpoint"
+        },
+        "carelessness": {
+          "label": "-2 root 2",
+          "task": "Why isn't it part of the largest distance?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show that each other point of B is nearer to A's points than 8 is."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-12a-17": {
+    "practiceCard": "shoelace-formula",
+    "insight": "The area is the logarithm of a simple fraction in k; compare it with 91/90.",
+    "check": "k = 12: 13 · 14/(12 · 15) = 182/180 = 91/90.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Trapezoids",
+          "task": "Write the area under the three short pieces and under the long one.",
+          "card": "shoelace-formula"
+        },
+        "concept": {
+          "label": "Collecting",
+          "task": "Put the logarithms together.",
+          "card": "log-rules"
+        },
+        "connect": {
+          "label": "The equation",
+          "task": "How much larger than the denominator is the numerator?"
+        },
+        "carelessness": {
+          "label": "Subtracting",
+          "task": "Which area is above the other?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Shift everything: why can the triangle formula with two triangles be used too?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-amc-12a-21": {
+    "practiceCard": "legendres-formula",
+    "insight": "Compare the exponents prime by prime; the lcm is a maximum and the gcd a minimum.",
+    "check": "n = 8 · 3 · 125 = 3000: lcm(120, 3000) = 3000 and gcd(10!, 3000) = 600.",
+    "diagnostic": {
+      "question": "Which step in comparing exponents needs practice?",
+      "choices": {
+        "starting": {
+          "label": "10!",
+          "task": "Which exponents have 2, 3, 5, 7 in 10!?",
+          "card": "legendres-formula"
+        },
+        "concept": {
+          "label": "The prime 2",
+          "task": "For which a is max(3, a) = min(8, a)?",
+          "card": "exponent-tracking"
+        },
+        "connect": {
+          "label": "The prime 5",
+          "task": "The factor 5 adds one. Which exponent fits?"
+        },
+        "carelessness": {
+          "label": "7 and others",
+          "task": "May n contain 7, and 11?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "What does the equation say for n = 120 · 25?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
