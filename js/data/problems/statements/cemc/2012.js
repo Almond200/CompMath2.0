@@ -286,7 +286,7 @@ What are the coordinates of the fourth vertex of the rectangle?
 "2012-pascal-contest-12": { s: String.raw`Seven students shared the cost of a $\$26.00$ pizza. Each student paid either $\$3.71$ or $\$3.72$. How many students paid $\$3.72$?
 
 (A) $1$  (B) $3$  (C) $5$  (D) $4$  (E) $2$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2012/2012PascalContest.html" },
-"2012-pascal-contest-13": { s: String.raw`The operation $\nabla$ is defined by $g \nabla h = g^2-h^2$. For example, $2\nabla 1 = 2^2-1^2=3$.If $g>0$ and $g \nabla 6 = 45$, the value of $g$ is
+"2012-pascal-contest-13": { s: String.raw`The operation $\nabla$ is defined by $g \nabla h = g^2-h^2$. For example, $2\nabla 1 = 2^2-1^2=3$. If $g>0$ and $g \nabla 6 = 45$, the value of $g$ is
 
 (A) $39$  (B) $6$  (C) $81$  (D) $3$  (E) $9$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2012/2012PascalContest.html" },
 "2012-pascal-contest-14": { s: String.raw`In the diagram, the horizontal distance between adjacent dots in the same row is 1. Also, the vertical distance between adjacent dots in the same column is 1.
