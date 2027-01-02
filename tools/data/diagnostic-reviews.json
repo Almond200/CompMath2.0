@@ -308744,5 +308744,1363 @@
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
     "sources": []
+  },
+  "1994-aime-12": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1994-aime-13": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1994-aime-14": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1994-aime-15": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-1": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-2": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-3": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-4": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-5": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-6": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-7": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-8": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-9": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-10": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-11": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-12": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-13": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-14": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-15": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-16": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-17": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-18": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-19": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-20": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-21": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-22": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-23": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-24": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-ajhsme-25": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-1": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-2": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-3": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-4": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-5": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-6": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-7": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-8": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-10": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-11": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-12": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-13": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-14": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1993-aime-15": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-1": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-2": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-3": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-4": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-5": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-6": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-7": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-8": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-9": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-10": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-11": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-12": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-13": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-14": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-15": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-16": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-17": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-18": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-19": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-20": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-21": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-22": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-23": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-24": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-ajhsme-25": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-1": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-2": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-3": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-4": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-5": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-6": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-7": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-8": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-9": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-10": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-11": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-12": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-13": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-14": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1992-aime-15": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-1": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-2": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-3": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-4": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-5": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-6": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-7": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-8": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-9": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-10": {
+    "subject": "geometry",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-11": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-12": {
+    "subject": "algebra",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-13": {
+    "subject": "number theory",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
+  },
+  "1991-ajhsme-14": {
+    "subject": "combinatorics",
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not done"
+    },
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "sources": []
   }
 }
