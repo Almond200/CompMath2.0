@@ -19,7 +19,7 @@ c: a check on the work
 q: using the intersection point      completes "Which step in ... needs practice?"
 C: label :: task [card]              one line per step that may need practice: C concept, S starting,
                                      R recognition, X carelessness, T timing, N connect
-D: a task for a reader who used another route
+D: task [card]                       a task for a reader who used another route; the card is optional
 v: how the answer was verified       what was really done, by computer or by hand (goes to the review register)
 sub: algebra                         the subject, where the problem has no topic
 also: REF | REF                      the same follow-up for the same problem in other papers
@@ -111,6 +111,11 @@ def parse(path):
     for b in blocks:
         for k, v in b.items():
             if isinstance(v, str): b[k] = v.strip()
+        # A card at the end of `D:` belongs to that choice, as in a step; anywhere else a reader would see its id.
+        card = re.search(r'\s*\[([a-z]{3,}(?:-[a-z0-9]+)*)\]$', b.get('D', ''))
+        if card: b['D'], b['Dcard'] = b['D'][:card.start()], card.group(1)
+        for text in [b.get(k, '') for k in 'icqD'] + [x for s in b['steps'] for x in s[1:3]]:
+            if re.search(r'\[[a-z]{3,}(?:-[a-z0-9]+)*\]', text): raise SystemExit(f'{b["ref"]}: a card id stands inside the text {text!r}')
         if '?' in b.get('i', ''): raise SystemExit(f'{b["ref"]}: a key idea says the idea and does not ask for it (CONVENTIONS, section 16)')
     return blocks
 
@@ -145,7 +150,7 @@ def known():
 def followup(b, have):
     choices = {}
     for kind, label, task, card in b['steps']: choices[kind] = {'label': label, 'task': task, **({'card': card} if card else {})}
-    choices['different'] = {'label': 'I attempted a different approach.', 'task': b['D']}
+    choices['different'] = {'label': 'I attempted a different approach.', 'task': b['D'], **({'card': b['Dcard']} if 'Dcard' in b else {})}
     choices['none'] = {'label': 'None of these describes my difficulty.'}
     first = next((c for _, _, _, c in b['steps'] if c), (have or [None])[0])
     return {**({'practiceCard': first} if first else {}), 'insight': b['i'], 'check': b['c'],
@@ -252,6 +257,7 @@ def finish(blocks, check):
                 if k not in b: err(b, 'missing ' + k)
             if len(b['steps']) < 2: err(b, 'needs at least two steps')
             if len({x[0] for x in b['steps']}) < len(b['steps']): err(b, 'a step kind is used twice')
+            if b.get('Dcard') and b['Dcard'] not in b['have'] + b['second']: err(b, 'follow-up card not among the cards: ' + b['Dcard'])
             for x in b['steps']:
                 if x[3] and x[3] not in b['have'] + b['second']: err(b, 'follow-up card not among the cards: ' + x[3])
                 if '$' in x[1] + x[2]: err(b, 'steps are plain text, without $')
@@ -381,6 +387,7 @@ def main():
             if k not in b: err(b, 'missing ' + k)
         if len(b['steps']) < 2: err(b, 'needs at least two steps')
         if len({s[0] for s in b['steps']}) < len(b['steps']): err(b, 'a step kind is used twice')
+        if b.get('Dcard') and b['Dcard'] not in have: err(b, 'follow-up card not among the cards: ' + b['Dcard'])
         for s in b['steps']:
             if s[3] and s[3] not in have: err(b, 'follow-up card not among the cards: ' + s[3])
         for k in ('i', 'c', 'q', 'D'):
@@ -461,7 +468,7 @@ def main():
         s = slug(b['ref']); assert f'\n  "{s}": {{' not in t, s
         choices = {}
         for kind, label, task, card in b['steps']: choices[kind] = {'label': label, 'task': task, **({'card': card} if card else {})}
-        choices['different'] = {'label': 'I attempted a different approach.', 'task': b['D']}
+        choices['different'] = {'label': 'I attempted a different approach.', 'task': b['D'], **({'card': b['Dcard']} if 'Dcard' in b else {})}
         choices['none'] = {'label': 'None of these describes my difficulty.'}
         first = next((c for _, _, _, c in b['steps'] if c), (b['have'] or [None])[0])
         entry = {**({'practiceCard': first} if first else {}), 'insight': b['i'], 'check': b['c'],

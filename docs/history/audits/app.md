@@ -2,6 +2,20 @@
 
 Interface, accessibility and Arena reviews, and the audits of the whole app. Moved here from [AUDITS.md](../../../AUDITS.md) on 2026-12-26, unchanged. Counts and "now" are of each entry's date.
 
+## Technical audit (2027-01-02)
+
+Asked for by the owner once the last large pieces of work were finished: find what doesn't work as intended, confirm it, and fix it. What was repaired is in the changelog of 2027-01-02.
+
+**Checked, and in order**
+- All 19,677 problem records: the formulas in the solutions, notes and 18,152 statements draw without errors, and 19,590 answers were compared with the end of their solutions. 22 didn't match at first sight; 20 are only written differently, and two solutions stopped before the answer (finished now).
+- About 870 pages (hubs, cards, topics, contests, problems) at 375 and 1512 px, light and dark: no page error, nothing wider than the screen, no formula error, no doubled id. On long card lists a formula is drawn only when it comes near the screen, so raw `$` further down is not a fault.
+- The code that loads files, Practice's review and results, Arena's pages and recommendations, and every change to the scripts since December 27.
+
+**Found and repaired**
+- The follow-ups of all problems were loaded at once; the file had grown eightfold in a week. They are split by contest year.
+- Two cases where a page read saved data before the file it depends on had loaded (the choices under Mark your mistake, and the home page's suggestions).
+- Typed formulas and internal card names shown to the reader, and the small mistakes in the data.
+
 ## December 18 progress and grading audit
 
 Reviewed against the app on December 19, 2026. The numbers below refer to the supplied audit.

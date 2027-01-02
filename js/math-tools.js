@@ -855,7 +855,7 @@
   W["stars-and-bars"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Stars and bars</div>' +
-      '<div class="tool-row"><input class="tool-in sb-n" type="number" value="7" style="width:56px"> identical items into <input class="tool-in sb-k" type="number" value="3" style="width:56px"> bins<span class="tool-lim">items 0–60, bins 1–20</span> <button class="hp-btn tool-btn2 sb-go">Show</button></div>' +
+      '<div class="tool-row"><input class="tool-in sb-n" aria-label="Number of identical items" type="number" value="7" style="width:56px"> identical items into <input class="tool-in sb-k" aria-label="Number of bins" type="number" value="3" style="width:56px"> bins<span class="tool-lim">items 0–60, bins 1–20</span> <button class="hp-btn tool-btn2 sb-go">Show</button></div>' +
       '<div class="tool-out sb-out"></div></div>';
     var out = host.querySelector(".sb-out");
     function run() {
@@ -1120,7 +1120,7 @@
   W["repeating-decimals"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Fraction to decimal</div>' +
-      '<div class="tool-row"><input class="tool-in rd-p" type="number" value="4" style="width:64px"> / <input class="tool-in rd-q" type="number" value="7" style="width:64px"><span class="tool-lim">denominator 1–4000</span> <button class="hp-btn tool-btn2 rd-go">Expand</button></div>' +
+      '<div class="tool-row"><input class="tool-in rd-p" aria-label="Numerator" type="number" value="4" style="width:64px"> / <input class="tool-in rd-q" aria-label="Denominator" type="number" value="7" style="width:64px"><span class="tool-lim">denominator 1–4000</span> <button class="hp-btn tool-btn2 rd-go">Expand</button></div>' +
       '<div class="tool-out rd-out"></div></div>';
     var out = host.querySelector(".rd-out");
     function run() {

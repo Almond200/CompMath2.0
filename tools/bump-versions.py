@@ -47,10 +47,11 @@ catalog_sources = {
     "js/data/problems/problem-aliases.json", "js/data/problems/difficulty-ratings.js",
     # Grading notes and voided questions stand in the solution files.
     "js/data/problems/answer-keys.js", "js/data/problems/answer-keys-more.js", "js/data/problems/answer-keys-short.js",
+    "js/data/problems/review-guidance.js",
     "js/data/topic-tree.js", "js/data/curriculum/shelf.js", "js/data/textbook-summary.js",
 }
 for f in files:
-    if f in {"js/data/problems/lesson-links.js", "js/data/problems/problem-catalog.js"} or f.startswith("js/data/problems/solutions/"):
+    if f in {"js/data/problems/lesson-links.js", "js/data/problems/problem-catalog.js"} or f.startswith(("js/data/problems/solutions/", "js/data/problems/reviews/")):
         continue
     pat = re.compile(r'(%s\?v=)(\d+)' % re.escape(f))
     if pat.search(html):

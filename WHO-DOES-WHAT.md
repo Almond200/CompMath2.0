@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Claude | Technical audit of the app: find bugs, confirm them and fix them, key ideas that state no idea included (AUDITS.md, "The app") | `claude/project-thread-rgswsp` | 2027-01-02 | In progress |
 
 What is open but not being worked on is in [PLAN.md](PLAN.md), "What is left".
 

@@ -1072,7 +1072,8 @@
       }
       if (state.session?.round && !state.session.closed && Date.now() >= A.submissionAt(state.session))
         state = await expireRatedSet(state.session.id);
-      const history = await ctx.history(state);
+      const reviewed = route.reviewProblem != null && state.events.filter(e => e.session === route.review)[route.reviewProblem];
+      const [history] = await Promise.all([ctx.history(state), reviewed && ctx.reviewReady(reviewed.slug)]);
       if (!current()) return;
       watchDeadline(ctx,state.session);
       const stats = A.ratings(state.events, state.session?.placement && !state.session.closed ? state.session.id : null);

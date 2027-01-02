@@ -7,6 +7,7 @@ window.AppPracticePage = function (app) {
     fitInlineMath, kindOf, resourceList, cardTextLink, inlineStudyLinks, refShort, problemDifficulty, mathHtml,
     escapeAttr, DIFFS, practiceSessions, updatePageTitle
   } = app;
+  const plainMath = window.PlainMath.html;
 
   let practiceFinishConfirm = null;
   function cancelPracticeFinishConfirm() {
@@ -614,7 +615,7 @@ window.AppPracticePage = function (app) {
   function guidanceHtml(slug) {
     const guide = activity.guidanceFor(slug);
     if (!guide) return "";
-    return (guide.insight ? `<div class="review-resource-group"><h5>Key idea</h5><p>${escapeAttr(guide.insight)}</p></div>` : "") +
+    return (guide.insight ? `<div class="review-resource-group"><h5>Key idea</h5><p>${plainMath(guide.insight)}</p></div>` : "") +
       '<div data-review-guidance hidden></div>';
   }
   function nextStepsHtml(p) {
@@ -662,14 +663,14 @@ window.AppPracticePage = function (app) {
         app.cardPracticeLink(choice.card, "Practice " + BY_ID[choice.card].formula.name)) : "";
       const retry = diagnosis === "timing" ? ` <a href="#/practice/retry/${problem.slug}">Retry untimed</a>` : "";
       return "<h5>Initial recommendations based on your selections</h5>" +
-        resourceList([escapeAttr(choice.task) + (link ? " " + link : "") + retry]);
+        resourceList([plainMath(choice.task) + (link ? " " + link : "") + retry]);
     }
     const items = [];
     for (const {card, tip} of guide.steps || []) {
       const reported = reasons.filter(reason => answers[reason]?.includes(card));
       if (!reported.length) continue;
       const link = reported.includes("concept") ? cardTextLink(card) : app.cardPracticeLink(card, "Practice " + BY_ID[card].formula.name);
-      items.push(escapeAttr(tip) + " " + link);
+      items.push(plainMath(tip) + " " + link);
     }
     if (reasons.includes("concept") && !answers.concept?.length && problem.mainCards.length) {
       items.push("Review the main idea · " + inlineStudyLinks(problem.mainCards.map(cardTextLink)));
@@ -685,7 +686,7 @@ window.AppPracticePage = function (app) {
         if (link) items.push(link);
       }
     }
-    if (reasons.includes("carelessness") && !answers.carelessness?.length) items.push(escapeAttr(guide.check));
+    if (reasons.includes("carelessness") && !answers.carelessness?.length) items.push(plainMath(guide.check));
     if (reasons.includes("timing")) {
       items.push(`<a href="#/practice/retry/${problem.slug}">Try this problem again untimed</a>`);
     }
@@ -693,10 +694,10 @@ window.AppPracticePage = function (app) {
   }
   function wireMistakeReview(panel, slug, {source, setId, initial}) {
     const details = panel.querySelector(".review-mistake");
-    if (!window.MATH_REVIEW_GUIDANCE) {
+    if (activity.guidanceMissing(slug)) {
       // The key ideas and follow-up questions are still on their way: add the key idea, and build the
       // panel again, when they arrive. A correct answer has a key idea but no panel.
-      window.AppAssets.lateAssets("practice").then(() => {
+      activity.loadGuidance([slug]).then(() => {
         const next = panel.querySelector(".review-next");
         if (!next?.isConnected) return;
         next.querySelector("h4").insertAdjacentHTML("afterend", guidanceHtml(slug));
@@ -725,9 +726,9 @@ window.AppPracticePage = function (app) {
     if (guide?.diagnostic) {
       diagnosticPanel = document.createElement("section");
       diagnosticPanel.className = "review-follow-ups";
-      diagnosticPanel.innerHTML = `<h4>Follow-up questions</h4><fieldset><legend>${escapeAttr(guide.diagnostic.question)}</legend>` +
+      diagnosticPanel.innerHTML = `<h4>Follow-up questions</h4><fieldset><legend>${plainMath(guide.diagnostic.question)}</legend>` +
         Object.entries(guide.diagnostic.choices).map(([key, choice]) =>
-          `<label><input type="checkbox" data-diagnosis="${key}"> ${escapeAttr(choice.label)}</label>`).join("") + "</fieldset>";
+          `<label><input type="checkbox" data-diagnosis="${key}"> ${plainMath(choice.label)}</label>`).join("") + "</fieldset>";
       clear.after(diagnosticPanel);
       diagnosticPanel.addEventListener("change", event => {
         const input = event.target.closest("input[data-diagnosis]");
@@ -742,7 +743,7 @@ window.AppPracticePage = function (app) {
         buttons.map(button => {
           const reason = button.dataset.mistakeReason;
           const options = guide.steps.map(({card, step, attempt}) => {
-            const label = reason === "concept" ? mathHtml(BY_ID[card].formula.name) : escapeAttr(reason === "starting" ? attempt : step);
+            const label = reason === "concept" ? mathHtml(BY_ID[card].formula.name) : plainMath(reason === "starting" ? attempt : step);
             return `<label><input type="checkbox" data-skill="${card}"> ${label}</label>`;
           }).join("");
           return `<fieldset data-follow-reason="${reason}"><legend>${FOLLOW_UP_PROMPTS[reason]}</legend>${options}</fieldset>`;
@@ -848,7 +849,7 @@ window.AppPracticePage = function (app) {
     const note = ruling || practiceGradingNote(p.slug);
     const alone = !p.solUrl && !ruling;   // no official solution for the note to stand beside
     return `<div class="practice-explanation"><h4>Solution and topics</h4>
-      ${alone && note ? `<p class="prob-note">${escapeAttr(note)}</p>` : ''}
+      ${alone && note ? `<p class="prob-note">${plainMath(note)}</p>` : ''}
       ${app.chainInnerHtml(p, solutionLinksHtml(p, showSource && !p.solAops), {includeStudy:false, gradingNote:note})}
       ${alone && !note && practiceSessions.exactKey(p.slug) && p.url ? '<p class="prob-note">We worked out and checked this answer ourselves, from the official paper.</p>' : ''}</div>`;
   }
@@ -936,7 +937,7 @@ window.AppPracticePage = function (app) {
   // The tasks of a recommendation that names one or more problems. With several, each task says which problem it is for.
   function studyTasksHtml(examples) {
     return examples.filter(([, task]) => task).map(([ref, task]) =>
-      (examples.length > 1 ? "For " + escapeAttr(refShort(ref)) + ": " : "") + escapeAttr(task));
+      (examples.length > 1 ? "For " + escapeAttr(refShort(ref)) + ": " : "") + plainMath(task));
   }
   function resultStudyNotes(history, source, setId, outcomes, reviewUrl) {
     const relevantHistory = history.filter(event => event.source === source);
@@ -1198,12 +1199,12 @@ window.AppPracticePage = function (app) {
           : p ? `<div class="practice-set-st" data-slug="${p.slug}"><div class="prob-statement">Loading statement…</div></div>` : '<p>This problem is no longer available in the current database.</p>'}
         ${finished ? `</section><section class="sh-section practice-review detail"><h3>${voidNote ? "Voided" : "Your answer"}</h3>
           ${voidNote ? '' : typedAnswer ? (set.answers[slug] ? `<p class="practice-submitted">${paper ? escapeAttr(set.answers[slug]) : exactAnswerHtml(set.answers[slug], exact)}</p>` : '') : practiceAnswerChoices(set, slug, true)}
-          <p class="practice-result">${voidNote ? escapeAttr(voidNote) : outcome}${correct && (outcome === 'Incorrect' || (mock && outcome === 'Unanswered')) ? ' · Correct answer: ' + correct : ''}</p>
+          <p class="practice-result">${voidNote ? plainMath(voidNote) : outcome}${correct && (outcome === 'Incorrect' || (mock && outcome === 'Unanswered')) ? ' · Correct answer: ' + correct : ''}</p>
           ${mistakeReviewHtml(p && activity.canMarkMistake(reviewOutcome), {fromPractice:true, practiceSet:set})}
           ${practiceExplanationHtml(p, !paper || !!inlinePaper)}
           ${paper && set.answers[slug] ? `<div class="practice-self"><div class="rand-btns" role="group" aria-label="Check your answer"><button type="button" data-self="Correct" aria-pressed="${set.self?.[slug] === 'Correct'}">I was right</button><button type="button" data-self="Incorrect" aria-pressed="${set.self?.[slug] === 'Incorrect'}">I was wrong</button></div></div>` : ''}
           ${p && !voidNote ? nextStepsHtml(p) : ""}`
-          : voidNote ? `<p class="prob-note">Voided · ${escapeAttr(voidNote)}</p>`
+          : voidNote ? `<p class="prob-note">Voided · ${plainMath(voidNote)}</p>`
           : p ? `<div class="practice-answer"><h4>Your answer</h4>${typedAnswer ? `<label for="practice-answer">${paper ? 'Your answer, as the paper asks for it' : exactLabel}</label><input id="practice-answer" type="text" maxlength="${paper ? '60' : '120'}" autocomplete="off" aria-describedby="practice-answer-error" value="${escapeAttr(set.answers[slug] || '')}">${practiceMathKeysHtml()}` : practiceAnswerChoices(set, slug, false)}<button type="button" class="practice-answer-clear" id="clear-practice-answer"${set.answers[slug] ? '' : ' disabled'}>Clear answer</button><label class="practice-mark"><input type="checkbox" id="practice-mark" ${set.marks[slug] ? 'checked' : ''}> Mark for review</label></div>` : ''}
         <div class="practice-problem-nav"><button type="button" class="hp-btn hp-btn-soft" data-practice-index="${set.current - 1}" ${canNavigate(set.current - 1) ? '' : 'disabled'}>Previous</button><button type="button" class="hp-btn hp-btn-soft" data-practice-index="${set.current + 1}" ${canNavigate(set.current + 1) ? '' : 'disabled'}>Next</button></div>
       </section></div>`;

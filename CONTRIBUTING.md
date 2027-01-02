@@ -39,11 +39,12 @@ Claude and Codex both work on the repository. Who is doing what is recorded only
 | a script or stylesheet | its `?v=` in `index.html`, the same number in the lab pages and, for `css/styles.css`, in `reference/index.html` | tool |
 | a chapter, its figures or `section-links.json` | `textbook-summary.js`, `lesson-index.js`, `lesson-links.js`; a new file also needs its line in the `on-demand-scripts` template of `index.html` | tool; the template line by hand |
 | `problem-db.js`, ratings, twins or papers | the problem catalog and its solution files, versioned by their content | tool |
-| answer keys, grading notes or follow-ups | their `?v=`, and the problem catalog, since a grading note comes with the solution | tool |
+| answer keys or grading notes | their `?v=`, and the problem catalog, since a grading note comes with the solution | tool |
+| follow-ups (`review-guidance.js`) | the yearly files in `reviews/`, versioned by their content | tool |
 | a statement file | `STATEMENTS_V` in `js/contest-pages.js` and `problem-text-index.js` | the version by hand (`fetch-live-statements.py` raises it itself, and says so if it can't); the index by the tool |
 | a card's text or keywords | the search index, once at the end of a step (CONVENTIONS) | by hand |
 
-A file marked `data-optional` in the template may fail to load without stopping its page.
+The follow-ups are read only by the tools. The app loads `js/data/problems/reviews/<year>.js`, one file per contest year, for the problems it shows. If such a file is slow or missing, the review opens without its key idea and questions, and they join when the file arrives (`reviewRequirements` in `js/asset-loader.js`).
 
 ## Writing or editing a card
 
