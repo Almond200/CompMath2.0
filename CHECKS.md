@@ -25,7 +25,7 @@ python3 tools/check-labels.py          # 7 font-related far-move findings are kn
 node tools/curriculum/build-summary.cjs --check   # the app's list of textbook sections matches the chapters
 python3 tools/build-topic-tree.py --check   # topic-tree.js matches TOPIC-TREE.md
 python3 tools/hmmt-results.py --check    # HMMT ratings match the official solve counts (also in gates.sh)
-python3 tools/pumac-results.py --check   # the same for PUMaC Division A, 2016 to 2018 (also in gates.sh)
+python3 tools/pumac-results.py --check   # the same for PUMaC, 2015 to 2025 (also in gates.sh)
 node tools/check-topic-tree.js              # tree, card homes, problem tree tags (CONVENTIONS §15)
 node tests/practice-sessions.cjs
 node tests/practice-topics.cjs        # tree-only pools, ancestry, eligibility and search (also in gates.sh)
