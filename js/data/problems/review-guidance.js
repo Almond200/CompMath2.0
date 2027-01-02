@@ -327099,7 +327099,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-junior-1": {
     "practiceCard": "prism-pyramid-volumes",
-    "insight": "By which factor does the base area change?",
+    "insight": "The base area shrinks by the square of 0.8, and the height must grow by the reciprocal factor.",
     "check": "0.64 · 1.5625 = 1.",
     "diagnostic": {
       "question": "Which step in finding the factor for the base area needs practice?",
@@ -327130,7 +327130,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-junior-3": {
     "practiceCard": "resultant-discriminant",
-    "insight": "What are a, b and c in this equation?",
+    "insight": "Two distinct real roots mean a positive discriminant, and here b = −p and c = −q.",
     "check": "p = 0, q = 1: x² = 1 has two roots, and 0 > −4.",
     "diagnostic": {
       "question": "Which step in using the right signs in the discriminant needs practice?",
@@ -327156,7 +327156,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-junior-4": {
     "practiceCard": "pigeonhole",
-    "insight": "What is the worst case?",
+    "insight": "In the worst case every month has exactly two birthdays, and one more person makes a third.",
     "check": "12 · 2 = 24.",
     "diagnostic": {
       "question": "Which step in finding the worst case needs practice?",
@@ -327182,7 +327182,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-junior-5": {
     "practiceCard": "exponent-laws",
-    "insight": "Which powers are squares and cubes at once?",
+    "insight": "Numbers that are both squares and cubes are the sixth powers, so the next one after 2⁶ is 3⁶.",
     "check": "729 = 27² = 9³.",
     "diagnostic": {
       "question": "Which step in finding the sixth powers needs practice?",
@@ -327212,7 +327212,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-junior-8": {
     "practiceCard": "squeeze-between-squares",
-    "insight": "In which year was he born, written with N?",
+    "insight": "He was born in the year N² − N, so test the values of N near 45.",
     "check": "1980 + 45 = 2025 = 45².",
     "diagnostic": {
       "question": "Which step in writing the year of birth with N needs practice?",
@@ -327356,7 +327356,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-junior-18": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "Add the two classes. Who is counted twice?",
+    "insight": "Adding the two classes counts the students in both twice, and removing the 47 others leaves twice their number.",
     "check": "20 + 27 = 47, 20 + 65 = 85, 27 + 65 = 92.",
     "diagnostic": {
       "question": "Which step in finding the number of students in both classes needs practice?",
@@ -327476,7 +327476,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-junior-32": {
     "practiceCard": "base-conversion",
-    "insight": "Which powers of 2 are near 2009?",
+    "insight": "2009 lies between 2¹⁰ and 2¹¹, so its first binary digit stands at the place of 2¹⁰.",
     "check": "2009 = 11111011001 in base 2.",
     "diagnostic": {
       "question": "Which step in counting the place 2⁰, too needs practice?",
@@ -327502,7 +327502,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-junior-34": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "When is x + 4 a factor?",
+    "insight": "x − r is a factor exactly when the polynomial is 0 at x = r, so test the value for each choice.",
     "check": "(x + 4)(x² − 6x + 15) = x³ − 2x² − 9x + 60.",
     "diagnostic": {
       "question": "Which step in testing with the right sign needs practice?",
@@ -327528,7 +327528,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-junior-35": {
     "practiceCard": "conditional-probability",
-    "insight": "Which color does the leather bag always receive?",
+    "insight": "The leather bag always receives a red marble, so only the color it gives away matters.",
     "check": "1/4 + 1/3 = 7/12.",
     "diagnostic": {
       "question": "Which step in following the exchange needs practice?",
@@ -327588,7 +327588,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-senior-5": {
     "practiceCard": "exponent-laws",
-    "insight": "Which powers are squares and cubes at once?",
+    "insight": "Numbers that are both squares and cubes are the sixth powers, so count the sixth powers below the limit.",
     "check": "1, 64, 729, 4096, 15 625, 46 656.",
     "diagnostic": {
       "question": "Which step in finding the sixth powers needs practice?",
@@ -327640,7 +327640,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-senior-12": {
     "practiceCard": "binomial-theorem",
-    "insight": "From how many brackets do we take y?",
+    "insight": "Each x^4y⁵ term comes from choosing the 5 brackets out of 9 that give y.",
     "check": "3024/24 = 126.",
     "diagnostic": {
       "question": "Which step in finding the right binomial coefficient needs practice?",
@@ -327666,7 +327666,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-senior-17": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "Which value of x makes x + 1 zero?",
+    "insight": "The remainder on division by x + 1 is the value of the polynomial at x = −1.",
     "check": "13 · 1 − 6 · (−1) + 12 · (−1) − 3 · (−1) − 5 = 5.",
     "diagnostic": {
       "question": "Which step in working with the signs for x = −1 needs practice?",
@@ -327692,7 +327692,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-senior-18": {
     "practiceCard": "matrix-inverse",
-    "insight": "When does a matrix have no inverse?",
+    "insight": "A matrix has no inverse exactly when its determinant is 0, and here that is a quadratic equation in x.",
     "check": "x = 2: 4 + 20 − 24 = 0.",
     "diagnostic": {
       "question": "Which step in calculating the determinant needs practice?",
@@ -327787,7 +327787,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-utah-state-math-contest-senior-28": {
     "practiceCard": "independent-events",
-    "insight": "What happens if both miss once?",
+    "insight": "If both miss, the competition begins again, so Lara's chances form a geometric series.",
     "check": "Mara wins with 0.4/0.64 = 5/8, and 5/8 + 3/8 = 1.",
     "diagnostic": {
       "question": "Which step in seeing that everything begins again needs practice?",
@@ -328026,7 +328026,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-junior-11": {
     "practiceCard": "only-even-prime",
-    "insight": "Can C and D both be odd?",
+    "insight": "C and D cannot both be odd, so D = 2, and then C − 2, C and C + 2 must all be prime.",
     "check": "5 + 2 = 7 and 5 − 2 = 3.",
     "diagnostic": {
       "question": "Which step in using odd and even needs practice?",
@@ -328060,7 +328060,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-junior-14": {
     "practiceCard": "casework-method",
-    "insight": "Which kinds of triangles do three corners form?",
+    "insight": "Three corners of a cube form only three kinds of triangles, and each kind belongs to one kind of plane.",
     "check": "56 triangles: 6 · 4 + 6 · 4 + 8 · 1 = 56.",
     "diagnostic": {
       "question": "Which step in finding all kinds of planes needs practice?",
@@ -328119,7 +328119,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-junior-16": {
     "practiceCard": "work-rates",
-    "insight": "Which part of the oil do both use in one year?",
+    "insight": "Work with the part of the oil used in one year: China's part is the common part minus that of the United States.",
     "check": "1/35 + 1/14 = 2/70 + 5/70 = 1/10.",
     "diagnostic": {
       "question": "Which step in working with the part for one year needs practice?",
@@ -328149,7 +328149,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-junior-22": {
     "practiceCard": "multiset-permutations",
-    "insight": "Which letter appears more than once?",
+    "insight": "The letter U appears three times, so divide the orders of seven letters by 3!.",
     "check": "5040/6 = 840.",
     "diagnostic": {
       "question": "Which step in dividing for the equal letters needs practice?",
@@ -328175,7 +328175,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-junior-30": {
     "practiceCard": "scoring-rules",
-    "insight": "How many problems are there?",
+    "insight": "There are 40 problems, so each number of correct answers gives a range of scores, and only the top ranges leave gaps.",
     "check": "189, 193, 194, 197, 198, 199.",
     "diagnostic": {
       "question": "Which step in finding the range of scores for each number of correct answers needs practice?",
@@ -328204,7 +328204,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2010-utah-state-math-contest-junior-32": {
-    "insight": "From which totals can you reach 13 with the last roll?",
+    "insight": "13 can be reached with the last roll from every total from 7 to 12, and larger totals from fewer.",
     "check": "The probabilities are about 28%, 24%, 19%, 15%, 10% and 5%.",
     "diagnostic": {
       "question": "Which step in comparing the totals before the last roll needs practice?",
@@ -328294,7 +328294,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-junior-35": {
     "practiceCard": "binomial-theorem",
-    "insight": "Which power of x comes from k factors 3/x²?",
+    "insight": "Taking 3/x² from k brackets gives the power 15 − 5k, which is 0 only for k = 3.",
     "check": "x⁶ · 27/x⁶ = 27.",
     "diagnostic": {
       "question": "Which step in finding how often each part is taken needs practice?",
@@ -328324,7 +328324,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-senior-8": {
     "practiceCard": "vector-dot-product",
-    "insight": "What is true for the sides PQ and PS?",
+    "insight": "PQ and PS are perpendicular, so the products of their steps add up to 0, and this gives y.",
     "check": "The slopes 1/2 and −2 have the product −1.",
     "diagnostic": {
       "question": "Which step in using the right angle at P needs practice?",
@@ -328424,7 +328424,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-senior-17": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "How long is a trail that rises 6 m for each 100 m?",
+    "insight": "The length of a trail is its rise divided by its grade, so compare 270/0.06 with 270/0.04.",
     "check": "6% of 4500 is 270, and 4% of 6750 is 270.",
     "diagnostic": {
       "question": "Which step in dividing the rise by the grade needs practice?",
@@ -328483,7 +328483,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-senior-20": {
     "practiceCard": "circumradius-area",
-    "insight": "Which height is easy to find?",
+    "insight": "The height to the side 2 halves it, which gives the area, and K = abc/(4R) then gives the radius.",
     "check": "R is about 2.07, and the longest side 4 is shorter than the diameter.",
     "diagnostic": {
       "question": "Which step in connecting the sides with the radius needs practice?",
@@ -328539,7 +328539,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-senior-25": {
     "practiceCard": "modular-basics",
-    "insight": "How do the five sold bundles compare with the first customer's books?",
+    "insight": "The customers together buy three times what the first one buys, so the sold books are a multiple of 3.",
     "check": "33 + 66 + 20 = 119.",
     "diagnostic": {
       "question": "Which step in working with remainders modulo 3 needs practice?",
@@ -328600,7 +328600,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-senior-32": {
     "practiceCard": "bayes-theorem",
-    "insight": "Which three contents are possible, and how likely are they?",
+    "insight": "One gem of each kind is twice as likely as two rubies, and each case is weighted by its chance of an emerald.",
     "check": "1/12 + 4/12 + 3/12 = 8/12.",
     "diagnostic": {
       "question": "Which step in giving each case its weight needs practice?",
@@ -328661,7 +328661,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-senior-36": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "Which of the five numbers really matter?",
+    "insight": "Multiples of 4 and 6 are already multiples of 2, so only 2, 3 and 5 matter, and the pattern repeats after 30.",
     "check": "1/2 · 2/3 · 4/5 = 4/15.",
     "diagnostic": {
       "question": "Which step in finding the block that repeats needs practice?",
@@ -328690,7 +328690,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2010-utah-state-math-contest-senior-37": {
-    "insight": "Where is the cosine equal to −1?",
+    "insight": "The minima are where cos 4x = −1, so at π/4 and then at every further π/2.",
     "check": "4 · 3.93 is about 15.7 = 5π.",
     "diagnostic": {
       "question": "Which step in finding the places with cos 4x = −1 needs practice?",
@@ -328749,7 +328749,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-senior-39": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "Which factors come from the two roots?",
+    "insight": "2 and −2 are roots, so f(x) has the factor x² − 4, and the point (0, 4) gives the rest.",
     "check": "(0 − 4) · (−1) = 4.",
     "diagnostic": {
       "question": "Which step in comparing the coefficients needs practice?",
@@ -328780,7 +328780,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-utah-state-math-contest-senior-40": {
     "practiceCard": "time-per-leg",
-    "insight": "What is the average speed on the mountain?",
+    "insight": "Up at 3 and down the same way at 6 makes an average of 4 miles per hour, the same speed as on the road.",
     "check": "Road 4 miles (1 hour) and mountain 10 miles (5/3 + 5/6 = 2.5 hours).",
     "diagnostic": {
       "question": "Which step in finding the average speed on the mountain needs practice?",
@@ -328899,7 +328899,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-utah-state-math-contest-junior-9": {
     "practiceCard": "transforming-equations",
-    "insight": "For which x is the right side defined?",
+    "insight": "The right side equals 4 where it is defined, but the only x that would fit, 12, is excluded.",
     "check": "For x = 12 the denominator is 144 − 144 = 0.",
     "diagnostic": {
       "question": "Which step in testing the solution in the denominator needs practice?",
@@ -329080,7 +329080,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-utah-state-math-contest-junior-24": {
     "practiceCard": "proportion-properties",
-    "insight": "What stays constant in each of the two kinds?",
+    "insight": "Directly proportional means a constant quotient y/x, and inversely proportional means a constant product xy.",
     "check": "(b): the points (4, 0) and (5, 2) have different quotients and products.",
     "diagnostic": {
       "question": "Which step in using both definitions needs practice?",
@@ -329110,7 +329110,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-utah-state-math-contest-junior-27": {
     "practiceCard": "bounding-diophantine",
-    "insight": "Which y leave a multiple of 3?",
+    "insight": "2011 and 16 both leave 1 on division by 3, so y must leave 1 as well.",
     "check": "y = 124: 2011 − 1984 = 27 = 3 · 9.",
     "diagnostic": {
       "question": "Which step in finding the possible values of y needs practice?",
@@ -329174,7 +329174,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-utah-state-math-contest-junior-31": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "How many students are left-handed or left-eyed?",
+    "insight": "35 students are left-handed or left-eyed, and adding the two groups counts those who are both twice.",
     "check": "45 + 20 + 11 + 4 = 80.",
     "diagnostic": {
       "question": "Which step in finding the students who are counted twice needs practice?",
@@ -329204,7 +329204,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-utah-state-math-contest-junior-33": {
     "practiceCard": "factor-pair-counting",
-    "insight": "Which two numbers with the product 36 have the sum b?",
+    "insight": "The middle term must split into two numbers with the product 36, and no common factor may be left over.",
     "check": "(2x + 3)(3x + 2) = 6x² + 13x + 6.",
     "diagnostic": {
       "question": "Which step in taking out the cases with a common factor needs practice?",
@@ -329389,7 +329389,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-utah-state-math-contest-senior-16": {
     "practiceCard": "log-rules",
-    "insight": "For which x are both logarithms defined?",
+    "insight": "Both logarithms exist only for x between 2 and 9, and there they combine into one logarithm of a product.",
     "check": "x = 4: 2 · 5 = 10. x = 5: 3 · 4 = 12 is too large.",
     "diagnostic": {
       "question": "Which step in keeping the conditions for the logarithms needs practice?",
@@ -329420,7 +329420,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-utah-state-math-contest-senior-20": {
     "practiceCard": "quadratic-formula",
-    "insight": "What is the product of two reciprocals?",
+    "insight": "Two reciprocals have the product 1, and (x + 3)(x − 3) contains x only as a square.",
     "check": "6.162 · 0.162 is about 1.",
     "diagnostic": {
       "question": "Which step in counting the negative solution needs practice?",
@@ -329508,7 +329508,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-utah-state-math-contest-senior-31": {
     "practiceCard": "ellipse-properties",
-    "insight": "How far does the ellipse reach from its center?",
+    "insight": "The ellipse reaches 2 to each side and 3 up and down from its center, so these are the distances to the axes.",
     "check": "h = 2, k = −3: the sum is −1.",
     "diagnostic": {
       "question": "Which step in finding the two half axes needs practice?",
@@ -329568,7 +329568,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-utah-state-math-contest-junior-4": {
     "practiceCard": "chicken-mcnugget",
-    "insight": "Which remainders on division by 5 do the sevens give?",
+    "insight": "The sevens give every remainder on division by 5, and from each of these scores on you can add fives.",
     "check": "24 = 2 · 7 + 2 · 5, 25 = 5 · 5, 26 = 3 · 7 + 5, 27 = 7 + 4 · 5.",
     "diagnostic": {
       "question": "Which step in sorting the scores by remainders needs practice?",
@@ -329598,7 +329598,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-utah-state-math-contest-junior-8": {
     "practiceCard": "multiset-permutations",
-    "insight": "Which digits appear more than once?",
+    "insight": "The digits 1, 3 and 5 appear twice each, so divide the 10! orders by 2 for each of them.",
     "check": "10!/8 = 453,600.",
     "diagnostic": {
       "question": "Which step in dividing for the equal digits needs practice?",
@@ -329624,7 +329624,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-utah-state-math-contest-junior-10": {
     "practiceCard": "permutations-combinations",
-    "insight": "How many sprinters can be first, second and third?",
+    "insight": "The three places are different, so multiply the choices for first, second and third.",
     "check": "12 · 11 = 132, 132 · 10 = 1320.",
     "diagnostic": {
       "question": "Which step in keeping the order of the three places needs practice?",
@@ -329675,7 +329675,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2012-utah-state-math-contest-junior-12": {
-    "insight": "Between which whole numbers do the two values lie?",
+    "insight": "Place both values between neighboring whole numbers: e/2 is just above 1, and 4π is between 12 and 13.",
     "check": "e/2 is about 1.36, and 4π is about 12.57.",
     "diagnostic": {
       "question": "Which step in counting from 2 to 12 needs practice?",
@@ -329704,7 +329704,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-utah-state-math-contest-junior-13": {
     "practiceCard": "permutations-combinations",
-    "insight": "How many pairs of teams are there?",
+    "insight": "Count the pairs of teams, and double the number because each pair plays twice.",
     "check": "12 · 11 = 132.",
     "diagnostic": {
       "question": "Which step in counting each pair twice needs practice?",
@@ -329754,7 +329754,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-utah-state-math-contest-junior-18": {
     "practiceCard": "bijection-method",
-    "insight": "What happens to the sum if you add or remove the element 1?",
+    "insight": "Adding or removing the element 1 changes the parity of the sum, so exactly half of all subsets have an even sum.",
     "check": "For {1, 2, 3}: ∅, {2}, {1, 3} and {1, 2, 3} are 4 of 8.",
     "diagnostic": {
       "question": "Which step in pairing even and odd sums needs practice?",
@@ -329898,7 +329898,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-utah-state-math-contest-junior-27": {
     "practiceCard": "binomial-theorem",
-    "insight": "From how many brackets do we take −2y?",
+    "insight": "−2y comes from three of the five brackets, and the sign and the factor 2 are cubed with it.",
     "check": "5 · 4 · 3/6 = 10.",
     "diagnostic": {
       "question": "Which step in raising −2 to the third power needs practice?",
@@ -329924,7 +329924,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-utah-state-math-contest-junior-28": {
     "practiceCard": "distance-midpoint",
-    "insight": "Which easy points have the sum 2?",
+    "insight": "(0, 0) and (1, 1) both have the distance sum 2, and only one of the equations contains both points.",
     "check": "(1, 1): 3 + 2 + 3 − 4 − 4 = 0.",
     "diagnostic": {
       "question": "Which step in getting rid of the two roots needs practice?",
@@ -329985,7 +329985,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-utah-state-math-contest-senior-1": {
     "practiceCard": "sum-of-divisors",
-    "insight": "Which numbers divide a power of 2?",
+    "insight": "The divisors of a power of 2 are the smaller powers of 2 and itself, so their sum is a doubling series.",
     "check": "For 2³: 1 + 2 + 4 + 8 = 15 = 2⁴ − 1.",
     "diagnostic": {
       "question": "Which step in adding the powers of 2 needs practice?",
@@ -330156,7 +330156,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-utah-state-math-contest-junior-2": {
     "practiceCard": "handshakes-diagonals",
-    "insight": "How many handshakes are there with n people?",
+    "insight": "Every pair of people shakes hands once, so n(n − 1)/2 = 66.",
     "check": "12 · 11/2 = 66.",
     "diagnostic": {
       "question": "Which step in counting each handshake once needs practice?",
@@ -330182,7 +330182,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-utah-state-math-contest-junior-4": {
     "practiceCard": "difference-of-squares",
-    "insight": "What is y − x in the pattern?",
+    "insight": "y² − x² = (y − x)(y + x) = 169, and in the pattern the first factor is always 1.",
     "check": "85² − 84² = 1 · 169.",
     "diagnostic": {
       "question": "Which step in writing 169 as a product needs practice?",
@@ -330211,7 +330211,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2013-utah-state-math-contest-junior-7": {
-    "insight": "What is the sign of the slope?",
+    "insight": "The slope is −b/a, which is negative because a and b have the same sign.",
     "check": "a = b = 1: x + y = 3. a = b = −1: x + y = −3.",
     "diagnostic": {
       "question": "Which step in finding the slope from a and b needs practice?",
@@ -330240,7 +330240,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-utah-state-math-contest-junior-9": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "Which is the highest power of each prime?",
+    "insight": "The least common multiple takes the highest power of each prime: 8, 9, 5 and 7.",
     "check": "2520 : 8 = 315, 2520 : 9 = 280, 2520 : 7 = 360.",
     "diagnostic": {
       "question": "Which step in taking the highest power of each prime needs practice?",
@@ -330267,7 +330267,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-utah-state-math-contest-junior-10": {
     "practiceCard": "infinite-nest",
-    "insight": "Where does the same root appear again?",
+    "insight": "Under the first root stands x plus the same infinite root again, and that is 2.",
     "check": "x is about 0.586, and √(0.586 + 1.414) = √2 is about 1.414.",
     "diagnostic": {
       "question": "Which step in seeing the whole root inside itself needs practice?",
@@ -330349,7 +330349,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-utah-state-math-contest-junior-18": {
     "practiceCard": "coins-and-prices",
-    "insight": "How many pennies can there be?",
+    "insight": "All other coins are worth multiples of 5 cents, so there can only be 3, 8 or 13 pennies.",
     "check": "8 + 40 + 20 + 25 = 93 and 13 + 10 + 20 + 50 = 93.",
     "diagnostic": {
       "question": "Which step in finding the number of pennies first needs practice?",
@@ -330442,7 +330442,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2013-utah-state-math-contest-junior-27": {
-    "insight": "In which circles does the shaded piece lie?",
+    "insight": "The shaded piece lies inside B and inside C but outside A, so it is an intersection of three sets.",
     "check": "The middle piece, where all three circles meet, is not shaded.",
     "diagnostic": {
       "question": "Which step in turning in and out into symbols needs practice?",
@@ -330470,7 +330470,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2013-utah-state-math-contest-junior-29": {
-    "insight": "How large can the smallest number be?",
+    "insight": "The largest fraction must be more than a third of 1/3, so the smallest number is less than 9.",
     "check": "9 + 5 + 1 = 15, and 15/45 = 1/3.",
     "diagnostic": {
       "question": "Which step in bounding the smallest number needs practice?",
@@ -330499,7 +330499,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-utah-state-math-contest-senior-13": {
     "practiceCard": "geometric-series",
-    "insight": "What is the first term?",
+    "insight": "The sum starts with n = 1, so the first term of the geometric series is −2/3 and not 1.",
     "check": "−0.667 + 0.444 − 0.296 + 0.198 is about −0.32, and the next terms go toward −0.4.",
     "diagnostic": {
       "question": "Which step in starting with n = 1 needs practice?",
@@ -330553,7 +330553,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-utah-state-math-contest-senior-26": {
     "practiceCard": "independent-events",
-    "insight": "Which question can be the right one?",
+    "insight": "The one right answer can be at any of the three questions, so multiply one such probability by 3.",
     "check": "27/64 + 27/64 + 9/64 + 1/64 = 1.",
     "diagnostic": {
       "question": "Which step in counting the three places needs practice?",
@@ -330578,7 +330578,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2013-utah-state-math-contest-senior-28": {
-    "insight": "In which part of the red phase must you arrive?",
+    "insight": "You wait more than 20 seconds exactly when you arrive in the first 30 of the 50 red seconds.",
     "check": "If you arrive after 30 seconds, you wait exactly 20.",
     "diagnostic": {
       "question": "Which step in finding the right part of the 50 seconds needs practice?",
@@ -330607,7 +330607,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-utah-state-math-contest-senior-29": {
     "practiceCard": "symmetry-probability",
-    "insight": "Which fish must be caught before Dan?",
+    "insight": "Dan survives exactly when he would be the last among himself and the T trout.",
     "check": "T = 1, K = 1: one fish is eaten, so Dan stays with 1/2.",
     "diagnostic": {
       "question": "Which step in comparing Dan only with the trout needs practice?",
@@ -330666,7 +330666,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2014-utah-state-math-contest-junior-2": {
-    "insight": "In which circles does the shaded piece lie?",
+    "insight": "The shaded piece lies inside B and inside C but outside A, so it is an intersection of three sets.",
     "check": "The middle piece, where all three circles meet, is not shaded.",
     "diagnostic": {
       "question": "Which step in turning in and out into symbols needs practice?",
@@ -330719,7 +330719,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-utah-state-math-contest-junior-4": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "Add the two groups. Who is counted twice?",
+    "insight": "Adding the two groups counts the mathematical-biologists twice, so the sum is too large by their number.",
     "check": "53 + 10 + 37 = 100.",
     "diagnostic": {
       "question": "Which step in finding who is counted twice needs practice?",
@@ -330745,7 +330745,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-utah-state-math-contest-junior-6": {
     "practiceCard": "euclidean-algorithm",
-    "insight": "What is the whole part of 7/5?",
+    "insight": "Split off the whole part and turn over the rest, again and again, until nothing is left.",
     "check": "2 + 1/2 = 5/2, 1 + 2/5 = 7/5, and 1/(7/5) = 5/7.",
     "diagnostic": {
       "question": "Which step in splitting off the whole part and turning over the rest needs practice?",
@@ -330806,7 +330806,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-utah-state-math-contest-junior-8": {
     "practiceCard": "infinite-nest",
-    "insight": "Where does the whole fraction appear again?",
+    "insight": "The whole fraction appears again below the first 1, so x = a + 1/x.",
     "check": "a = 1: x is about 1.618, and 1 + 1/1.618 is about 1.618.",
     "diagnostic": {
       "question": "Which step in seeing the whole fraction inside itself needs practice?",
@@ -330897,7 +330897,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-utah-state-math-contest-junior-25": {
     "practiceCard": "odd-even-functions",
-    "insight": "What is x − 4 for x = 1?",
+    "insight": "The equation contains only even powers of x − 4, so solutions lie in mirror pairs around 4.",
     "check": "7 − 4 = 3 and 1 − 4 = −3.",
     "diagnostic": {
       "question": "Which step in seeing that only even powers appear needs practice?",
@@ -330953,7 +330953,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-utah-state-math-contest-junior-29": {
     "practiceCard": "conditional-probability",
-    "insight": "What share of the laptops has a touch-screen?",
+    "insight": "Only the laptops with a touch-screen count, so divide by their share, 0.50.",
     "check": "0.40 of 0.50 is 4 of 5.",
     "diagnostic": {
       "question": "Which step in dividing by the share with a touch-screen needs practice?",
@@ -331039,7 +331039,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-utah-state-math-contest-senior-27": {
     "practiceCard": "modular-inverse",
-    "insight": "Which product with 2 leaves the remainder 1?",
+    "insight": "A unit needs a partner with which its product leaves 1 on division by 5, so look for one for each number.",
     "check": "6 = 5 + 1 and 16 = 15 + 1.",
     "diagnostic": {
       "question": "Which step in finding a partner for each number needs practice?",
@@ -331091,7 +331091,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-junior-5": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "What are the two sides of the shaded rectangle?",
+    "insight": "One side of the region is the edge AE, and the other is the diagonal of a face with the edges 5 and 4.",
     "check": "3√41 is about 19.2, more than 3 · 5 = 15.",
     "diagnostic": {
       "question": "Which step in finding the slanted side needs practice?",
@@ -331121,7 +331121,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-junior-9": {
     "practiceCard": "reading-graphs",
-    "insight": "What does the height of the graph at t = 5 tell you?",
+    "insight": "The graph shows the distance so far, so its height at t = 5 is already the answer.",
     "check": "A flat part of the graph means that the car stands still.",
     "diagnostic": {
       "question": "Which step in reading a cumulative graph needs practice?",
@@ -331174,7 +331174,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-junior-11": {
     "practiceCard": "binomial-probability",
-    "insight": "What happens to the results if heads and tails change places?",
+    "insight": "Exchanging heads and tails pairs the results, so more heads is as likely as more tails once the ties are removed.",
     "check": "93 + 70 + 93 = 256.",
     "diagnostic": {
       "question": "Which step in using the symmetry of heads and tails needs practice?",
@@ -331205,7 +331205,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-junior-12": {
     "practiceCard": "cross-section-method",
-    "insight": "How many sides can lie on one face?",
+    "insight": "Each side of the polygon lies on its own face, so there are at most six sides.",
     "check": "The six midpoints have equal distances to the center of the cube.",
     "diagnostic": {
       "question": "Which step in connecting the sides with the faces needs practice?",
@@ -331292,7 +331292,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-junior-17": {
     "practiceCard": "completing-the-square",
-    "insight": "Which factor removes the roots in the numerator?",
+    "insight": "Multiplying top and bottom by the sum of the two roots turns the numerator into 4.",
     "check": "x = 0: 2/4 = 1/2 and 1/(2 + 0) = 1/2.",
     "diagnostic": {
       "question": "Which step in multiplying by the sum of the roots needs practice?",
@@ -331351,7 +331351,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-junior-23": {
     "practiceCard": "factor-pair-counting",
-    "insight": "Which pairs of integers have the product 25?",
+    "insight": "Both brackets are integers with the product 25, so go through its factor pairs, negative ones included.",
     "check": "(−5) · (−5) = 25 with m = n = 1.",
     "diagnostic": {
       "question": "Which step in including the negative factors needs practice?",
@@ -331412,7 +331412,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-junior-27": {
     "practiceCard": "am-gm",
-    "insight": "What is the sum of the three pair sums?",
+    "insight": "The three pair sums always add up to 39, and a product with a fixed sum is largest for equal numbers.",
     "check": "13 · 13 = 169, 169 · 13 = 2197.",
     "diagnostic": {
       "question": "Which step in making the three sums equal needs practice?",
@@ -331442,7 +331442,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-junior-29": {
     "practiceCard": "permutations-combinations",
-    "insight": "Which kind can Amanda and Andrea get?",
+    "insight": "Amanda and Andrea take one of the two pairs, and then Braden or Bethany must get the oatmeal cookie.",
     "check": "S S, then O P P or P O P; the same with S and P exchanged.",
     "diagnostic": {
       "question": "Which step in finding who gets the oatmeal cookie needs practice?",
@@ -331502,7 +331502,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-junior-31": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "Which exponents are possible in a cube?",
+    "insight": "In a cube every exponent is a multiple of 3, so n needs at least two factors 2 and one factor 3.",
     "check": "12³ = 1728 = 108 · 16 = 72 · 24.",
     "diagnostic": {
       "question": "Which step in rounding the exponents up to multiples of 3 needs practice?",
@@ -331532,7 +331532,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-junior-37": {
     "practiceCard": "casework-method",
-    "insight": "How many choices are there for each digit?",
+    "insight": "Multiply the choices for each digit: the first is not 0, the last is odd, and none is 6.",
     "check": "8 · 81 · 5 = 3240.",
     "diagnostic": {
       "question": "Which step in treating the first and the last digit separately needs practice?",
@@ -331562,7 +331562,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-senior-2": {
     "practiceCard": "geometric-series",
-    "insight": "What is the ratio of neighboring terms?",
+    "insight": "Each term is −1/4 times the one before, so this is an infinite geometric series.",
     "check": "1 − 0.25 + 0.0625 − 0.0156 is about 0.797.",
     "diagnostic": {
       "question": "Which step in using the negative ratio needs practice?",
@@ -331618,7 +331618,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-senior-5": {
     "practiceCard": "independent-events",
-    "insight": "What is the probability that it stays dry?",
+    "insight": "Rain at some point is the opposite of two dry hours, and the dry hours multiply.",
     "check": "0.64 + 0.16 + 0.16 + 0.04 = 1.",
     "diagnostic": {
       "question": "Which step in working with the dry case needs practice?",
@@ -331649,7 +331649,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-senior-6": {
     "practiceCard": "conjugate-root-theorems",
-    "insight": "Which zero is missing?",
+    "insight": "With real coefficients 4 + i is a zero too, and the sum of the zeros gives the coefficient of x³.",
     "check": "The product (x − 1)(x − 2)(x² − 8x + 17) starts with x⁴ − 11x³.",
     "diagnostic": {
       "question": "Which step in finding the fourth zero needs practice?",
@@ -331680,7 +331680,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-senior-7": {
     "practiceCard": "angle-addition",
-    "insight": "What is the tangent of the sum?",
+    "insight": "The tangent of the sum is −1, and both angles are between 45° and 90°, which leaves only one angle.",
     "check": "63.4° + 71.6° = 135°.",
     "diagnostic": {
       "question": "Which step in finding the right angle with the tangent −1 needs practice?",
@@ -331711,7 +331711,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-senior-13": {
     "practiceCard": "functional-substitution",
-    "insight": "Which number has the square 256?",
+    "insight": "Squaring leads from 2 to 4, to 16 and to 256, so use the rule three times.",
     "check": "2, 4, 16, 256: each is the square of the one before.",
     "diagnostic": {
       "question": "Which step in going from 2 to 256 by squaring needs practice?",
@@ -331737,7 +331737,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-utah-state-math-contest-senior-27": {
     "practiceCard": "expected-value",
-    "insight": "Which results are there, and how likely is each?",
+    "insight": "List the three results with their probabilities, and add up gain times probability.",
     "check": "In 4 games: −1 − 1 + 0 + 5 = 3, and 3/4 = 0.75.",
     "diagnostic": {
       "question": "Which step in finding the gain after the cost of 1 dollar needs practice?",
@@ -331797,7 +331797,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-utah-state-math-contest-junior-4": {
     "practiceCard": "substitute-repeated-block",
-    "insight": "Which expression appears twice?",
+    "insight": "x² appears twice, so the equation is quadratic in x², and only a positive value gives real x.",
     "check": "x² = 5: 25 + 10 − 35 = 0.",
     "diagnostic": {
       "question": "Which step in leaving out t = −7 needs practice?",
@@ -331917,7 +331917,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-utah-state-math-contest-junior-11": {
     "practiceCard": "number-of-divisors",
-    "insight": "Which exponents of 3 are possible in a factor?",
+    "insight": "Only the exponent of 3 matters; it runs from 0 to 5, each equally often, and must be at least 2.",
     "check": "6 · 7 · 7 = 294 factors, and 4 · 7 · 7 = 196 are multiples of 9.",
     "diagnostic": {
       "question": "Which step in looking only at the exponent of 3 needs practice?",
@@ -331973,7 +331973,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-utah-state-math-contest-junior-18": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "Which numbers are multiples of both?",
+    "insight": "Multiples of both 20 and 22 are the multiples of 220, so subtract them from the multiples of 20.",
     "check": "45 · 220 = 9900 and 46 · 220 = 10,120.",
     "diagnostic": {
       "question": "Which step in using the least common multiple needs practice?",
@@ -332064,7 +332064,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-utah-state-math-contest-junior-22": {
     "practiceCard": "exponent-laws",
-    "insight": "Which power removes both roots?",
+    "insight": "The sixth power removes both roots and keeps the order, and then the terms with ε² decide.",
     "check": "With ε = 0.1: x is about 1.0954, y about 1.0914, z = 1.1.",
     "diagnostic": {
       "question": "Which step in comparing the terms with ε² needs practice?",
@@ -332125,7 +332125,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-utah-state-math-contest-junior-31": {
     "practiceCard": "binomial-probability",
-    "insight": "How many orders have 3 wins and 2 losses?",
+    "insight": "Every order of 3 wins and 2 losses has the same probability, and there are 10 such orders.",
     "check": "P = 1/2: 10/32.",
     "diagnostic": {
       "question": "Which step in counting the orders needs practice?",
@@ -332151,7 +332151,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-utah-state-math-contest-junior-34": {
     "practiceCard": "resultant-discriminant",
-    "insight": "When does a quadratic have only one solution?",
+    "insight": "Only one solution means discriminant 0, so the quadratic is a perfect square.",
     "check": "d = −12, x = 2/3: 4 − 8 + 4 = 0.",
     "diagnostic": {
       "question": "Which step in using both signs of d needs practice?",
@@ -332247,7 +332247,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-utah-state-math-contest-junior-40": {
     "practiceCard": "trig-area",
-    "insight": "Which angle do both triangles have?",
+    "insight": "Both triangles have the same angle at C, so the areas compare like the products of the sides at C.",
     "check": "84/15 = 28/5 and 7 · 28/5 = 196/5.",
     "diagnostic": {
       "question": "Which step in comparing the products of the sides at C needs practice?",
@@ -332278,7 +332278,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-utah-state-math-contest-senior-26": {
     "practiceCard": "infinite-nest",
-    "insight": "What does one more step do to the limit?",
+    "insight": "One more step does not change the limit, so L = √(L + 1).",
     "check": "√(1 + √3) is about 1.653, and (1 + √5)/2 is about 1.618.",
     "diagnostic": {
       "question": "Which step in writing an equation for the limit needs practice?",
@@ -332375,7 +332375,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-junior-5": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "At which vertex can the right angle be?",
+    "insight": "The right angle can be at each of the three vertices, so check them one by one.",
     "check": "C is 12 above AB, and AB is only 5 long, so the angle at C is small.",
     "diagnostic": {
       "question": "Which step in checking all three vertices needs practice?",
@@ -332406,7 +332406,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-junior-8": {
     "practiceCard": "permutations-combinations",
-    "insight": "How many circles are in each row?",
+    "insight": "Six circles in six rows means one in each row, and each takes a column that is still free.",
     "check": "6 · 5 · 4 · 3 · 2 · 1 = 720.",
     "diagnostic": {
       "question": "Which step in going row by row needs practice?",
@@ -332585,7 +332585,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-junior-20": {
     "practiceCard": "binomial-probability",
-    "insight": "Which two of the four times are hits?",
+    "insight": "The two hits can be any two of the four times, and each choice has the same probability.",
     "check": "1/25 · 16/25 = 16/625.",
     "diagnostic": {
       "question": "Which step in counting the orders of the hits needs practice?",
@@ -332637,7 +332637,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-junior-25": {
     "practiceCard": "euclidean-algorithm",
-    "insight": "How often does the smaller number fit into the larger one?",
+    "insight": "Taking a multiple of the smaller number away from the larger one leaves just 15, and the gcd stays the same.",
     "check": "20000 · 123432123432100 = 2468642468642000000.",
     "diagnostic": {
       "question": "Which step in finding the small remainder 15 needs practice?",
@@ -332667,7 +332667,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-junior-26": {
     "practiceCard": "vietas-quadratic",
-    "insight": "For which x is f(x + 3) equal to 0?",
+    "insight": "f(x + 3) is 0 for x = 0 and x = −4, so the zeros of f are 3 larger.",
     "check": "f(x) = (x − 3)² + 4(x − 3) = x² − 2x − 3, with the sum 2.",
     "diagnostic": {
       "question": "Which step in shifting the zeros in the right direction needs practice?",
@@ -332697,7 +332697,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-junior-28": {
     "practiceCard": "squares-mod-small",
-    "insight": "Which remainder does the right side leave on division by 3?",
+    "insight": "On division by 3 the right side always leaves 1, and the left side always leaves 0.",
     "check": "x = 1: 1 · 3 · 5 = 15. y = 1: 3 + 9 + 1 = 13.",
     "diagnostic": {
       "question": "Which step in choosing the divisor 3 needs practice?",
@@ -332727,7 +332727,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-junior-33": {
     "practiceCard": "casework-method",
-    "insight": "What does the red turtleneck tell you about her taste?",
+    "insight": "She wears a sweater with exactly one thing right, so the sweater opposite in both color and type works too.",
     "check": "In both cases exactly one thing about the green V-neck is right.",
     "diagnostic": {
       "question": "Which step in going through the two cases needs practice?",
@@ -332787,7 +332787,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-junior-36": {
     "practiceCard": "periodic-sequences",
-    "insight": "What do you get if you use the rule twice?",
+    "insight": "Using the rule twice shows that f repeats after 4, and then oddness brings the argument between 0 and 1.",
     "check": "36 − 20 · 1.732 is about 1.36, and 2 · 0.68 = 1.36.",
     "diagnostic": {
       "question": "Which step in moving the number into the interval from 0 to 1 needs practice?",
@@ -332909,7 +332909,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-senior-6": {
     "practiceCard": "binomial-theorem",
-    "insight": "From how many brackets do we take 2x?",
+    "insight": "2x comes from two of the 30 brackets, and its factor 2 is squared with it.",
     "check": "30 · 29/2 = 435.",
     "diagnostic": {
       "question": "Which step in including the factor 2² needs practice?",
@@ -332997,7 +332997,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-senior-14": {
     "practiceCard": "base-conversion",
-    "insight": "Which places are needed for the tens digit?",
+    "insight": "The places after the point are worth less than 1, so only the whole part decides the tens digit.",
     "check": "6 · 343 = 2058, 2058 + 17 = 2075.",
     "diagnostic": {
       "question": "Which step in using the powers of 7 needs practice?",
@@ -333027,7 +333027,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-senior-15": {
     "practiceCard": "subtract-equal-remainders",
-    "insight": "What do equal remainders say about the differences?",
+    "insight": "Numbers with equal remainders have differences that are multiples of n, so take the gcd of the differences.",
     "check": "13511 = 137 · 98 + 85, and 13903 = 141 · 98 + 85.",
     "diagnostic": {
       "question": "Which step in working with the differences needs practice?",
@@ -333058,7 +333058,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-senior-16": {
     "practiceCard": "grid-paths",
-    "insight": "How many blocks does each way have?",
+    "insight": "Every way has 10 blocks, and it is fixed by which 3 of them go north.",
     "check": "10 · 9 · 8 = 720, and 720/6 = 120.",
     "diagnostic": {
       "question": "Which step in seeing each way as an order of blocks needs practice?",
@@ -333084,7 +333084,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-senior-17": {
     "practiceCard": "number-of-divisors",
-    "insight": "Which numbers have exactly 4 divisors?",
+    "insight": "Exactly 4 divisors means a product of two different primes or the cube of a prime, so compare the largest of each kind.",
     "check": "31, 62 and 93 are at most 100.",
     "diagnostic": {
       "question": "Which step in including the cubes of primes needs practice?",
@@ -333115,7 +333115,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-senior-19": {
     "practiceCard": "binomial-probability",
-    "insight": "How many dividers does the token meet?",
+    "insight": "The token meets five dividers, and the prize needs exactly three turns to the right, in any order.",
     "check": "1 + 5 + 10 + 10 + 5 + 1 = 32.",
     "diagnostic": {
       "question": "Which step in counting the ways to the prize needs practice?",
@@ -333145,7 +333145,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-senior-22": {
     "practiceCard": "crt",
-    "insight": "Which numbers have both properties?",
+    "insight": "Numbers with both properties are counted in both groups but don't belong at all, so subtract them twice.",
     "check": "1024 = 7 · 146 + 2 = 5 · 204 + 4.",
     "diagnostic": {
       "question": "Which step in subtracting the common numbers twice needs practice?",
@@ -333210,7 +333210,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-senior-30": {
     "practiceCard": "tangent-lines-from-point",
-    "insight": "Which line touches y = x² at x = t?",
+    "insight": "The line y = 2tx − t² touches y = x² at x = t, so choose t so that it meets the other parabola only once.",
     "check": "x² − x + 1/4 = (x − 1/2)².",
     "diagnostic": {
       "question": "Which step in writing touching as one solution needs practice?",
@@ -333245,7 +333245,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-utah-state-math-contest-senior-31": {
     "practiceCard": "euclidean-algorithm",
-    "insight": "What is the whole part of 113/50?",
+    "insight": "Split off the whole part and turn over the rest, again and again; this is the same as repeated division.",
     "check": "5 + 1/2 = 11/2, 1 + 2/11 = 13/11, 3 + 11/13 = 50/13, 2 + 13/50 = 113/50.",
     "diagnostic": {
       "question": "Which step in repeating the division with the remainder needs practice?",
@@ -333366,7 +333366,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-junior-2": {
     "practiceCard": "permutations-combinations",
-    "insight": "How many orders have the two novels side by side?",
+    "insight": "Count the orders with the two novels side by side as one block, and subtract them from all orders.",
     "check": "With gaps: 2 other novels in 2 ways, 3 gaps for 2 novels in 6 ways: 12.",
     "diagnostic": {
       "question": "Which step in counting the block of two needs practice?",
@@ -333397,7 +333397,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-junior-7": {
     "practiceCard": "work-rates",
-    "insight": "Which part of the sink does each fill or empty in one minute?",
+    "insight": "Add the parts of the sink filled per minute, and count the drain with a minus sign.",
     "check": "300/33 = 100/11 = 9 1/11.",
     "diagnostic": {
       "question": "Which step in taking the drain with a minus sign needs practice?",
@@ -333458,7 +333458,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-junior-14": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "How many multiples of 2, of 3 and of 6 are there?",
+    "insight": "The multiples of 6 belong to both lists, so subtract them once from the multiples of 2 and of 3.",
     "check": "1, 5, 7, 11, 13, 17, 19, 23, 25, 29 are the other 10 numbers.",
     "diagnostic": {
       "question": "Which step in not counting the multiples of 6 twice needs practice?",
@@ -333548,7 +333548,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-junior-24": {
     "practiceCard": "prism-pyramid-volumes",
-    "insight": "Which formula gives the volume of a cone?",
+    "insight": "A cone has one third of the volume of a cylinder with the same base and height.",
     "check": "A cylinder with the same base and height has the volume 12.",
     "diagnostic": {
       "question": "Which step in using the factor 1/3 needs practice?",
@@ -333574,7 +333574,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-junior-25": {
     "practiceCard": "number-of-divisors",
-    "insight": "How do you count divisors from the exponents?",
+    "insight": "The number of divisors is a product of exponents plus 1, and 11 is prime, so there is just one prime factor.",
     "check": "1, 2, 4, …, 1024 are 11 divisors.",
     "diagnostic": {
       "question": "Which step in using that 11 is prime needs practice?",
@@ -333630,7 +333630,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-junior-30": {
     "practiceCard": "vertex-form",
-    "insight": "How wide is the bottom if the depth is d?",
+    "insight": "With the depth d the bottom is 12 − 2d wide, so the area is a quadratic expression with a clear peak.",
     "check": "d = 2: 16, d = 3: 18, d = 4: 16.",
     "diagnostic": {
       "question": "Which step in finding the maximum of the area needs practice?",
@@ -333656,7 +333656,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-junior-32": {
     "practiceCard": "mean-median-mode",
-    "insight": "How many scores lie below the median?",
+    "insight": "Three different scores lie below the median 50, so the lowest is at most 47, and the range does the rest.",
     "check": "67 − 47 = 20.",
     "diagnostic": {
       "question": "Which step in finding the largest possible lowest score needs practice?",
@@ -333717,7 +333717,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-junior-37": {
     "practiceCard": "absolute-value-rules",
-    "insight": "What does |x − 2| mean on the number line?",
+    "insight": "|x − 2| is the distance to 2 and |x| the distance to 0, so x must be nearer to 2.",
     "check": "x = 3: 1 < 3. x = 0: 2 < 0 is false.",
     "diagnostic": {
       "question": "Which step in reading absolute values as distances needs practice?",
@@ -333747,7 +333747,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-junior-38": {
     "practiceCard": "binomial-theorem",
-    "insight": "Which terms cancel when you add the two cubes?",
+    "insight": "When the cubes of a + b and a − b are added, the terms with odd powers of b cancel.",
     "check": "3√7 is about 7.937: 11.937³ + 3.937³ is about 1762 = 666 · 2.6458.",
     "diagnostic": {
       "question": "Which step in seeing which terms cancel needs practice?",
@@ -333804,7 +333804,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-senior-3": {
     "practiceCard": "basic-probability",
-    "insight": "When does a round not decide?",
+    "insight": "A round decides nothing only when all three coins are the same, and this must happen twice in a row.",
     "check": "3/4 + 3/16 + 1/16 = 1.",
     "diagnostic": {
       "question": "Which step in finding the rounds that must fail needs practice?",
@@ -333830,7 +333830,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-senior-6": {
     "practiceCard": "binomial-theorem",
-    "insight": "From how many brackets do we take 2x?",
+    "insight": "2x comes from two of the six brackets, and its factor 2 is squared with it.",
     "check": "6 · 5/2 = 15.",
     "diagnostic": {
       "question": "Which step in including the factor 2² needs practice?",
@@ -333856,7 +333856,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-senior-7": {
     "practiceCard": "circle-basics",
-    "insight": "Which angle at the center of the Earth do the cities have?",
+    "insight": "Both cities lie on one meridian, so the distance is the arc of a great circle that belongs to 5°.",
     "check": "110π is about 346 miles.",
     "diagnostic": {
       "question": "Which step in finding the part of the full circle needs practice?",
@@ -333882,7 +333882,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-senior-10": {
     "practiceCard": "vertex-form",
-    "insight": "How long is the third side if the two equal ones are x?",
+    "insight": "If the two equal sides are x, the third is 100 − 2x, so the area is a quadratic expression with a clear peak.",
     "check": "25 · 50 = 1250, but 33 · 34 = 1122.",
     "diagnostic": {
       "question": "Which step in remembering that the house replaces one side needs practice?",
@@ -333964,7 +333964,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-senior-14": {
     "practiceCard": "base-conversion",
-    "insight": "What are the values of the four places before the point?",
+    "insight": "The places before the point are worth 512, 64, 8 and 1, and the rest is less than 1.",
     "check": "2560 + 256 + 24 + 2 = 2842.",
     "diagnostic": {
       "question": "Which step in using the powers of 8 needs practice?",
@@ -333994,7 +333994,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-senior-17": {
     "practiceCard": "wilsons-theorem",
-    "insight": "Which pairs of factors leave the remainder 1?",
+    "insight": "Modulo a prime the factors from 2 to 17 pair off with the product 1, so only 1 and 18 are left.",
     "check": "4! = 24 leaves 4 on division by 5, and 6! = 720 leaves 6 on division by 7.",
     "diagnostic": {
       "question": "Which step in pairing the factors needs practice?",
@@ -334172,7 +334172,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-senior-29": {
     "practiceCard": "rectangles-in-grid",
-    "insight": "How many lines does the board have in each direction?",
+    "insight": "A rectangle is fixed by two of the six vertical and two of the six horizontal lines.",
     "check": "A 2 × 2 board: 3 · 3 = 9 rectangles.",
     "diagnostic": {
       "question": "Which step in choosing lines, not squares needs practice?",
@@ -334202,7 +334202,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-senior-30": {
     "practiceCard": "resultant-discriminant",
-    "insight": "Where does a line with the slope s meet the parabola?",
+    "insight": "A line with slope s through (1, 1) meets the parabola again at x = s − 1, and this must be the same point.",
     "check": "y = 2x − 1: x² − 2x + 1 = (x − 1)².",
     "diagnostic": {
       "question": "Which step in finding the second intersection needs practice?",
@@ -334263,7 +334263,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-senior-35": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "What does r − a divide?",
+    "insight": "For integer coefficients r − a divides p(r) − p(a), so an integer root would be 1 away from three different integers.",
     "check": "p(x) = x(x − 1)(x − 2) + 1 has no integer root.",
     "diagnostic": {
       "question": "Which step in using that r − a divides p(r) − p(a) needs practice?",
@@ -334294,7 +334294,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-senior-36": {
     "practiceCard": "tangent-facts",
-    "insight": "What is the distance from the origin to a tangent line?",
+    "insight": "A tangent line is exactly one radius away from the center, so the distance from the origin must be 1.",
     "check": "The point of contact is (√2/2, √2/2), and the sum of its coordinates is √2.",
     "diagnostic": {
       "question": "Which step in finding the distance from the origin to the line needs practice?",
@@ -334325,7 +334325,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-utah-state-math-contest-senior-38": {
     "practiceCard": "vertex-form",
-    "insight": "What are the rate and the number of rooms after k steps?",
+    "insight": "After k steps the income is (90 + 5k)(200 − 10k), which turns into a product of two factors with a fixed sum.",
     "check": "90 · 200 = 18,000, 95 · 190 = 18,050, 100 · 180 = 18,000.",
     "diagnostic": {
       "question": "Which step in writing the income as a product needs practice?",
@@ -334386,7 +334386,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-junior-1": {
     "practiceCard": "substitute-repeated-block",
-    "insight": "Which expression appears twice?",
+    "insight": "x² appears twice, so the equation is quadratic in x², and only a positive value gives real x.",
     "check": "x² = 12: 144 − 120 − 24 = 0.",
     "diagnostic": {
       "question": "Which step in leaving out t = −2 needs practice?",
@@ -334417,7 +334417,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-junior-2": {
     "practiceCard": "work-rates",
-    "insight": "Which part of the floor do all three mop in one minute?",
+    "insight": "Add parts of the floor per minute: what all three do minus what Joe and Liz do is Zack's part.",
     "check": "1/12 + 2/12 + 1/8 = 2/24 + 4/24 + 3/24 = 9/24.",
     "diagnostic": {
       "question": "Which step in changing the time into a rate needs practice?",
@@ -334473,7 +334473,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-junior-9": {
     "practiceCard": "fermats-little-theorem",
-    "insight": "Which power of 2 leaves 1 on division by 13?",
+    "insight": "2¹² leaves 1 on division by 13, so only the remainder of 1000 on division by 12 matters.",
     "check": "64 = 65 − 1.",
     "diagnostic": {
       "question": "Which step in finding the cycle of the powers needs practice?",
@@ -334503,7 +334503,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-junior-11": {
     "practiceCard": "number-of-divisors",
-    "insight": "Put the divisors in pairs. When is one left over?",
+    "insight": "Divisors come in pairs, and one is left over only when the number is a square.",
     "check": "9 has 1, 3 and 9. 12 has 1, 2, 3, 4, 6 and 12.",
     "diagnostic": {
       "question": "Which step in seeing that only squares work needs practice?",
@@ -334560,7 +334560,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-junior-15": {
     "practiceCard": "base-conversion",
-    "insight": "What are the first three places after the point worth in base 5?",
+    "insight": "Multiplying by 5 brings the next base 5 digit in front of the point.",
     "check": "1/5 + 3/125 = 0.2 + 0.024 = 0.224.",
     "diagnostic": {
       "question": "Which step in multiplying by 5 again and again needs practice?",
@@ -334590,7 +334590,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-junior-16": {
     "practiceCard": "special-right-triangles",
-    "insight": "The largest angle is 90°. What are the other two?",
+    "insight": "The largest angle is 90°, and equal steps down with the sum 180° give 60° and 30°.",
     "check": "30° + 60° + 90° = 180°.",
     "diagnostic": {
       "question": "Which step in finding the angles needs practice?",
@@ -334646,7 +334646,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-junior-20": {
     "practiceCard": "pigeonhole",
-    "insight": "Into how many parts should you cut the square for 10 bugs?",
+    "insight": "Cut the square into 9 small squares, so two of the 10 bugs share one and are at most its diagonal apart.",
     "check": "√2 is about 1.414, and 1.414/3 is about 0.471.",
     "diagnostic": {
       "question": "Which step in finding boxes for the bugs needs practice?",
@@ -334706,7 +334706,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-junior-22": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Which right triangle contains the height?",
+    "insight": "The height, half a diagonal of the base and the slanted edge form a right triangle.",
     "check": "147² = 21,609 and 146.5² is about 21,462, so the root is above 146.5.",
     "diagnostic": {
       "question": "Which step in using half the diagonal of the base needs practice?",
@@ -334736,7 +334736,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-junior-23": {
     "practiceCard": "grid-paths",
-    "insight": "How many steps does each path have?",
+    "insight": "Every path has 10 steps, and it is fixed by which 4 of them go down.",
     "check": "10 · 9 · 8 · 7/24 = 210.",
     "diagnostic": {
       "question": "Which step in seeing each path as an order of steps needs practice?",
@@ -334762,7 +334762,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-junior-24": {
     "practiceCard": "crt",
-    "insight": "What happens if there is one more egg?",
+    "insight": "With one more egg the number would be a multiple of 2, 3, 4, 5 and 6, so of 60.",
     "check": "119 = 6 · 19 + 5 = 5 · 23 + 4 = 4 · 29 + 3.",
     "diagnostic": {
       "question": "Which step in adding one egg needs practice?",
@@ -334788,7 +334788,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-junior-29": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "Which primes appear in both numbers?",
+    "insight": "Factor both numbers completely and take each common prime with its smaller exponent.",
     "check": "121 · 13 = 1573 and 1573 · 4 = 6292.",
     "diagnostic": {
       "question": "Which step in finding the hidden factors 2 needs practice?",
@@ -334849,7 +334849,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-junior-31": {
     "practiceCard": "linear-elimination",
-    "insight": "Let the notebook cost c cents. How much does each have?",
+    "insight": "John has c − 63 cents, which cannot be negative, and the combined money is still less than c.",
     "check": "0 + 62 = 62 < 63. For 64 cents: 1 + 63 = 64 would be enough.",
     "diagnostic": {
       "question": "Which step in writing the conditions as inequalities needs practice?",
@@ -334879,7 +334879,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-junior-38": {
     "practiceCard": "crt",
-    "insight": "What happens if there is one more man?",
+    "insight": "With one more man the number would be a multiple of 3 and of 5, so of 15.",
     "check": "14 = 4 · 3 + 2 = 2 · 5 + 4.",
     "diagnostic": {
       "question": "Which step in adding one man needs practice?",
@@ -334905,7 +334905,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-senior-3": {
     "practiceCard": "binomial-theorem",
-    "insight": "How often must −√y be taken?",
+    "insight": "y⁴ is the eighth power of √y, so the second term is taken 8 times and the first 6 times.",
     "check": "(−1)⁸ = 1, and 3003 · 64 = 192,192.",
     "diagnostic": {
       "question": "Which step in finding the exponent of √y needs practice?",
@@ -334965,7 +334965,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-senior-12": {
     "practiceCard": "trailing-zeros",
-    "insight": "Which factor decides the number of zeros?",
+    "insight": "There are more factors 2 than factors 5 in a factorial, so the factors 5 decide the number of zeros.",
     "check": "25, 50, 75, 100 and 125 have more than one factor 5.",
     "diagnostic": {
       "question": "Which step in counting numbers with more than one factor 5 needs practice?",
@@ -335022,7 +335022,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-senior-17": {
     "practiceCard": "crt",
-    "insight": "What do you get if you add 1?",
+    "insight": "Adding 1 makes the number a multiple of 2, 3, 4 and 5, so of 60.",
     "check": "59 = 2 · 29 + 1 = 3 · 19 + 2 = 4 · 14 + 3 = 5 · 11 + 4.",
     "diagnostic": {
       "question": "Which step in adding 1 to the number needs practice?",
@@ -335048,7 +335048,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-senior-18": {
     "practiceCard": "common-angle-values",
-    "insight": "What are the smallest and the largest value of the sine?",
+    "insight": "The sine lies between −1 and 1, and because of the minus sign the height is greatest when the sine is −1.",
     "check": "t = 9: the sine of 270° is −1, and 20 + 16 = 36.",
     "diagnostic": {
       "question": "Which step in using the smallest value of the sine needs practice?",
@@ -335074,7 +335074,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-senior-26": {
     "practiceCard": "number-of-divisors",
-    "insight": "How many primes are below 40?",
+    "insight": "m contains each of the 12 primes below 40 once, so a divisor is a yes or no for each prime.",
     "check": "2 · 3 · 5 = 30 has 8 = 2³ divisors.",
     "diagnostic": {
       "question": "Which step in counting the primes needs practice?",
@@ -335162,7 +335162,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-senior-33": {
     "practiceCard": "vietas-quadratic",
-    "insight": "What is the sign of the product of the roots?",
+    "insight": "The roots have opposite signs exactly when their product c/a is negative, and then they are always real.",
     "check": "−x² + 1 = 0 and −x² + x + 2 = 0 have the roots ±1 and 2, −1.",
     "diagnostic": {
       "question": "Which step in using the product of the roots needs practice?",
@@ -335192,7 +335192,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-senior-34": {
     "practiceCard": "substitute-repeated-block",
-    "insight": "Which power appears twice?",
+    "insight": "9^(x²) appears twice, so the equation is quadratic in it, and each value above 1 gives two values of x.",
     "check": "9^0.3155 is about 2, so x is about ±0.56.",
     "diagnostic": {
       "question": "Which step in counting the solutions for x needs practice?",
@@ -335257,7 +335257,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-senior-36": {
     "practiceCard": "casework-method",
-    "insight": "For which x can the parabola meet the sine curve at all?",
+    "insight": "The parabola stays between 0 and 1 only for x from −10 to 10, and it meets each positive arch at most twice.",
     "check": "0.01 · 7.85² is about 0.62, and 0.01 · 9.42² is about 0.89.",
     "diagnostic": {
       "question": "Which step in going through the arches one after another needs practice?",
@@ -335287,7 +335287,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-senior-38": {
     "practiceCard": "euclidean-algorithm",
-    "insight": "How many blocks of 8 ones fit into 100 ones?",
+    "insight": "100 ones are 12 blocks of 8 ones and 4 more, so only the last four ones matter for the gcd.",
     "check": "100 = 12 · 8 + 4.",
     "diagnostic": {
       "question": "Which step in finding what is left of the 100 ones needs practice?",
@@ -335318,7 +335318,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-utah-state-math-contest-senior-40": {
     "practiceCard": "number-of-divisors",
-    "insight": "How many divisors does N have in all?",
+    "insight": "A divisor contains each of the 10 primes or not, so there are 2¹⁰ divisors, the divisor 1 included.",
     "check": "For 2 · 3 = 6: the divisors 2, 3 and 6, so 3 = 2² − 1.",
     "diagnostic": {
       "question": "Which step in leaving out the divisor 1 needs practice?",
@@ -335465,7 +335465,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-utah-state-math-contest-junior-16": {
     "practiceCard": "permutations-combinations",
-    "insight": "How many opponents can the first player get?",
+    "insight": "The Washington players are different people, so give each in turn one of the opponents who are left.",
     "check": "With 2 players on each side there are 2 pairings.",
     "diagnostic": {
       "question": "Which step in going through the players of one school needs practice?",
@@ -335517,7 +335517,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-utah-state-math-contest-junior-20": {
     "practiceCard": "cone-formulas",
-    "insight": "Which part of the cone is made of material?",
+    "insight": "The hat has no bottom, so only the side of the cone counts, and it needs the slant height.",
     "check": "65 · 3.14 = 204.1.",
     "diagnostic": {
       "question": "Which step in finding the slant height needs practice?",
@@ -335547,7 +335547,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-utah-state-math-contest-junior-21": {
     "practiceCard": "reflection-coordinates",
-    "insight": "Where does the perpendicular from P meet the line?",
+    "insight": "The perpendicular from P meets the line at the midpoint of PQ.",
     "check": "P and Q have the same distance √50 from the origin.",
     "diagnostic": {
       "question": "Which step in finding the foot of the perpendicular needs practice?",
@@ -335577,7 +335577,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-utah-state-math-contest-junior-22": {
     "practiceCard": "casework-method",
-    "insight": "What goes wrong if the teachers sit side by side?",
+    "insight": "If the teachers sit side by side, the middle student has no teacher nearby; in every other seating all have one.",
     "check": "Seats 1 to 5, a teacher on 1: seats 3 and 4 work, seats 2 and 5 don't.",
     "diagnostic": {
       "question": "Which step in looking only at the teachers needs practice?",
@@ -335608,7 +335608,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-utah-state-math-contest-junior-25": {
     "practiceCard": "number-of-divisors",
-    "insight": "Which exponents are possible in a divisor?",
+    "insight": "A divisor takes the exponent 0, 1 or 2 for the prime 3 and 0 to 4 for the prime 5.",
     "check": "5625 = 75² is a square, so the number of divisors is odd.",
     "diagnostic": {
       "question": "Which step in including the exponent 0 needs practice?",
@@ -335692,7 +335692,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-utah-state-math-contest-senior-9": {
     "practiceCard": "surjections",
-    "insight": "How often does each color appear?",
+    "insight": "With four colors in five boxes exactly one color appears twice, so choose that pair of boxes first.",
     "check": "1024 − 4 · 243 + 6 · 32 − 4 = 240.",
     "diagnostic": {
       "question": "Which step in seeing that one color appears exactly twice needs practice?",
@@ -335722,7 +335722,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-utah-state-math-contest-senior-13": {
     "practiceCard": "geometric-probability",
-    "insight": "Let s be the shorter part. What do the two conditions say?",
+    "insight": "If s is the shorter part, the conditions say s < 1/4 and s < 1/3, so compare these two lengths.",
     "check": "s = 1/3: 2/3 is exactly twice 1/3. s = 1/4: 3/4 is exactly three times.",
     "diagnostic": {
       "question": "Which step in dividing by the length of the known part needs practice?",
@@ -335752,7 +335752,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-utah-state-math-contest-senior-14": {
     "practiceCard": "linear-elimination",
-    "insight": "How many solutions can a linear system have?",
+    "insight": "A linear system with two solutions has the whole line through them as solutions.",
     "check": "From (3, 4) to (5, 8) and to (7, 12): each time 2 to the right and 4 up.",
     "diagnostic": {
       "question": "Which step in seeing that a whole line of points solves the system needs practice?",
@@ -335813,7 +335813,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-utah-state-math-contest-senior-20": {
     "practiceCard": "permutations-combinations",
-    "insight": "How many ways are there for the digits, and how many for the letters?",
+    "insight": "The two free digits and the order of the three letters are independent, so multiply their numbers.",
     "check": "WHY, WYH, HWY, HYW, YWH, YHW.",
     "diagnostic": {
       "question": "Which step in using the fixed first digit needs practice?",
@@ -335874,7 +335874,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-utah-state-math-contest-senior-22": {
     "practiceCard": "base-conversion",
-    "insight": "Which part of the number decides the tenths?",
+    "insight": "The whole part stays whole in base 10, so only the two places after the point matter.",
     "check": "38/49 is about 0.7755.",
     "diagnostic": {
       "question": "Which step in using the places after the point needs practice?",
@@ -335900,7 +335900,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-utah-state-math-contest-senior-24": {
     "practiceCard": "permutations-combinations",
-    "insight": "Which blocks stay together?",
+    "insight": "The mathematics and statistics books form one block, so arrange blocks first and then the books inside them.",
     "check": "4 · 6 = 24, 24 · 120 = 2880, 2880 · 24 = 69,120.",
     "diagnostic": {
       "question": "Which step in counting the orders of the blocks needs practice?",
@@ -335961,7 +335961,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-utah-state-math-contest-senior-28": {
     "practiceCard": "subtract-equal-remainders",
-    "insight": "What do equal remainders say about the differences?",
+    "insight": "Numbers with equal remainders have differences that are multiples of n, so take the gcd of the differences.",
     "check": "15482 = 157 · 98 + 96, and 15678 = 159 · 98 + 96.",
     "diagnostic": {
       "question": "Which step in working with the differences needs practice?",
@@ -336048,7 +336048,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-utah-state-math-contest-senior-40": {
     "practiceCard": "bounding-diophantine",
-    "insight": "What kind of number must y be?",
+    "insight": "340 and 2x are even, so y must be even, and then x falls by 11 each time y grows by 2.",
     "check": "y = 30: 340 − 330 = 10, so x = 5.",
     "diagnostic": {
       "question": "Which step in seeing that y is even needs practice?",
@@ -373094,7 +373094,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-umd-hsmc-part-i-23": {
     "practiceCard": "truth-tellers-logic",
-    "insight": "What is the opposite of Horace's statement?",
+    "insight": "Horace's statement is false, and its opposite says that both of them lie at least sometimes.",
     "check": "Horace lies always, so Frank must be somebody who lies at least once.",
     "diagnostic": {
       "question": "Which step in finding what is certain needs practice?",
@@ -373120,7 +373120,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-umd-hsmc-part-i-24": {
     "practiceCard": "functional-substitution",
-    "insight": "What is f(0, y)?",
+    "insight": "By symmetry f(0, y) = y, and each step in x adds y + 1, so the function is linear in x.",
     "check": "5 + 12 times 6 = 77 and 12 + 5 times 13 = 77.",
     "diagnostic": {
       "question": "Which step in finding f(12, 5) needs practice?",
@@ -373151,7 +373151,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-umd-hsmc-part-i-2": {
     "practiceCard": "geometric-series",
-    "insight": "Add 2 more dollars. What happens?",
+    "insight": "With 2 more dollars every sum doubles to the next power of 2, so the total is a power of 2 minus 2.",
     "check": "2 + 2 = 4, 4 + 4 = 8, 8 + 8 = 16, ...",
     "diagnostic": {
       "question": "Which step in finding the total pay needs practice?",
@@ -373208,7 +373208,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-umd-hsmc-part-i-8": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "What is the smallest number that fits?",
+    "insight": "N must be a multiple of 63, and every multiple has at least as many divisors as 63 itself.",
     "check": "63: 1, 3, 7, 9, 21, 63.",
     "diagnostic": {
       "question": "Which step in finding the smallest number of divisors needs practice?",
@@ -373235,7 +373235,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-umd-hsmc-part-i-12": {
     "practiceCard": "work-rates",
-    "insight": "How much does each pair do in one minute?",
+    "insight": "Add and subtract the parts that the pairs peel in one minute, and Superman's part is left.",
     "check": "1/60 + 1/30 = 1/20.",
     "diagnostic": {
       "question": "Which step in finding Superman's time needs practice?",
@@ -373323,7 +373323,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-umd-hsmc-part-i-16": {
     "practiceCard": "first-order-recurrence",
-    "insight": "By which number is the grass multiplied in one day?",
+    "insight": "In one day the grass is multiplied by 3 times the part left over, and this must be exactly 1.",
     "check": "3 times 1/3 = 1.",
     "diagnostic": {
       "question": "Which step in finding the fraction needs practice?",
@@ -373349,7 +373349,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-umd-hsmc-part-i-18": {
     "practiceCard": "chicken-mcnugget",
-    "insight": "Which amounts can you pay with k stamps?",
+    "insight": "With k stamps every amount from 6k to 7k can be paid, and from k = 5 on these ranges leave no gaps.",
     "check": "28 = 4 times 7 and 30 = 5 times 6.",
     "diagnostic": {
       "question": "Which step in finding the largest impossible postage needs practice?",
@@ -373401,7 +373401,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-umd-hsmc-part-i-20": {
     "practiceCard": "injectivity-surjectivity",
-    "insight": "What follows from f(a) = f(b)?",
+    "insight": "f increases, so equal values belong to equal numbers, and f(f(n)) = f(n) means f(n) = n.",
     "check": "f(n) = n: n + 1 > n and f(f(n)) = n.",
     "diagnostic": {
       "question": "Which step in counting the functions needs practice?",
@@ -373458,7 +373458,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-umd-hsmc-part-i-24": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "Which zeros has the polynomial?",
+    "insight": "The four zeros are known, so only the leading coefficient is missing, and P(−2) gives it.",
     "check": "24/2 = 12 for k = -2 and for k = 3.",
     "diagnostic": {
       "question": "Which step in finding P(3) needs practice?",
@@ -373540,7 +373540,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-umd-hsmc-part-i-7": {
     "practiceCard": "exponent-laws",
-    "insight": "Which numbers are negative?",
+    "insight": "Sort by sign first: even exponents give positive numbers, and B and D are negative.",
     "check": "-1.058, -0.037, 0.0039, 0.25.",
     "diagnostic": {
       "question": "Which step in ordering the numbers needs practice?",
@@ -373566,7 +373566,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-umd-hsmc-part-i-8": {
     "practiceCard": "casework-method",
-    "insight": "Which girls sit on the same type of seat?",
+    "insight": "B and E both sit on a different type than D, so they share a type with A, and three girls need stools.",
     "check": "A, B, E on stools and C, D on chairs.",
     "diagnostic": {
       "question": "Which step in finding the girls on the chairs needs practice?",
@@ -373592,7 +373592,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-umd-hsmc-part-i-10": {
     "practiceCard": "tangency-condition",
-    "insight": "How many solutions must the equation have?",
+    "insight": "One intersection point means that the quadratic equation for x has discriminant 0.",
     "check": "a = 9: (x - 3)^2 = 0.",
     "diagnostic": {
       "question": "Which step in finding a needs practice?",
@@ -373706,7 +373706,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-umd-hsmc-part-i-20": {
     "practiceCard": "denesting-radicals",
-    "insight": "Is 7 + 4 root 3 a square?",
+    "insight": "7 + 4√3 is the square of 2 + √3, so both roots simplify and the √3 cancels.",
     "check": "(2 + 1.732)^2 = 13.93 and 7 + 6.93 = 13.93.",
     "diagnostic": {
       "question": "Which step in finding the closest number needs practice?",
@@ -373732,7 +373732,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-umd-hsmc-part-i-22": {
     "practiceCard": "relative-motion",
-    "insight": "How fast does the train pass the runner in both cases?",
+    "insight": "The train passes with the difference of the speeds in one case and with their sum in the other.",
     "check": "r = 2.414: 3.414/1.414 = 2.414.",
     "diagnostic": {
       "question": "Which step in finding the ratio of the speeds needs practice?",

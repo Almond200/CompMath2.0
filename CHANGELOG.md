@@ -2,7 +2,7 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
-**Key ideas that asked a question now say the idea (Claude, started 2027-01-02; asked for by the owner).** The key idea stands at the top of Next steps after an attempt, and 2,064 of them asked something ("Which small power of 2 leaves 1?"). 1,887 of them are reworded, each after reading the problem and working through its solution again. No rating, tag or Mark your mistake question changed.
+**Key ideas that asked a question now say the idea (Claude, started 2027-01-02; asked for by the owner).** The key idea stands at the top of Next steps after an attempt, and 2,064 of them asked something ("Which small power of 2 leaves 1?"). All 2,064 are reworded, each after reading the problem and working through its solution again. No rating, tag or Mark your mistake question changed.
 - *Rule:* a key idea says the idea and doesn't ask for it (CONVENTIONS §16). `tools/add-problems.py` refuses one with a question mark.
 - *Found while working through them:* three brief solutions had lost the words that open a case, so they read as half sentences. They are back in 2024 HMMT November Theme 9, 2020 HMMT November Theme 7 and 2015 PUMaC A Combinatorics 1. Nine solutions and statements had no space between two sentences. In five solutions the closing paragraph stood in the middle of the list; it is back at the end (2018, 2020 and 2024 Pascal 25, 2019 SMT General 15 and 22).
 
