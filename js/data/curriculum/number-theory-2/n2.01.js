@@ -168,13 +168,13 @@ Some systems hide a shortcut: when $x\equiv-2$ modulo several of the moduli, or 
 
 ### Practice
 
-{{item:p-pumac13}}
-
 {{item:p-bmt21}}
 
 {{item:p-smt21}}
 
-{{item:p-duke20}}`
+{{item:p-duke20}}
+
+{{item:p-pumac13}}`
     },
     "N2.1.6": {
       body: String.raw`The Chinese remainder theorem also counts. Because a residue modulo $m=m_1m_2$ (coprime) is the same thing as a pair of residues, a condition on $x$ that can be checked modulo $m_1$ and modulo $m_2$ separately has as many solutions modulo $m$ as the product of the two counts.
@@ -669,5 +669,5 @@ __The degree.__ By the bridge, $N_{61}=50$ needs $n\ge50$. Degree $50$ is enough
     }
   },
   review: { title: "Review Problems", items: ["r-units100", "r-lin7", "r-lehigh21", "r-ahsme99", "r-utah17j", "r-aime93", "r-mbmt18", "r-smt23", "r-mmaths18", "r-utah17s", "r-pumac22", "r-sq105", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac16", "ch-hmmt15", "ch-hmmt20n", "ch-hmmt21", "ch-pumac13", "ch-hmmt20f"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt15", "ch-hmmt20n", "ch-hmmt21", "ch-hmmt20f", "ch-pumac16", "ch-pumac13"] }
 };

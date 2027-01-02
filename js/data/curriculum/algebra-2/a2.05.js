@@ -220,9 +220,9 @@ The roots of a function with an axis come in mirror pairs.
 
 ### Practice
 
-{{item:p-pumac17}}
-
 {{item:p-amc24}}
+
+{{item:p-pumac17}}
 
 {{item:p-abs-own}}`
     },

@@ -2,6 +2,18 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The books, the guide and Arena's minutes brought in line with the moved ratings (Claude, 2027-01-02; asked for by the owner).**
+- *Books:* 184 practice lists and 75 Challenge sets are in a new order, because a problem stood before one that is now more than 250 easier. The rule is the old one (Authoring Standard, §15.4). No problem was added or taken out. Two sentences in Geometry II, Chapter 2, that name a problem by its place were corrected. The rating bands on "How to Use This Book" follow the books' problems, in all twelve books.
+- *App:* it points a reader rated 1800 or more to Volume II and 2200 or more to Volume III (before: 1600 and 2100). In Arena, a problem gets 4 minutes from 1250, 6 from 1850 and 10 from 2250 (before: 1000, 1600 and 2200), so that nine problems in ten keep the minutes they had.
+- *Rule changed:* the ratings from which a star is considered are now about 2100, 2400 and 2650 for Volumes I, II and III (before: 1900, 2300 and 2800; Authoring Standard, §13). No star was changed.
+- *Guide:* the ranges, usual places, examples and medians in DIFFICULTY-RATINGS.md.
+
+**Seven more contests moved up at the easy end (Claude, 2027-01-02; asked for by the owner).** Lehigh, UMD, Duke Math Meet, Math Prize for Girls, ARML Local, BMT and SMT: 3,408 problems rise by 250 up to a rating of 1700, then by less, and not at all from 2400 on. The papers of SMT 2012, rated from their results, rise by 130 each.
+- *Checked* on 86 problems that are nearly the same as an AMC or AIME problem: 74 of them are closer now, and in each of the seven contests the average error fell (before 410 to 530 points, now 210 to 350).
+- *Left alone:* HMMT February and PUMaC Division A, which fit already, and HMMT November, PUMaC Division B, CHMMC, MMATHS, Girls in Math at Yale, ARML and CMIMC, which have too few matches to tell.
+- *Undo:* each contest by itself, for example `tools/contest_levels.py --undo BMT`.
+- No answer, solution or tag changed.
+
 **Ten more contests moved up with the AMC (Claude, 2027-01-02; asked for by the owner).** Pascal, Cayley, Fermat, UKMT, MATHCOUNTS, Columbus State, Utah State, MBMT, BmMT and Calgary Junior were put on the AMC's scale on 2026-12-24. When the AMC rose by 250 they were left behind, so their 6,403 problems rise by 250 too.
 - *Checked* on 139 problems that are nearly the same as an AMC or AIME problem: the average error fell from 310 to 170 points, in every one of the ten contests.
 - *Undo:* each contest by itself, for example `tools/contest_levels.py --undo UKMT` (the three Canadian contests together).

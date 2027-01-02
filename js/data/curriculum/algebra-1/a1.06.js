@@ -85,15 +85,11 @@ On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows me
 
 {{item:p-98f}}
 
-{{item:p-15c}}
-
 {{item:p-23f}}
 
 {{item:p-12p}}
 
 {{item:p-22c}}
-
-{{item:p-25c}}
 
 {{item:p-26b}}
 
@@ -103,8 +99,6 @@ On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows me
 
 {{item:p-07s}}
 
-{{item:p-10a}}
-
 {{item:p-15d}}
 
 {{item:p-05d}}
@@ -112,6 +106,10 @@ On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows me
 {{item:p-02e}}
 
 {{item:p-93o}}
+
+{{item:p-15c}}
+
+{{item:p-10a}}
 
 {{item:p-18s}}
 
@@ -131,18 +129,20 @@ On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows me
 
 {{item:p-21f}}
 
-{{item:p-19f}}
+{{item:p-25c}}
 
 {{item:p-10x}}
 
 {{item:p-53f}}
+
+{{item:p-19f}}
 
 {{item:p-18f}}
 
 {{item:p-16l}}`
     },
     "A1.6.2": {
-      essential: ["p-05l", "p-22p", "p-50r", "p-16v", "p-64g", "p-11w", "p-63p"],
+      essential: ["p-05l", "p-16v", "p-22p", "p-50r", "p-64g", "p-11w", "p-63p"],
       body: String.raw`The __graph__ of a function $f$ is the set of all points $(x,f(x))$. So the point $(a,b)$ lies on the graph exactly when $f(a)=b$. This one sentence does most of the work in this section. It turns "the graph passes through $(2,3)$" into the equation $f(2)=3$.
 
 A graph of a function never has two points above each other, because each input has only one output. A circle is not the graph of a function.
@@ -199,6 +199,8 @@ Use the form that fits the information. If the zeros $r$ and $s$ are known, writ
 
 {{item:p-05l}}
 
+{{item:p-16v}}
+
 {{item:p-18k}}
 
 {{item:p-02l}}
@@ -223,10 +225,6 @@ Use the form that fits the information. If the zeros $r$ and $s$ are known, writ
 
 {{item:p-10i}}
 
-{{item:p-15q}}
-
-{{item:p-16v}}
-
 {{item:p-17p}}
 
 {{item:p-64g}}
@@ -248,6 +246,8 @@ Use the form that fits the information. If the zeros $r$ and $s$ are known, writ
 {{item:p-97m}}
 
 {{item:p-04l}}
+
+{{item:p-15q}}
 
 {{item:p-57l}}
 
@@ -398,19 +398,21 @@ So a picture and an equation check each other. The picture shows how many soluti
 
 {{item:p-60c}}
 
+{{item:p-23m}}
+
 {{item:p-23t}}
 
 {{item:p-11s}}
-
-{{item:p-02i}}
 
 {{item:p-o41}}
 
 {{item:p-o42}}
 
-{{item:p-09d}}
+{{item:p-02i}}
 
 {{item:p-o43}}
+
+{{item:p-09d}}
 
 {{item:p-07b}}
 
@@ -435,8 +437,6 @@ So a picture and an equation check each other. The picture shows how many soluti
 {{item:p-10y}}
 
 {{item:p-53x}}
-
-{{item:p-23m}}
 
 {{item:p-10g}}
 
@@ -571,8 +571,6 @@ The number changes only at special heights: at the highest and lowest points of 
 
 {{item:p-13c}}
 
-{{item:p-22y}}
-
 {{item:p-17t}}
 
 {{item:p-01w}}
@@ -584,6 +582,8 @@ The number changes only at special heights: at the highest and lowest points of 
 {{item:p-15m}}
 
 {{item:p-93c}}
+
+{{item:p-22y}}
 
 {{item:p-90a}}
 
@@ -1851,6 +1851,6 @@ In {{ref:fig:semi}} we see why one end of the interval is included and the other
     }
   },
   review: { title: "Review Problems", items: ["r-16b", "r-22f", "r-20c", "r-24d", "r-17m", "r-09s", "r-13a", "r-14p", "r-18a", "r-20p", "r-70l", "r-19v", "r-96k", "r-08r", "r-16t", "r-01m"] },
-  challenge: { title: "Challenge Problems", items: ["ch-22c", "ch-25r", "ch-17r", "ch-24q", "ch-24v", "ch-22p", "ch-69l", "ch-09h"] },
+  challenge: { title: "Challenge Problems", items: ["ch-22c", "ch-25r", "ch-17r", "ch-24q", "ch-22p", "ch-24v", "ch-69l", "ch-09h"] },
   marks: { hard: ["p-80m", "r-20c", "r-18a", "ch-69l", "ch-09h"] }
 };

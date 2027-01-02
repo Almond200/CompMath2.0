@@ -133,9 +133,9 @@ Two consequences are used constantly. The points $0$, $z$, $w$ (with $z\ne0$) li
 
 ### Practice
 
-{{item:p-amc25}}
-
 {{item:p-chmmc18}}
+
+{{item:p-amc25}}
 
 {{item:p-smt20}}
 
@@ -287,9 +287,9 @@ with $C=A+B$ and $D=i(A-B)$. For a real sequence $C$ and $D$ are real: $n=0$ giv
 
 {{item:p-amc23}}
 
-{{item:p-amc19b}}
-
 {{item:p-chmmc22}}
+
+{{item:p-amc19b}}
 
 {{item:p-amc05}}
 
@@ -814,5 +814,5 @@ and multiplying by $\sin90^\circ=1$ changes nothing: $p=192$.`
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme74", "r-amc09", "r-amc23b", "r-amc19a", "r-amc20a", "r-amc25a", "r-amc21b", "r-ahsme80", "r-amc09a21", "r-mmaths23", "r-amc23a", "r-aime85", "rp-equi"] },
-  challenge: { title: "Challenge Problems", items: ["ch-chmmc12", "ch-amc19a21", "ch-amc08", "ch-pumac10", "ch-aime96", "ch-aime22"] }
+  challenge: { title: "Challenge Problems", items: ["ch-chmmc12", "ch-aime96", "ch-aime22", "ch-amc19a21", "ch-amc08", "ch-pumac10"] }
 };

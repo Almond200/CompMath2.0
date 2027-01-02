@@ -57,13 +57,13 @@ __Proof.__ The points are in the order $A$, $B$, $P$, $C$ around the circle, so 
 
 ### Practice
 
+{{item:p-mmaths18}}
+
 {{item:p-ahsme57}}
 
 {{item:p-amc04}}
 
-{{item:p-lehigh11}}
-
-{{item:p-mmaths18}}`
+{{item:p-lehigh11}}`
     },
     "G2.5.2": {
       body: String.raw`What if $ABCD$ is not cyclic? The proof of {{ref:thm-ptolemy}} used the circle twice, to get $\angle ABD=\angle ACD$ and $\angle ADB=\angle ACB$. Without the circle, the auxiliary point can still be built, but it is no longer on the diagonal.
@@ -786,6 +786,6 @@ __When equality holds.__ Equality needs $P$ on the arc $BC$ of the circle throug
     }
   },
   review: { title: "Review Problems", items: ["r-ptolemy", "r-median", "r-lehigh12", "r-pitot", "r-isosceles", "r-converse", "r-lehigh16", "r-ahsme88", "r-amc13", "r-chmmc14", "r-ahsme80", "r-lehigh09"] },
-  challenge: { title: "Challenge Problems", items: ["ch-gmy23", "ch-aime03", "ch-amc14", "ch-aime91", "ch-aime01", "ch-fermat"] },
+  challenge: { title: "Challenge Problems", items: ["ch-gmy23", "ch-aime03", "ch-aime91", "ch-aime01", "ch-amc14", "ch-fermat"] },
   marks: { hard: ["pp-simson-parallel", "pp-stewart-ptolemy", "p-hmmt01", "ch-aime91", "ch-aime01"], veryHard: ["ch-fermat"] }
 };

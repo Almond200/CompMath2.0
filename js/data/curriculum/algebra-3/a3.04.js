@@ -59,9 +59,9 @@ When a solution combines several inequalities, each one has its own equality cas
 
 {{item:p-amc24}}
 
-{{item:p-ahsme93}}
-
 {{item:p-amc11}}
+
+{{item:p-ahsme93}}
 
 {{item:p-pumac09}}` },
     "A3.4.2": { body: String.raw`### A line that touches a cubic
@@ -262,15 +262,15 @@ When every entry lies in a small set, such as $\{-1,0,1,2\}$, only the number of
 
 {{item:p-own-cap}}
 
-{{item:p-pumac09b}}
-
 {{item:p-smt18}}
 
 {{item:p-amc05}}
 
 {{item:p-hmmt12}}
 
-{{item:p-smt23}}` },
+{{item:p-smt23}}
+
+{{item:p-pumac09b}}` },
     "A3.4.7": { body: String.raw`### An inequality with two equality cases
 
 The AM–GM inequality is an equality only when all its terms are equal. Section A2.11.4 stated Schur's inequality, whose equality cases are three equal numbers and also two equal numbers with the third $0$, and observed that no sum of AM–GM steps can prove it. Ordering the variables does.

@@ -163,9 +163,9 @@ Half angles also appear inside triangles. The next example has only one number i
 
 {{item:p-columbus}}
 
-{{item:p-pascal16}}
+{{item:p-ahsme86}}
 
-{{item:p-ahsme86}}`
+{{item:p-pascal16}}`
     },
     "G1.1.4": {
       body: String.raw`A theorem has two parts: what is given, the __hypothesis__, and what follows, the __conclusion__. "If two lines are perpendicular to a third, then they are parallel" has its hypothesis after the "if" and its conclusion after the "then". A __proof__ is a chain of statements that starts at the hypothesis and ends at the conclusion, where every link has a reason: it was given, it is a definition, or it is a fact already proved.

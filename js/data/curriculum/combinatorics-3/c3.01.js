@@ -104,9 +104,9 @@ The profile is the record of a partial filling in the sense of Section C3.1.1, a
 
 {{item:p-margin}}
 
-{{item:p-pumac15}}
-
 {{item:p-mmaths}}
+
+{{item:p-pumac15}}
 
 {{fig:pennies}}`
     },

@@ -281,11 +281,21 @@ Multiply by $v(v+10)$: $600=v^2+10v$, so $(v-20)(v+30)=0$. The story allows only
 
 ### Practice
 
+{{item:p-12s}}
+
 {{item:p-06c}}
+
+{{item:p-18l}}
+
+{{item:p-52c}}
 
 {{item:p-07p}}
 
 {{item:p-03c}}
+
+{{item:p-12a}}
+
+{{item:p-19v}}
 
 {{item:p-03o}}
 
@@ -295,21 +305,11 @@ Multiply by $v(v+10)$: $600=v^2+10v$, so $(v-20)(v+30)=0$. The story allows only
 
 {{item:p-09o}}
 
-{{item:p-24b}}
-
 {{item:p-04c}}
 
 {{item:p-18u}}
 
-{{item:p-19v}}
-
-{{item:p-52c}}
-
-{{item:p-18l}}
-
 {{item:p-63a}}
-
-{{item:p-12a}}
 
 {{item:p-16u}}
 
@@ -333,13 +333,13 @@ Multiply by $v(v+10)$: $600=v^2+10v$, so $(v-20)(v+30)=0$. The story allows only
 
 {{item:p-08b}}
 
-{{item:p-12s}}
-
 {{item:p-13u}}
 
 {{item:p-10m}}
 
 {{item:p-18s}}
+
+{{item:p-24b}}
 
 {{item:p-80a}}`
     },

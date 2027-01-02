@@ -114,8 +114,6 @@ There is no integer between $n-1$ and $n$. So for integers $m<n$ means $m\le n-1
 
 {{item:p-10f}}
 
-{{item:p-17c}}
-
 {{item:p-08c}}
 
 {{item:p-54a}}
@@ -137,6 +135,8 @@ There is no integer between $n-1$ and $n$. So for integers $m<n$ means $m\le n-1
 {{item:p-10a}}
 
 {{item:p-98f}}
+
+{{item:p-17c}}
 
 {{item:p-70a}}`
     },
@@ -238,7 +238,7 @@ and the solutions are $2<x\le5$. The number $5$ belongs to them and $2$ does not
 {{item:p-68a}}`
     },
     "A1.8.3": {
-      essential: ["p-21b", "p-60b", "p-11a", "p-20a", "p-19g", "p-17h"],
+      essential: ["p-21b", "p-19g", "p-17h", "p-60b", "p-11a", "p-20a"],
       body: String.raw`The absolute value $|x|$ is the distance from $x$ to $0$. In the same way $|x-a|$ is the distance between $x$ and $a$. The order does not matter, so $|x-a|=|a-x|$. For $|x+2|$ write $|x-(-2)|$. This is the distance from $x$ to $-2$.
 
 So $|x-3|<2$ asks for all numbers whose distance from $3$ is less than $2$.
@@ -306,13 +306,19 @@ With $a=x-y$ and $b=y-z$ we get $|x-z|\le|x-y|+|y-z|$. The way from $x$ to $z$ i
 
 ### Practice
 
+{{item:p-18m}}
+
 {{item:p-21b}}
 
 {{item:p-02u}}
 
 {{item:p-18l}}
 
+{{item:p-19g}}
+
 {{item:p-22a}}
+
+{{item:p-17h}}
 
 {{item:p-24b}}
 
@@ -334,21 +340,15 @@ With $a=x-y$ and $b=y-z$ we get $|x-z|\le|x-y|+|y-z|$. The way from $x$ to $z$ i
 
 {{item:p-23b}}
 
-{{item:p-19g}}
-
-{{item:p-78a}}
-
-{{item:p-17h}}
-
 {{item:p-58b}}
-
-{{item:p-18m}}
 
 {{item:p-75b}}
 
 {{item:p-20u}}
 
 {{item:p-00h}}
+
+{{item:p-78a}}
 
 {{item:p-74b}}
 
@@ -1786,6 +1786,6 @@ In the last two conditions, for $k=2021$ and $k=2022$, both terms are negative. 
     }
   },
   review: { title: "Review Problems", items: ["r-96a", "r-72a", "r-15m", "r-76a", "r-00u", "r-77a", "r-85a", "r-97b", "r-24a", "r-20c", "r-09a", "r-01j", "r-63a", "r-10b", "r-84a", "r-13l", "r-24f", "r-75a", "r-97c"] },
-  challenge: { title: "Challenge Problems", items: ["ch-19h", "ch-25b", "ch-24h", "ch-87a", "ch-71b", "ch-88b", "ch-22h"] },
+  challenge: { title: "Challenge Problems", items: ["ch-19h", "ch-25b", "ch-24h", "ch-88b", "ch-87a", "ch-71b", "ch-22h"] },
   marks: { hard: ["p-22m", "p-13c", "p-18d", "p-65b", "r-97c", "ch-88b"], veryHard: ["ch-22h"] }
 };

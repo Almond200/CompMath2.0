@@ -77,6 +77,8 @@ The condition is important: only __equal__ ratios can be added like this. For $\
 
 ### Practice
 
+{{item:p-19h}}
+
 {{item:p-22j}}
 
 {{item:p-99s}}
@@ -91,7 +93,7 @@ The condition is important: only __equal__ ratios can be added like this. For $\
 
 {{item:p-19c}}
 
-{{item:p-19h}}
+{{item:p-17z}}
 
 {{item:p-99f}}
 
@@ -118,8 +120,6 @@ The condition is important: only __equal__ ratios can be added like this. For $\
 {{item:p-11w}}
 
 {{item:p-04m}}
-
-{{item:p-17z}}
 
 {{item:p-01c}}
 
@@ -328,6 +328,8 @@ There are red and blue balls in the ratio $2:3$. After $4$ red balls are added, 
 
 {{item:p-21s}}
 
+{{item:p-08a}}
+
 {{item:p-16h}}
 
 {{item:p-02j}}
@@ -338,14 +340,12 @@ There are red and blue balls in the ratio $2:3$. After $4$ red balls are added, 
 
 {{item:p-73a}}
 
-{{item:p-08a}}
-
 {{item:p-09m}}
 
 {{item:pf-lever}}`
     },
     "A1.3.4": {
-      essential: ["p-16m", "p-01s", "p-14g", "p-11t", "p-08w", "p-51e"],
+      essential: ["p-01s", "p-14g", "p-11t", "p-16m", "p-08w", "p-51e"],
       body: String.raw`How fast is $72$ kilometers per hour in meters per second? Replace each unit by what it is equal to:
 $$72\,\frac{\text{km}}{\text h}=72\cdot\frac{1{,}000\,\text m}{3{,}600\,\text s}=20\,\frac{\text m}{\text s}.$$
 Units are treated like factors. If the units of a result are wrong, the calculation is wrong. This is the cheapest check there is.
@@ -392,8 +392,6 @@ An error of $1$ centimeter is bad for a pencil and excellent for a road. The __a
 
 ### Practice
 
-{{item:p-16m}}
-
 {{item:p-86h}}
 
 {{item:p-87a}}
@@ -413,6 +411,8 @@ An error of $1$ centimeter is bad for a pencil and excellent for a road. The __a
 {{item:p-21w}}
 
 {{item:p-11t}}
+
+{{item:p-16m}}
 
 {{item:p-23j}}
 
@@ -637,6 +637,8 @@ We may also choose to measure everything from the water. Then the river stands s
 
 {{item:p-21b}}
 
+{{item:p-87e}}
+
 {{item:p-15c}}
 
 {{item:p-54b}}
@@ -644,8 +646,6 @@ We may also choose to measure everything from the water. Then the river stands s
 {{item:p-10h}}
 
 {{item:p-99j}}
-
-{{item:p-71b}}
 
 {{item:p-13a}}
 
@@ -657,9 +657,9 @@ We may also choose to measure everything from the water. Then the river stands s
 
 {{item:p-15b}}
 
-{{item:p-65e}}
+{{item:p-71b}}
 
-{{item:p-87e}}
+{{item:p-65e}}
 
 {{item:p-72m}}
 
@@ -1999,6 +1999,6 @@ units. For the last quarter we need $w$ workers with $\frac{1{,}000}w\le\frac{23
     }
   },
   review: { title: "Review Problems", items: ["r-price", "r-10", "r-61", "r-98", "r-72", "r-54", "r-90", "r-88", "r-07", "r-20", "r-90x", "r-66", "r-08", "r-12", "r-87"] },
-  challenge: { title: "Challenge Problems", items: ["ch-18", "ch-13", "ch-08", "ch-15", "ch-85", "ch-14", "ch-04"] },
+  challenge: { title: "Challenge Problems", items: ["ch-18", "ch-08", "ch-15", "ch-85", "ch-14", "ch-04", "ch-13"] },
   marks: { hard: ["p-71c", "p-65e", "r-54", "r-08", "r-12", "r-87", "ch-08", "ch-85"], veryHard: ["ch-14", "ch-04"] }
 };

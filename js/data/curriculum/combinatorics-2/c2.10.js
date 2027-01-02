@@ -98,11 +98,11 @@ So to show that a coloring, an arrangement or a choice with few bad features exi
 
 {{item:p-hmmt09}}
 
+{{item:p-hmmt26}}
+
 {{item:p-pumac21}}
 
 {{item:p-amc26}}
-
-{{item:p-hmmt26}}
 
 {{item:p-lehigh22}}`
     },
@@ -159,13 +159,13 @@ Solving gives $E[T]=\frac1p$, in one line. There is one gap. The equation was so
 
 ### Practice
 
-{{item:p-smt13}}
-
 {{item:p-pumac09}}
 
-{{item:p-smt19}}
+{{item:p-hmmt07}}
 
-{{item:p-hmmt07}}`
+{{item:p-smt13}}
+
+{{item:p-smt19}}`
     },
     "C2.10.3": {
       body: String.raw`A frog hops between lily pads; a game is at deuce; a walker wanders on a grid. In each case the future depends on the past only through a __state__: the pad, the score difference, the square. These are the states of Chapter C2.6, now with probabilities on the transitions.
@@ -224,9 +224,9 @@ When the walk is not fair, or its probabilities change from state to state, ther
 
 {{item:p-ahsme81}}
 
-{{item:p-amc25}}
-
 {{item:p-aime19}}
+
+{{item:p-amc25}}
 
 {{item:p-amc17}}
 
@@ -389,11 +389,11 @@ __Choosing to maximize an average.__ In a game with choices, the best expected s
 
 {{item:p-mmaths15}}
 
+{{item:p-hmmt15}}
+
 {{item:p-smt24}}
 
 {{item:p-pumac12}}
-
-{{item:p-hmmt15}}
 
 {{item:p-hmmt19}}
 

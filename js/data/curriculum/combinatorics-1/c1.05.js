@@ -116,7 +116,7 @@ Sometimes two events are equally likely because we can exchange the roles of two
 {{item:a-02}}`
     },
     "C1.5.2": {
-      essential: ["b-19c", "b-16p", "b-04", "b-01", "b-02", "b-18a"],
+      essential: ["b-19c", "b-04", "b-01", "b-02", "b-18a", "b-16p"],
       body: String.raw`An event and its opposite share all outcomes between them. We write $\overline A$ for the event that $A$ does not happen. It is the complement, which we called $A^{c}$ in Section C1.1.1. For events the bar is more common. As with sets, $A\cup B$ means "A or B or both", and $A\cap B$ means "both A and B". The rules are the counting rules of Section C1.3.4, divided by the number of all outcomes.
 
 :::theorem thm-rules | Complement and union | the rules for complement and union
@@ -149,10 +149,6 @@ These rules hold for all experiments, not only for equally likely outcomes. In g
 
 {{item:b-01p}}
 
-{{item:b-16p}}
-
-{{item:b-25}}
-
 {{item:b-15m}}
 
 {{item:b-15}}
@@ -177,16 +173,20 @@ These rules hold for all experiments, not only for equally likely outcomes. In g
 
 {{item:b-16b}}
 
+{{item:b-25}}
+
 {{item:b-18a}}
 
 {{item:b-12}}
+
+{{item:b-16p}}
 
 {{item:b-19s}}
 
 {{item:b-09}}`
     },
     "C1.5.3": {
-      essential: ["c-24l", "c-19a", "c-15m", "c-06", "c-10u", "c-20", "c-19m"],
+      essential: ["c-24l", "c-19a", "c-15m", "c-06", "c-20", "c-10u", "c-19m"],
       body: String.raw`Someone throws two dice behind a screen and tells us: "The sum is $10$ or more." How likely is it now that both dice show the same number?
 
 We look at the $36$ squares again. The message leaves only six of them: $(4,6),(5,5),(6,4),(5,6),(6,5),(6,6)$. They are still equally likely among themselves. Two of them have equal numbers. So the probability is now $\frac26=\frac13$. Without the message it was $\frac16$.
@@ -254,8 +254,6 @@ In both cases somebody tells us that the word does not begin with $C$. How likel
 
 {{item:c-15m}}
 
-{{item:c-25m}}
-
 {{item:c-09j}}
 
 {{item:c-14u}}
@@ -264,19 +262,21 @@ In both cases somebody tells us that the word does not begin with $C$. How likel
 
 {{item:c-09a}}
 
-{{item:c-word}}
-
-{{item:c-10u}}
-
 {{item:c-13h}}
 
+{{item:c-word}}
+
 {{item:c-16h}}
+
+{{item:c-25m}}
 
 {{item:c-03}}
 
 {{item:c-20}}
 
 {{item:c-09s}}
+
+{{item:c-10u}}
 
 {{item:c-11}}
 
@@ -368,8 +368,6 @@ These are the terms of $(p+(1-p))^n$ in the binomial theorem. Their sum is $1^n=
 
 {{item:d-95}}
 
-{{item:d-10}}
-
 {{item:d-17a}}
 
 {{item:d-15}}
@@ -379,6 +377,8 @@ These are the terms of $(p+(1-p))^n$ in the binomial theorem. Their sum is $1^n=
 {{item:d-21b}}
 
 {{item:d-16a}}
+
+{{item:d-10}}
 
 {{item:d-88}}`
     },
@@ -1366,6 +1366,6 @@ Could another sum have the same probability? From the smallest sum $n$ to the mi
     }
   },
   review: { title: "Review Problems", items: ["r-97", "r-07", "r-10", "r-o1", "r-08", "r-claim", "r-03", "r-05", "r-11", "r-93", "r-19", "r-00", "r-19l", "r-84", "r-24"] },
-  challenge: { title: "Challenge Problems", items: ["ch-20", "ch-23", "ch-02", "ch-14", "ch-21", "ch-94", "ch-96", "ch-91", "ch-15", "ch-92", "ch-06"] },
+  challenge: { title: "Challenge Problems", items: ["ch-20", "ch-23", "ch-91", "ch-15", "ch-02", "ch-14", "ch-06", "ch-21", "ch-94", "ch-96", "ch-92"] },
   marks: { hard: ["c-11a", "c-09l", "d-88", "r-24", "ch-14", "ch-21", "ch-94", "ch-96", "ch-91", "ch-06"], veryHard: ["ch-92"] }
 };

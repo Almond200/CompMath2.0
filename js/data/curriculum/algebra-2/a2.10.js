@@ -181,9 +181,9 @@ Two sequences defined together, such as $a_{n+1}=-b_n$ and $b_{n+1}=2a_n-3b_n$, 
 
 {{item:p-ahsme97}}
 
-{{item:p-ahsme90}}
-
 {{item:p-aime90}}
+
+{{item:p-ahsme90}}
 
 {{item:pp-cassini}}`
     },
@@ -245,9 +245,9 @@ In each model, the recurrence came from a statement about one step: the largest 
 
 {{item:p-cmimc18}}
 
-{{item:p-amc23}}
+{{item:p-fermat21}}
 
-{{item:p-fermat21}}`
+{{item:p-amc23}}`
     },
     "A2.10.7": {
       body: String.raw`Many problems ask what a sequence approaches. A sequence $a_n$ __converges__ to $L$, or has __limit__ $L$, if $\lvert a_n-L\rvert$ becomes and stays smaller than any positive number we name. This volume uses only the facts Chapter A1.9 used for infinite geometric series: if $0\le\lvert p\rvert<1$, then $p^n$ tends to $0$; and a sequence that is __increasing and bounded above__ (or decreasing and bounded below) converges. The second fact is a property of the real numbers; we use it without proof.
@@ -283,9 +283,9 @@ The terms need not be monotone. In {{ref:ex-utah40}} they alternate about the li
 
 ### Practice
 
-{{item:p-utah33}}
-
 {{item:p-chmmc16}}
+
+{{item:p-utah33}}
 
 {{item:p-col12}}`
     },

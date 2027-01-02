@@ -55,11 +55,11 @@ So $\sin2\theta$ and $\sin\theta+\cos\theta$ determine each other up to a sign, 
 
 {{item:p-ahsme76}}
 
-{{item:p-col16}}
-
 {{item:p-mmaths15}}
 
 {{item:p-amc19}}
+
+{{item:p-col16}}
 
 {{item:p-arml09}}`
     },
@@ -215,11 +215,11 @@ The two directions do different jobs. A sum turned into a product can be factore
 
 ### Practice
 
+{{item:p-chmmc10}}
+
 {{item:p-pumac23}}
 
-{{item:p-umd06}}
-
-{{item:p-chmmc10}}`
+{{item:p-umd06}}`
     },
     "A2.17.6": {
       body: String.raw`Section A2.16.7 combined $a\sin x+b\cos x$ when $a$ and $b$ were proportional to the sine and cosine of a special angle. The same works for any coefficients. If $(a,b)\ne(0,0)$ and $R=\sqrt{a^2+b^2}$, the point $\left(\frac aR,\frac bR\right)$ lies on the unit circle, so it is $(\cos\varphi,\sin\varphi)$ for some angle $\varphi$ ({{ref:fig:aux}}).
@@ -897,6 +897,6 @@ Use induction on $n$. For $n=1$ this identity with $y=x$ is the claim, after div
     }
   },
   review: { title: "Review Problems", items: ["r-amc04", "r-ahsme80", "r-smt24", "r-arml09", "r-aime12", "r-hmmt09", "r-aime85", "r-ahsme98", "r-hmmt07", "r-arml19", "r-amc13", "r-amc21s", "rp-tri"] },
-  challenge: { title: "Challenge Problems", items: ["ch-bmt24", "ch-mmaths20", "ch-aime00", "ch-aime15i", "ch-aime15", "chp-dbl"] },
+  challenge: { title: "Challenge Problems", items: ["ch-mmaths20", "ch-aime00", "ch-bmt24", "ch-aime15i", "ch-aime15", "chp-dbl"] },
   marks: { hard: ["p-lehigh09", "p-duke17", "r-hmmt07", "r-arml19", "r-amc21s", "ch-aime00"], veryHard: ["ch-aime15i", "ch-aime15"] }
 };

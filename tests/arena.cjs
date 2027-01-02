@@ -134,12 +134,12 @@ async function checkHistory() {
   timed.session.closed = true;
   A.start(timed, 'geo', 'stretch', 5);
   const roundId = timed.session.id, now = Date.now();
-  A.openRound(timed, roundId, [problem('amc10-original'), problem('one', 980), problem('two', 1800), problem('three', 2600), problem('four', 3100)], now);
+  A.openRound(timed, roundId, [problem('amc10-original'), problem('one', 980), problem('two', 1900), problem('three', 2600), problem('four', 3100)], now);
   const round = timed.session.round;
   assert.deepEqual(round.items.map(i => i.slug), ['one','two','three','four']);
   assert.equal(round.limitMs, (3 + 6 + 10 + 15) * 60000);
   assert.equal(round.deadline, now + round.limitMs);
-  assert.deepEqual([999,1000,1599,1600,2199,2200,2799,2800,3399,3400].map(A.problemMinutes),
+  assert.deepEqual([1249,1250,1849,1850,2249,2250,2799,2800,3399,3400].map(A.problemMinutes),
     [3,4,4,6,6,10,10,15,15,20], 'pacing increases with difficulty only');
   const geometry = A.merge(placed, null);
   geometry.session.closed = true;

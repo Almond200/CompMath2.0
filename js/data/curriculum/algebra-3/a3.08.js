@@ -116,9 +116,9 @@ The map $\theta\mapsto2\theta$ is $T_2$ in disguise: $\cos2\theta=T_2(\cos\theta
 
 {{item:p-columbus20}}
 
-{{item:p-amc25b}}
+{{item:p-aime19ii}}
 
-{{item:p-aime19ii}}` },
+{{item:p-amc25b}}` },
     "A3.8.3": { body: String.raw`### The half-angle tangent
 
 Number Theory II found every rational point of the unit circle by drawing lines through $(-1,0)$ (Section N2.7.4). The slope of that line is a half-angle tangent.
@@ -209,9 +209,9 @@ and since $2^N\sin\frac a{2^{N-1}}\to2a$ as $N\to\infty$ (from $\sin x<x<\tan x$
 
 {{item:p-pumac21}}
 
-{{item:p-lehigh20b}}
-
 {{item:p-aime98}}
+
+{{item:p-lehigh20b}}
 
 {{item:p-pumac21b}}
 
@@ -798,6 +798,6 @@ $$a+b+c=\boxed{\frac9{\sqrt{23}}}.$$`
     }
   },
   review: { title: "Review Problems", items: ["r-aime84", "r-ahsme79", "r-duke12", "r-ahsme80", "r-umd17", "r-bmt22"] },
-  challenge: { title: "Challenge Problems", items: ["h-pumac18", "h-smt12", "h-hmmt25", "h-aime22"] },
+  challenge: { title: "Challenge Problems", items: ["h-smt12", "h-hmmt25", "h-aime22", "h-pumac18"] },
   marks: { hard: ["p-aime08", "p-bmt13", "p-aime19ii", "p-aime15", "h-smt12"], veryHard: ["h-aime22"] }
 };

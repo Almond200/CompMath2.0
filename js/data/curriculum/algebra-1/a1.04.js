@@ -19,7 +19,7 @@ This chapter is about such exact calculation. Powers are short names for repeate
   },
   sections: {
     "A1.4.1": {
-      essential: ["p-98p", "p-98t", "p-09g", "p-16z", "p-26t", "p-02r", "p-00m", "p-55f"],
+      essential: ["p-98p", "p-98t", "p-09g", "p-26t", "p-02r", "p-00m", "p-55f", "p-16z"],
       body: String.raw`For a positive integer $n$, the __power__ $a^n$ is the product of $n$ factors $a$. The number $a$ is the __base__ and $n$ the __exponent__. Count the factors in some products:
 $$\begin{aligned}2^3\cdot2^4&=(2\cdot2\cdot2)(2\cdot2\cdot2\cdot2)=2^7,\\(2^3)^4&=2^3\cdot2^3\cdot2^3\cdot2^3=2^{12},\\\frac{2^7}{2^3}&=2^4.\end{aligned}$$
 
@@ -96,6 +96,8 @@ For estimates remember one near coincidence: $2^{10}=1{,}024$ is close to $10^3=
 
 {{item:p-88n}}
 
+{{item:p-12z}}
+
 {{item:p-02t}}
 
 {{item:p-07f}}
@@ -106,10 +108,6 @@ For estimates remember one near coincidence: $2^{10}=1{,}024$ is close to $10^3=
 
 {{item:p-10f}}
 
-{{item:p-21f}}
-
-{{item:p-25d}}
-
 {{item:p-08p}}
 
 {{item:p-09g}}
@@ -119,8 +117,6 @@ For estimates remember one near coincidence: $2^{10}=1{,}024$ is close to $10^3=
 {{item:p-11q}}
 
 {{item:p-05g}}
-
-{{item:p-16z}}
 
 {{item:p-00t}}
 
@@ -152,7 +148,9 @@ For estimates remember one near coincidence: $2^{10}=1{,}024$ is close to $10^3=
 
 {{item:p-05u}}
 
-{{item:p-12z}}
+{{item:p-21f}}
+
+{{item:p-25d}}
 
 {{item:p-00m}}
 
@@ -171,6 +169,8 @@ For estimates remember one near coincidence: $2^{10}=1{,}024$ is close to $10^3=
 {{item:p-93d}}
 
 {{item:p-10y}}
+
+{{item:p-16z}}
 
 {{item:p-07n}}
 
@@ -443,9 +443,9 @@ If $p+q\sqrt2=r+s\sqrt2$ with __rational__ $p,q,r,s$, then $p=r$ and $q=s$. If $
 
 {{item:p-12t}}
 
-{{item:p-77t}}
-
 {{item:p-86t}}
+
+{{item:p-77t}}
 
 {{item:p-52t}}
 
@@ -2098,6 +2098,6 @@ The other $1995-1{,}785=210$ numbers have $f(n)=7$, since $7.5^4>3{,}000$. They 
     }
   },
   review: { title: "Review Problems", items: ["r-19q", "r-03k", "r-sum", "r-22p", "r-61g", "r-50x", "r-10u", "r-15b", "r-22t", "r-17b", "r-09m", "r-22b", "r-09c", "r-19c", "r-15m", "r-25f"] },
-  challenge: { title: "Challenge Problems", items: ["ch-24", "ch-99", "ch-95", "ch-18", "ch-09", "ch-87", "ch-80", "ch-06"] },
+  challenge: { title: "Challenge Problems", items: ["ch-99", "ch-95", "ch-18", "ch-09", "ch-87", "ch-06", "ch-80", "ch-24"] },
   marks: { hard: ["p-86t", "p-76n", "p-91x", "r-09c", "r-19c", "ch-95", "ch-09", "ch-87", "ch-06"], veryHard: ["p-16w", "ch-18", "ch-80"] }
 };

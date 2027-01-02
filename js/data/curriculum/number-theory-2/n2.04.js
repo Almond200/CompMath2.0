@@ -121,17 +121,17 @@ __Proof.__ A product is odd exactly when every factor is odd, so look at one pri
 
 ### Practice
 
-{{item:p-amc21}}
-
 {{item:p-hmmt02}}
 
 {{item:p-pumac10s}}
 
+{{item:p-pumac22}}
+
 {{item:p-proper}}
 
-{{item:p-smt21}}
+{{item:p-amc21}}
 
-{{item:p-pumac22}}`
+{{item:p-smt21}}`
     },
     "N2.4.3": {
       body: String.raw`Euler's theorem was proved in Section N2.2.5 by multiplying the units by $a$, which permutes them.
@@ -727,6 +727,6 @@ __Counting.__ For fixed $b$, $\left(2^t\right)^b\equiv1$ exactly when $100\mid t
     }
   },
   review: { title: "Review Problems", items: ["r-phi1000", "r-sigma360", "r-80", "r-ord10", "r-sumunits100", "r-inv24", "r-half", "r-hmmt23", "r-hmmt21", "r-lehigh21", "r-amc23"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac10", "ch-pumac25", "ch-chmmc12s", "ch-chmmc21", "ch-pumac16", "ch-bmt25", "ch-hmmt17"] },
+  challenge: { title: "Challenge Problems", items: ["ch-chmmc12s", "ch-chmmc21", "ch-pumac25", "ch-pumac10", "ch-bmt25", "ch-hmmt17", "ch-pumac16"] },
   marks: { hard: ["ch-bmt25", "ch-hmmt17"] }
 };

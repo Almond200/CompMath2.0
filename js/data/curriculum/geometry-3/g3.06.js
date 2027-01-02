@@ -248,11 +248,11 @@ Dividing this identity for two points $P$ and $Q$ of the arc shows that the cros
 
 {{item:p-recover}}
 
-{{item:p-pumac17}}
+{{item:p-bmt17}}
 
 {{item:p-pumac15}}
 
-{{item:p-bmt17}}`
+{{item:p-pumac17}}`
     },
     "G3.6.5": {
       body: String.raw`A family of lines is given by a parameter, and we ask how many members pass through a given point. The method is always the same. Hold the point fixed, and solve for the parameter.
@@ -1265,6 +1265,6 @@ So $S=\{5,6,\dots,280\}$, and the answer is $5+280=285$.
     }
   },
   review: { title: "Review Problems", items: ["r-rot", "r-chord", "r-pole", "r-cross", "r-family", "r-hmmt14", "r-ahsme98", "r-ahsme86", "r-ahsme83", "r-amc21", "r-hmmt09", "r-lehigh15"] },
-  challenge: { title: "Challenge Problems", items: ["h-bmt13", "h-aime22", "h-aime07", "h-hmmt15", "h-aime21"] },
+  challenge: { title: "Challenge Problems", items: ["h-aime22", "h-aime07", "h-aime21", "h-hmmt15", "h-bmt13"] },
   marks: { hard: ["p-area", "h-bmt13"], veryHard: ["h-hmmt15", "h-aime21"] }
 };

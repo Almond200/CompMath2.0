@@ -153,11 +153,15 @@ __Proof.__ From $u=x-y$ and $v=x+y$ we get the two formulas, and they give integ
 
 {{item:b-14f}}
 
+{{item:b-15h}}
+
 {{item:b-20f}}
 
 {{item:b-26l}}
 
 {{item:b-24m}}
+
+{{item:b-18m}}
 
 {{item:b-02c}}
 
@@ -195,13 +199,7 @@ __Proof.__ From $u=x-y$ and $v=x+y$ we get the two formulas, and they give integ
 
 {{item:b-99l}}
 
-{{item:b-14p}}
-
 {{item:b-16a}}
-
-{{item:b-15h}}
-
-{{item:b-18m}}
 
 {{item:b-25m}}
 
@@ -221,6 +219,8 @@ __Proof.__ From $u=x-y$ and $v=x+y$ we get the two formulas, and they give integ
 
 {{item:b-09c}}
 
+{{item:b-05b}}
+
 {{item:b-19c}}
 
 {{item:b-13c}}
@@ -233,13 +233,13 @@ __Proof.__ From $u=x-y$ and $v=x+y$ we get the two formulas, and they give integ
 
 {{item:b-24u}}
 
+{{item:b-14p}}
+
 {{item:b-10c}}
 
 {{item:b-19d}}
 
-{{item:b-05a}}
-
-{{item:b-05b}}`
+{{item:b-05a}}`
     },
     "N1.8.3": {
       essential: ["c-09p", "c-21h", "c-10l", "c-20a", "c-21l", "c-06f", "c-19d"],
@@ -284,6 +284,8 @@ __Proof.__ From $N=k^2$ with $k\ge0$ we would get $n<k<n+1$, and there is no suc
 
 {{item:c-21h}}
 
+{{item:c-24h}}
+
 {{item:c-13f}}
 
 {{item:c-06c}}
@@ -298,8 +300,6 @@ __Proof.__ From $N=k^2$ with $k\ge0$ we would get $n<k<n+1$, and there is no suc
 
 {{item:c-20a}}
 
-{{item:c-24h}}
-
 {{item:c-10m}}
 
 {{item:c-13u}}
@@ -309,6 +309,8 @@ __Proof.__ From $N=k^2$ with $k\ge0$ we would get $n<k<n+1$, and there is no suc
 {{item:c-02c}}
 
 {{item:c-11c}}
+
+{{item:c-90a}}
 
 {{item:c-18c}}
 
@@ -327,8 +329,6 @@ __Proof.__ From $N=k^2$ with $k\ge0$ we would get $n<k<n+1$, and there is no suc
 {{item:c-19e}}
 
 {{item:c-82a}}
-
-{{item:c-90a}}
 
 {{item:c-20c}}
 
@@ -407,9 +407,9 @@ The first pairs $(m,n)$ give these triples:
 
 {{item:d-20c}}
 
-{{item:d-23f}}
+{{item:d-15a}}
 
-{{item:d-15a}}`
+{{item:d-23f}}`
     },
     "N1.8.5": {
       essential: ["e-87a", "e-16a", "e-52a", "e-06a", "e-15a"],
@@ -442,6 +442,8 @@ An open bound excludes its endpoint, but this matters only if the endpoint is an
 
 ### Practice
 
+{{item:e-10a}}
+
 {{item:e-87a}}
 
 {{item:e-16f}}
@@ -450,17 +452,15 @@ An open bound excludes its endpoint, but this matters only if the endpoint is an
 
 {{item:e-16a}}
 
-{{item:e-17c}}
-
 {{item:e-o1}}
+
+{{item:e-17c}}
 
 {{item:e-20c}}
 
 {{item:e-52a}}
 
 {{item:e-06a}}
-
-{{item:e-10a}}
 
 {{item:e-o2}}
 
@@ -1443,6 +1443,6 @@ This gives $\frac1n+\frac1m=\frac16$, and $(n-6)(m-6)=36$. The value of $n$ is l
     }
   },
   review: { title: "Review Problems", items: ["r-14c", "r-13b", "r-05f", "r-15h", "r-12c", "r-00a", "r-20c", "r-01a", "r-16c", "r-17c", "r-02u", "r-o1", "r-o2", "r-pf", "r-13p", "r-06a"] },
-  challenge: { title: "Challenge Problems", items: ["h-17p", "h-21c", "h-10c", "h-22c", "h-97a", "h-20d", "h-97b", "h-13a", "h-13f", "h-04a"] },
+  challenge: { title: "Challenge Problems", items: ["h-21c", "h-10c", "h-22c", "h-17p", "h-20d", "h-97b", "h-13a", "h-04a", "h-97a", "h-13f"] },
   marks: { hard: ["b-10c", "b-05b", "c-14c", "c-19c", "c-19e", "c-82a", "c-90a", "c-20c", "d-23f", "d-15a", "r-17c", "h-97a", "h-20d", "h-97b", "h-13a", "h-04a"], veryHard: ["h-13f"] }
 };

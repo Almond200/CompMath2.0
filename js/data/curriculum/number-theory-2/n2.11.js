@@ -126,11 +126,11 @@ __Choosing.__ Ask what the question is about. "How many factors of $p$", "is it 
 
 {{item:p-amc20}}
 
-{{item:p-amc22}}
-
 {{item:p-aime23}}
 
-{{item:p-aime02}}`
+{{item:p-aime02}}
+
+{{item:p-amc22}}`
     },
     "N2.11.4": {
       body: String.raw`An exact answer is only as good as the argument behind it. This section compares two solutions of the same problem, says which hypotheses each one uses, and repairs arguments that dropped one.
@@ -176,13 +176,13 @@ In each Example the completeness step was a divisibility: the modulus split by t
 
 ### Practice
 
-{{item:p-bmt19}}
-
 {{item:p-aime04}}
+
+{{item:p-hmmt13}}
 
 {{item:p-period4}}
 
-{{item:p-hmmt13}}`
+{{item:p-bmt19}}`
     }
   },
   close: {
@@ -687,6 +687,6 @@ For $n=30$: take $1$, $2002$ and any $28$ more of the numbers $1+29j$. Every ele
     }
   },
   review: { title: "Review Problems", items: ["r-bmt16", "r-ahsme66", "r-mbmt25", "r-amc23", "r-aime12", "r-aime01", "r-amc07", "r-smt24", "r-crt", "r-val"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime93", "ch-aime26", "ch-pumac09", "ch-pumac19", "ch-aime02", "ch-aime24"] },
+  challenge: { title: "Challenge Problems", items: ["ch-aime93", "ch-aime26", "ch-pumac19", "ch-aime02", "ch-aime24", "ch-pumac09"] },
   marks: { hard: ["p-pumac23", "p-aime24", "ch-pumac09", "ch-aime02"], veryHard: ["ch-pumac19", "ch-aime24"] }
 };

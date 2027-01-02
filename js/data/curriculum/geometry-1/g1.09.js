@@ -273,7 +273,13 @@ You do not have to remember these numbers if you remember the cube. In {{ref:fig
 
 {{item:p-dist}}
 
+{{item:p-far}}
+
+{{item:p-hm05}}
+
 {{item:p-22}}
+
+{{item:p-27}}
 
 {{item:p-longest}}
 
@@ -287,13 +293,7 @@ You do not have to remember these numbers if you remember the cube. In {{ref:fig
 
 {{item:p-great}}
 
-{{item:p-hm05}}
-
 {{item:p-eq}}
-
-{{item:p-far}}
-
-{{item:p-27}}
 
 {{item:p-ball}}
 
@@ -316,7 +316,7 @@ You do not have to remember these numbers if you remember the cube. In {{ref:fig
 {{item:p-2dd}}`
     },
     "G1.9.4": {
-      essential: ["p-max", "p-oneball", "p-smt", "p-mids", "p-cubecone"],
+      essential: ["p-max", "p-cubecone", "p-oneball", "p-mids", "p-smt"],
       body: String.raw`Cut a solid with a plane. The flat figure where the plane passes through the solid is called a __section__. For a cube or a pyramid the section is a polygon. How do we find it?
 
 Two facts are enough.
@@ -355,9 +355,13 @@ A __projection__ is something else. It is the shadow of a solid on a plane. In t
 
 {{item:p-dist3}}
 
+{{item:p-insc}}
+
 {{item:p-max}}
 
 {{item:p-shade}}
+
+{{item:p-cubecone}}
 
 {{item:p-planes}}
 
@@ -367,15 +371,11 @@ A __projection__ is something else. It is the shadow of a solid on a plane. In t
 
 {{item:p-water}}
 
-{{item:p-smt}}
-
-{{item:p-insc}}
-
 {{item:p-mids}}
 
 {{item:p-pqr}}
 
-{{item:p-cubecone}}
+{{item:p-smt}}
 
 {{item:p-prismn}}
 
@@ -436,11 +436,11 @@ With volumes and surfaces, two more questions come up.
 
 {{item:p-dual}}
 
-{{item:p-bmt4}}
-
 {{item:p-mmaths}}
 
 {{item:p-lamp}}
+
+{{item:p-bmt4}}
 
 {{item:p-water2}}
 
@@ -503,7 +503,7 @@ For nets of a cube, imagine folding them, with one square as the floor. A net fa
 {{item:p-cone50}}`
     },
     "G1.9.7": {
-      essential: ["p-663", "p-sevenc", "p-ontop", "p-map", "p-n20", "p-ring"],
+      essential: ["p-663", "p-sevenc", "p-map", "p-ring", "p-ontop", "p-n20"],
       body: String.raw`Many contest problems are about solids that are built from unit cubes. Counting the cubes is easy when you count layer by layer. The surface needs more care.
 
 Glue three cubes in a row, as on the left of {{ref:fig:stack}}. Three loose cubes have $18$ faces. There are two places where cubes are glued, and at each of them two faces disappear. So $18-4=14$ faces are left.
@@ -549,9 +549,7 @@ The inside is a cube with edge $n-2$, because one layer is taken away on each si
 
 {{item:p-663}}
 
-{{item:p-red10}}
-
-{{item:p-tunnel}}
+{{item:p-cake}}
 
 {{item:p-sevenc}}
 
@@ -559,19 +557,11 @@ The inside is a cube with edge $n-2$, because one layer is taken away on each si
 
 {{item:p-oranges}}
 
-{{item:p-sixc}}
-
-{{item:p-ontop}}
-
 {{item:p-notch}}
 
 {{item:p-map}}
 
 {{item:p-1000}}
-
-{{item:p-cake}}
-
-{{item:p-n20}}
 
 {{item:p-roll}}
 
@@ -585,7 +575,17 @@ The inside is a cube with edge $n-2$, because one layer is taken away on each si
 
 {{item:p-long}}
 
-{{item:p-see}}`
+{{item:p-ontop}}
+
+{{item:p-tunnel}}
+
+{{item:p-see}}
+
+{{item:p-sixc}}
+
+{{item:p-red10}}
+
+{{item:p-n20}}`
     }
   },
   close: {

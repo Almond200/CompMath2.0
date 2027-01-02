@@ -95,9 +95,9 @@ A regular hexagon with side $s$ is made of six equilateral triangles with side $
 
 {{item:p-14hex}}
 
-{{item:p-79h}}
+{{item:p-dart}}
 
-{{item:p-dart}}`
+{{item:p-79h}}`
     },
     "G1.7.2": {
       essential: ["p-leh7", "p-8ann", "p-04", "p-25semi", "p-52", "p-07r"],
@@ -266,7 +266,7 @@ The points outside a convex polygon with perimeter $P$, at distance at most $r$ 
 {{item:p-06b}}`
     },
     "G1.7.4": {
-      essential: ["p-fermat24", "p-23", "p-14y", "p-58", "p-94"],
+      essential: ["p-23", "p-14y", "p-fermat24", "p-58", "p-94"],
       body: String.raw`Take three points $A$, $B$, $P$ on a circle. The angle $\angle APB$ is an __inscribed angle__. It cuts out the arc $AB$ that lies inside the angle, on the side away from $P$. We say that $P$ __sees__ this arc. How does the angle compare with the central angle of the arc?
 
 {{fig:ins}}
@@ -305,8 +305,6 @@ Before you halve, mark the arc away from the vertex. If the angle is obtuse, tha
 
 ### Practice
 
-{{item:p-fermat24}}
-
 {{item:p-10b}}
 
 {{item:p-66}}
@@ -319,21 +317,23 @@ Before you halve, mark the arc away from the vertex. If the angle is obtuse, tha
 
 {{item:p-14y}}
 
-{{item:p-56}}
+{{item:p-fermat24}}
 
-{{item:p-58}}
+{{item:p-56}}
 
 {{item:p-69a}}
 
 {{item:p-mma}}
 
-{{item:p-94}}
-
 {{item:p-83}}
 
 {{item:p-54q}}
 
+{{item:p-58}}
+
 {{item:p-52k}}
+
+{{item:p-94}}
 
 {{item:p-par}}`
     },

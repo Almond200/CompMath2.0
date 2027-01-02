@@ -100,8 +100,6 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 
 {{item:a-01c}}
 
-{{item:a-25p}}
-
 {{item:a-21p}}
 
 {{item:a-13u}}
@@ -112,11 +110,9 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 
 {{item:a-22p}}
 
-{{item:a-16c}}
-
-{{item:a-16p}}
-
 {{item:a-20c}}
+
+{{item:a-25p}}
 
 {{item:a-00f}}
 
@@ -140,6 +136,8 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 
 {{item:a-15a}}
 
+{{item:a-16c}}
+
 {{item:a-11p}}
 
 {{item:a-03p}}
@@ -149,8 +147,6 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 {{item:a-15b}}
 
 {{item:a-18b}}
-
-{{item:a-26m}}
 
 {{item:a-98a}}
 
@@ -165,6 +161,10 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 {{item:a-21g}}
 
 {{item:a-19c}}
+
+{{item:a-16p}}
+
+{{item:a-26m}}
 
 {{item:a-14c}}`
     },
@@ -207,11 +207,15 @@ The algorithm also works when the numbers contain a letter. For example, $\gcd(n
 
 {{item:b-14u}}
 
-{{item:b-25p}}
-
 {{item:b-14h}}
 
+{{item:b-10m}}
+
+{{item:b-17m}}
+
 {{item:b-25a}}
+
+{{item:b-25p}}
 
 {{item:b-71a}}
 
@@ -222,8 +226,6 @@ The algorithm also works when the numbers contain a letter. For example, $\gcd(n
 {{item:b-09p}}
 
 {{item:b-11c}}
-
-{{item:b-18p}}
 
 {{item:b-10c}}
 
@@ -237,11 +239,9 @@ The algorithm also works when the numbers contain a letter. For example, $\gcd(n
 
 {{item:b-26a}}
 
-{{item:b-10m}}
+{{item:b-08c}}
 
-{{item:b-17m}}
-
-{{item:b-08c}}`
+{{item:b-18p}}`
     },
     "N1.3.3": {
       body: String.raw`The {{ref:thm-euclid}} for $100$ and $37$ gives
@@ -344,9 +344,9 @@ Every common divisor of two numbers divides their difference. So consecutive int
 
 ### Practice
 
-{{item:f-23p}}
-
 {{item:f-16c}}
+
+{{item:f-23p}}
 
 {{item:f-23m}}
 
@@ -404,6 +404,8 @@ Now all weights must stand on the same side. Then $x\ge0$ and $y\ge0$. The numbe
 
 {{item:h-24m}}
 
+{{item:h-26h}}
+
 {{item:h-12b}}
 
 {{item:h-13b}}
@@ -417,8 +419,6 @@ Now all weights must stand on the same side. Then $x\ge0$ and $y\ge0$. The numbe
 {{item:h-18u}}
 
 {{item:h-15a}}
-
-{{item:h-26h}}
 
 {{item:h-13d}}
 

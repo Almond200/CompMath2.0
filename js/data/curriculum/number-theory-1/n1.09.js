@@ -32,7 +32,7 @@ In this chapter there is no new method. You decide yourself what a condition is 
   },
   sections: {
     "N1.9.1": {
-      essential: ["a-97a", "a-25f", "a-12f", "a-20c", "a-19h"],
+      essential: ["a-97a", "a-25f", "a-19h", "a-12f", "a-20c"],
       body: String.raw`Which tool fits? Often one word in the problem shows what a condition is about.
 
 - "Product", "divides", "square", "factor": look at prime factors.
@@ -54,13 +54,15 @@ Many problems have two of these words. Then it helps to begin with the condition
 
 {{item:a-97a}}
 
-{{item:a-17p}}
-
 {{item:a-07l}}
 
 {{item:a-25f}}
 
 {{item:a-03c}}
+
+{{item:a-19h}}
+
+{{item:a-17p}}
 
 {{item:a-12f}}
 
@@ -69,8 +71,6 @@ Many problems have two of these words. Then it helps to begin with the condition
 {{item:a-20c}}
 
 {{item:a-13f}}
-
-{{item:a-19h}}
 
 {{item:a-24l}}
 
@@ -122,7 +122,7 @@ When we solve a problem, we collect necessary conditions until only a few candid
 {{item:pf-converse}}`
     },
     "N1.9.3": {
-      essential: ["c-22p", "c-25c", "c-97a", "c-09r", "c-05l"],
+      essential: ["c-09r", "c-97a", "c-25c", "c-05l", "c-22p"],
       body: String.raw`A counter stands at $2$ on a dial with the numbers from $0$ to $11$. Each press moves it eight places forward. After which presses, from the first to the twentieth, does it stand at $6$?
 
 {{fig:dial}}
@@ -147,9 +147,7 @@ Good cases come from something that has only a few values: the last digit, the r
 
 {{item:c-o1}}
 
-{{item:c-22p}}
-
-{{item:c-25c}}
+{{item:c-09r}}
 
 {{item:c-26l}}
 
@@ -159,15 +157,17 @@ Good cases come from something that has only a few values: the last digit, the r
 
 {{item:c-01a}}
 
-{{item:c-09r}}
-
 {{item:c-09a}}
+
+{{item:c-25c}}
 
 {{item:c-05l}}
 
 {{item:c-16u}}
 
-{{item:c-21p}}`
+{{item:c-21p}}
+
+{{item:c-22p}}`
     },
     "N1.9.4": {
       essential: ["d-03c", "d-75a", "d-21c", "d-11c", "d-11u"],
@@ -924,6 +924,6 @@ So we count the divisors $a$ of $1995^2$ with $a<1995$. We have $1995^2=3^2\cdot
     }
   },
   review: { title: "Review Problems", items: ["r-79a", "r-02a", "r-14c", "r-24l", "r-90a", "r-13c", "r-18u", "r-19c", "r-14s", "r-12c", "r-12d", "r-21p", "r-16h", "r-16l", "r-o1", "r-pf"] },
-  challenge: { title: "Challenge Problems", items: ["h-24h", "h-20c", "h-07p", "h-06u", "h-21s", "h-19c", "h-19p", "h-23c", "h-95a"] },
+  challenge: { title: "Challenge Problems", items: ["h-24h", "h-20c", "h-07p", "h-06u", "h-95a", "h-21s", "h-19c", "h-23c", "h-19p"] },
   marks: { hard: ["a-13l", "c-16u", "r-16l", "h-21s", "h-19c", "h-19p", "h-23c"], veryHard: ["h-95a"] }
 };

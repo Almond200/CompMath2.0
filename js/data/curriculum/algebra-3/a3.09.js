@@ -71,21 +71,21 @@ There is also a check on every product over roots. If $F$ and $G$ have real coef
 
 {{item:p-pumac22}}
 
-{{item:p-pumac15}}
-
 {{item:p-lehigh12}}
-
-{{item:p-bmt14}}
 
 {{item:p-lehigh24}}
 
 {{item:p-pumac19}}
 
-{{item:p-bmt15}}
-
 {{item:p-aime23}}
 
-{{item:p-hmmt21}}` },
+{{item:p-pumac15}}
+
+{{item:p-bmt14}}
+
+{{item:p-hmmt21}}
+
+{{item:p-bmt15}}` },
     "A3.9.2": { body: String.raw`### A reciprocal is a polynomial
 
 Over the $n$th roots of unity, division can be avoided. If $z^n=1$, then
@@ -165,21 +165,21 @@ $$x^6-1=(x-1)(x+1)\left(x^2+x+1\right)\left(x^2-x+1\right).$$
 
 {{item:p-chmmc19}}
 
+{{item:p-chmmc20}}
+
 {{item:p-ahsme64}}
 
 {{item:p-bmt19}}
 
-{{item:p-pumac25}}
-
 {{item:p-pumac17}}
-
-{{item:p-chmmc20}}
-
-{{item:p-ahsme84}}
 
 {{item:p-aime94}}
 
 {{item:p-aime04}}
+
+{{item:p-ahsme84}}
+
+{{item:p-pumac25}}
 
 {{item:p-aime13}}` },
     "A3.9.3": { body: String.raw`### Four samples
@@ -1119,6 +1119,6 @@ __Sum.__ Over the $22$ values of $x$, the term $1$ gives $22$, and each of the s
     }
   },
   review: { title: "Review Problems", items: ["r-own-prod", "r-ahsme87", "r-own-class", "r-own-image", "r-lehigh19", "r-aime11", "r-chmmc22"] },
-  challenge: { title: "Challenge Problems", items: ["h-pumac24", "h-smt24", "h-pumac23", "h-pumac25", "h-hmmt07", "h-hmmt13"] },
+  challenge: { title: "Challenge Problems", items: ["h-smt24", "h-pumac25", "h-hmmt07", "h-pumac24", "h-pumac23", "h-hmmt13"] },
   marks: { hard: ["p-hmmt21", "p-aime04", "h-pumac24", "h-pumac23"], veryHard: ["p-aime13", "h-hmmt07", "h-hmmt13"] }
 };

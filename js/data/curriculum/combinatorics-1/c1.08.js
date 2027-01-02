@@ -52,15 +52,15 @@ If a path must go through a certain crossing $M$, it consists of a part from $A$
 
 {{item:a-05}}
 
-{{item:a-16}}
-
 {{item:a-19}}
 
 {{item:a-17}}
 
 {{item:a-11}}
 
-{{item:a-25}}`
+{{item:a-25}}
+
+{{item:a-16}}`
     },
     "C1.8.2": {
       body: String.raw`At the beginning we looked at the last block of a ride. Let us do this for all crossings. The number at a crossing says how many paths lead to it. It is the sum of the number to its left and the number below it.
@@ -216,8 +216,6 @@ For a random process we use the same table. Instead of numbers of ways we write 
 
 {{item:f-15}}
 
-{{item:f-71}}
-
 {{item:f-16}}
 
 {{item:f-19}}
@@ -227,6 +225,8 @@ For a random process we use the same table. Instead of numbers of ways we write 
 {{item:f-19a}}
 
 {{item:f-19u}}
+
+{{item:f-71}}
 
 {{item:f-21}}`
     },

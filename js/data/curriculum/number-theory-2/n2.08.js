@@ -84,13 +84,13 @@ With three or more coin values there is no formula. The method of the proof stil
 
 ### Practice
 
+{{item:p-smt12}}
+
 {{item:p-aime12}}
 
 {{item:p-umd26}}
 
-{{item:p-pumac13}}
-
-{{item:p-smt12}}`
+{{item:p-pumac13}}`
     },
     "N2.8.3": {
       body: String.raw`Some equations have infinitely many solutions, and the work is to generate them. The model is __Pell's equation__

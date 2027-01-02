@@ -151,11 +151,11 @@ A double sum over pairs $(a,b)$ can be grouped by the value of $ab$. The pairs w
 
 ### Practice
 
-{{item:p-pumac11}}
-
 {{item:p-mmaths18}}
 
-{{item:p-hmmt08}}` },
+{{item:p-hmmt08}}
+
+{{item:p-pumac11}}` },
     "A3.7.4": { body: String.raw`### Shift and subtract
 
 For $r\ne1$, let $T_n=\sum_{k=0}^nk\,r^k$. Multiplying by $r$ shifts every term one place, and subtracting leaves a geometric sum plus one leftover term:
@@ -180,11 +180,11 @@ So the infinite sum is the limit of the finite formula: the tail goes to $0$ and
 
 ### Practice
 
+{{item:p-aime16}}
+
 {{item:p-bmt17}}
 
-{{item:p-amc26b}}
-
-{{item:p-aime16}}` },
+{{item:p-amc26b}}` },
     "A3.7.5": { body: String.raw`### Every second term
 
 For a polynomial $A(x)=\sum a_kx^k$, the two values $A(1)$ and $A(-1)$ separate even and odd indices:
@@ -245,11 +245,11 @@ As $n$ grows, the partial products decrease to $\frac12$, and the error is exact
 
 {{item:p-duke22}}
 
-{{item:p-ahsme71}}
-
 {{item:p-hmmt01}}
 
-{{item:p-amc26}}` }
+{{item:p-amc26}}
+
+{{item:p-ahsme71}}` }
   },
   close: { body: String.raw`### What this chapter established
 
@@ -780,6 +780,6 @@ $$\frac12\sum_{a,b,c\ge1}\frac1{4^{a+b+c}}=\frac12\left(\frac13\right)^3=\boxed{
     }
   },
   review: { title: "Review Problems", items: ["r-own-tele", "r-own-binom", "r-own-geo", "r-hmmt00", "r-ahsme92"] },
-  challenge: { title: "Challenge Problems", items: ["h-smt22", "h-amc15", "h-bmt17", "h-pumac16", "h-hmmt19"] },
+  challenge: { title: "Challenge Problems", items: ["h-smt22", "h-hmmt19", "h-amc15", "h-bmt17", "h-pumac16"] },
   marks: { hard: ["h-pumac16", "h-hmmt19"] }
 };

@@ -9,7 +9,7 @@ const run = f => vm.runInContext(fs.readFileSync(f, 'utf8'), ctx, { filename: f 
 run(path.join(root, 'js/data/problems/difficulty-ratings.js'));
 const only = process.argv[2], ratings = w.MATH_PROBLEM_RATINGS.ratings;
 // By volume: a hard problem is usually rated about this or higher, a very hard one about 200 more.
-const LINE = { 1: 1900, 2: 2300, 3: 2800 }, FAR = 300;
+const LINE = { 1: 2100, 2: 2400, 3: 2650 }, FAR = 300;
 let shown = 0, stars = 0;
 for (const b of fs.readdirSync(dir).filter(x => /-\d$/.test(x) && (!only || x === only))) {
   for (const f of fs.readdirSync(path.join(dir, b)).filter(x => /^\w\d\.\d+\.js$/.test(x))) run(path.join(dir, b, f));

@@ -67,18 +67,18 @@ In general, the numbers in a row grow up to the middle and then fall again. For 
 
 {{item:a-o2}}
 
+{{item:a-92}}
+
 {{item:a-71}}
 
 {{item:a-82}}
 
 {{item:a-76}}
 
-{{item:a-88}}
-
-{{item:a-92}}`
+{{item:a-88}}`
     },
     "C1.4.2": {
-      essential: ["b-17p", "b-17u", "b-64", "b-10", "b-05", "b-08b", "b-21"],
+      essential: ["b-17u", "b-64", "b-10", "b-05", "b-08b", "b-17p", "b-21"],
       body: String.raw`What happens when we multiply out $(a+b)^3=(a+b)(a+b)(a+b)$? From each of the three factors we take either $a$ or $b$, and we multiply what we took. There are $2^3=8$ ways to take, and they give
 $$aaa,\ aab,\ aba,\ abb,\ baa,\ bab,\ bba,\ bbb.$$
 Three of them are equal to $a^2b$, because the one $b$ can come from any of the three factors. So $(a+b)^3=a^3+3a^2b+3ab^2+b^3$.
@@ -114,8 +114,6 @@ Since $101=100+1$, the powers of $101$ show the rows of the triangle: $101^2=102
 
 ### Practice
 
-{{item:b-17p}}
-
 {{item:b-17}}
 
 {{item:b-11}}
@@ -146,17 +144,23 @@ Since $101=100+1$, the powers of $101$ show the rows of the triangle: $101^2=102
 
 {{item:b-11a}}
 
+{{item:b-96}}
+
 {{item:b-08}}
 
 {{item:b-05}}
 
 {{item:b-65}}
 
+{{item:b-00}}
+
 {{item:b-07}}
 
 {{item:b-08b}}
 
 {{item:b-60}}
+
+{{item:b-17p}}
 
 {{item:b-75}}
 
@@ -166,13 +170,9 @@ Since $101=100+1$, the powers of $101$ show the rows of the triangle: $101^2=102
 
 {{item:b-63}}
 
-{{item:b-96}}
-
 {{item:b-71}}
 
-{{item:b-69}}
-
-{{item:b-00}}`
+{{item:b-69}}`
     },
     "C1.4.3": {
       body: String.raw`A set with $n$ elements has $2^n$ subsets. For each element we decide yes or no. We can also sort the subsets by their size: there are $\binom nk$ subsets with $k$ elements. Both counts are about the same subsets, so they agree.

@@ -118,11 +118,11 @@ Check every reachable state. A __closed class__ is a set of states that the chai
 
 ### Practice
 
-{{item:p-smt18}}
-
 {{item:p-hmmt12}}
 
-{{item:p-aime94}}`
+{{item:p-aime94}}
+
+{{item:p-smt18}}`
     },
     "C3.10.4": {
       body: String.raw`### Winning, and how long it takes

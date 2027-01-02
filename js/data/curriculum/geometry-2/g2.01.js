@@ -263,11 +263,11 @@ The rule counts __distinct__ crossing points. Concurrency or parallel lines lowe
 
 ### Practice
 
+{{item:p-hmmt16}}
+
 {{item:p-lehigh05}}
 
 {{item:p-amc02b}}
-
-{{item:p-hmmt16}}
 
 {{item:p-pumac14}}`
     }

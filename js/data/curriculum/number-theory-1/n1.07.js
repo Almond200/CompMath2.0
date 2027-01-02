@@ -126,7 +126,7 @@ Let us try it. What is the remainder of $1{,}234\cdot5{,}678$ on division by $11
 {{item:a-20c}}`
     },
     "N1.7.2": {
-      essential: ["b-06c", "b-13s", "b-03l", "b-16b", "b-18c", "b-99a", "b-98a"],
+      essential: ["b-06c", "b-03l", "b-16b", "b-18c", "b-99a", "b-98a", "b-13s"],
       body: String.raw`We start with $1$ and multiply by $a$ again and again. What happens to the remainders modulo $m$? Three examples show everything that can happen:
 
 - $3^k$ modulo $10$: $1,3,9,7,1,3,9,7,\dots$
@@ -163,13 +163,13 @@ In a sequence like $1,3,4,7,11,\dots$ each term is the sum of the two terms befo
 
 {{item:b-08c}}
 
+{{item:b-20p}}
+
 {{item:b-23u}}
 
 {{item:b-07c}}
 
 {{item:b-06u}}
-
-{{item:b-13s}}
 
 {{item:b-o1}}
 
@@ -191,8 +191,6 @@ In a sequence like $1,3,4,7,11,\dots$ each term is the sum of the two terms befo
 
 {{item:b-17c}}
 
-{{item:b-22c}}
-
 {{item:b-99a}}
 
 {{item:b-20s}}
@@ -205,9 +203,11 @@ In a sequence like $1,3,4,7,11,\dots$ each term is the sum of the two terms befo
 
 {{item:b-98a}}
 
-{{item:b-20p}}
+{{item:b-13s}}
 
 {{item:b-18a}}
+
+{{item:b-22c}}
 
 {{item:b-16m}}
 
@@ -370,9 +370,9 @@ An obstruction works only in one direction. If both sides disagree modulo $m$, t
 
 {{item:d-10u}}
 
-{{item:d-20c}}
-
 {{item:d-25u}}
+
+{{item:d-20c}}
 
 {{item:d-18d}}`
     },

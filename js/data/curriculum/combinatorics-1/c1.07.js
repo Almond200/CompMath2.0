@@ -108,7 +108,7 @@ If $X$ is what a game pays and the game costs $c$, the __expected gain__ is $E[X
 {{item:b-07}}`
     },
     "C1.7.3": {
-      essential: ["d-24", "d-15", "d-23p", "d-22m", "d-22d", "d-23"],
+      essential: ["d-24", "d-22m", "d-23p", "d-15", "d-23", "d-22d"],
       body: String.raw`How many heads do we expect in $100$ tosses? "$50$, of course." But the definition asks for a long sum: $0\cdot P(X=0)+1\cdot P(X=1)+\cdots$, with $101$ terms. Why is the short answer right?
 
 Each toss gives $\frac12$ head on average, and $100$ tosses give $100$ times as much. Behind this is a very useful fact.
@@ -153,13 +153,9 @@ So the expected number of events that happen is the sum of their probabilities.
 
 {{item:d-16}}
 
-{{item:d-15}}
-
 {{item:d-13}}
 
 {{item:d-22}}
-
-{{item:d-23p}}
 
 {{item:d-25p}}
 
@@ -167,11 +163,13 @@ So the expected number of events that happen is the sum of their probabilities.
 
 {{item:d-25m}}
 
+{{item:d-23p}}
+
+{{item:d-15}}
+
 {{item:d-20b}}
 
 {{item:d-25s}}
-
-{{item:d-22d}}
 
 {{item:d-21}}
 
@@ -180,6 +178,8 @@ So the expected number of events that happen is the sum of their probabilities.
 {{item:d-08}}
 
 {{item:d-18}}
+
+{{item:d-22d}}
 
 {{item:d-16l}}
 
@@ -204,8 +204,6 @@ So before we calculate, we ask: is the length fixed, or does it stop at a succes
 
 ### Practice
 
-{{item:f-23}}
-
 {{item:f-13}}
 
 {{item:f-14}}
@@ -213,6 +211,8 @@ So before we calculate, we ask: is the length fixed, or does it stop at a succes
 {{item:f-25}}
 
 {{item:f-18}}
+
+{{item:f-23}}
 
 {{item:f-23b}}
 
@@ -245,9 +245,9 @@ The same holds for a count. In {{ref:ex-hh}} the expected number of pairs is $\f
 
 {{item:g-mode}}
 
-{{item:g-10}}
+{{item:g-12}}
 
-{{item:g-12}}`
+{{item:g-10}}`
     },
     "C1.7.6": {
       essential: ["h-13", "h-16", "h-16m", "h-24", "h-10d", "h-11"],
@@ -288,6 +288,8 @@ From a bag with $5$ red and $5$ blue balls we draw three balls. If we put each b
 
 {{item:h-13}}
 
+{{item:h-16c}}
+
 {{item:h-18}}
 
 {{item:h-08}}
@@ -306,8 +308,6 @@ From a bag with $5$ red and $5$ blue balls we draw three balls. If we put each b
 
 {{item:h-15}}
 
-{{item:h-16c}}
-
 {{item:h-10d}}
 
 {{item:h-10a}}
@@ -316,11 +316,11 @@ From a bag with $5$ red and $5$ blue balls we draw three balls. If we put each b
 
 {{item:h-22}}
 
-{{item:h-22m}}
-
 {{item:h-15m}}
 
-{{item:h-20}}`
+{{item:h-20}}
+
+{{item:h-22m}}`
     }
   },
   close: {
@@ -971,6 +971,6 @@ We sum over all $i$ and all $d$. Since $\frac18+\frac1{64}+\cdots=\frac{1/8}{1-1
     }
   },
   review: { title: "Review Problems", items: ["r-16", "r-o1", "r-o2", "r-19", "r-10", "r-claim", "r-77", "r-o3", "r-21m", "r-21l", "r-o4"] },
-  challenge: { title: "Challenge Problems", items: ["ch-16", "ch-21", "ch-18b", "ch-19", "ch-15", "ch-22", "ch-18", "ch-17", "ch-21c", "ch-21b"] },
+  challenge: { title: "Challenge Problems", items: ["ch-21", "ch-18b", "ch-19", "ch-22", "ch-17", "ch-21c", "ch-16", "ch-18", "ch-15", "ch-21b"] },
   marks: { hard: ["d-21", "d-08", "d-18", "pf-union", "h-20", "ch-18", "ch-21c", "ch-21b"], veryHard: ["d-16l", "ch-17"] }
 };

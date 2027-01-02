@@ -43,13 +43,13 @@ The levels below are ratings on the scale that this app uses for its problems an
 
 | Your rating | What to expect |
 |---|---|
-| Below 1500 | __Too early.__ Most Practice Problems would be out of reach. Read Algebra II first; this book uses all of it. |
-| 1500 to 1800 | __A stretch.__ You finish most of an AMC 12, but the AIME still starts to resist after its first few problems. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
-| 1800 to 2300 | __The best fit.__ You qualify for the AIME or come close, and solve a few of its problems. Read everything, and work most of the problems. |
-| 2300 to 2700 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
-| Above 2700 | __Probably too easy.__ You solve most AIME algebra, including the last third. Work on full AIMEs and proof contests; the Challenge Problems here are still worth a look. |
+| Below 1650 | __Too early.__ Most Practice Problems would be out of reach. Read Algebra II first; this book uses all of it. |
+| 1650 to 1950 | __A stretch.__ You finish most of an AMC 12, but the AIME still starts to resist after its first few problems. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
+| 1950 to 2350 | __The best fit.__ You qualify for the AIME or come close, and solve a few of its problems. Read everything, and work most of the problems. |
+| 2350 to 2600 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
+| Above 2600 | __Probably too easy.__ You solve most AIME algebra, including the last third. Work on full AIMEs and proof contests; the Challenge Problems here are still worth a look. |
 
-Half of the contest problems in this book are rated between 1900 and 2600; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
+Half of the contest problems in this book are rated between 2100 and 2600; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
 
 __Finding your rating.__ Arena's placement gives you one starting rating, the same for all four subjects, so it can be far off in your strongest or weakest one. As you answer rated problems in algebra, that subject gets a rating of its own, and it is reliable after about six correct answers. Until then, use the descriptions in the table and the self-check on the Prerequisites page. You can also open a section in the middle of the book: if you solve about half of its Practice Problems, the book fits.
 

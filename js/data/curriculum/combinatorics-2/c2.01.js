@@ -219,9 +219,9 @@ The same position-by-position count gives sums. A digit in the hundreds place is
 
 {{item:p-amc05b}}
 
-{{item:p-smt25}}
+{{item:p-aime92}}
 
-{{item:p-aime92}}`
+{{item:p-smt25}}`
     }
   },
   close: {
@@ -716,6 +716,6 @@ $$\sum_{k=1}^{9}\binom9k2^{k-1}=\frac{3^9-1}2=9841:$$
     }
   },
   review: { title: "Review Problems", items: ["r-arml18", "r-dig7", "r-umd15", "r-amc01b", "r-aime97", "r-umd09", "r-perm", "r-smt12", "r-chmmc21", "rp-lex", "r-amc23", "r-umd23", "r-aime06", "r-hmmt17"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt13", "ch-aime17", "ch-aime04", "ch-amc25", "ch-amc17", "ch-aime07"] },
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt13", "ch-aime17", "ch-aime04", "ch-aime07", "ch-amc25", "ch-amc17"] },
   marks: { hard: ["rp-lex"] }
 };

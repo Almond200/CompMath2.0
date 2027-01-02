@@ -58,9 +58,9 @@ The second habit also works for a parallelogram $ABCD$: the step from $A$ to $B$
 
 {{item:p-22}}
 
-{{item:p-amc}}
-
 {{item:p-20}}
+
+{{item:p-amc}}
 
 {{item:p-car}}
 
@@ -320,6 +320,8 @@ And before you start, look for a way without coordinates. If similar triangles o
 
 {{item:p-00g}}
 
+{{item:p-hm3}}
+
 {{item:p-00e}}
 
 {{item:p-06w}}
@@ -327,8 +329,6 @@ And before you start, look for a way without coordinates. If similar triangles o
 {{item:p-03r}}
 
 {{item:p-bmt6}}
-
-{{item:p-hm3}}
 
 {{item:p-mb4}}`
     },
@@ -382,11 +382,11 @@ $$K=I+\frac B2-1.$$
 
 ### Practice
 
+{{item:p-225}}
+
 {{item:p-58a}}
 
 {{item:p-05a}}
-
-{{item:p-57}}
 
 {{item:p-poly}}
 
@@ -394,11 +394,11 @@ $$K=I+\frac B2-1.$$
 
 {{item:p-shoe}}
 
+{{item:p-57}}
+
 {{item:p-pas}}
 
 {{item:p-col36}}
-
-{{item:p-225}}
 
 {{item:p-24}}`
     },
@@ -429,23 +429,23 @@ The perpendicular bisector is an endless line, but the sheet has edges. The crea
 
 {{item:p-square}}
 
-{{item:p-98q}}
+{{item:p-plane}}
 
-{{item:p-01f}}
+{{item:p-98q}}
 
 {{item:p-cr2}}
 
-{{item:p-19f}}
-
-{{item:p-plane}}
+{{item:p-01f}}
 
 {{item:p-pu9}}
 
-{{item:p-03f}}
-
 {{item:p-hm09}}
 
-{{item:p-hm10}}`
+{{item:p-hm10}}
+
+{{item:p-03f}}
+
+{{item:p-19f}}`
     }
   },
   close: {

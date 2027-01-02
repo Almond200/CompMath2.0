@@ -114,11 +114,11 @@ __The cautions.__ If $0$ is a root, it has no reciprocal: $x^nP\left(\frac1x\rig
 
 ### Practice
 
-{{item:p-pumacb16}}
-
 {{item:p-umd04}}
 
-{{item:p-lehigh21}}`
+{{item:p-lehigh21}}
+
+{{item:p-pumacb16}}`
     },
     "A2.13.3": {
       body: String.raw`How much information fixes a polynomial? Two points fix a line, three a parabola. The general statement comes from counting roots.
@@ -306,9 +306,9 @@ So $p$ and $q$ are the roots of $t^2-ut+v$, and the radical __denests__ when the
 
 ### Practice
 
-{{item:p-ahsme55}}
-
 {{item:p-gmy20}}
+
+{{item:p-ahsme55}}
 
 {{item:p-aime90}}
 
@@ -879,5 +879,5 @@ __Solve.__ $9-\frac3c=24$ gives $c=-\frac15$, and $f(0)=c(-2)(-3)(-4)=-24c=\frac
     }
   },
   review: { title: "Review Problems", items: ["r-chmmc13", "r-amc01", "r-ahsme67", "r-pumac14", "r-mbmt24", "r-amc25", "r-chmmc18", "r-mbmt17", "r-hmmt03", "r-smt20", "r-amc03", "rp-germ", "rp-int"] },
-  challenge: { title: "Challenge Problems", items: ["ch-lehigh03", "ch-smt13", "ch-hmmt21", "ch-duke09", "ch-amc17b", "ch-aime87"] }
+  challenge: { title: "Challenge Problems", items: ["ch-lehigh03", "ch-hmmt21", "ch-duke09", "ch-aime87", "ch-smt13", "ch-amc17b"] }
 };

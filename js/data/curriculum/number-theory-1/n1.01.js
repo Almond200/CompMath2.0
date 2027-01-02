@@ -103,8 +103,6 @@ If a number $n$ leaves the remainder $r$ on division by $d$, then $d$ divides $n
 
 {{item:a-11c}}
 
-{{item:a-22f}}
-
 {{item:a-13f}}
 
 {{item:a-10c}}
@@ -117,16 +115,18 @@ If a number $n$ leaves the remainder $r$ on division by $d$, then $d$ divides $n
 
 {{item:a-03b}}
 
+{{item:a-68a}}
+
 {{item:pf-lin}}
 
-{{item:a-68a}}
+{{item:a-22f}}
 
 {{item:a-56a}}
 
 {{item:a-07c}}`
     },
     "N1.1.2": {
-      essential: ["b-15p", "b-17p", "b-13c", "b-07c", "b-86j", "b-12b"],
+      essential: ["b-15p", "b-13c", "b-07c", "b-86j", "b-12b", "b-17p"],
       body: String.raw`The opening used only two kinds of integers. We now describe them with letters, so that we can calculate with them.
 
 :::definition def-par | Even and odd
@@ -178,8 +178,6 @@ Parity can prove that something is impossible. It cannot prove that something is
 
 {{item:b-08f}}
 
-{{item:b-17p}}
-
 {{item:b-74a}}
 
 {{item:b-22f}}
@@ -203,6 +201,8 @@ Parity can prove that something is impossible. It cannot prove that something is
 {{item:b-12b}}
 
 {{item:b-20f}}
+
+{{item:b-17p}}
 
 {{item:pf-odd2}}
 
@@ -314,8 +314,6 @@ For $2$ and $3$ we have $3-2=1$, for $4$ and $9$ we have $9-8=1$, for $5$ and $9
 
 {{item:d-21a}}
 
-{{item:d-21p}}
-
 {{item:d-25m}}
 
 {{item:d-08y}}
@@ -346,7 +344,7 @@ For $2$ and $3$ we have $3-2=1$, for $4$ and $9$ we have $9-8=1$, for $5$ and $9
 
 {{item:d-24m}}
 
-{{item:d-10b}}
+{{item:d-21p}}
 
 {{item:d-07y}}
 
@@ -359,6 +357,8 @@ For $2$ and $3$ we have $3-2=1$, for $4$ and $9$ we have $9-8=1$, for $5$ and $9
 {{item:d-15m}}
 
 {{item:d-13b}}
+
+{{item:d-10b}}
 
 {{item:d-19p}}`
     },
@@ -447,8 +447,6 @@ Three questions sound similar, and each needs the common multiples.
 
 {{item:e-98f}}
 
-{{item:e-21c}}
-
 {{item:e-15c}}
 
 {{item:e-03c}}
@@ -469,10 +467,12 @@ Three questions sound similar, and each needs the common multiples.
 
 {{item:e-25f}}
 
+{{item:e-21c}}
+
 {{item:e-17u}}`
     },
     "N1.1.5": {
-      essential: ["f-18c", "f-25b", "f-08a", "f-11u", "f-02b"],
+      essential: ["f-08a", "f-25b", "f-11u", "f-02b", "f-18c"],
       body: String.raw`A friend says: "The difference of two multiples of $6$ is always a multiple of $12$." Is this true? Write the two numbers as equations. Let them be $6a$ and $6b$. The difference is $6(a-b)$. It is a multiple of $12$ exactly when $a-b$ is even. So the statement is false, for example for $18-12=6$. And we also see how to repair it: $a$ and $b$ must have the same parity.
 
 This is the strength of the definition. We translate "divides" into an equation, and then we can use algebra.
@@ -511,17 +511,17 @@ With fractions this is the step $\frac{2n+7}{n+1}=2+\frac5{n+1}$. It is the same
 
 ### Practice
 
-{{item:f-18c}}
-
 {{item:f-09f}}
-
-{{item:f-25b}}
 
 {{item:f-04c}}
 
+{{item:f-08a}}
+
+{{item:f-21h}}
+
 {{item:f-25p}}
 
-{{item:f-08a}}
+{{item:f-25b}}
 
 {{item:f-24b}}
 
@@ -531,9 +531,9 @@ With fractions this is the step $\frac{2n+7}{n+1}=2+\frac5{n+1}$. It is the same
 
 {{item:f-92a}}
 
-{{item:f-21h}}
-
 {{item:f-02b}}
+
+{{item:f-18c}}
 
 {{item:f-10c}}
 
@@ -1515,6 +1515,6 @@ For $y=1,2,\dots,9$ this gives $49,16,8,4,3,2,1,1,1$. For $y=10$ the denominator
     }
   },
   review: { title: "Review Problems", items: ["r-12f", "r-25m", "r-22m", "r-spec", "r-17l", "r-18u", "r-claim", "r-21c", "r-03j", "r-10u", "r-par", "r-01l", "r-19s", "r-23h"] },
-  challenge: { title: "Challenge Problems", items: ["ch-20s", "ch-22c", "ch-10i", "ch-17c", "ch-18b", "ch-03i", "ch-06b", "ch-95i"] },
+  challenge: { title: "Challenge Problems", items: ["ch-20s", "ch-22c", "ch-10i", "ch-17c", "ch-03i", "ch-95i", "ch-18b", "ch-06b"] },
   marks: { hard: ["b-11d", "ch-03i", "ch-06b", "ch-95i"] }
 };

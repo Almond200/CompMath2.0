@@ -143,13 +143,13 @@ __Place-value equations.__ When the same digits appear in two bases, write each 
 
 {{item:p-amc17}}
 
-{{item:p-ahsme68}}
-
 {{item:p-aime20}}
 
 {{item:p-aime18}}
 
-{{item:p-aime01}}`
+{{item:p-aime01}}
+
+{{item:p-ahsme68}}`
     },
     "N2.10.4": {
       body: String.raw`The formula $\frac aq=\frac B{10^d-1}$ of {{ref:thm-period}} turns any repeating block into a fraction, in any base.
@@ -718,6 +718,6 @@ __The smallest $n$.__ The least $n>125$ with $n\equiv3\pmod4$ is $127$, with $r=
     }
   },
   review: { title: "Review Problems", items: ["r-amc21b", "r-amc13a", "r-amc12", "r-ahsme70", "r-digit", "r-umd26", "r-aime15", "r-amc20", "r-amc04", "r-amc13b"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac17", "ch-chmmc26", "ch-aime92", "ch-amc14", "ch-cmimc18", "ch-aime03"] },
+  challenge: { title: "Challenge Problems", items: ["ch-chmmc26", "ch-aime92", "ch-pumac17", "ch-amc14", "ch-cmimc18", "ch-aime03"] },
   marks: { hard: ["p-aime01", "r-amc13b", "ch-cmimc18"], veryHard: ["ch-aime03"] }
 };
