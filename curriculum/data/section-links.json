@@ -850,5 +850,10 @@
   "K1.7.1": {"cards":["sqrt-approximation"],"related":["estimating-answers"],"topics":["alg.word.compute.estimate"],"needs":["K1.1.4","K1.5.2","K1.4.2"],"needCards":["binomial-theorem","rationalizing"]},
   "K1.7.2": {"cards":[],"related":["abs-triangle-inequality"],"topics":["alg.word.compute.estimate","alg.fn.basic.compose"],"needs":["K1.4.1","K1.5.3"],"needCards":["abs-triangle-inequality","lagrange-interpolation"]},
   "K1.7.3": {"cards":["jensens-inequality"],"topics":["alg.ineq.means","alg.ineq.optimize.constraint"],"needs":["K1.7.1","K1.5.3","K1.5.5"],"needCards":["am-gm","power-mean-inequality","pythagorean-identities","trig-area-circumradius"]},
-  "K1.7.4": {"cards":["tangent-line-trick"],"topics":["alg.ineq.optimize.constraint","alg.ineq.means"],"needs":["K1.7.3","K1.2.1"],"needCards":["factor-remainder-theorem"]}
+  "K1.7.4": {"cards":["tangent-line-trick"],"topics":["alg.ineq.optimize.constraint","alg.ineq.means"],"needs":["K1.7.3","K1.2.1"],"needCards":["factor-remainder-theorem"]},
+  "K1.8.1": {"cards":["area-under-curve","parabolic-segment-area"],"topics":["geo.coord.area.region","geo.coord.conic.parabola"],"needs":["K1.5.1","K1.5.6","K1.1.2"],"needCards":["circular-segment","triangle-area-standard"]},
+  "K1.8.2": {"cards":["product-of-uniforms"],"topics":["cp.prob.geom.region"],"needs":["K1.8.1","K1.5.3","C1.6.4"],"needCards":["geometric-probability","log-rules","symmetry-probability"]},
+  "K1.8.3": {"cards":["expected-value","order-statistics"],"topics":["cp.exp.basic","cp.prob.geom.segment"],"needs":["K1.8.1","K1.8.2","K1.6.3"],"needCards":["geometric-probability"]},
+  "K1.8.4": {"cards":["area-under-curve"],"topics":["alg.word.compute.estimate","alg.seq"],"needs":["K1.8.1","K1.7.2"],"needCards":["estimating-answers","special-right-triangles"]},
+  "K1.8.5": {"cards":["cavalieris-principle","pappus-centroid"],"topics":["geo.solid.round","geo.solid.poly.section"],"needs":["K1.8.1","G1.9.2"],"needCards":["cross-section-method","prism-pyramid-volumes","sphere-formulas","cube"]}
 }

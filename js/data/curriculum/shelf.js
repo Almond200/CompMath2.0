@@ -4525,6 +4525,33 @@ window.MATH_CURRICULUM_SHELF = {
        "title": "The Tangent Line Trick"
       }
      ]
+    },
+    {
+     "id": "K1.8",
+     "title": "Area and Averages",
+     "status": "core",
+     "sections": [
+      {
+       "id": "K1.8.1",
+       "title": "Area as a Derivative in Reverse"
+      },
+      {
+       "id": "K1.8.2",
+       "title": "Probability and the Area under 1/x"
+      },
+      {
+       "id": "K1.8.3",
+       "title": "Averages and Expected Values"
+      },
+      {
+       "id": "K1.8.4",
+       "title": "Long Sums as Areas"
+      },
+      {
+       "id": "K1.8.5",
+       "title": "Areas and Volumes by Slices"
+      }
+     ]
     }
    ]
   }
@@ -4674,6 +4701,7 @@ window.MATH_CURRICULUM_SHELF = {
   "calculus/K1.4",
   "calculus/K1.5",
   "calculus/K1.6",
-  "calculus/K1.7"
+  "calculus/K1.7",
+  "calculus/K1.8"
  ]
 };

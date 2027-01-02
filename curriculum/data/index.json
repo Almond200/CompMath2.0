@@ -4845,6 +4845,35 @@
      ],
      "basis": "Proposed",
      "status": "core"
+    },
+    {
+     "id": "K1.8",
+     "title": "Area and Averages",
+     "file": "curriculum/books/calculus/K1.08-area-and-averages.md",
+     "sections": [
+      {
+       "id": "K1.8.1",
+       "title": "Area as a Derivative in Reverse"
+      },
+      {
+       "id": "K1.8.2",
+       "title": "Probability and the Area under 1/x"
+      },
+      {
+       "id": "K1.8.3",
+       "title": "Averages and Expected Values"
+      },
+      {
+       "id": "K1.8.4",
+       "title": "Long Sums as Areas"
+      },
+      {
+       "id": "K1.8.5",
+       "title": "Areas and Volumes by Slices"
+      }
+     ],
+     "basis": "Proposed",
+     "status": "core"
     }
    ]
   }

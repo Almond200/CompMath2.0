@@ -249,7 +249,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Calculus — Derivatives and Areas for Contest Problems
 
-[Volume file](books/calculus/README.md) · 7 chapters · 36 concept sections · One volume, begun on 2027-01-02 (CR-21). It is the only book that teaches calculus.
+[Volume file](books/calculus/README.md) · 8 chapters · 41 concept sections · One volume, begun on 2027-01-02 (CR-21). It is the only book that teaches calculus.
 
 | Chapter | Title | Basis | Sections | Stage | Notes |
 |---|---|---|---|---|---|
@@ -260,3 +260,4 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [K1.5](books/calculus/K1.05-exponentials-logarithms-and-trigonometry.md) | Exponentials, Logarithms and Trigonometry | Proposed | 6 | S4 | [Packet](packets/K1.5.md) · Written and checked (2027-01); 20 archive problems, every key recomputed, none changed; 5 figures. |
 | [K1.6](books/calculus/K1.06-largest-and-smallest-values.md) | Largest and Smallest Values | Proposed | 7 | S4 | [Packet](packets/K1.6.md) · Written and checked (2027-01); 34 archive problems, every key recomputed, none changed; 4 figures. |
 | [K1.7](books/calculus/K1.07-estimates-and-convexity.md) | Estimates and Convexity | Proposed | 4 | S4 | [Packet](packets/K1.7.md) · Written and checked (2027-01); 13 archive problems, every key recomputed, none changed; 3 figures. |
+| [K1.8](books/calculus/K1.08-area-and-averages.md) | Area and Averages | Proposed | 5 | S4 | [Packet](packets/K1.8.md) · Written and checked (2027-01); 17 archive problems, every key recomputed, none changed; 5 figures. |
