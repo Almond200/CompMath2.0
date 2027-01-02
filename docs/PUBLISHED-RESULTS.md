@@ -9,10 +9,10 @@ Which organizers published how many students solved each single problem: solve c
 | HMMT February and November | from 2010 and 2011 | extended results files | rated from them since 2026-11-13 (`tools/hmmt-results.py`) |
 | Lehigh | most years | the contest's results pages | rated from them since 2026-11-13 |
 | PUMaC, Divisions A and B | 2015 to 2025 | `pumac.princeton.edu/results/<year>/IndividualsA.html` and `IndividualsB.html` | rated from them (`tools/pumac-results.py`) |
-| Pascal, Cayley, Fermat | 2015 to 2026 | `cemc.uwaterloo.ca/sites/default/files/documents/<year>/<year>CayleyResults.pdf`, one file for all three | read, not used yet |
+| Pascal, Cayley, Fermat | 2015 to 2026 | `cemc.uwaterloo.ca/sites/default/files/documents/<year>/<year>CayleyResults.pdf`, one file for all three | rated from them (`tools/published-results.py`) |
 | AMC 10 and AMC 12 | 2010, 2011 | maa.org, nodes [125515](https://www.maa.org/node/125515) and [125880](https://www.maa.org/node/125880) | rated from them (`tools/published-results.py`) |
 | AMC 8 | 2009, 2010 | maa.org, node [124702](https://www.maa.org/node/124702) and the [2010 file](https://www.maa.org/sites/default/files/pdf/AMC/amc8/2010/stats/2010-AMC8-ProbDifficulty.pdf) | rated from them (`tools/published-results.py`) |
-| SMT (five tests) | 2012 | [item analysis](https://web.stanford.edu/group/sumo/old/smt/2012/item-analysis.html) | read, not used yet |
+| SMT (five tests) | 2012 | [item analysis](https://web.stanford.edu/group/sumo/old/smt/2012/item-analysis.html) | rated from them (`tools/published-results.py`); the Calculus test is not in the app |
 | AIME | 2010 | [solve counts](https://www.maa.org/sites/default/files/pdf/AMC/aime/2010/stats/10-AIME-CorrectAnswer.pdf) | no: AIME I and II are added together, so no single problem has a count |
 
 The MAA's pages above are gone from its site; the web page reader still has stored copies.
@@ -26,7 +26,7 @@ The MAA's pages above are gone from its site; the web page reader still has stor
 
 ## Could not be opened
 
-- **The AMC's statistics site** (`amc-reg.maa.org/reports/generalreports.aspx`) lists an item difficulty report for recent AMC 8, 10 and 12 papers and the AIME. Its server was down on 2027-01-02. **This is the best lead there is:** if it comes back, most modern AMC papers could be rated from results.
+- **The AMC's statistics site** (`amc-reg.maa.org/reports/generalreports.aspx`) lists an item difficulty report for recent AMC 8, 10 and 12 papers and the AIME. Its server was down on 2027-01-02, twice. **This is the best lead there is:** if it comes back, most modern AMC papers could be rated from results.
 - **The MAA's national tables for the AMC 10 and 12 of 2000 to 2009.** Pages for single states show that they existed in 2005 and 2006. The national pages were not found.
 - **The MAA's yearly summary books** of 2007 and 2008 stand on document-sharing sites, one of them behind a check for humans. They were not read.
 

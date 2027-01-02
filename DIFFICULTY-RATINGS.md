@@ -13,7 +13,7 @@ This is the whole rule (owner, 2026-12-27; points 3 and 4 changed 2027-01-01). I
    - a way of judging that first passed a test against real results, on problems it was not fitted to and at the same level. None has passed yet.
 
    Anything else that looks way off goes on the list in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md). Work on the ratings starts only when the owner asks. Once asked for, the agent decides by this rule and doesn't send a list first (owner, 2026-12-27). Record the old number, the new one and why, on every copy of the problem.
-4. **LIVE's ratings can be changed too, by the same rule** (owner, 2026-12-27; approved again 2027-01-01). The owner finds AMC problems rated too low and late AIME problems too high. The 2010 results agree ("Is the AMC too low beside the AIME?" below), but moving a whole contest is the owner's decision (point 5). Changed so far: the 203 problems of the AMC 10 and 12 of 2010 and 2011 and the AMC 8 of 2009 and 2010, from their official results. `tools/import-live-ratings.py` keeps such a rating over LIVE's. **Ratings from official results stay fixed** (HMMT from 2010 on, Lehigh's years with counts, PUMaC from 2015 on, and the papers in `tools/data/published-results.json`). LIVE's values are refreshed only when the owner asks, and what would change is shown first.
+4. **LIVE's ratings can be changed too, by the same rule** (owner, 2026-12-27; approved again 2027-01-01). The owner finds AMC problems rated too low and late AIME problems too high. The 2010 results agree ("Is the AMC too low beside the AIME?" below), but moving a whole contest is the owner's decision (point 5). Changed so far: the 203 problems of the AMC 10 and 12 of 2010 and 2011 and the AMC 8 of 2009 and 2010, from their official results ("Contests with published percents or counts" below). `tools/import-live-ratings.py` keeps such a rating over LIVE's. **Ratings from official results stay fixed** (HMMT from 2010 on, Lehigh's years with counts, PUMaC from 2015 on, and the papers in `tools/data/published-results.json`: AMC, Pascal, Cayley, Fermat and SMT). LIVE's values are refreshed only when the owner asks, and what would change is shown first.
 5. **Moving a whole contest is the owner's decision.**
 
 A new problem has no old number: place it by step 2, close to trusted ratings at a similar place in a similar contest, since a number guessed from the solution alone comes out too low. Give a one-line reason. A rating that nobody has judged is recorded as not judged (CONVENTIONS §11, "Finishing a problem").
@@ -28,7 +28,7 @@ A loose guide (owner, 2026-12-27), for when a direct comparison is vague. It des
 
 | Elo | What solving it is like | Usual place in recent papers | A typical one |
 |---|---|---|---|
-| 100 to 350 | One operation with small numbers, such as half of 30. Rare: three problems, rated from official results | easier than nearly any contest's first problem | 2011 AMC 12A #2 (220): read the order of five coins off a picture; 98.6% did |
+| 100 to 350 | One operation with small numbers, such as half of 30. Rare: 13 problems, all rated from official results | the easiest question of a Pascal paper | 2023 Pascal #2 (290): count the shaded squares of a small grid; 99.5% did |
 | 350 to 500 | Do the arithmetic the statement asks for | AMC 8 #1 | 2023 AMC 8 #1 (370): the value of an expression |
 | 500 to 800 | Two or three familiar steps in a row: a ratio, a percent, an area | AMC 8 #2 to #5, AMC 10 #1 | 2026 AMC 8 #4 (770): savings fall by 20%, then grow by 50% |
 | 800 to 1100 | Turn a short story or a figure into one familiar rule, then calculate | AMC 8 #6 to #11, AMC 10 #2 to #4, AMC 12 #1 and #2 | 2021 Spring AMC 10A #5 (900): the mean of the remaining scores, from totals |
@@ -118,7 +118,7 @@ The ten 2019 HMMT February Geometry problems and fifty 2026 AMC 10A/12A problems
 
 **ARML Individual (2026-11-13).** ARML publishes no per-problem solve counts, so all 100 problems (2009 to 2014, 2016 to 2019) carry author estimates, each with a one-line reason. The anchor is ARML's own stated aim, that 80 to 90% of its students solve I-1 and fewer than 5% solve I-10, with five minutes a problem and no calculator. On the collection's scale that puts I-1 near an AMC 12 #5 to #10 (1250 to 1700) and I-10 near an AIME #10 to #13 (2700 to 3050). Problems come in pairs, an easier one with a harder one, so a late odd-numbered problem can be easy (2009 I-9 is rated 1750): each is placed by its own route, not by its number. ARML's papers are compared only with ARML's. **ARML Local** (2009 to 2014, 60 problems), ARML's easier local contest, is rated the same way and runs from 800 to 2300. **Duke Math Meet** (2007 to 2022, 156 problems) the same way, from an easy AMC 10 problem to a mid AIME one (800 to 2900).
 
-**SMT subject tests (2026-11-13).** SMT publishes no solve counts either, so all 480 problems (Algebra, Calculus, Geometry, and Advanced, Discrete or 2021's Combinatorics and Number Theory; 2011 to 2014 and 2018 to 2025) carry author estimates with a one-line reason. Each test is 10 problems in 50 minutes, written for strong students who chose the subject; on the collection's scale its first problem is near an AMC 10 middle one (900 to 1500) and its last near a late HMMT February one (2900 to 3300). Each problem is placed by its route, and the tests are compared only with the same subject (Advanced and Discrete are one series). **CMIMC** (2016 to 2022, 306 problems) the same way, from about 1000 to 3300, a Division 2 repeat carrying its Division 1 rating. **UMD HSMC Part I** (1997 to 2026, 725 problems), a broad 25-question test, is rated the same way from 700 to about 2400. The SMT General test (297 problems) is rated the same way, from 800 to 2700; a General problem that is a subject-test problem word for word carries that problem's rating.
+**SMT subject tests (2026-11-13).** SMT publishes no solve counts either (2012 is the exception, used since 2027-01-02), so all 480 problems (Algebra, Calculus, Geometry, and Advanced, Discrete or 2021's Combinatorics and Number Theory; 2011 to 2014 and 2018 to 2025) carry author estimates with a one-line reason. Each test is 10 problems in 50 minutes, written for strong students who chose the subject; on the collection's scale its first problem is near an AMC 10 middle one (900 to 1500) and its last near a late HMMT February one (2900 to 3300). Each problem is placed by its route, and the tests are compared only with the same subject (Advanced and Discrete are one series). **CMIMC** (2016 to 2022, 306 problems) the same way, from about 1000 to 3300, a Division 2 repeat carrying its Division 1 rating. **UMD HSMC Part I** (1997 to 2026, 725 problems), a broad 25-question test, is rated the same way from 700 to about 2400. The SMT General test (297 problems) is rated the same way, from 800 to 2700; a General problem that is a subject-test problem word for word carries that problem's rating.
 
 **Math Prize for Girls (2026-11-13).** The test publishes no solve counts, so each problem carries an author estimate with a one-line reason. It is 20 short-answer problems in 150 minutes for strong high-school students; on the collection's scale Problem 1 sits near a middle AMC 10 problem (about 900 to 1400) and Problem 20 near a mid-to-late AIME problem (about 2300 to 2900), each placed by its route rather than its number.
 
@@ -165,22 +165,44 @@ The author estimates of Pascal, Cayley, Fermat, UKMT, Calgary Junior, Columbus S
 
 *The books.* Practice lists and Challenge sets were put in order again by the rule in the Authoring Standard, §15.4, where the new ratings broke it, and the rating bands of the Volume I books rose with their problems.
 
-## Contests with percent correct (2027-01-02)
+## Contests with published percents or counts (2027-01-02)
 
-Some contests publish what percent of their students chose each answer. `tools/published-results.py` rates a problem from that, and `tools/data/published-results.json` keeps the totals. So far: the AMC 10 and 12 of 2010 and 2011, and the AMC 8 of 2009 and 2010 (203 problems and 48 copies).
+Some contests publish what percent of their students chose each answer, or how many solved each problem. `tools/published-results.py` rates a problem from that, and `tools/data/published-results.json` keeps the totals:
+
+| Papers | Problems | Copies |
+|---|---:|---:|
+| AMC 10 and 12 of 2010 and 2011, AMC 8 of 2009 and 2010 | 203 | 48 |
+| Pascal, Cayley and Fermat, 2015 to 2026 | 840 | 53 |
+| SMT 2012: Algebra, Advanced, Geometry, General | 50 | 5 |
 
 **The rule.** With $p$ the share of students who really solved the problem, rating $= a + b\ln\frac{1-p}{p}$, rounded to 10: the form used for HMMT, with constants of each paper.
 
 - **Guesses.** On a multiple-choice question some right answers are guesses. $p$ is the percent of right answers less the percent of the least popular wrong answer, which is what pure guessing brings each choice. Other corrections were tried. Taking off the average wrong answer, the usual way, fails on questions with a trap, where one wrong answer draws most students. This one explains the AMC's own score tables and the AIME scores of the same students best together.
 - **Blanks** count as not solved.
-- **Nearly nobody.** If the right answer was chosen hardly more than the average wrong one (less than 2 percent of the students more), the result only says "at least this hard". The rating then goes up to that limit ($p$ at least 2%) but never down. 40 of the 203 problems are like that, half of them among the last five questions of a paper.
-- **The slope $b$.** The score tables show how far apart the students of a paper are. From that, each percent becomes a distance on one scale of ability. On that scale LIVE's own ratings rise by about 190 points a unit on the AMC 10 and 12 and by 170 on the AMC 8, and the rule keeps those numbers. Arena's formula alone would give 174. So the papers keep their spread.
-- **The level $a$.** Each pair of papers of one day (10A with 12A) keeps the average it had, and each AMC 8 its own. The AMC 12 students are stronger than the AMC 10 students of the same day by 0.55 to 0.70 units, measured on the problems both papers had, without any old rating.
-- **A problem on both papers** gets the average of the two. They agree to within 50 points on average, and no pair is 200 apart.
+- **Nearly nobody.** If the right answer was chosen hardly more than the average wrong one (less than 2 percent of the students more), the result only says "at least this hard". The rating then goes up to that limit ($p$ at least 2%) but never down. 40 of the 203 AMC problems are like that, half of them among the last five questions of a paper, and 55 of the 840 Canadian ones.
+- **Nearly everybody.** A share above 98% counts as 98%, since the few others mostly slipped.
+- **The slope $b$ on the AMC.** The score tables show how far apart the students of a paper are. From that, each percent becomes a distance on one scale of ability. On that scale LIVE's own ratings rise by about 190 points a unit on the AMC 10 and 12 and by 170 on the AMC 8, and the rule keeps those numbers. Arena's formula alone would give 174. So the papers keep their spread.
+- **The level $a$ on the AMC.** Each pair of papers of one day (10A with 12A) keeps the average it had, and each AMC 8 its own. The AMC 12 students are stronger than the AMC 10 students of the same day by 0.55 to 0.70 units, measured on the problems both papers had, without any old rating.
+- **A problem on both papers** gets the average of the two. The results of two papers agree to within 50 points on average over 95 pairs, all contests together, and no pair is 200 apart.
 
-**What changed.** 203 problems: 155 points on average, 59 by 200 or more, 22 stay. The average of all of them went up by 19. The biggest: 2011 AMC 10A #6 (660 to 1360: the smallest union of two sets, 31% right), 2011 AMC 12A #2 (840 to 220, 99% right), 2011 AMC 10A #23 (2110 to 1590, 18% right), 2010 AMC 12A #25 (2520 to 2090, 6% right). Questions 1 to 15 went up by about 75 on average, and 16 to 25 down by about 55.
+**What changed on the AMC.** 203 problems: 154 points on average, 59 by 200 or more, 22 stay. The biggest: 2011 AMC 10A #6 (660 to 1360: the smallest union of two sets, 31% right), 2011 AMC 12A #2 (840 to 300, 99% right), 2011 AMC 10A #23 (2110 to 1590, 18% right), 2010 AMC 12A #25 (2520 to 2090, 6% right). Questions 1 to 15 went up by about 75 on average, and 16 to 25 down by about 55.
 
 **What this can't see.** The results count the students who ran out of time or never reached a question, and a percent near the guessing level is rough: among the last questions a rating can be 100 to 200 off.
+
+### Pascal, Cayley and Fermat, 2015 to 2026
+
+The CEMC publishes the percent for each answer, and since 2022 the last five questions ask for a number, so nobody can guess them.
+
+- **One slope, 235.** The score table of 2022 shows that the students of each paper are spread like those of an AMC 10. One unit of ability is worth 180 points here, between the AMC 8 (170) and the AMC 10 and 12 (190), whose scale these contests share.
+- **The three levels: 1205, 1285 and 1356.** A level is the rating of a problem that half the students solve. Problems on two of the papers (55 pairs) show that Cayley's students are stronger than Pascal's by 80 points and Fermat's by 150, give or take 15. The old ratings had put them 160 and 290 apart. So the three together keep the average they had, while Pascal as a whole went up by about 90, Fermat down by about 50, and Cayley stayed.
+- **The same level every year.** Against the old ratings, the years of one contest differ by 45 points, which is about what chance gives. 2021, when only half as many students sat the papers, is the least certain.
+- **Not used:** 2024 Cayley #10 (everybody got credit), 2021 Pascal #25 (withdrawn), 2022 Fermat #24 (the numbers contradict each other), and #25 of the three papers of 2023 and of 2022 Fermat (not printed, since the right answer was not among the five most chosen). They keep their estimates.
+
+840 problems moved by 172 points on average, 289 of them by 200 or more; 420 went up, 388 down. The old ratings had the right order on the whole (correlation 0.88), but came in steps. The biggest: 2019 Cayley #21 (2050 to 1290, 57% right), 2015 Cayley #20 (1370 to 2110, 9% right), 2024 Pascal #20 (1370 to 2100, 10% right), 2023 Pascal #14 (860 to 1550: two of four doors open, 24% right).
+
+### SMT 2012
+
+SMT published how many students solved each problem of 2012. Slope 295, as for HMMT and PUMaC. The three subject tests share one level, 1776. The General test is 295 lower: five problems that it shares with the others were all solved less often there, by nearly the same factor. The 50 problems keep the average they had. They moved by 228 points on average, 29 by 200 or more; the biggest is General #7 (1600 to 2220, 10 of 136). Their 120 to 220 students make a rating rougher than the AMC's, by up to 100 points for most and more for a problem that hardly anybody solved.
 
 ### Is the AMC too low beside the AIME?
 
