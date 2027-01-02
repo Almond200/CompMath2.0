@@ -13,7 +13,7 @@ This is the whole rule (owner, 2026-12-27; points 3 and 4 changed 2027-01-01). I
    - a way of judging that first passed a test against real results, on problems it was not fitted to and at the same level. None has passed yet.
 
    Anything else that looks way off goes on the list in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md). Work on the ratings starts only when the owner asks. Once asked for, the agent decides by this rule and doesn't send a list first (owner, 2026-12-27). Record the old number, the new one and why, on every copy of the problem.
-4. **LIVE's ratings can be changed too, by the same rule** (owner, 2026-12-27; approved again 2027-01-01). The owner finds AMC problems rated too low and late AIME problems too high; that is a direction to test, not a number. None has been changed so far. `tools/import-live-ratings.py` still puts LIVE's value over any other, so teach it to keep a corrected rating before changing the first one. **Ratings from official solve counts stay fixed** (HMMT from 2010 on, Lehigh's years with counts, and PUMaC from 2015 on). LIVE's values are refreshed only when the owner asks, and what would change is shown first.
+4. **LIVE's ratings can be changed too, by the same rule** (owner, 2026-12-27; approved again 2027-01-01). The owner finds AMC problems rated too low and late AIME problems too high. The 2010 results agree ("Is the AMC too low beside the AIME?" below), but moving a whole contest is the owner's decision (point 5). Changed so far: the 203 problems of the AMC 10 and 12 of 2010 and 2011 and the AMC 8 of 2009 and 2010, from their official results. `tools/import-live-ratings.py` keeps such a rating over LIVE's. **Ratings from official results stay fixed** (HMMT from 2010 on, Lehigh's years with counts, PUMaC from 2015 on, and the papers in `tools/data/published-results.json`). LIVE's values are refreshed only when the owner asks, and what would change is shown first.
 5. **Moving a whole contest is the owner's decision.**
 
 A new problem has no old number: place it by step 2, close to trusted ratings at a similar place in a similar contest, since a number guessed from the solution alone comes out too low. Give a one-line reason. A rating that nobody has judged is recorded as not judged (CONVENTIONS §11, "Finishing a problem").
@@ -28,7 +28,7 @@ A loose guide (owner, 2026-12-27), for when a direct comparison is vague. It des
 
 | Elo | What solving it is like | Usual place in recent papers | A typical one |
 |---|---|---|---|
-| 100 to 350 | One operation with small numbers, such as half of 30. **Nothing in the app is here now:** the lowest rating is 370 | easier than any contest's first problem | none |
+| 100 to 350 | One operation with small numbers, such as half of 30. Rare: three problems, rated from official results | easier than nearly any contest's first problem | 2011 AMC 12A #2 (220): read the order of five coins off a picture; 98.6% did |
 | 350 to 500 | Do the arithmetic the statement asks for | AMC 8 #1 | 2023 AMC 8 #1 (370): the value of an expression |
 | 500 to 800 | Two or three familiar steps in a row: a ratio, a percent, an area | AMC 8 #2 to #5, AMC 10 #1 | 2026 AMC 8 #4 (770): savings fall by 20%, then grow by 50% |
 | 800 to 1100 | Turn a short story or a figure into one familiar rule, then calculate | AMC 8 #6 to #11, AMC 10 #2 to #4, AMC 12 #1 and #2 | 2021 Spring AMC 10A #5 (900): the mean of the remaining scores, from totals |
@@ -96,7 +96,7 @@ Every number is in [the test's file](tools/data/rating-test-2027-01-01.json), wi
 
 `js/data/problems/difficulty-ratings.js` is the app's generated backend rating file. Every record has a numeric `elo` and a `source` (`live` or `manual`); all sources use the same selection code. The app shows a problem's rating on its page, under Difficulty.
 
-**On 2026-12-26 all 19,677 problems are rated: 6,600 with LIVE's values and 13,077 with manual ones** (official results or author estimates, by the rules below). The history below records how each contest was rated.
+**On 2026-12-26 all 19,677 problems are rated: 6,600 with LIVE's values and 13,077 with manual ones** (official results or author estimates, by the rules below). Since 2027-01-02 it is 6,349 and 13,328, because official results replaced LIVE's values on 251 AMC problems and copies. The history below records how each contest was rated.
 
 ## How each contest was rated (history)
 
@@ -164,6 +164,39 @@ The author estimates of Pascal, Cayley, Fermat, UKMT, Calgary Junior, Columbus S
 *Arena.* A saved Arena answer keeps the rating the problem had when it was answered, so a reader's rating, history and graphs do not change. New rounds use the new ratings.
 
 *The books.* Practice lists and Challenge sets were put in order again by the rule in the Authoring Standard, §15.4, where the new ratings broke it, and the rating bands of the Volume I books rose with their problems.
+
+## Contests with percent correct (2027-01-02)
+
+Some contests publish what percent of their students chose each answer. `tools/published-results.py` rates a problem from that, and `tools/data/published-results.json` keeps the totals. So far: the AMC 10 and 12 of 2010 and 2011, and the AMC 8 of 2009 and 2010 (203 problems and 48 copies).
+
+**The rule.** With $p$ the share of students who really solved the problem, rating $= a + b\ln\frac{1-p}{p}$, rounded to 10: the form used for HMMT, with constants of each paper.
+
+- **Guesses.** On a multiple-choice question some right answers are guesses. $p$ is the percent of right answers less the percent of the least popular wrong answer, which is what pure guessing brings each choice. Other corrections were tried. Taking off the average wrong answer, the usual way, fails on questions with a trap, where one wrong answer draws most students. This one explains the AMC's own score tables and the AIME scores of the same students best together.
+- **Blanks** count as not solved.
+- **Nearly nobody.** If the right answer was chosen hardly more than the average wrong one (less than 2 percent of the students more), the result only says "at least this hard". The rating then goes up to that limit ($p$ at least 2%) but never down. 40 of the 203 problems are like that, half of them among the last five questions of a paper.
+- **The slope $b$.** The score tables show how far apart the students of a paper are. From that, each percent becomes a distance on one scale of ability. On that scale LIVE's own ratings rise by about 190 points a unit on the AMC 10 and 12 and by 170 on the AMC 8, and the rule keeps those numbers. Arena's formula alone would give 174. So the papers keep their spread.
+- **The level $a$.** Each pair of papers of one day (10A with 12A) keeps the average it had, and each AMC 8 its own. The AMC 12 students are stronger than the AMC 10 students of the same day by 0.55 to 0.70 units, measured on the problems both papers had, without any old rating.
+- **A problem on both papers** gets the average of the two. They agree to within 50 points on average, and no pair is 200 apart.
+
+**What changed.** 203 problems: 155 points on average, 59 by 200 or more, 22 stay. The average of all of them went up by 19. The biggest: 2011 AMC 10A #6 (660 to 1360: the smallest union of two sets, 31% right), 2011 AMC 12A #2 (840 to 220, 99% right), 2011 AMC 10A #23 (2110 to 1590, 18% right), 2010 AMC 12A #25 (2520 to 2090, 6% right). Questions 1 to 15 went up by about 75 on average, and 16 to 25 down by about 55.
+
+**What this can't see.** The results count the students who ran out of time or never reached a question, and a percent near the guessing level is rough: among the last questions a rating can be 100 to 200 off.
+
+### Is the AMC too low beside the AIME?
+
+Yes, by the 2010 results. The MAA published how each group of AMC scores did on the 2010 AIME, so the same 6,528 students link the two contests, and no old rating is needed. Placed on one scale of ability, the AIME problems came out much closer to the AMC problems than LIVE's ratings put them.
+
+| 2010 AIME (I and II together) | LIVE's rating, average | On the AMC 10A's line | Gap |
+|---|---:|---:|---:|
+| #1 to #5 | 2140 | 1770 | 370 |
+| #6 to #10 | 2610 | 2030 | 580 |
+| #11 to #15 | 3180 | 2300 | 880 |
+
+- **The gap** is 500 to 780 over the whole AIME, depending on which AMC paper it is measured from, and 340 to 900 with other corrections for guessing. It grows along the AIME: late AIME problems are the furthest off.
+- **The check:** the same model foretells the average AIME score of each group of AMC scores to within half a point for five groups of six, and within a point for the sixth.
+- **Part of it is time.** An AMC question has 3 minutes and an AIME question 12. Some of the AMC's wrong answers are lack of time, so with equal time the gap would be smaller. By how much can't be seen from these numbers.
+- **Which of the two is off** can't be settled from them either. A text model trained on the AMC puts HMMT February's problems about 350 below their official ratings, and one trained on the AIME puts them about 400 above. That is weak evidence that both are off, in opposite directions.
+- **Nothing was moved for this.** It is one year of results, and moving a whole contest is the owner's decision. The individual AIME problems of 2010 can't be rated, because the MAA added AIME I and II together.
 
 ## PUMaC from the official results (2027-01-01 and 02)
 

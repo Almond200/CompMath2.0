@@ -2,6 +2,13 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**AMC 10 and 12 of 2010 and 2011, and AMC 8 of 2009 and 2010, rated from the official results (Claude, 2027-01-02; asked for by the owner).** The MAA published what percent of students chose each answer. 203 problems and 48 copies now have a rating from that, with guesses and blanks allowed for. They moved by 155 points on average, 59 of them by 200 or more; each contest keeps its level.
+- *The biggest changes:* 2011 AMC 10A #6 (660 to 1360), 2011 AMC 12A #2 (840 to 220), 2011 AMC 10A #23 (2110 to 1590) and 2010 AMC 12A #25 (2520 to 2090).
+- *AMC against AIME:* the same students sat both in 2010, and their results say the two contests are 500 to 780 points too far apart on the scale, the late AIME problems most. Nothing was moved for it; that is the owner's decision (DIFFICULTY-RATINGS.md, "Is the AMC too low beside the AIME?").
+- *Rule:* these are the first of LIVE's ratings to change. They stay fixed, and `tools/import-live-ratings.py` now keeps a rating from official results instead of putting LIVE's value back.
+- *New tool:* `tools/published-results.py`, with `--check` (in `check-problems.sh` and `gates.sh`) and `--undo`, which brings LIVE's values back.
+- No answer, solution or tag changed.
+
 **PUMaC 2015 to 2025 rated from the official results, both divisions (Claude, 2027-01-02; asked for by the owner).** PUMaC's results pages exist for every year from 2015 on. 332 more problems and 179 more copies now have a rating from how many students solved them; with the first run that makes 427 problems and 251 copies. Of the new ones 255 went up and 75 down, by 350 on average.
 - *The newer years went up most:* Division A of 2025 by 590 on average, 2024 by 470 and 2023 by 380. Their estimates had been far lower than those of 2016 to 2021 for the same share of solvers.
 - *Division B has a constant of its own,* 420 below Division A's, from 189 problems that both divisions had. No old rating was used for it. 2015 has lower constants, because its field was weaker.

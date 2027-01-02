@@ -17,7 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | Ratings from published results, every contest that has them (PLAN.md, "The ratings") | `claude/official-ratings` | 2027-01-02 | Running: PUMaC done; AMC 2010 and 2011 next |
+| Claude | Ratings from published results, every contest that has them (PLAN.md, "The ratings") | `claude/official-ratings` | 2027-01-02 | Running: PUMaC and AMC done; Pascal, Cayley and Fermat next |
 
 What is open but not being worked on is in [PLAN.md](PLAN.md), "What is left".
 

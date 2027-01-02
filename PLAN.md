@@ -33,9 +33,10 @@ The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WH
 ### The ratings
 
 Running since 2027-01-02, on the owner's word: every problem whose contest published how many students solved it gets its rating from those results, then stop. The rule is at the top of [DIFFICULTY-RATINGS.md](DIFFICULTY-RATINGS.md), and which contests published results is in [docs/PUBLISHED-RESULTS.md](docs/PUBLISHED-RESULTS.md).
-- *Done:* the survey of all contests; PUMaC 2015 to 2025, both divisions (427 problems and 251 copies). Before that: 1,058 PUMaC, BMT and SMT ratings put back to their values from before the November audits (2026-12-27), and one test of judging ratings blind, which failed (2027-01-01).
-- *Next:* the AMC 10 and 12 of 2010 and 2011 (before the first LIVE rating changes, `tools/import-live-ratings.py` has to keep corrected ratings) and the AMC 8 of 2009 and 2010; then Pascal, Cayley and Fermat 2015 to 2026; then SMT 2012.
+- *Done:* the survey of all contests; PUMaC 2015 to 2025, both divisions (427 problems and 251 copies); the AMC 10 and 12 of 2010 and 2011 and the AMC 8 of 2009 and 2010 (203 problems and 48 copies). Before that: 1,058 PUMaC, BMT and SMT ratings put back to their values from before the November audits (2026-12-27), and one test of judging ratings blind, which failed (2027-01-01).
+- *Next:* Pascal, Cayley and Fermat 2015 to 2026; then SMT 2012.
 - *For the owner to decide:* three checks say that PUMaC as a whole may still be 100 to 200 too low. Only the order and the distances of its problems were corrected, and the newer years brought to the level of the older ones. One number for each division in `tools/data/pumac-solve-counts.json` would move it.
+- *For the owner to decide:* the AMC and the AIME are too far apart on the scale, by about 500 to 780 points where it could be measured (2010), and late AIME problems are the furthest off (DIFFICULTY-RATINGS.md, "Is the AMC too low beside the AIME?"). Nothing was moved for it.
 - *Still open:* the 19 PUMaC ratings of 2008 to 2014 that look too high ([docs/ODD-RATINGS.md](docs/ODD-RATINGS.md)), for which there are no results; what is left of the 38 ratings left out when the 1,058 were put back; 2026 BMT, which looks low beside its other years.
 - *Stars:* 21 textbook problems without a star, or with one, sit far from their rating (`tools/curriculum/check-stars.cjs`); stars are picked by hand and were not changed.
 

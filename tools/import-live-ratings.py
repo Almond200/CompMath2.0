@@ -4,7 +4,9 @@
 python3 tools/import-live-ratings.py [--cache /tmp/compmath-live-ratings] [--refresh] [--check]
 No account or API key is needed. Cache the index and each published band, validate
 counts and identities, then match exact contest/year/problem keys. Manual estimates
-share the generated file but never override a published LIVE value.
+share the generated file but do not override a published LIVE value, with one exception: a
+problem rated from its contest's official results keeps that rating, whatever LIVE says
+(the "before" list of tools/data/published-results.json, which keeps LIVE's old value).
 """
 import argparse
 import datetime
@@ -60,7 +62,7 @@ def live_key(ref):
     return (contest[:6].replace(' ', '').lower(), year + sitting, int(number))
 
 
-def build(index, bands, manual, refs, date):
+def build(index, bands, manual, refs, date, official=()):
     ratings = {}
     for band, rows in zip(index['bands'], bands):
         if len(rows) != band['count']:
@@ -81,7 +83,7 @@ def build(index, bands, manual, refs, date):
     result = {}
     missing = []
     for ref in refs:
-        elo = ratings.get(live_key(ref))
+        elo = None if ref in official else ratings.get(live_key(ref))
         source = 'live'
         if elo is None:
             estimate = manual['ratings'].get(ref)
@@ -120,10 +122,13 @@ def main():
     if len(set(refs)) != len(refs):
         raise ValueError('Duplicate app problem references')
     manual = json.loads((ROOT / 'tools/data/manual-difficulty-ratings.json').read_text())
+    official = json.loads((ROOT / 'tools/data/published-results.json').read_text())['before']
+    if set(official) - set(manual['ratings']):
+        raise ValueError('A problem rated from official results has no entry in the manual ratings')
     # Checking should not change the snapshot's retrieval date.
     old = re.search(r'"retrieved": "([^"]+)"', OUT.read_text()) if args.check and OUT.exists() else None
     date = old.group(1) if old else datetime.datetime.fromtimestamp((args.cache / 'index.json').stat().st_mtime, datetime.timezone.utc).date().isoformat()
-    text, meta = build(index, bands, manual, refs, date)
+    text, meta = build(index, bands, manual, refs, date, official)
     if args.check:
         if not OUT.exists() or OUT.read_text() != text:
             raise SystemExit('Stale difficulty ratings; run tools/import-live-ratings.py')
