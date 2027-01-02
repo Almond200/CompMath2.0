@@ -4467,6 +4467,41 @@ window.MATH_CURRICULUM_SHELF = {
        "title": "Inverse Functions and Logarithmic Differentiation"
       }
      ]
+    },
+    {
+     "id": "K1.6",
+     "title": "Largest and Smallest Values",
+     "status": "core",
+     "sections": [
+      {
+       "id": "K1.6.1",
+       "title": "Ends and Turning Points"
+      },
+      {
+       "id": "K1.6.2",
+       "title": "Choosing the Variable"
+      },
+      {
+       "id": "K1.6.3",
+       "title": "Fractions and Square Roots"
+      },
+      {
+       "id": "K1.6.4",
+       "title": "A Condition, Differentiated as It Stands"
+      },
+      {
+       "id": "K1.6.5",
+       "title": "Lagrange Multipliers"
+      },
+      {
+       "id": "K1.6.6",
+       "title": "Lengths, Angles and Areas"
+      },
+      {
+       "id": "K1.6.7",
+       "title": "When an Inequality Is Faster"
+      }
+     ]
     }
    ]
   }
@@ -4614,6 +4649,7 @@ window.MATH_CURRICULUM_SHELF = {
   "calculus/K1.2",
   "calculus/K1.3",
   "calculus/K1.4",
-  "calculus/K1.5"
+  "calculus/K1.5",
+  "calculus/K1.6"
  ]
 };
