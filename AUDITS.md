@@ -15,8 +15,8 @@ A new audit goes in the file of its subject, under a heading with its date.
 
 ## Problem diagnostics through PR #515
 
-**Paused.** The diagnostics went back over older problems: each was solved again, and got a Mark your mistake follow-up and an entry in the [register](tools/data/diagnostic-reviews.json). They stopped at pull request #515 (2026-12-04) and start again only when the owner asks (CLAUDE.md, "Problems and answers"). A problem that is added or edited is reviewed and registered as usual.
+**Finished on 2027-01-02.** The diagnostics went back over older problems: each was solved again, and got a Mark your mistake follow-up and an entry in the [register](tools/data/diagnostic-reviews.json). They stopped at pull request #515 (2026-12-04); the brief solutions and, at the owner's request, a last pass over the AMC and AIME did the rest. A problem that is added or edited is reviewed and registered as usual.
 
-- **What is left of them** (counted 2027-01-01): about 4,670 problems of the AMC 8, AJHSME, AMC 10, AMC 12 and AIME have no follow-up. Every other problem that isn't voided has one, most of them from the work on the brief solutions, which ended on 2027-01-01.
-- **The register** has about 13,900 entries, one for each problem together with its copies. An entry with `steps` says which steps were done. About 750 entries are from before 2026-12-27 and have no `steps`; what those show is in CONVENTIONS §11, "Finishing a problem".
+- **Nothing is left of them** (2027-01-02): every problem that isn't voided has a follow-up and a key idea. The last ones were the 4,059 of the AMC 8, AJHSME, AMC 10, AMC 12 and AIME, finished on 2027-01-02.
+- **The register** has about 18,000 entries, one for each problem together with its copies. An entry with `steps` says which steps were done. About 750 entries are from before 2026-12-27 and have no `steps`; what those show is in CONVENTIONS §11, "Finishing a problem".
 - **The problems reviewed up to PR #515,** with their keys, ratings and the grading decisions, are in [the record of the diagnostics](docs/history/audits/diagnostics.md).
