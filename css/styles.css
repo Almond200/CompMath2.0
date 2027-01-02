@@ -3036,7 +3036,8 @@ html[data-text="large"] .card-lead p { font-size: 15px; }
    than push the last column off the edge. */
 @media print, (max-width: 1100px) {
   .pf-table thead th, .pf-table:not(.pf-topics) tbody th { white-space: normal; }
-  .pf-table .pf-meter-cell { width: 26%; }
+  .pf-table:not(.pf-topics) tbody th { min-width: 8em; }
+  .pf-table .pf-meter-cell { width: 22%; }
 }
 @media (max-width: 640px) {
   .pf-stats { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3) var(--sp-4); margin-left: 0; clip-path: none; }
