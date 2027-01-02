@@ -4,12 +4,16 @@ Every problem has an Elo rating. Practice, the random problem, mocks, Arena, con
 
 ## How a rating is judged
 
-This is the whole rule (owner, 2026-12-27). It replaces every other method described in this file or in the audits.
+This is the whole rule (owner, 2026-12-27; points 3 and 4 changed 2027-01-01). It replaces every other method described in this file or in the audits.
 
 1. **There is one scale, the app's current one.** It began with LIVE's ratings of AMC and AIME problems, and every estimate and formula was fitted to it. A single LIVE number can still be wrong. A rating stays unless it is way off beside others in its contest and beside modern problems of the same kind.
 2. **Solve the problem first.** Then compare it with problems whose routes ask for about as much: what must be known, the hardest step to find, and the work after it. A loose description of a range ("What each range is like" below) helps when a comparison is vague. It never decides alone.
-3. **Judgments alone never lower a rating, not even two that agree.** Claude's judgments of a problem come out too low, the more so the harder it is ("How far off judgments are" below): a solved problem looks easier than it was to find, and real ratings also count the students who ran out of time. So a rating that looks way off goes on a list for the owner, with what speaks against it: published solve counts where the contest has them, or else a direct comparison with problems whose ratings are trusted and that stand at a similar place in their contest. It is changed only after the owner has seen the list. Record the old number, the new one and why, on every copy of the problem.
-4. **Ratings from LIVE or from official solve counts are not changed** (HMMT from 2010 on, and Lehigh's years with counts). One that looks wrong goes on a list for the owner. LIVE's values are refreshed only when the owner asks, and what would change is shown first.
+3. **A judgment alone never changes a rating, not even two that agree.** Claude's judgments come out too low, the more so the harder the problem, and the one correction tried so far failed its test ("How far off judgments are" below). A solved problem looks easier than it was to find, and real ratings also count the students who ran out of time. A rating is changed only on evidence:
+   - published solve counts of that contest, or
+   - a way of judging that first passed a test against real results, on problems it was not fitted to and at the same level. None has passed yet.
+
+   Anything else that looks way off goes on the list in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md). Work on the ratings starts only when the owner asks. Once asked for, the agent decides by this rule and doesn't send a list first (owner, 2026-12-27). Record the old number, the new one and why, on every copy of the problem.
+4. **LIVE's ratings can be changed too, by the same rule** (owner, 2026-12-27; approved again 2027-01-01). The owner finds AMC problems rated too low and late AIME problems too high; that is a direction to test, not a number. None has been changed so far. `tools/import-live-ratings.py` still puts LIVE's value over any other, so teach it to keep a corrected rating before changing the first one. **Ratings from official solve counts stay fixed** (HMMT from 2010 on, and Lehigh's years with counts). LIVE's values are refreshed only when the owner asks, and what would change is shown first.
 5. **Moving a whole contest is the owner's decision.**
 
 A new problem has no old number: place it by step 2, close to trusted ratings at a similar place in a similar contest, since a number guessed from the solution alone comes out too low. Give a one-line reason. A rating that nobody has judged is recorded as not judged (CONVENTIONS §11, "Finishing a problem").
@@ -72,6 +76,21 @@ PUMaC, BMT and SMT are left out on purpose: they carry author estimates, and man
 ## How far off judgments are
 
 On 2026-12-27 Claude rated ten recent AMC and AIME problems twice, from the bare text, each time without seeing the contest, the rating or the other judgment. The first judgments were 300 points below LIVE's ratings on average and the second 450. Up to about 1250 the gap was at most 200; from about 2100 up it was mostly 400 to 650. For five of the ten both judgments were more than 300 too low, so a rule of "two judgments that agree" would have lowered five sound ratings. The same test on the 2013 Duke Math Meet came out 190 and 315 below the current ratings, so that set stays as it is. Ten problems are a small sample, but every hard one went the same way.
+
+**The test of 2027-01-01: the corrected judgments failed, and no rating was changed.** Two judges rated 78 problems, each from the problem and its solution only. Their numbers were corrected by 24 HMMT February problems with official solve counts, then tested on 25 hard problems (#5 to #8) of PUMaC Division A, 2016 to 2018, whose official results also give real ratings. The PUMaC field is taken to be as strong as HMMT February's, because the current ratings of its easy problems fit that.
+
+| On the 25 test problems | Average error | Lean |
+|---|---:|---:|
+| Current ratings | 316 | 264 too high |
+| Judges, corrected (the method tested) | 391 | 336 too high |
+| Judges, not corrected | 287 | 194 too low |
+
+- **Against the pass marks:** the method was less accurate than the current ratings, 5 of the 13 ratings it would have moved ended closer instead of 8 in 10, and its lean was over the limit of 75. It failed below 2700 and above it.
+- **Why, as far as the numbers show:** on HMMT the judges were 450 too low, on PUMaC only 194. A correction learned on one contest went too far on the other.
+- **PUMaC's hard problems do look too high,** by about 260 on average in the three rounds of 2016, two of 2017 and two of 2018 that were read.
+- **Worth trying next:** below 2700 the uncorrected judgments were off by 156, and the current ratings by 339. This was seen only after the test, so it needs a test of its own on problems not used here, such as 2016 Combinatorics, 2017 Geometry and Combinatorics, and 2018 Algebra and Number Theory.
+
+Every number is in [the test's file](tools/data/rating-test-2027-01-01.json), with the solve counts of those seven PUMaC rounds.
 
 ## Data and provenance
 

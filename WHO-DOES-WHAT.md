@@ -25,6 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | One test of judging ratings blind; it failed, so no rating changed. The rule and the notes to go on from (PLAN.md, "The ratings") are updated | [#1073](https://github.com/Almond200/CompMath2.0/pull/1073) | 2027-01-01 |
 | Claude | Solutions, first part: HMMT, BMT, AHSME, Duke, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, ARML, BmMT, MBMT, Calgary Junior, Lehigh, UMD, Math Prize for Girls and UKMT Senior | CHANGELOG | 2027-01-01 |
 | Claude | Solutions, second part: PUMaC, SMT, Pascal, Cayley, Fermat, Utah, Columbus State, the AMC and AIME review, MATHCOUNTS, UKMT Junior and Intermediate | 918 to 1068 | 2027-01-01 |
 | Claude | The key idea always shows at the top of Next steps | CHANGELOG | 2027-01-01 |
