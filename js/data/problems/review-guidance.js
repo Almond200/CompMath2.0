@@ -30031,7 +30031,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-math-prize-for-girls-4": {
     "practiceCard": "chord-length",
-    "insight": "Where should the center be, on the left, on the right or in the middle?",
+    "insight": "The center belongs on the ray, and its height d trades length on the line against length on the ray.",
     "check": "For d = 0 the total is 30, for d² = 20 it is about 32.4.",
     "diagnostic": {
       "question": "Which step in finding the square of the distance needs practice?",
@@ -30066,7 +30066,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-math-prize-for-girls-13": {
     "practiceCard": "pigeonhole-argument",
-    "insight": "Which line through the origin stays farthest from the other grid points?",
+    "insight": "Find the line through the origin that stays farthest from all other grid points; the sum of neighboring fractions shows it.",
     "check": "On the line with slope 1/23 the nearest points are (1, 0) and (22, 1), both at the distance 1/√530.",
     "diagnostic": {
       "question": "Which step in finding the largest c needs practice?",
@@ -30101,7 +30101,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-math-prize-for-girls-20": {
     "practiceCard": "linear-recurrence",
-    "insight": "Which order of turns repeats and grows fastest?",
+    "insight": "The best order repeats after four turns, two for A and then two for B, so the growth is the fourth root of one round's factor.",
     "check": "177 = 3 · 59 has no square factor, and 15² - 4 · 12 = 177.",
     "diagnostic": {
       "question": "Which step in finding m + z needs practice?",
@@ -211554,7 +211554,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-hmmt-november-theme-2": {
     "practiceCard": "round-up-whole-items",
-    "insight": "How small can the two estimates be together?",
+    "insight": "Together the estimates are at least 80% of 24, and their sum is an integer.",
     "check": "4 is 80 percent of 5, and 16 is 84 percent of 19.",
     "diagnostic": {
       "question": "Which step in finding the smallest sum needs practice?",
@@ -211640,7 +211640,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-hmmt-november-theme-6": {
     "practiceCard": "special-right-triangles",
-    "insight": "Where is the center of the circle?",
+    "insight": "The center lies on the altitude from A, at distance 1 from A, and the shortest way to BC runs along that line.",
     "check": "2.598 - 1 - 0.5 = 1.098.",
     "diagnostic": {
       "question": "Which step in finding the smallest length needs practice?",
@@ -211997,7 +211997,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-hmmt-november-theme-5": {
     "practiceCard": "numeral-as-polynomial",
-    "insight": "What does the digit sum in base 12 keep?",
+    "insight": "Adding the base-12 digits keeps the remainder on division by 11, so only that remainder is needed.",
     "check": "7^3 = 343 = 11 times 31 + 2, so 7^6 leaves 4.",
     "diagnostic": {
       "question": "Which step in finding the digit needs practice?",
@@ -212029,7 +212029,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-hmmt-november-theme-7": {
     "practiceCard": "basic-probability",
-    "insight": "What is the best choice against the computer?",
+    "insight": "Only rock can win against this computer, so always play rock and win each game with probability 1/2.",
     "check": "128/256 + 35/256 = 163/256.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -212056,7 +212056,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-hmmt-november-theme-9": {
     "practiceCard": "extremal-principle",
-    "insight": "With how many players does P share a part of the bracket after four rounds?",
+    "insight": "The winner of four rounds is the best of a block of 16 players, so at least 15 players must be weaker.",
     "check": "2^4 = 16, and 64 - 15 = 49.",
     "diagnostic": {
       "question": "Which step in counting the players needs practice?",
@@ -212468,7 +212468,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-hmmt-november-theme-9": {
     "practiceCard": "placing-digits-extremes",
-    "insight": "Which digits make a base -4 number as large as possible?",
+    "insight": "The even places count positive and the odd ones negative, so use the digit 3 in the even places and 0 in the odd ones.",
     "check": "51 = 2 times 25 + 1 = 3 times 17 = 5 times 10 + 1 = 7 times 7 + 2.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -212675,7 +212675,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-hmmt-november-theme-6": {
     "practiceCard": "conic-sections",
-    "insight": "In how many points can two parabolas meet?",
+    "insight": "Two parabolas meet in at most 4 points, so three pairs give at most 12, and an example must reach it.",
     "check": "3 pairs times 4 points = 12.",
     "diagnostic": {
       "question": "Which step in finding the largest number needs practice?",
@@ -212707,7 +212707,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-hmmt-november-theme-7": {
     "practiceCard": "parabola-focus-directrix",
-    "insight": "Which distances are equal for a point of a parabola?",
+    "insight": "Each point of a parabola is as far from the focus as from the directrix, so AD + BC = AB.",
     "check": "20 times 7 = 140.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -213495,7 +213495,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-hmmt-november-theme-1": {
     "practiceCard": "complementary-counting",
-    "insight": "How likely does he miss both?",
+    "insight": "Scoring at least 1 point is the opposite of missing both shots.",
     "check": "0.16 + 2 times 0.24 = 0.64.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -213586,7 +213586,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-hmmt-november-theme-7": {
     "practiceCard": "distance-midpoint",
-    "insight": "Which numbers can be the square of a side?",
+    "insight": "The square of a side is a sum of two squares, and the seven of them must add up to an even number.",
     "check": "1 + 5 + 9 + 8 + 13 + 4 + 2 = 42.",
     "diagnostic": {
       "question": "Which step in finding the smallest sum needs practice?",
@@ -214377,7 +214377,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-hmmt-november-theme-2": {
     "practiceCard": "forced-entries",
-    "insight": "What do you know about the first digits of the sum?",
+    "insight": "The sum has five digits but is only a little above 9999, so it must begin with 100.",
     "check": "9900 + 99 = 9999, still below 10000.",
     "diagnostic": {
       "question": "Which step in counting the ways needs practice?",
@@ -214409,7 +214409,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-hmmt-november-theme-4": {
     "practiceCard": "bounding-diophantine",
-    "insight": "How can he spend exactly 2 cents more?",
+    "insight": "Spending 2 cents more means solving 6x + 10y = 2, and fewer pencils need an exchange of ten large packages.",
     "check": "17 times 6 = 102 and 17 times 7 = 119, less than 120.",
     "diagnostic": {
       "question": "Which step in finding the smallest n needs practice?",
@@ -214440,7 +214440,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-hmmt-november-theme-5": {
     "practiceCard": "conditional-probability",
-    "insight": "How far is the probability from one half?",
+    "insight": "Each day halves the distance of the probability from 1/2, which starts at 1/2.",
     "check": "0.5 - 1/1024 = 0.49902.",
     "diagnostic": {
       "question": "Which step in finding the smallest n needs practice?",
@@ -214471,7 +214471,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-hmmt-november-theme-6": {
     "practiceCard": "base-conversion",
-    "insight": "With how many coins of each type is each number made?",
+    "insight": "Each number has only one digit string in the factorial base, so the nice numbers are those without the digit 0.",
     "check": "120 + 72 + 18 = 210.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
@@ -214897,7 +214897,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-hmmt-november-theme-8": {
     "practiceCard": "first-order-recurrence",
-    "insight": "How much do the three Krits get in one round?",
+    "insight": "The three Krits always get the same amount, a sixth of what Omkar leaves, so a round turns x into (x − 1)/2.",
     "check": "49/3 - 1 = 46/3, half is 23/3, then 10/3, 7/6, 1/12.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -314728,7 +314728,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mbmt-lower-counting-8": {
     "practiceCard": "circular-permutations",
-    "insight": "Which seatings are not allowed?",
+    "insight": "A seating is forbidden only if the three boys and the three girls each sit as a block, so count those.",
     "check": "120 - 36 = 84.",
     "diagnostic": {
       "question": "Which step in counting the seatings needs practice?",
@@ -314759,7 +314759,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mbmt-lower-number-theory-2": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "How often must the square contain the factor 2?",
+    "insight": "In a square every prime has an even exponent, so at least four factors 2 are needed.",
     "check": "1, 4, 9 are not multiples of 8. 16 = 2 times 8.",
     "diagnostic": {
       "question": "Which step in finding the smallest square needs practice?",
@@ -314785,7 +314785,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-mbmt-lower-number-theory-3": {
     "practiceCard": "last-digit-patterns",
-    "insight": "Which last digits give a square that ends in 6?",
+    "insight": "A square ends in 6 exactly when the number ends in 4 or 6.",
     "check": "14^2 = 196 and 96^2 = 9216.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -315239,7 +315239,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-mbmt-lower-counting-2": {
     "practiceCard": "recursive-counting",
-    "insight": "How many jumps of each length make 12?",
+    "insight": "12 is either six jumps of 2 or two jumps of 5 and one of 2, so count the orders of each.",
     "check": "2+2+2+2+2+2, 5+5+2, 5+2+5, 2+5+5.",
     "diagnostic": {
       "question": "Which step in counting the ways needs practice?",
@@ -315773,7 +315773,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mbmt-lower-algebra-1": {
     "practiceCard": "bounded-diophantine-count",
-    "insight": "How many moves up are needed at least?",
+    "insight": "At least three moves up are needed, and each extra move up only brings more moves down.",
     "check": "4 + 4 + 4 - 2 = 10.",
     "diagnostic": {
       "question": "Which step in finding the least number of moves needs practice?",
@@ -315983,7 +315983,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mbmt-lower-counting-2": {
     "practiceCard": "expected-value",
-    "insight": "What is the chance for one box?",
+    "insight": "One box wins with probability 6/30, and the expected number is this chance times the number of boxes.",
     "check": "6/30 = 4/20.",
     "diagnostic": {
       "question": "Which step in finding the expected number needs practice?",
@@ -316035,7 +316035,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-mbmt-lower-counting-4": {
     "practiceCard": "independent-events",
-    "insight": "What is the chance for one day without a ball?",
+    "insight": "A day without a ball has probability 7/10, and the two days are independent, so multiply.",
     "check": "0.7 times 0.7 = 0.49.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -316926,7 +316926,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-mbmt-lower-counting-6": {
     "practiceCard": "pigeonhole",
-    "insight": "How many socks can be left without a partner?",
+    "insight": "Each color leaves at most one sock without a partner, so at most three socks are not in pairs.",
     "check": "3 red, 1 blue, 1 yellow: only one pair. One more sock always makes a second pair.",
     "diagnostic": {
       "question": "Which step in finding the number of socks needs practice?",
@@ -317382,7 +317382,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-mbmt-lower-algebra-8": {
     "practiceCard": "square-crossing-segments",
-    "insight": "Where is the middle between two neighboring squares?",
+    "insight": "The middle between n² and (n + 1)² lies just above n² + n, which gives both ends of the range.",
     "check": "For 3^2: the numbers 7 to 12, and 2 + 3 + 1 = 6.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
@@ -318048,7 +318048,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-mbmt-lower-counting-1": {
     "practiceCard": "organized-listing",
-    "insight": "What are the smallest and the largest sum?",
+    "insight": "Every whole number from the smallest sum, 2, to the largest, 12, can appear.",
     "check": "2, 3, 4, ..., 12.",
     "diagnostic": {
       "question": "Which step in counting the numbers needs practice?",
@@ -318126,7 +318126,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-mbmt-lower-counting-5": {
     "practiceCard": "geometric-probability",
-    "insight": "When does the segment cross no diagonal?",
+    "insight": "The segment crosses no diagonal exactly when both points lie in the same of the four equal triangles.",
     "check": "4 times 1/4 times 1/4 = 1/4 for \"same triangle\".",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -318411,7 +318411,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-mbmt-lower-geometry-6": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "How many small pizzas fit into the large one?",
+    "insight": "Doubling the side multiplies the area by 4, and the area decides how many people are fed.",
     "check": "4 small triangles make one with double sides.",
     "diagnostic": {
       "question": "Which step in finding the number of people needs practice?",
@@ -318492,7 +318492,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-mbmt-lower-counting-4": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "How much of the pie has at least one topping?",
+    "insight": "75% of the pie has at least one topping, and 50 + 40 counts the part with both twice.",
     "check": "35 + 25 + 15 + 25 = 100.",
     "diagnostic": {
       "question": "Which step in finding the percentage needs practice?",
@@ -318518,7 +318518,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-mbmt-lower-counting-5": {
     "practiceCard": "figure-symmetries",
-    "insight": "Where can he start, and in which direction can he read?",
+    "insight": "A reading is fixed by its starting vertex and its direction, and DAVE itself is not another name.",
     "check": "DAVE, AVED, VEDA, EDAV, EVAD, VADE, ADEV, DEVA.",
     "diagnostic": {
       "question": "Which step in counting the other names needs practice?",
@@ -318548,7 +318548,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-mbmt-lower-counting-6": {
     "practiceCard": "basic-probability",
-    "insight": "What numbers can each of them write down?",
+    "insight": "Jimmy's number is equally likely to be 1 to 4 and Jommy's 3 to 6, so count the pairs with the sum 7.",
     "check": "4/16 = 1/4.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -318600,7 +318600,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-mbmt-lower-counting-8": {
     "practiceCard": "recursive-counting",
-    "insight": "Which color can come after which?",
+    "insight": "The rules force the order red, then blue, then green, so only the three numbers of beads are free.",
     "check": "1 + 2 + 3 + ... + 7 = 28.",
     "diagnostic": {
       "question": "Which step in counting the ways needs practice?",
@@ -319719,7 +319719,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-lower-algebra-6": {
     "practiceCard": "coefficient-extraction",
-    "insight": "Which x makes all powers equal to 1?",
+    "insight": "Putting x = 1 turns every power of x into 1, so the value there is the sum of the coefficients.",
     "check": "16 + 80 + 92 - 20 + 1 = 169.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -319771,7 +319771,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-lower-geometry-3": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "How long is the segment between two midpoints?",
+    "insight": "The segment between two midpoints is half as long as the third side.",
     "check": "1 + 1 + 1 = 3 = 6/2.",
     "diagnostic": {
       "question": "Which step in finding the perimeter needs practice?",
@@ -319823,7 +319823,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-lower-geometry-6": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "How far is the center from the side?",
+    "insight": "The center is 15 from the side, half of the square's side, and the radius 17 then gives half of EF.",
     "check": "8^2 + 15^2 = 17^2.",
     "diagnostic": {
       "question": "Which step in finding EF needs practice?",
@@ -319905,7 +319905,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-lower-counting-3": {
     "practiceCard": "expected-value",
-    "insight": "What is the chance that one coin remains?",
+    "insight": "Each coin remains with probability 1/4, and the expected number is that share of all coins.",
     "check": "2016, 1008, 504.",
     "diagnostic": {
       "question": "Which step in finding the average number needs practice?",
@@ -319931,7 +319931,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-mbmt-lower-counting-4": {
     "practiceCard": "bijection-method",
-    "insight": "What must come after the first head?",
+    "insight": "After the first head no tail may come, so the sequence is some tails and then only heads.",
     "check": "TTTTTTTT, TTTTTTTH, ..., HHHHHHHH: 9.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -322585,7 +322585,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-lehigh-math-contest-8": {
     "practiceCard": "first-order-recurrence",
-    "insight": "Which number does the rule keep?",
+    "insight": "The number −2/3 stays fixed under the rule, and the distance from it is multiplied by 7 each time.",
     "check": "a_1 = 11, a_2 = 81, a_3 = 571: 571/343 = 1.6647.",
     "diagnostic": {
       "question": "Which step in finding the limit needs practice?",
@@ -322703,7 +322703,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-lehigh-math-contest-18": {
     "practiceCard": "triangle-similarity",
-    "insight": "Which three small triangles are cut off?",
+    "insight": "The hexagon is the triangle without three similar corners, and equal tangents give their ratios (s − a)/s.",
     "check": "100 - 9 - 4 - 25 = 62.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -322904,7 +322904,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-lehigh-math-contest-4": {
     "practiceCard": "casework-method",
-    "insight": "Where can the three Cs stand?",
+    "insight": "Choose the three evenly spaced places of the Cs first, and then arrange Y, L and I in the others.",
     "check": "6 times 6 = 36 of 120 arrangements.",
     "diagnostic": {
       "question": "Which step in counting the arrangements needs practice?",
@@ -322991,7 +322991,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-lehigh-math-contest-8": {
     "practiceCard": "cubes-minus-3abc",
-    "insight": "How is 16 connected to the other two numbers?",
+    "insight": "16 is the difference of 2041 and 2025, so the cubes cancel and 3ab(a − b) remains.",
     "check": "3 times 16 = 48.",
     "diagnostic": {
       "question": "Which step in simplifying the fraction needs practice?",
@@ -323048,7 +323048,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-lehigh-math-contest-11": {
     "practiceCard": "floor-basics",
-    "insight": "What does the floor count?",
+    "insight": "From n − 1 to n the floor grows only for divisors d of n, so g(n) is the number of divisors of n.",
     "check": "g(6) = 4 and g(9) = 3.",
     "diagnostic": {
       "question": "Which step in counting the values of n needs practice?",
@@ -323139,7 +323139,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-lehigh-math-contest-19": {
     "practiceCard": "recursive-counting",
-    "insight": "How many such numbers are there with k digits?",
+    "insight": "There are 2^k such numbers with k digits, and in order of size they match the binary numbers.",
     "check": "4374 + 729 + 486 + 81 + 18 + 2 = 5690.",
     "diagnostic": {
       "question": "Which step in finding the 500th number needs practice?",
@@ -323238,7 +323238,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-lehigh-math-contest-2": {
     "practiceCard": "estimating-answers",
-    "insight": "Which cube is just below 2024?",
+    "insight": "x is smallest when the cube is the largest one below 2024.",
     "check": "2024 - 296 = 1728 = 12^3.",
     "diagnostic": {
       "question": "Which step in finding the smallest x needs practice?",
@@ -323471,7 +323471,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-lehigh-math-contest-16": {
     "practiceCard": "golden-ratio-pentagon",
-    "insight": "Into which pieces is each of the five lines cut?",
+    "insight": "Each of the five lines is a diagonal of the outer pentagon, and the others cut it in golden-ratio pieces.",
     "check": "Each line is 0.2, and the inner side is 0.0472. Five times is 0.236.",
     "diagnostic": {
       "question": "Which step in finding the perimeter needs practice?",
@@ -323501,7 +323501,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-lehigh-math-contest-17": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "What happens to the factors 2 and 3?",
+    "insight": "Taking 1/2 uses up a factor 2, and taking 1/3 turns a factor 3 into a factor 2, so each 3 serves two people.",
     "check": "729, 486, 324, 216, 144, 96, 64, 32, 16, 8, 4, 2, 1: 12 people.",
     "diagnostic": {
       "question": "Which step in finding the largest number of people needs practice?",
@@ -323679,7 +323679,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-lehigh-math-contest-2": {
     "practiceCard": "squeeze-between-squares",
-    "insight": "How many squares are there up to about 1000?",
+    "insight": "Up to 1032 there are 32 squares, so exactly 1000 numbers are left.",
     "check": "1032 - 32 = 1000.",
     "diagnostic": {
       "question": "Which step in finding a_1000 needs practice?",
@@ -323735,7 +323735,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-lehigh-math-contest-4": {
     "practiceCard": "number-of-divisors",
-    "insight": "What always divides p^2 - 1 for larger primes?",
+    "insight": "For primes above 3, 24 divides p² − 1, and few numbers with 10 divisors are multiples of 24.",
     "check": "48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48.",
     "diagnostic": {
       "question": "Which step in finding the largest prime p needs practice?",
@@ -323795,7 +323795,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-lehigh-math-contest-7": {
     "practiceCard": "digit-sum-carries",
-    "insight": "What does k = 2 say about x modulo 9?",
+    "insight": "2x and x have the same digit sum, so 9 divides their difference x, and only ten numbers need a test.",
     "check": "45, 90, 135, 180, 225, 270, 315, 360, 405, 450: all have the digit sum 9.",
     "diagnostic": {
       "question": "Which step in finding the sum of all x needs practice?",
@@ -323825,7 +323825,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-lehigh-math-contest-8": {
     "practiceCard": "difference-of-squares",
-    "insight": "How far is the number from 10^12?",
+    "insight": "The number is 10¹² − 2¹², a difference of powers that factors again and again.",
     "check": "65536 times 9 times 7 times 13 times 31 times 601 = 999999995904.",
     "diagnostic": {
       "question": "Which step in finding s + f needs practice?",
@@ -324070,7 +324070,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-lehigh-math-contest-27": {
     "practiceCard": "orthocenter-properties",
-    "insight": "Which segment do D and E see under a right angle?",
+    "insight": "D and E see CH under right angles, where H is the orthocenter, so CH is the diameter.",
     "check": "9^2 + 3.75^2 = 81 + 14.0625 = 9.75^2.",
     "diagnostic": {
       "question": "Which step in finding the diameter needs practice?",
@@ -324319,7 +324319,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-lehigh-math-contest-6": {
     "practiceCard": "several-rates",
-    "insight": "Both paddle for the same time. Why?",
+    "insight": "Both cover the same distance in the same time with the same speeds, so each paddles equally long.",
     "check": "Andy: 27 min paddling is 3.15 km. Beth: 63 min swimming is 3.15 km.",
     "diagnostic": {
       "question": "Which step in finding the waiting time needs practice?",
@@ -324876,7 +324876,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-lehigh-math-contest-28": {
     "practiceCard": "beatty-theorem",
-    "insight": "Which squares of the grid does a line cross?",
+    "insight": "Each pair (m, n) that counts is a unit square crossed by the line x = √2·y, so count the grid lines that it crosses.",
     "check": "1 + 999 + 706 = 1706.",
     "diagnostic": {
       "question": "Which step in counting the pairs needs practice?",
@@ -324906,7 +324906,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-lehigh-math-contest-4": {
     "practiceCard": "work-rates",
-    "insight": "Which part of the room is painted in one minute?",
+    "insight": "Work with the part of the room painted in one minute: Chris does what the two do together minus Alex's part.",
     "check": "In 72 minutes: 72/180 + 72/120 = 0.4 + 0.6 = 1.",
     "diagnostic": {
       "question": "Which step in finding the time for Chris needs practice?",
@@ -324932,7 +324932,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-lehigh-math-contest-5": {
     "practiceCard": "calendar-problems",
-    "insight": "How far does the weekday of February 29 move in four years?",
+    "insight": "From one February 29 to the next the weekday moves ahead by 5, so it returns after seven such steps.",
     "check": "7 times 5 = 35 days = 5 weeks.",
     "diagnostic": {
       "question": "Which step in finding the year needs practice?",
@@ -325080,7 +325080,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-lehigh-math-contest-14": {
     "practiceCard": "floor-basics",
-    "insight": "Which remainders can a square leave on division by 5?",
+    "insight": "A square leaves 0, 1 or 4 on division by 5, so 5 times the prime is a square or a product of two close factors.",
     "check": "16/5 = 3.2, 25/5 = 5, 36/5 = 7.2, 49/5 = 9.8.",
     "diagnostic": {
       "question": "Which step in listing all n needs practice?",
@@ -325111,7 +325111,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-lehigh-math-contest-16": {
     "practiceCard": "geometric-series",
-    "insight": "Which product of two sums gives all these fractions?",
+    "insight": "Each of these fractions appears exactly once in the product of the series for the powers of 1/2 and of 1/3.",
     "check": "1 + 1/2 + 1/3 + 1/4 + 1/6 + 1/8 + 1/9 + 1/12 = 2.57.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -325172,7 +325172,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-lehigh-math-contest-19": {
     "practiceCard": "casework-method",
-    "insight": "Must one of the first four digits be 0?",
+    "insight": "Four different nonzero digits add up to at least 10, so one of the first four digits must be 0.",
     "check": "10236 is the smallest one.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
@@ -325232,7 +325232,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-lehigh-math-contest-21": {
     "practiceCard": "squeeze-between-squares",
-    "insight": "How far is the upper end from m^2?",
+    "insight": "The interval starts just above m², so it must reach m² + 1, which needs 2m to be at least about 2020.",
     "check": "1010^2 + 1 = 1020101.",
     "diagnostic": {
       "question": "Which step in finding the smallest N needs practice?",
@@ -325293,7 +325293,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-lehigh-math-contest-24": {
     "practiceCard": "geometric-series",
-    "insight": "With which probability does the point lie in each square?",
+    "insight": "The expected number of squares is the sum of the probabilities of the single squares, and each is half the one before.",
     "check": "1 + 1/2 + 1/4 + 1/8 = 1.875, close to 2.",
     "diagnostic": {
       "question": "Which step in finding the average needs practice?",
@@ -325323,7 +325323,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-lehigh-math-contest-27": {
     "practiceCard": "chicken-mcnugget",
-    "insight": "How many squares does one step add?",
+    "insight": "One step adds n² − 1 squares, and the sums of 3s and 8s already give everything that the larger steps give.",
     "check": "2 + 3 + 5 + 6 + 8 + 11 + 14 = 49.",
     "diagnostic": {
       "question": "Which step in finding the sum of the missing numbers needs practice?",
@@ -325445,7 +325445,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-lehigh-math-contest-33": {
     "practiceCard": "stars-and-bars",
-    "insight": "How many such numbers have at most d digits?",
+    "insight": "Counting the numbers with digit sum 7 by their length shows first the place of 1006 and then the length of the answer.",
     "check": "36 + 1 = 37 and 9 times 37 = 333 = 330 + 3.",
     "diagnostic": {
       "question": "Which step in finding a_{9n} needs practice?",
@@ -325578,7 +325578,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-lehigh-math-contest-39": {
     "practiceCard": "trig-telescoping-product",
-    "insight": "How does the radius grow in one step?",
+    "insight": "Each step divides the radius by a cosine, and a product of cosines of halved angles collapses when multiplied by a sine.",
     "check": "r_2 = 2 sin 45 degrees = 1.414 and r_3 = 4 sin 22.5 degrees = 1.531.",
     "diagnostic": {
       "question": "Which step in finding the limit of r_n needs practice?",
@@ -325699,7 +325699,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-lehigh-math-contest-9": {
     "practiceCard": "linear-elimination",
-    "insight": "Which numbers of adults are possible?",
+    "insight": "250 and 5c are multiples of 5, so the number of adults is too, and the bus limits the total.",
     "check": "10 times 8 + 34 times 5 = 80 + 170 = 250.",
     "diagnostic": {
       "question": "Which step in finding the largest number of children needs practice?",
@@ -325730,7 +325730,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-lehigh-math-contest-13": {
     "practiceCard": "distance-3d",
-    "insight": "How far is the center from the walls and from the floor?",
+    "insight": "The center is r away from both walls and the floor, so its distance to the point gives an equation for r.",
     "check": "r = 15: 100 + 100 + 25 = 225. r = 5: 0 + 0 + 25 = 25.",
     "diagnostic": {
       "question": "Which step in listing all possible radii needs practice?",
@@ -325823,7 +325823,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-lehigh-math-contest-18": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "What is the largest prime factor?",
+    "insight": "The number is its largest prime factor p times at least 600, so p = 2 and p = 3 are the only small cases.",
     "check": "1944 = 3 times 648 and 600 times 3 = 1800.",
     "diagnostic": {
       "question": "Which step in finding the smallest integer needs practice?",
@@ -325854,7 +325854,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-lehigh-math-contest-21": {
     "practiceCard": "partial-fractions",
-    "insight": "What is (n + 2)^2 - n^2?",
+    "insight": "(n + 2)² − n² is 4(n + 1), so each term is a quarter of a difference, and the sum telescopes.",
     "check": "The first terms: 2/9 + 3/64 + 4/225 = 0.287.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -326012,7 +326012,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-lehigh-math-contest-32": {
     "practiceCard": "ptolemys-theorem",
-    "insight": "How is BP connected to AP and PC?",
+    "insight": "For a point on the arc of an equilateral triangle, Ptolemy's theorem gives BP = AP + PC.",
     "check": "AP + PC = 4.583 and AP times PC = 5: the lengths are 1.791 and 2.791, and 1.791^2 + 2.791^2 + 5 = 16.",
     "diagnostic": {
       "question": "Which step in finding BP needs practice?",
@@ -326047,7 +326047,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-lehigh-math-contest-34": {
     "practiceCard": "vietas-quadratic",
-    "insight": "How many solutions has f(x) = u?",
+    "insight": "f(x) = u has two, one or no solutions depending on u, so one root of f must be exactly the minimum value of f.",
     "check": "c = 0: f(-2) = -4 and f(-4) = 0.",
     "diagnostic": {
       "question": "Which step in listing all values of c needs practice?",
@@ -326078,7 +326078,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-lehigh-math-contest-36": {
     "practiceCard": "complex-modulus-argument",
-    "insight": "What does |v + w| say about the angle between v and w?",
+    "insight": "|v + w| is the diagonal of a rhombus with side 1, so it is large exactly when the angle between v and w is small.",
     "check": "2019/8 = 252.4.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -326376,7 +326376,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-lehigh-math-contest-19": {
     "practiceCard": "casework-method",
-    "insight": "Is the digit 1 in a pair or not?",
+    "insight": "Separate two cases: the leading 1 belongs to a pair, or it is a single digit.",
     "check": "15120 + 7560 = 22680.",
     "diagnostic": {
       "question": "Which step in counting the numbers needs practice?",
@@ -326471,7 +326471,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-lehigh-math-contest-25": {
     "practiceCard": "multiplicative-order",
-    "insight": "When does a power of 3 end with 001?",
+    "insight": "3^(n − 1) must leave 1 on division by 1000, so find the first power of 3 that does this modulo 8 and modulo 125.",
     "check": "3^100 ends with 001, so 3^101 ends with 003.",
     "diagnostic": {
       "question": "Which step in finding the smallest n needs practice?",
@@ -326562,7 +326562,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-lehigh-math-contest-29": {
     "practiceCard": "inverse-function-properties",
-    "insight": "How does the domain change with each step?",
+    "insight": "Each step shortens the domain from the right, and it is gone once no positive value of f fits in it.",
     "check": "f(-0.5) = 2/9, and f of that is 3/7.",
     "diagnostic": {
       "question": "Which step in finding the largest n needs practice?",
@@ -326626,7 +326626,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-lehigh-math-contest-31": {
     "practiceCard": "circular-permutations",
-    "insight": "Who has only members of their own family beside them?",
+    "insight": "Only the middle person of a family of three sitting together has no stranger next to them.",
     "check": "1 - 20/70 + 3/70 = 53/70.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -326692,7 +326692,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-lehigh-math-contest-37": {
     "practiceCard": "ptolemys-theorem",
-    "insight": "Which quadrilateral has these lengths as sides and diagonals?",
+    "insight": "The three lengths are sides and diagonals of a quadrilateral on the circle, so the condition matches Ptolemy's theorem.",
     "check": "n = 7 with radius 1: 1/0.868 = 1.152 and 1/1.564 + 1/1.950 = 1.152.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -326809,7 +326809,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-lehigh-math-contest-4": {
     "practiceCard": "permutations-combinations",
-    "insight": "How many points does a chord need?",
+    "insight": "A chord is fixed by its two endpoints, so count the pairs of points.",
     "check": "11 + 10 + ... + 1 = 66.",
     "diagnostic": {
       "question": "Which step in counting the chords needs practice?",
@@ -326835,7 +326835,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-lehigh-math-contest-9": {
     "practiceCard": "placing-digits-extremes",
-    "insight": "Which numbers are divisible by 2, 3, 5 and 7?",
+    "insight": "The number must be a multiple of 2 · 3 · 5 · 7 = 210, so check its multiples in order.",
     "check": "840 = 4 times 210.",
     "diagnostic": {
       "question": "Which step in finding the smallest integer needs practice?",
@@ -326891,7 +326891,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-lehigh-math-contest-13": {
     "practiceCard": "space-diagonal",
-    "insight": "What is the diameter of the sphere?",
+    "insight": "The space diagonals of both solids are diameters of the same sphere.",
     "check": "14 times 1.732 = 24.25, and the square root of 588 is 24.25.",
     "diagnostic": {
       "question": "Which step in finding the side length of the cube needs practice?",
@@ -326947,7 +326947,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-lehigh-math-contest-15": {
     "practiceCard": "casework-method",
-    "insight": "How large can x be?",
+    "insight": "2 sin x is at most 2, so x is at most 16, and each arch of the sine up to there can be checked.",
     "check": "log_4 of 14.14 is 1.91.",
     "diagnostic": {
       "question": "Which step in counting the solutions needs practice?",
@@ -336078,7 +336078,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-lehigh-math-contest-20": {
     "practiceCard": "last-digit-patterns",
-    "insight": "How many factors can there be?",
+    "insight": "The last digit 4 leaves only three or four factors, and the size of the product then gives them.",
     "check": "77 times 78 = 6006, times 79 = 474474.",
     "diagnostic": {
       "question": "Which step in listing the integers needs practice?",
@@ -336304,7 +336304,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-lehigh-math-contest-37": {
     "practiceCard": "number-of-divisors",
-    "insight": "When is x in the set S_n?",
+    "insight": "x lies in S_n exactly when n divides x and is at least √x, so count the larger halves of the divisor pairs.",
     "check": "180: the divisors from 13.4 on are 15, 18, 20, 30, 36, 45, 60, 90, 180. These are 9.",
     "diagnostic": {
       "question": "Which step in finding the smallest integer needs practice?",
@@ -336428,7 +336428,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-lehigh-math-contest-8": {
     "practiceCard": "casework-method",
-    "insight": "Which digit should be small and which large?",
+    "insight": "The ratio is small when the hundreds digit is small and the other digits, above all the last, are large.",
     "check": "189/18 = 10.5, 198/18 = 11 and 179/17 = 10.53.",
     "diagnostic": {
       "question": "Which step in finding the smallest ratio needs practice?",
@@ -336458,7 +336458,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-lehigh-math-contest-10": {
     "practiceCard": "base-conversion",
-    "insight": "What do the two rules do to the binary digits?",
+    "insight": "The rules read the binary digits from the right, and f counts the ones.",
     "check": "2016 = 11111100000 in base 2: six ones.",
     "diagnostic": {
       "question": "Which step in finding f(2016) needs practice?",
@@ -336549,7 +336549,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-lehigh-math-contest-14": {
     "practiceCard": "time-per-leg",
-    "insight": "How far do both walk together up to each meeting?",
+    "insight": "By the second meeting they have walked three street lengths together, so each has walked three times as far as at the first.",
     "check": "Alice 1200 yards, Bill 500 + 1000 = 1500, together 2700 = 3 times 900.",
     "diagnostic": {
       "question": "Which step in finding the distance needs practice?",
@@ -336669,7 +336669,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-lehigh-math-contest-19": {
     "practiceCard": "modular-basics",
-    "insight": "How do the powers of 3 repeat modulo 7?",
+    "insight": "The powers of 3 repeat modulo 7 after 6 steps, so only the exponent modulo 6 matters.",
     "check": "3^5 = 243 = 7 times 34 + 5.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -336793,7 +336793,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-lehigh-math-contest-26": {
     "practiceCard": "casework-method",
-    "insight": "How can the six cards be spread over the suits?",
+    "insight": "Six cards over all four suits can only be spread as 3, 1, 1, 1 or 2, 2, 1, 1.",
     "check": "88 + 216 = 304 = 16 times 19.",
     "diagnostic": {
       "question": "Which step in finding the largest prime factor needs practice?",
@@ -336919,7 +336919,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-lehigh-math-contest-32": {
     "practiceCard": "recursive-counting",
-    "insight": "Where does a new run begin?",
+    "insight": "A new run begins wherever two neighbors differ, so add that probability over all 23 places.",
     "check": "1 + 270/24 = 12.25.",
     "diagnostic": {
       "question": "Which step in finding the expected number of runs needs practice?",
@@ -337305,7 +337305,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-lehigh-math-contest-22": {
     "practiceCard": "floor-basics",
-    "insight": "How far can x^2 go while [x] stays the same?",
+    "insight": "With [x] = k, the value of x² stays below (k + 1)², so 2k + 1 must be more than 2015.",
     "check": "1008^2 + 2015 < 1009^2 = 1008^2 + 2017.",
     "diagnostic": {
       "question": "Which step in finding the smallest value of [x] needs practice?",
@@ -337457,7 +337457,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-lehigh-math-contest-31": {
     "practiceCard": "lucas-theorem",
-    "insight": "What is (x + 1)^2 if only odd coefficients count?",
+    "insight": "If only odd coefficients count, squaring just doubles the exponents, so split 2000 into powers of 2.",
     "check": "(x + 1)^3: 1, 3, 3, 1, and 3 = 2 + 1 gives 2 times 2 = 4 odd ones.",
     "diagnostic": {
       "question": "Which step in counting the odd coefficients needs practice?",
@@ -337487,7 +337487,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-lehigh-math-contest-32": {
     "practiceCard": "walk-counting-dp",
-    "insight": "How many diagonal moves are there?",
+    "insight": "The King goes 4 right and 4 down, and each diagonal move saves one move, so six moves contain exactly two diagonals.",
     "check": "2 + 2 + 2 = 6 moves.",
     "diagnostic": {
       "question": "Which step in counting the paths needs practice?",
@@ -337513,7 +337513,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-lehigh-math-contest-33": {
     "practiceCard": "circle-basics",
-    "insight": "Where is the left end after 91/3 seconds?",
+    "insight": "Only the angle after the full turns matters, and the rod's length then places the right end.",
     "check": "4 times 91/3 = 121 + 1/3 turns.",
     "diagnostic": {
       "question": "Which step in finding the x-value needs practice?",
@@ -337578,7 +337578,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-lehigh-math-contest-35": {
     "practiceCard": "squares-mod-small",
-    "insight": "What do fourth powers leave on division by 5 and by 3?",
+    "insight": "Fourth powers leave 1 on division by 3 and by 5 unless the prime is 3 or 5 itself, so both 3 and 5 must be used.",
     "check": "16 + 81 + 625 - 3 = 719.",
     "diagnostic": {
       "question": "Which step in finding p needs practice?",
@@ -337608,7 +337608,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-lehigh-math-contest-36": {
     "practiceCard": "handshakes-diagonals",
-    "insight": "Which pairs of vertices are not interior diagonals?",
+    "insight": "Two vertices fail to give an interior diagonal when they share a face, and there are fewest such pairs when all faces are triangles.",
     "check": "Octahedron: 15 - 12 = 3 interior diagonals.",
     "diagnostic": {
       "question": "Which step in finding the maximum number of interior diagonals needs practice?",
@@ -337708,7 +337708,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-lehigh-math-contest-40": {
     "practiceCard": "folded-paper",
-    "insight": "Which lengths are equal after the fold?",
+    "insight": "The fold makes DP = AP and DQ = AQ, so the two small triangles with 60° give both lengths.",
     "check": "5.571^2 + 7.8^2 - 5.571 times 7.8 = 48.4 and 6.959^2 = 48.4.",
     "diagnostic": {
       "question": "Which step in finding the length of the crease needs practice?",
@@ -337824,7 +337824,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-lehigh-math-contest-9": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "How often can each prime appear?",
+    "insight": "Each prime can divide only one element, so there is at most one element per prime, plus the number 1.",
     "check": "{1, 2, 3, 5, 7, 11, 13, 17, 19, 23}.",
     "diagnostic": {
       "question": "Which step in finding the largest number of elements needs practice?",
@@ -337855,7 +337855,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-lehigh-math-contest-10": {
     "practiceCard": "exponent-laws",
-    "insight": "What must be true for the exponents?",
+    "insight": "Every exponent of x must be a multiple of 6 and of 8, and so of 24.",
     "check": "x = 2^24: 2^20 and 2^21.",
     "diagnostic": {
       "question": "Which step in finding the minimal number of divisors needs practice?",
@@ -337912,7 +337912,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-lehigh-math-contest-12": {
     "practiceCard": "vertex-form",
-    "insight": "Where is the lowest point?",
+    "insight": "The value 1 is the least value and is taken at x = 2, so the vertex is (2, 1).",
     "check": "f(3) = 2 + 1 = 3.",
     "diagnostic": {
       "question": "Which step in finding f(5) needs practice?",
@@ -337942,7 +337942,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-lehigh-math-contest-13": {
     "practiceCard": "difference-of-squares",
-    "insight": "How far apart are the two squares?",
+    "insight": "The two squares differ by 27, so their difference factors as 1 · 27 or 3 · 9.",
     "check": "9 + 27 = 36 and 169 + 27 = 196.",
     "diagnostic": {
       "question": "Which step in listing the first numbers needs practice?",
@@ -337972,7 +337972,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-lehigh-math-contest-14": {
     "practiceCard": "double-counting",
-    "insight": "Can somebody sit out twice in a row?",
+    "insight": "Nobody sits out twice in a row, so Dick's 13 games limit the total number of games.",
     "check": "27 + 13 + 14 = 54 = 2 times 27.",
     "diagnostic": {
       "question": "Which step in counting Harry's games needs practice?",
@@ -338092,7 +338092,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-lehigh-math-contest-25": {
     "practiceCard": "circle-equation",
-    "insight": "When does the distance to F stop getting smaller?",
+    "insight": "The squared distance is a parabola along the segment, and its lowest point must not come before P.",
     "check": "P = (2, 0) works, P = (1, 1) is just on the edge, P = (0, 1) does not.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -338122,7 +338122,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-lehigh-math-contest-26": {
     "practiceCard": "recursive-counting",
-    "insight": "How can a good string end?",
+    "insight": "A good string ends in 1 or in 10, so the count for n is the sum of the two counts before it.",
     "check": "Length 3: 010, 011, 101, 110, 111.",
     "diagnostic": {
       "question": "Which step in counting the strings needs practice?",
@@ -338475,7 +338475,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-lehigh-math-contest-11": {
     "practiceCard": "number-of-divisors",
-    "insight": "Which prime powers give many divisors?",
+    "insight": "The number of divisors comes from the exponents, so compare the smallest numbers with 14, 15 and 16 divisors.",
     "check": "120 = 2^3 times 3 times 5: 4 times 2 times 2 = 16.",
     "diagnostic": {
       "question": "Which step in finding the smallest integer needs practice?",
@@ -338558,7 +338558,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-lehigh-math-contest-15": {
     "practiceCard": "binomial-probability",
-    "insight": "How many steps go forward?",
+    "insight": "You are back at the start exactly when three of the six steps go forward.",
     "check": "20 of 64.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -338618,7 +338618,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-lehigh-math-contest-18": {
     "practiceCard": "reciprocal-power-sums",
-    "insight": "What is 1/x?",
+    "insight": "1/x is 2 − √3, so x + 1/x = 4, and squaring twice reaches the fourth powers.",
     "check": "16 - 2 = 14 and 196 - 2 = 194.",
     "diagnostic": {
       "question": "Which step in finding the value needs practice?",
@@ -338838,7 +338838,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-lehigh-math-contest-33": {
     "practiceCard": "bounding-diophantine",
-    "insight": "How large must the larger number be?",
+    "insight": "The larger fourth power is at least half of the sum, so only x = 10 and x = 11 are left to test.",
     "check": "14641 + 625 = 15266.",
     "diagnostic": {
       "question": "Which step in listing all values of x + y needs practice?",
@@ -338894,7 +338894,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-lehigh-math-contest-36": {
     "practiceCard": "base-conversion",
-    "insight": "When can you replace some factorials by one larger one?",
+    "insight": "i + 1 copies of i! make one (i + 1)!, so the fewest factorials are given by the digits in the factorial base.",
     "check": "2 + 4 + 3 + 2 + 1 = 12.",
     "diagnostic": {
       "question": "Which step in finding the smallest integer needs practice?",
@@ -338925,7 +338925,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-lehigh-math-contest-37": {
     "practiceCard": "subtract-equal-remainders",
-    "insight": "Which equation do all three numbers satisfy?",
+    "insight": "All three numbers are roots of the same cubic, and it has no square term, so their sum is 0.",
     "check": "k = 5: the roots are about 0.202, 2.128 and -2.330. Their cubes add up to -3.",
     "diagnostic": {
       "question": "Which step in finding all possible values needs practice?",
@@ -338956,7 +338956,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-lehigh-math-contest-39": {
     "practiceCard": "difference-of-squares",
-    "insight": "How far is n^2 from the square times 100?",
+    "insight": "n is more than 10a, so n² is already more than 20a above 100a², but only 99 is allowed.",
     "check": "41^2 = 1681 and 16 = 4^2.",
     "diagnostic": {
       "question": "Which step in finding the largest n needs practice?",
@@ -339047,7 +339047,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-lehigh-math-contest-9": {
     "practiceCard": "abs-value-relations",
-    "insight": "Which shape has |x| + |y| <= 2?",
+    "insight": "|x| + |y| ≤ 2 is a square standing on its corner, and the smaller one inside it is taken away.",
     "check": "8 - 2 = 6.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -339108,7 +339108,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-lehigh-math-contest-11": {
     "practiceCard": "base-conversion",
-    "insight": "How many numbers can you handle with one, two, three guesses?",
+    "insight": "Each further guess doubles the numbers you can handle and adds one: 1, 3, 7, 15 and so on.",
     "check": "511 < 1000 <= 1023.",
     "diagnostic": {
       "question": "Which step in finding the smallest number of guesses needs practice?",
@@ -339195,7 +339195,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-lehigh-math-contest-20": {
     "practiceCard": "roots-of-unity",
-    "insight": "Which equation do the six numbers satisfy?",
+    "insight": "The six numbers are the roots of (z − 2)⁶ = 1, so their product is the constant term.",
     "check": "3 times 1 times (2.5^2 + 0.75) times (1.5^2 + 0.75) = 3 times 7 times 3 = 63.",
     "diagnostic": {
       "question": "Which step in finding the product needs practice?",
@@ -339221,7 +339221,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-lehigh-math-contest-21": {
     "practiceCard": "infinite-nest",
-    "insight": "Where does the whole fraction appear again?",
+    "insight": "After the first 3 and 4 the whole fraction appears again, which gives an equation for its value.",
     "check": "3 + 1/(4 + 1/3.232) = 3.232.",
     "diagnostic": {
       "question": "Which step in finding the value needs practice?",
@@ -339283,7 +339283,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-lehigh-math-contest-25": {
     "practiceCard": "square-of-sum",
-    "insight": "What is A^2?",
+    "insight": "A² contains the product sin x · cos x, and the fourth powers need only that product.",
     "check": "x = 0: A = 1 and 1/2 + 1 - 1/2 = 1.",
     "diagnostic": {
       "question": "Which step in writing the sum as a polynomial in A needs practice?",
@@ -339314,7 +339314,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-lehigh-math-contest-26": {
     "practiceCard": "lcm-common-multiples",
-    "insight": "Which numbers must divide n?",
+    "insight": "n is a multiple of all numbers up to about √n, and their least common multiple soon becomes larger than n.",
     "check": "24: 1, 2, 3 and 4 divide it, and 5^2 + 4 = 29 > 24.",
     "diagnostic": {
       "question": "Which step in finding the largest n needs practice?",
@@ -339408,7 +339408,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-lehigh-math-contest-31": {
     "practiceCard": "centroid-division",
-    "insight": "In which ratio do the medians cut each other?",
+    "insight": "The medians cut each other 2 : 1, and here they make right triangles, so Pythagoras connects all the sides.",
     "check": "(36 + 49)/5 = 17.",
     "diagnostic": {
       "question": "Which step in finding AB needs practice?",
@@ -339443,7 +339443,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-lehigh-math-contest-34": {
     "practiceCard": "geometric-probability",
-    "insight": "Between which numbers is the fraction?",
+    "insight": "The fraction lies between −1 and 1, so the nearest integer is odd exactly when its size is more than 1/2.",
     "check": "1/6 + 1/6 = 1/3.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -339534,7 +339534,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-lehigh-math-contest-38": {
     "practiceCard": "stars-and-bars",
-    "insight": "How many such numbers have at most d digits?",
+    "insight": "Counting the numbers with digit sum 3 by their length shows when the 2012th is reached.",
     "check": "1771 < 2012 <= 2024.",
     "diagnostic": {
       "question": "Which step in counting the digits of a_2012 needs practice?",
@@ -339620,7 +339620,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-lehigh-math-contest-7": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "How far is the chord from the center?",
+    "insight": "The chord is 15 − 3 = 12 from the center, and the radius to its end gives half of it.",
     "check": "9, 12, 15 is a right triangle.",
     "diagnostic": {
       "question": "Which step in finding the length of the chord needs practice?",
@@ -339834,7 +339834,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-lehigh-math-contest-17": {
     "practiceCard": "inscribed-angle-theorem",
-    "insight": "How large is an angle inscribed in one arc?",
+    "insight": "An angle inscribed in one arc is half of the rest of the circle, so the four together count each arc three times.",
     "check": "For a square each angle is 135 degrees: 4 times 135 = 540.",
     "diagnostic": {
       "question": "Which step in finding the sum of the angles needs practice?",
@@ -339860,7 +339860,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-lehigh-math-contest-20": {
     "practiceCard": "binomial-theorem",
-    "insight": "From how many brackets do you take the second part?",
+    "insight": "Taking the second part from k brackets gives the exponent 12 − 3k, so k must be 2.",
     "check": "15 times 2^4 = 240.",
     "diagnostic": {
       "question": "Which step in finding the coefficient needs practice?",
@@ -339951,7 +339951,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-lehigh-math-contest-23": {
     "practiceCard": "estimating-answers",
-    "insight": "Which numbers are close to 0.01?",
+    "insight": "A sine is a little less than its small angle, so C and D stay close to 0.01, while powers of it are far smaller.",
     "check": "B = 0.000001, A = 0.0001, D = 0.0099995, C = 0.0099997.",
     "diagnostic": {
       "question": "Which step in ordering the four numbers needs practice?",
@@ -340011,7 +340011,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-lehigh-math-contest-26": {
     "practiceCard": "binomial-probability",
-    "insight": "How many turns of each kind does a person need?",
+    "insight": "The next-to-left position needs exactly one turn to the right in 99 steps, and every way gets the same number of people.",
     "check": "99 times 2 = 198.",
     "diagnostic": {
       "question": "Which step in counting the people needs practice?",
@@ -340041,7 +340041,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-lehigh-math-contest-27": {
     "practiceCard": "burnsides-lemma",
-    "insight": "How many rotations has a cube?",
+    "insight": "The cube has 24 rotations, and with six different colors each coloring is counted exactly 24 times.",
     "check": "720/24 = 30.",
     "diagnostic": {
       "question": "Which step in counting the colorings needs practice?",
@@ -340071,7 +340071,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-lehigh-math-contest-28": {
     "practiceCard": "grid-paths",
-    "insight": "How many steps of each kind are there?",
+    "insight": "Every path has 3 steps to the right and 4 up, so choose which of the 7 steps go to the right.",
     "check": "7 times 6 times 5/6 = 35.",
     "diagnostic": {
       "question": "Which step in counting the paths needs practice?",
@@ -340159,7 +340159,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-lehigh-math-contest-36": {
     "practiceCard": "regular-tetrahedron",
-    "insight": "Which solid do the four centers form?",
+    "insight": "The four centers form a regular tetrahedron with edge 2, so add 1 to the radius of its circumscribed sphere.",
     "check": "1 + 1.2247 = 2.2247.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
@@ -340223,7 +340223,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-lehigh-math-contest-38": {
     "practiceCard": "angle-bisector-theorem",
-    "insight": "Which angles are right angles?",
+    "insight": "AC is a diameter, so B and D are right angles, and the equal angles at B make AD = DC.",
     "check": "6 times 3.162/4.472 = 4.243.",
     "diagnostic": {
       "question": "Which step in finding BD needs practice?",
@@ -340285,7 +340285,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-lehigh-math-contest-2": {
     "practiceCard": "pythagorean-triples",
-    "insight": "Which right triangle has the legs 5 and 12?",
+    "insight": "The triangle is a multiple of 5, 12, 13, and 39 is three times 13.",
     "check": "15^2 + 36^2 = 225 + 1296 = 1521 = 39^2.",
     "diagnostic": {
       "question": "Which step in finding the shortest leg needs practice?",
@@ -340311,7 +340311,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-lehigh-math-contest-5": {
     "practiceCard": "organized-listing",
-    "insight": "Which digit sums are possible?",
+    "insight": "The digit sum is at most 18, so it must be 6, 12 or 18.",
     "check": "6 + 7 + 1 = 14.",
     "diagnostic": {
       "question": "Which step in counting the numbers needs practice?",
@@ -340337,7 +340337,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-lehigh-math-contest-8": {
     "practiceCard": "bounding-diophantine",
-    "insight": "What does m decide?",
+    "insight": "Each m whose cube is small enough decides one n, so count the possible m.",
     "check": "m = 1000: n = 8.",
     "diagnostic": {
       "question": "Which step in counting the pairs needs practice?",
@@ -340389,7 +340389,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-lehigh-math-contest-12": {
     "practiceCard": "tangent-circles",
-    "insight": "Which circles does such a line touch?",
+    "insight": "A line with a given distance from a point is a tangent of the circle around it, so count the common tangents.",
     "check": "6 > 5.",
     "diagnostic": {
       "question": "Which step in counting the lines needs practice?",
@@ -340420,7 +340420,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-lehigh-math-contest-13": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "Where is x^3 - x equal to 0?",
+    "insight": "The remainder agrees with the polynomial at 0, 1 and −1, the zeros of the divisor.",
     "check": "2 times 1 + 1 = 3 and 2 times (-1) + 1 = -1.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -340451,7 +340451,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-lehigh-math-contest-14": {
     "practiceCard": "complementary-counting",
-    "insight": "What is the opposite?",
+    "insight": "The opposite is that no turn gives two heads, which has probability 3/4 in each turn.",
     "check": "175 + 81 = 256.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -340667,7 +340667,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-lehigh-math-contest-25": {
     "practiceCard": "modular-inverse",
-    "insight": "How far is 19999 from a multiple of 10000?",
+    "insight": "19999 is one less than a multiple of 10000, so multiplying by it acts like multiplying by −1 on the last four digits.",
     "check": "19999 times 7990 = 159792010.",
     "diagnostic": {
       "question": "Which step in finding the smallest n needs practice?",
@@ -340723,7 +340723,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-lehigh-math-contest-28": {
     "practiceCard": "expected-value",
-    "insight": "What do you win on average with n doors?",
+    "insight": "More doors mean more money but a smaller chance, so the average win is 120n times (6 − n)/6.",
     "check": "3 doors: 360 dollars with probability 1/2.",
     "diagnostic": {
       "question": "Which step in finding n and m needs practice?",
@@ -340813,7 +340813,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-lehigh-math-contest-33": {
     "practiceCard": "floor-basics",
-    "insight": "How large are the steps from one number to the next?",
+    "insight": "While the steps are at most 1, no integer is skipped; once they are larger than 1, every floor is new.",
     "check": "502.5 at n = 1005 and 503.5 at n = 1006.",
     "diagnostic": {
       "question": "Which step in counting the distinct integers needs practice?",
@@ -340999,7 +340999,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-lehigh-math-contest-4": {
     "practiceCard": "thales-theorem",
-    "insight": "What kind of triangle is it?",
+    "insight": "The triangle has a right angle, so its hypotenuse is a diameter of the circle.",
     "check": "5 times 3.1416 = 15.7.",
     "diagnostic": {
       "question": "Which step in finding the circumference needs practice?",
@@ -341055,7 +341055,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-lehigh-math-contest-11": {
     "practiceCard": "isosceles-triangle",
-    "insight": "Which segments at B are equally long?",
+    "insight": "BP, BA and BC are equally long, so triangle PBC is isosceles with a known angle at B.",
     "check": "60 + 75 = 135 and 75 + 2 times 52.5 = 180.",
     "diagnostic": {
       "question": "Which step in finding angle APC needs practice?",
@@ -341265,7 +341265,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-lehigh-math-contest-22": {
     "practiceCard": "recursive-counting",
-    "insight": "How do you get past the 8th step?",
+    "insight": "The only way past the 8th step is the stride from 7 to 9, so the climb splits into two free parts.",
     "check": "Steps 9, 10, 11, 12: 21, 21, 42, 63 ways.",
     "diagnostic": {
       "question": "Which step in counting the ways needs practice?",
@@ -341295,7 +341295,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-lehigh-math-contest-23": {
     "practiceCard": "permutations-combinations",
-    "insight": "How many points decide one crossing?",
+    "insight": "Two points on each line decide exactly one crossing, so count the pairs on both lines and multiply.",
     "check": "2 points on each line: 1 crossing.",
     "diagnostic": {
       "question": "Which step in counting the points of intersection needs practice?",
@@ -346755,7 +346755,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-lehigh-math-contest-25": {
     "practiceCard": "numeral-as-polynomial",
-    "insight": "How often does each digit stand in the tens place?",
+    "insight": "Each digit stands twice in the tens and twice in the units place, so the sum is 22 times the digit sum.",
     "check": "132 = 13 + 12 + 31 + 32 + 21 + 23.",
     "diagnostic": {
       "question": "Which step in finding the second largest number needs practice?",
@@ -346847,7 +346847,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-lehigh-math-contest-31": {
     "practiceCard": "proof-by-contradiction",
-    "insight": "What if two such points lie on one circle?",
+    "insight": "Two lattice points at the same distance would give a relation between √2 and √3 with integers, which cannot hold.",
     "check": "(0, 0) and (3, 3): the squared distances are 5 and 23 - 6 sqrt 2 - 6 sqrt 3.",
     "diagnostic": {
       "question": "Which step in finding the maximum number of points needs practice?",
@@ -346909,7 +346909,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-lehigh-math-contest-35": {
     "practiceCard": "pythagorean-identities",
-    "insight": "What are the squares of s + c and s - c?",
+    "insight": "1 + sin θ and 1 − sin θ are the squares of s + c and s − c for the half angle, so both roots disappear.",
     "check": "tan(theta) = -4/3: sin = 4/5, and sqrt(1.8) - sqrt(0.2) = 0.894 = sin of 63.4 degrees.",
     "diagnostic": {
       "question": "Which step in finding all values of tan(theta) needs practice?",
@@ -346997,7 +346997,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-lehigh-math-contest-39": {
     "practiceCard": "pythagorean-triples",
-    "insight": "Which right triangles have the hypotenuse 25?",
+    "insight": "Only 7, 24, 25 and 15, 20, 25 have this hypotenuse, and Ptolemy's theorem turns each combination into AC.",
     "check": "336/25 and 585/25 are not integers.",
     "diagnostic": {
       "question": "Which step in listing all integer values of AC needs practice?",
@@ -347028,7 +347028,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-lehigh-math-contest-7": {
     "practiceCard": "common-angle-values",
-    "insight": "Which numbers are less than 1?",
+    "insight": "The sine, cosine and tangent of 20° are less than 1, so compare only the three reciprocals.",
     "check": "1/sin 20 = 2.92, 1/tan 20 = 2.75, 1/cos 20 = 1.06.",
     "diagnostic": {
       "question": "Which step in finding the largest number needs practice?",
@@ -347140,7 +347140,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-lehigh-math-contest-14": {
     "practiceCard": "exponent-laws",
-    "insight": "Between which numbers is the denominator?",
+    "insight": "e^x takes every positive value, so the denominator takes every value above 1, and f every value between 0 and 6.",
     "check": "f(x) = 3 for 7 e^x = 1.",
     "diagnostic": {
       "question": "Which step in counting the integers in the range needs practice?",
@@ -347226,7 +347226,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-lehigh-math-contest-18": {
     "practiceCard": "am-gm",
-    "insight": "How large can xy be for a given sum?",
+    "insight": "For a given sum s the product xy is at most s^2/4, so s ≤ s^2/4.",
     "check": "x = 3, y = 1.5: 4.5 = 4.5.",
     "diagnostic": {
       "question": "Which step in finding the smallest value of x + y needs practice?",
@@ -347430,7 +347430,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-lehigh-math-contest-29": {
     "practiceCard": "difference-of-squares-rep",
-    "insight": "Which remainders on division by 4 are possible?",
+    "insight": "The factors x − y and x + y are both even or both odd, so a difference of squares never leaves 2 on division by 4.",
     "check": "7 = 16 - 9, 12 = 16 - 4, but 6 never.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
@@ -347460,7 +347460,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-lehigh-math-contest-30": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Which three points must lie on the circle?",
+    "insight": "The smallest circle passes through the top of the semicircle and the two lower corners of the square.",
     "check": "1/4 + 4/9 = 25/36.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
@@ -347491,7 +347491,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-lehigh-math-contest-31": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "Where is p(x) - 1 equal to 0?",
+    "insight": "p(x) − 1 is 0 at 2, −2 and −3, so three of its factors are known, and only a linear one is missing.",
     "check": "p(1) = 1 + (-3)(4)(1/24 - 1/8) = 1 + 1 = 2.",
     "diagnostic": {
       "question": "Which step in finding p(0) needs practice?",
@@ -347613,7 +347613,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-lehigh-math-contest-5": {
     "practiceCard": "digit-manipulation",
-    "insight": "What does the number look like?",
+    "insight": "10⁵⁵ − 1 is a row of 55 nines, and taking away 54 more changes only the last two digits.",
     "check": "1000 - 55 = 945.",
     "diagnostic": {
       "question": "Which step in finding the sum of the digits needs practice?",
@@ -347665,7 +347665,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-lehigh-math-contest-8": {
     "practiceCard": "mean-chain",
-    "insight": "What is the average of the reciprocals?",
+    "insight": "The average of the reciprocals is 1/6, so 1/4 + 1/x is twice that.",
     "check": "1/4 + 1/12 = 1/3, and half of it is 1/6.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -347691,7 +347691,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-lehigh-math-contest-12": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "What must be true for the exponents?",
+    "insight": "Every exponent must be a multiple of 3 and of 4, so the number is a twelfth power.",
     "check": "16^3 = 4096 = 8^4.",
     "diagnostic": {
       "question": "Which step in finding the smallest number needs practice?",
@@ -347748,7 +347748,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-lehigh-math-contest-14": {
     "practiceCard": "triangle-inequality",
-    "insight": "When are three lengths not the sides of a triangle?",
+    "insight": "Without a triangle, each number is at least the sum of the two before it, which gives the Fibonacci numbers.",
     "check": "34 + 55 = 89.",
     "diagnostic": {
       "question": "Which step in finding the smallest ratio needs practice?",
@@ -347810,7 +347810,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-lehigh-math-contest-16": {
     "practiceCard": "distance-midpoint",
-    "insight": "How far do you go with slope 1/2 for the length 5?",
+    "insight": "A step with slope 1/2 goes 2 to the right and 1 up, with length √5, and C is the sum of B and D.",
     "check": "2 times 2.236 = 4.472 and 2.236: 20 + 5 = 25.",
     "diagnostic": {
       "question": "Which step in finding the coordinates of C needs practice?",
@@ -347841,7 +347841,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-lehigh-math-contest-17": {
     "practiceCard": "squares-mod-small",
-    "insight": "What is left on division by 3?",
+    "insight": "For every prime except 3, p² leaves 1 on division by 3, so the expression is a multiple of 3.",
     "check": "p = 2: 9. p = 5: 39. p = 3: 17.",
     "diagnostic": {
       "question": "Which step in counting the primes needs practice?",
@@ -347927,7 +347927,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-lehigh-math-contest-23": {
     "practiceCard": "geometric-series",
-    "insight": "Which part of the strip does the ant cover in each minute?",
+    "insight": "Stretching keeps the fraction already covered, so add the fractions of the strip that the ant covers each minute.",
     "check": "42/80 + 42/120 = 0.525 + 0.35 = 0.875.",
     "diagnostic": {
       "question": "Which step in finding the time needs practice?",
@@ -348139,7 +348139,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-lehigh-math-contest-38": {
     "practiceCard": "triangular-numbers",
-    "insight": "What do n and n + 1 have in common?",
+    "insight": "n and n + 1 have no common factor, so one of them is a square and the other twice a square.",
     "check": "49 times 50/2 = 1225 = 35^2 and 288 times 289/2 = 41616 = 204^2.",
     "diagnostic": {
       "question": "Which step in finding the next two n needs practice?",
@@ -348227,7 +348227,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-lehigh-math-contest-10": {
     "practiceCard": "handshakes-diagonals",
-    "insight": "How many diagonals start at one corner?",
+    "insight": "From each corner n − 3 diagonals start, and each is counted twice, so n(n − 3) is 88 or 90.",
     "check": "11 times 8/2 = 44.",
     "diagnostic": {
       "question": "Which step in finding the number of sides needs practice?",
@@ -348340,7 +348340,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-lehigh-math-contest-18": {
     "practiceCard": "plane-regions",
-    "insight": "How many new pieces can one more cut give?",
+    "insight": "The k-th cut can cross all earlier cuts, and it then adds k new pieces.",
     "check": "1, 2, 4, 7, 11, 16, 22, 29, 37, 46.",
     "diagnostic": {
       "question": "Which step in finding the largest number of pieces needs practice?",
@@ -348366,7 +348366,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-lehigh-math-contest-19": {
     "practiceCard": "arithmetic-series",
-    "insight": "How many odd numbers are in the first nine groups?",
+    "insight": "The first n odd numbers add up to n², so the tenth group is a difference of two squares.",
     "check": "55^2 - 45^2 = 3025 - 2025 = 1000. The group is 91, 93, ..., 109.",
     "diagnostic": {
       "question": "Which step in finding the sum of the tenth group needs practice?",
@@ -348456,7 +348456,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-lehigh-math-contest-25": {
     "practiceCard": "legendres-formula",
-    "insight": "How many zeros has each number?",
+    "insight": "100¹⁰⁰ ends in far more zeros than 100!, so the difference has exactly as many zeros as 100!.",
     "check": "100000 - 700 = 99300: two zeros, as in 700.",
     "diagnostic": {
       "question": "Which step in counting the zeros needs practice?",
@@ -348665,7 +348665,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-lehigh-math-contest-36": {
     "practiceCard": "divisibility-rules",
-    "insight": "Which number must divide it?",
+    "insight": "5, 7 and 9 have no common factors, so the number must be a multiple of 315.",
     "check": "579285 = 315 times 1839.",
     "diagnostic": {
       "question": "Which step in listing all numbers abc needs practice?",
@@ -348726,7 +348726,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-lehigh-math-contest-40": {
     "practiceCard": "chord-length",
-    "insight": "How far is each chord from the center?",
+    "insight": "The distances of the two chords from the center add up to 7, and both half chords belong to the same radius.",
     "check": "2.25 + 64 = 66.25 = 30.25 + 36.",
     "diagnostic": {
       "question": "Which step in finding the length of the middle chord needs practice?",
@@ -348842,7 +348842,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-lehigh-math-contest-14": {
     "practiceCard": "vertex-form",
-    "insight": "Where is the lowest point?",
+    "insight": "f never goes below 0 and is 0 at x = 1, so the vertex is (1, 0).",
     "check": "f(3) = 3/4 times 4 = 3.",
     "diagnostic": {
       "question": "Which step in finding f(5) needs practice?",
@@ -348872,7 +348872,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-lehigh-math-contest-15": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Where is the bead at the start and at the end?",
+    "insight": "The bead starts 13 inches below her hands and ends 5 inches below, and each half of the string stays 13 inches long.",
     "check": "12^2 + 5^2 = 13^2.",
     "diagnostic": {
       "question": "Which step in finding the distance of the hands needs practice?",
@@ -349115,7 +349115,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-lehigh-math-contest-28": {
     "practiceCard": "law-of-cosines",
-    "insight": "Which side is opposite the angle of 60 degrees?",
+    "insight": "The angle of 60° lies opposite the side 9, so the law of cosines gives a quadratic equation for x.",
     "check": "7.449 - 2.551 = 4.899.",
     "diagnostic": {
       "question": "Which step in finding the difference needs practice?",
@@ -349355,7 +349355,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-lehigh-math-contest-7": {
     "practiceCard": "bounding-diophantine",
-    "insight": "Which y are possible?",
+    "insight": "7y must be even and less than 1000, so count the even values of y.",
     "check": "y = 142: 1000 - 994 = 6, x = 3.",
     "diagnostic": {
       "question": "Which step in counting the pairs needs practice?",
@@ -349385,7 +349385,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-lehigh-math-contest-9": {
     "practiceCard": "casework-method",
-    "insight": "Can n be even?",
+    "insight": "An even cube plus 2 is even and not prime, so only odd numbers are cubed.",
     "check": "3 + 29 + 127 = 159.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -349415,7 +349415,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-lehigh-math-contest-11": {
     "practiceCard": "pythagorean-theorem",
-    "insight": "Which side is opposite the smallest angle?",
+    "insight": "The two shortest sides are the legs, and the smallest angle lies opposite the shorter one, 2.",
     "check": "2.236/3 = 0.745.",
     "diagnostic": {
       "question": "Which step in finding the cosine needs practice?",
@@ -349532,7 +349532,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-lehigh-math-contest-24": {
     "practiceCard": "newtons-sums",
-    "insight": "Which equation does each root satisfy?",
+    "insight": "Each root satisfies t³ = 17t + 19, and the three roots add up to 0.",
     "check": "3 times 19 = 57.",
     "diagnostic": {
       "question": "Which step in finding the value needs practice?",
@@ -352329,7 +352329,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-lehigh-math-contest-10": {
     "practiceCard": "casework-method",
-    "insight": "What does y = 0 say about x?",
+    "insight": "Since y = 0, condition (a) rules out x = 0, and (b) makes w and z equal.",
     "check": "w = 1, x = 1, y = 0, z = 1 fulfills all three conditions.",
     "diagnostic": {
       "question": "Which step in finding w + x + z needs practice?",
@@ -352359,7 +352359,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-lehigh-math-contest-12": {
     "practiceCard": "pigeonhole",
-    "insight": "What is the worst case?",
+    "insight": "In the worst case you hold 6 balls of each color that has so many, and all 4 white ones, before the next ball decides.",
     "check": "5 times 6 + 4 = 34.",
     "diagnostic": {
       "question": "Which step in finding the smallest number of balls needs practice?",
@@ -352389,7 +352389,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-lehigh-math-contest-14": {
     "practiceCard": "geometric-distribution",
-    "insight": "What can the last flip look like?",
+    "insight": "The last flip shows at least one head, which leaves three equally likely results.",
     "check": "1 of the 3 results HH, HT, TH.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -352446,7 +352446,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-lehigh-math-contest-18": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "Which part is the largest?",
+    "insight": "The largest part is the strip at the base, and the triangle above it is similar to the whole with ratio 5/6.",
     "check": "108 times 25/36 = 75 and 75 + 33 = 108.",
     "diagnostic": {
       "question": "Which step in finding the area of the triangle needs practice?",
@@ -352538,7 +352538,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-lehigh-math-contest-21": {
     "practiceCard": "crt",
-    "insight": "What do all conditions say about n - 3?",
+    "insight": "All the conditions say the same thing about n − 3: it is divisible by 3, 4, ..., 9.",
     "check": "2520 = 8 times 315 = 9 times 280 = 5 times 504 = 7 times 360.",
     "diagnostic": {
       "question": "Which step in finding the next integer needs practice?",
@@ -352568,7 +352568,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-lehigh-math-contest-24": {
     "practiceCard": "polar-coordinates",
-    "insight": "What kind of triangle is OPQ?",
+    "insight": "OP and OQ are equal, so M lies on the bisector of the angle between them, where a right triangle gives the distance.",
     "check": "5 times 15 = 75 degrees and -45 degrees: the middle is 15 degrees.",
     "diagnostic": {
       "question": "Which step in finding the polar coordinates of M needs practice?",
@@ -352628,7 +352628,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-lehigh-math-contest-29": {
     "practiceCard": "walk-counting-dp",
-    "insight": "On what does the letter in a square depend?",
+    "insight": "The letter depends only on the distance from the diagonal, so the path must move away from it at every step.",
     "check": "32 + 32 = 64.",
     "diagnostic": {
       "question": "Which step in counting the paths needs practice?",
@@ -352900,7 +352900,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-lehigh-math-contest-8": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "Where does the factor 2 go?",
+    "insight": "n is odd, so the single factor 2 of 270 belongs to the prime quotient, which must be 2.",
     "check": "135 times 2 = 270.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -352926,7 +352926,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-lehigh-math-contest-12": {
     "practiceCard": "rational-root-theorem",
-    "insight": "Which integers can be a solution?",
+    "insight": "An integer solution must divide 385 = 5 · 7 · 11, so try its small divisors.",
     "check": "125 + 200 + 60 = 385.",
     "diagnostic": {
       "question": "Which step in finding the real solution needs practice?",
@@ -352957,7 +352957,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-lehigh-math-contest-15": {
     "practiceCard": "p-adic-valuation",
-    "insight": "Which numbers contain the most factors 3?",
+    "insight": "The list ends with the numbers that contain the most factors 3, and up to 2002 that is six.",
     "check": "1458 = 2 times 729.",
     "diagnostic": {
       "question": "Which step in finding the last number needs practice?",
@@ -352983,7 +352983,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-lehigh-math-contest-16": {
     "practiceCard": "base-conversion",
-    "insight": "Which base fits prizes that are powers of 11?",
+    "insight": "At most 10 prizes of each amount means that the numbers of prizes are the digits in base 11.",
     "check": "6 times 161051 + 9 times 14641 + 9 times 1331 + 8 times 121 + 8 times 11 + 1 = 1111111.",
     "diagnostic": {
       "question": "Which step in counting the prizes needs practice?",
@@ -353074,7 +353074,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-lehigh-math-contest-26": {
     "practiceCard": "modular-basics",
-    "insight": "How many factors 2 can the sum have?",
+    "insight": "For n of 3 or more the sum has at most two factors 2, which limits the zeros.",
     "check": "n = 3: 1 + 8 + 27 + 64 = 100.",
     "diagnostic": {
       "question": "Which step in finding the largest number of zeros needs practice?",
@@ -353227,7 +353227,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-lehigh-math-contest-39": {
     "practiceCard": "pigeonhole",
-    "insight": "Can all numbers occur at most twice?",
+    "insight": "If every number of travelers occurred at most twice, at least 2450 people would be needed, which is too many.",
     "check": "2450 > 1800 and 1584 + 216 = 1800.",
     "diagnostic": {
       "question": "Which step in finding the smallest number d needs practice?",
@@ -353313,7 +353313,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-lehigh-math-contest-7": {
     "practiceCard": "squares-mod-small",
-    "insight": "Can both legs be odd?",
+    "insight": "Two odd legs would give a square that leaves 2 on division by 4, so one leg must be the prime 2.",
     "check": "3, 4, 5 has only one prime leg.",
     "diagnostic": {
       "question": "Which step in counting the triangles needs practice?",
@@ -353497,7 +353497,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-lehigh-math-contest-16": {
     "practiceCard": "only-even-prime",
-    "insight": "Which prime must be in an odd difference?",
+    "insight": "An odd difference needs the prime 2, so an odd d occurs only if d + 2 is prime.",
     "check": "11 - 5 = 6 and 9 = 3 times 3.",
     "diagnostic": {
       "question": "Which step in finding the smallest integer needs practice?",
@@ -353527,7 +353527,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-lehigh-math-contest-18": {
     "practiceCard": "perpendicular-bisector-locus",
-    "insight": "Where is the center, between the first two points?",
+    "insight": "The first two points have the same height, so the center lies on x = 1, and only its height is unknown.",
     "check": "The center (1, 6): 4 + 16 = 20 and 16 + 4 = 20.",
     "diagnostic": {
       "question": "Which step in finding the y-component of the center needs practice?",
@@ -353705,7 +353705,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-lehigh-math-contest-6": {
     "practiceCard": "proportion-properties",
-    "insight": "Which way must you divide?",
+    "insight": "1.45 Canadian dollars are 1 US dollar, so 1 Canadian dollar is 1 divided by 1.45.",
     "check": "0.69 times 1.45 = 1.0005.",
     "diagnostic": {
       "question": "Which step in finding the value in US money needs practice?",
@@ -353788,7 +353788,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-lehigh-math-contest-15": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "Which prime factors has the number of seconds?",
+    "insight": "The product has exactly two factors 5 and no factor 11, which leaves only n = 10.",
     "check": "10! = 3628800 = 42 times 86400.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -353818,7 +353818,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-lehigh-math-contest-19": {
     "practiceCard": "proof-by-contradiction",
-    "insight": "What is a - b?",
+    "insight": "a − b is 0, so the step that cancels a − b divides by 0.",
     "check": "a = b = 1: line (4) says 2 times 0 = 1 times 0.",
     "diagnostic": {
       "question": "Which step in finding the bad steps needs practice?",
@@ -353901,7 +353901,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-lehigh-math-contest-24": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "What does r - 2 divide?",
+    "insight": "For integer coefficients, r − 2 divides P(r) − P(2) and r − 10 divides P(r) − P(10), which leaves one root.",
     "check": "15 - 2 = 13 and 15 - 10 = 5.",
     "diagnostic": {
       "question": "Which step in finding the root needs practice?",
@@ -353990,7 +353990,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-lehigh-math-contest-34": {
     "practiceCard": "infinite-nest",
-    "insight": "Where does the whole fraction appear again?",
+    "insight": "After the first 3 and 4 the whole fraction appears again, which gives an equation for its value.",
     "check": "3 + 1/(4 + 1/3.232) = 3.232.",
     "diagnostic": {
       "question": "Which step in finding the value needs practice?",
@@ -354021,7 +354021,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-lehigh-math-contest-35": {
     "practiceCard": "geometric-distribution",
-    "insight": "With which probability is there a second, a third roll?",
+    "insight": "The expected number of rolls is the sum of the chances that the first, second, third and later rolls take place.",
     "check": "1 + 0.667 + 0.444 + 0.296 = 2.41, going up to 3.",
     "diagnostic": {
       "question": "Which step in finding the expected win needs practice?",
@@ -354144,7 +354144,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-lehigh-math-contest-1": {
     "practiceCard": "exponent-laws",
-    "insight": "What do the minus sign and the 1/2 mean?",
+    "insight": "The exponent 1/2 means the square root, and the minus sign means the reciprocal.",
     "check": "0.5 times 2 = 1.",
     "diagnostic": {
       "question": "Which step in finding the value needs practice?",
@@ -354308,7 +354308,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-lehigh-math-contest-16": {
     "practiceCard": "common-tangent-lengths",
-    "insight": "How many common tangents have two coins?",
+    "insight": "Two separate circles have four common tangents, and no line touches three coins, so count the pairs.",
     "check": "28 pairs times 4 = 112.",
     "diagnostic": {
       "question": "Which step in counting the lines needs practice?",
@@ -354339,7 +354339,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-lehigh-math-contest-18": {
     "practiceCard": "legendres-formula",
-    "insight": "Which prime factors does 12 need?",
+    "insight": "Each zero in base 12 needs two factors 2 and one factor 3, so the scarcer kind decides.",
     "check": "12^6 needs 12 factors 2 and 6 factors 3.",
     "diagnostic": {
       "question": "Which step in counting the zeros needs practice?",
@@ -354403,7 +354403,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-lehigh-math-contest-21": {
     "practiceCard": "exponent-laws",
-    "insight": "When is a power equal to 1?",
+    "insight": "A power is 1 when the base is 1, the exponent is 0 with a base other than 0, or the base is −1 with an even exponent.",
     "check": "x = -1: (-1)^6 = 1. x = 1: 3^0 = 1. x = 2: 8^0 = 1.",
     "diagnostic": {
       "question": "Which step in counting the real numbers needs practice?",
@@ -354673,7 +354673,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-lehigh-math-contest-36": {
     "practiceCard": "repeating-decimals",
-    "insight": "What is the remainder after 35 steps of the long division?",
+    "insight": "The 36th digit comes from the remainder after 35 steps of the long division, which is 10³⁵ modulo 1999.",
     "check": "4100/1999 = 2.05.",
     "diagnostic": {
       "question": "Which step in finding the 36th digit needs practice?",
@@ -380388,7 +380388,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-math-prize-for-girls-13": {
     "practiceCard": "roots-of-unity",
-    "insight": "Which root of unity can make a factor 0?",
+    "insight": "A factor is 0 only if 1 + ω has absolute value 1, which fixes ω as a cube root of unity.",
     "check": "For n = 3: 1 + ω has the angle 60 degrees, and its third power is -1.",
     "diagnostic": {
       "question": "Which step in counting the numbers needs practice?",
@@ -382244,7 +382244,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-math-prize-for-girls-6": {
     "practiceCard": "casework-method",
-    "insight": "Which of the three terms is the average of the other two?",
+    "insight": "In the arithmetic sequence one of the three numbers 1, r and r² is the average of the other two.",
     "check": "1, -1/2, 1/4: in the order -1/2, 1/4, 1 the steps are 3/4 and 3/4.",
     "diagnostic": {
       "question": "Which step in finding the ratio needs practice?",
@@ -382556,7 +382556,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-math-prize-for-girls-16": {
     "practiceCard": "transforming-equations",
-    "insight": "Which cubic does the inverse function solve?",
+    "insight": "The inverse function solves a cubic with opposite coefficients, and scaling x brings the given cubic into that form.",
     "check": "The real root is about 1.1952, and divided by 7/3 it is about 0.5122: 0.1344/0.4878 is about 0.2755 = 27/98.",
     "diagnostic": {
       "question": "Which step in finding p and q needs practice?",
@@ -382620,7 +382620,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-math-prize-for-girls-18": {
     "practiceCard": "expected-value",
-    "insight": "By how much does the number grow on average in one step?",
+    "insight": "With d dice the number grows with the chance 1/6^d by 5 · 6^d, so on average by 5 in every step.",
     "check": "After one step: 5/6 times 6 plus 1/6 times 36 is 5 + 6 = 11.",
     "diagnostic": {
       "question": "Which step in finding the average needs practice?",
@@ -382686,7 +382686,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-math-prize-for-girls-20": {
     "practiceCard": "trig-substitution",
-    "insight": "Which formula has the form 2a² - 1?",
+    "insight": "The rule is the double angle formula for the cosine, and multiplying by one sine makes the product collapse.",
     "check": "The first terms are 0.8, 0.28 and -0.8432; 0.8 is at most c/2 and 0.8 times 0.28 = 0.224 at most c/4.",
     "diagnostic": {
       "question": "Which step in finding the bound needs practice?",
@@ -382963,7 +382963,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-math-prize-for-girls-9": {
     "practiceCard": "casework-method",
-    "insight": "Which three primes have the form p, q and p + q?",
+    "insight": "Three primes p, q and p + q must contain the prime 2, so the digits can differ in only a few ways.",
     "check": "479 has no prime divisor up to 19, and 23 squared is 529.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -383023,7 +383023,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-math-prize-for-girls-11": {
     "practiceCard": "floor-basics",
-    "insight": "Which whole parts are possible?",
+    "insight": "With the whole parts a and b, a is at least b² and b at least a², so both are 0 or both are 1.",
     "check": "1 + 0.1716 = 1.1716, and 4 - 2.8284 = 1.1716.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -383053,7 +383053,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-math-prize-for-girls-12": {
     "practiceCard": "prism-pyramid-volumes",
-    "insight": "What stands on the faces, along the edges and at the corners?",
+    "insight": "The solid is the box with a slab on each face, a quarter cylinder along each edge and an eighth of a ball at each corner.",
     "check": "8 + 84 = 92 and 63 + 36 = 99.",
     "diagnostic": {
       "question": "Which step in finding the volume needs practice?",
@@ -383733,7 +383733,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-math-prize-for-girls-13": {
     "practiceCard": "casework-method",
-    "insight": "When can two students not tell their functions apart?",
+    "insight": "The other two students cannot tell their functions apart only if their values are equal.",
     "check": "For the second angle the values are about 0.618, 0.786 and 0.786.",
     "diagnostic": {
       "question": "Which step in finding the possible values needs practice?",
@@ -383969,7 +383969,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-math-prize-for-girls-20": {
     "practiceCard": "thales-theorem",
-    "insight": "Which segments are perpendicular to the long line?",
+    "insight": "The center lines of the chords are perpendicular to the long line, and they are parallel with the ratio 1 : 3 from C.",
     "check": "81 times 19 is 1539 = 1521 + 18.",
     "diagnostic": {
       "question": "Which step in finding AG needs practice?",
@@ -384034,7 +384034,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-math-prize-for-girls-2": {
     "practiceCard": "symmetry-probability",
-    "insight": "Where must the button G be?",
+    "insight": "Let her pick all four buttons: the game is still on at the third pick, so G must come last.",
     "check": "1/4 for M in the third place, times 1/3 for G in the fourth place, is 1/12.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -384124,7 +384124,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-math-prize-for-girls-5": {
     "practiceCard": "casework-method",
-    "insight": "Where can the number 1 be?",
+    "insight": "The number 1 must stand in one of the two low places, and both cases are the same by symmetry.",
     "check": "For three numbers with P(1) > P(2) < P(3) there are 2 permutations.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -384214,7 +384214,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-math-prize-for-girls-8": {
     "practiceCard": "parallelogram-area",
-    "insight": "How does the area depend on the angle between the strips?",
+    "insight": "The area is the product of the widths divided by the sine of the angle, so the sine must be the same after the turn.",
     "check": "From 150 degrees a turn by 60 leads to 210, which is the same direction as 30, and sin 150° = sin 30°.",
     "diagnostic": {
       "question": "Which step in finding the greatest angle needs practice?",
@@ -384244,7 +384244,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-math-prize-for-girls-9": {
     "practiceCard": "vietas-quadratic",
-    "insight": "What is the product of the two x-coordinates?",
+    "insight": "The two x-coordinates have the product −2016, so each line belongs to one positive divisor of 2016.",
     "check": "The pair 1 and -2016 gives the line with the slope -2015.",
     "diagnostic": {
       "question": "Which step in counting the lines needs practice?",
@@ -384335,7 +384335,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-math-prize-for-girls-12": {
     "practiceCard": "roots-of-unity",
-    "insight": "Where are the zeros of the left side?",
+    "insight": "The zeros are complex with absolute value 1, so every quadratic factor has the constant term 1.",
     "check": "The coefficient of x^5 comes from one factor b x and two factors x².",
     "diagnostic": {
       "question": "Which step in finding the value needs practice?",
@@ -384401,7 +384401,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-math-prize-for-girls-14": {
     "practiceCard": "casework-method",
-    "insight": "Which triples have their average in the set?",
+    "insight": "Every pair must lie in a triple whose average is in the set, and four elements do not have enough such triples.",
     "check": "The four triples cover 01, 02, 12, 03, 06, 36, 13, 23, 16, 26.",
     "diagnostic": {
       "question": "Which step in finding the least number needs practice?",
@@ -384436,7 +384436,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-math-prize-for-girls-15": {
     "practiceCard": "polygon-angle-sums",
-    "insight": "Which regular polygon has angles of 108 degrees?",
+    "insight": "The angles of 108° give four corners of a regular pentagon, and its fifth corner splits the rest into triangles and a rhombus.",
     "check": "x = z = 180 - 132 + 60 = 108, and 168 + 108 + 108 + 168 + 108 + 132 + 108 = 900.",
     "diagnostic": {
       "question": "Which step in finding y needs practice?",
@@ -384502,7 +384502,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-math-prize-for-girls-17": {
     "practiceCard": "simulate-the-process",
-    "insight": "How fast can a number get smaller?",
+    "insight": "An odd prime takes two steps to reach about half of itself and a composite number only one, which limits the weight.",
     "check": "73, 37 and 19 are primes, and each is 1 less than twice the next one: 37 · 2 - 1 = 73, 19 · 2 - 1 = 37.",
     "diagnostic": {
       "question": "Which step in finding the greatest weight needs practice?",
@@ -384566,7 +384566,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-math-prize-for-girls-19": {
     "practiceCard": "trig-area",
-    "insight": "What stays the same when all three lines turn?",
+    "insight": "The angles between the lines never change, so the triangle keeps its shape, and only one height must be made as large as possible.",
     "check": "At the start α = 45°: h = |7 - 11|/2 = 2, and the triangle has the area 4.",
     "diagnostic": {
       "question": "Which step in finding the largest area needs practice?",
@@ -384601,7 +384601,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-math-prize-for-girls-20": {
     "practiceCard": "roots-of-unity",
-    "insight": "Which small sets of these numbers have the sum 0?",
+    "insight": "Roots of unity of this kind add up to 0 only in opposite pairs and equilateral triangles, and five means one of each.",
     "check": "24^5 is 7,962,624, and divided by 288 it is 27,648; 10080/288 = 35.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -386286,7 +386286,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-math-prize-for-girls-8": {
     "practiceCard": "comparing-coefficients",
-    "insight": "What does multiplying by c do to the three numbers?",
+    "insight": "Multiplying by c only reorders the three numbers, so a power c^k with k at most 3 must be 1.",
     "check": "For c = -1: (z - 1)(z + 1)z stays the same when the signs of the zeros change.",
     "diagnostic": {
       "question": "Which step in counting the values of c needs practice?",
@@ -386317,7 +386317,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-math-prize-for-girls-9": {
     "practiceCard": "terminating-decimals",
-    "insight": "Which numbers n are smooth?",
+    "insight": "1/n terminates exactly when n contains only the primes 2 and 5, so the sum is a product of two geometric series.",
     "check": "1 + 1/8 + 1/64 + 1/125 + 1/512 + 1/1000 is about 1.1516, and 250/217 is about 1.1521.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -386380,7 +386380,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-math-prize-for-girls-11": {
     "practiceCard": "digit-sum-carries",
-    "insight": "What happens to the ones at the end when you add 1?",
+    "insight": "Adding 1 turns the ones at the end into zeros and the zero before them into a one, so only the number of ones at the end matters.",
     "check": "For N up to 7: N = 3 gives -1 and N = 7 gives -2, so -3; and 8/4 + 8/8 = 3.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -386411,7 +386411,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-math-prize-for-girls-12": {
     "practiceCard": "pythagorean-identities",
-    "insight": "Which of the three can be the hypotenuse?",
+    "insight": "The sine is less than the tangent, so only the tangent or the cosine can be the hypotenuse.",
     "check": "In the second case the squares are about 0.293, 0.414 and 0.707.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -386471,7 +386471,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-math-prize-for-girls-14": {
     "practiceCard": "casework-method",
-    "insight": "How much do the numbers move up in total?",
+    "insight": "The moves up and the moves down cancel, so the numbers move up by 2 in total and down by 2 in total.",
     "check": "For 4 numbers the same count gives 1 + 3 · 2 = 7.",
     "diagnostic": {
       "question": "Which step in counting the permutations needs practice?",
@@ -386536,7 +386536,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-math-prize-for-girls-16": {
     "practiceCard": "divisibility-rules",
-    "insight": "Which digits decide whether the number is divisible by 16?",
+    "insight": "10000 is divisible by 16, so the digit S plays no part, and T must fit W and E.",
     "check": "21 + 25 + 25 + 25 + 19 + 19 = 134 and 35 + 35 + 24 + 24 + 30 = 148.",
     "diagnostic": {
       "question": "Which step in counting the numbers needs practice?",
@@ -386772,7 +386772,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-math-prize-for-girls-3": {
     "practiceCard": "squares-mod-small",
-    "insight": "Which remainders do squares not have?",
+    "insight": "Squares never leave 2 on division by 3, so a sequence with difference 3 can avoid them, and no other difference does better.",
     "check": "998 = 2 + 332 · 3.",
     "diagnostic": {
       "question": "Which step in finding the longest length needs practice?",
@@ -386893,7 +386893,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-math-prize-for-girls-7": {
     "practiceCard": "crt-solution-counting",
-    "insight": "Which of n and n + 1 can the factors 16 and 125 divide?",
+    "insight": "n and n + 1 have no common factor, so 16 divides one of them completely and 125 one of them completely.",
     "check": "624 + 1375 = 1999, because n and 1999 - n always go together.",
     "diagnostic": {
       "question": "Which step in finding the number needs practice?",
@@ -386927,7 +386927,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-math-prize-for-girls-8": {
     "practiceCard": "cavalieris-principle",
-    "insight": "How long is the vertical slice at x?",
+    "insight": "The vertical slice at x has the length 2 + 2 cos(πx/24), and over a full period the cosine averages 0.",
     "check": "The slice has the length 4 in the middle and 0 at both ends.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -386957,7 +386957,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-math-prize-for-girls-9": {
     "practiceCard": "perfect-square-divisors",
-    "insight": "Which b make b²/8000 a whole number?",
+    "insight": "b² must be a multiple of 8000, so b is a multiple of 200, and every such b below 8000 works.",
     "check": "k = 1: 5, 200, 8000 with the ratio 40.",
     "diagnostic": {
       "question": "Which step in counting the sequences needs practice?",
@@ -387022,7 +387022,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-math-prize-for-girls-11": {
     "practiceCard": "tail-sum-expectation",
-    "insight": "When does she need more than k steps?",
+    "insight": "She needs more than k steps exactly when the first k rolls strictly fall, and such a list is fixed by its set of numbers.",
     "check": "1 + 1 + 6/16 + 4/64 + 1/256 = 2.4414.",
     "diagnostic": {
       "question": "Which step in finding the average needs practice?",
@@ -387083,7 +387083,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-math-prize-for-girls-13": {
     "practiceCard": "chord-length",
-    "insight": "Which distances from the center have a known sum?",
+    "insight": "In an equilateral triangle the distances from an inner point to the sides add up to the height.",
     "check": "54² = 2916, 51² = 2601 and 45² = 2025.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -390194,7 +390194,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-math-prize-for-girls-1": {
     "practiceCard": "chicken-mcnugget",
-    "insight": "Which numbers of 8.5's can give an integer total?",
+    "insight": "Only an even number of 8.5s gives an integer, so the totals are 17k + 11b, and 17 and 11 have no common factor.",
     "check": "Later totals work: 160 = 17 · 1 + 11 · 13 and 161 = 17 · 3 + 11 · 10.",
     "diagnostic": {
       "question": "Which step in finding the largest number needs practice?",
@@ -390228,7 +390228,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-math-prize-for-girls-2": {
     "practiceCard": "pigeonhole",
-    "insight": "How many different absolute values can there be?",
+    "insight": "At most four different absolute values can occur, and each belongs to at most two numbers.",
     "check": "With ±1, ±2, ±3, ±4 there are 4 absolute values for 5 chosen terms.",
     "diagnostic": {
       "question": "Which step in finding the greatest number needs practice?",
@@ -390332,7 +390332,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-math-prize-for-girls-5": {
     "practiceCard": "vietas-quadratic",
-    "insight": "What does the distance from the axis do from one bounce to the next?",
+    "insight": "From one bounce to the next the distance from the axis grows by 1, so the x-coordinates are 0, 1, −2, 3 and so on.",
     "check": "The first square has the corners (0, 0), (1, 1), (0, 2), (-1, 1) and the area 2.",
     "diagnostic": {
       "question": "Which step in finding the total area needs practice?",
@@ -390366,7 +390366,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-math-prize-for-girls-6": {
     "practiceCard": "casework-method",
-    "insight": "How can the sum over all two-digit numbers be written as a product?",
+    "insight": "Multiplying out (1 + 2 + ... + 9)^k gives the product of digits of every k-digit number exactly once.",
     "check": "For the numbers 10 to 19 the products are 0, 1, ..., 9, with the sum 45.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -390503,7 +390503,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-math-prize-for-girls-10": {
     "practiceCard": "walk-counting-dp",
-    "insight": "Where can the frog be after an even number of jumps?",
+    "insight": "After an even number of jumps the frog is in cell 1, 3 or 5, so count two jumps at a time.",
     "check": "The middle count is a power of 3 each time, and the last count is one less than the first.",
     "diagnostic": {
       "question": "Which step in counting the paths needs practice?",
@@ -390537,7 +390537,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-math-prize-for-girls-11": {
     "practiceCard": "vietas-general",
-    "insight": "Which product of brackets collects all choices of 10 numbers?",
+    "insight": "Multiplied out, (1 + x)¹² (1 − x)¹⁰ collects every choice of ten numbers as the coefficient of x¹⁰.",
     "check": "The coefficient of x^10 in the first factor is (-1)^5 · 252, and that of x^8 is (+1) · 210.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -390780,7 +390780,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-math-prize-for-girls-18": {
     "practiceCard": "determinant-basics",
-    "insight": "Which condition do the coefficients of three lines through one point satisfy?",
+    "insight": "Three lines through one point have determinant 0, and here it factors with a + b + c.",
     "check": "(1, 2, -3) gives x + 2y = -3, 2x - 3y = 1 and -3x + y = 2. All pass through (-1, -1).",
     "diagnostic": {
       "question": "Which step in counting the triples needs practice?",
@@ -390885,7 +390885,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-math-prize-for-girls-1": {
     "practiceCard": "geometric-series",
-    "insight": "Which headers belong to the coach?",
+    "insight": "The coach has every second header, and two headers leave 81/100 of the sunscreen, so the shares form a geometric series.",
     "check": "The players get 9/10 of what the coach gets: 9/19. Together that is 1.",
     "diagnostic": {
       "question": "Which step in finding the fraction needs practice?",
@@ -390988,7 +390988,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-math-prize-for-girls-4": {
     "practiceCard": "symmetry-probability",
-    "insight": "How likely is it that the two values are equal?",
+    "insight": "By symmetry one value is as often larger as the other, so only the probability of equal values is needed.",
     "check": "341 = 256 + 64 + 16 + 4 + 1, so the answer is just under 1/3.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -391057,7 +391057,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-math-prize-for-girls-6": {
     "practiceCard": "estimating-answers",
-    "insight": "Which round number has a sixth power close to this?",
+    "insight": "3000⁶ is a little less than the number, and the first correction term shows how much must be added to 3000.",
     "check": "3004 ends in 4, and the sixth power of 4 is 4096, so the last digit 6 fits.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
@@ -391161,7 +391161,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-math-prize-for-girls-9": {
     "practiceCard": "casework-method",
-    "insight": "How many different pictures are there?",
+    "insight": "The ten ways to split the corners into two triples give only three different pictures.",
     "check": "Corners 1 and 4 are opposite, and so are 3 and 6, so both right triangles have a long diagonal.",
     "diagnostic": {
       "question": "Which step in finding the expected area needs practice?",
@@ -391197,7 +391197,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-math-prize-for-girls-10": {
     "practiceCard": "kummers-theorem",
-    "insight": "When is one entry of the row divisible by 101?",
+    "insight": "An entry is divisible by 101 when adding k and 2021 − k in base 101 gives a carry, and only the units can carry.",
     "check": "For k = 2 the entry is 2021 · 2020/2, and 2020 = 20 · 101.",
     "diagnostic": {
       "question": "Which step in finding the exponent needs practice?",
@@ -391231,7 +391231,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-math-prize-for-girls-11": {
     "practiceCard": "gap-method",
-    "insight": "Which pairs of numbers must not be neighbors?",
+    "insight": "Place the odd numbers first, put the even ones into the gaps, and then remove the orders with 3 next to 6.",
     "check": "2 is fine next to 3, 5, 7 and 1. Only 6 has a problem with an odd number.",
     "diagnostic": {
       "question": "Which step in counting the sequences needs practice?",
@@ -391266,7 +391266,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-math-prize-for-girls-12": {
     "practiceCard": "special-right-triangles",
-    "insight": "By symmetry, where do two neighboring parabolas touch?",
+    "insight": "Two neighboring parabolas are mirror images, so they touch on the line halfway between their axes, and it is a tangent.",
     "check": "They touch at x = 8√3, and there y = 192/16 + 12 = 24 = √3 · 8√3.",
     "diagnostic": {
       "question": "Which step in finding the diameter needs practice?",
@@ -391301,7 +391301,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-math-prize-for-girls-13": {
     "practiceCard": "number-of-divisors",
-    "insight": "Which people touch bulb n?",
+    "insight": "Bulb n is switched once for each odd divisor, and their number is odd only for squares and doubles of squares.",
     "check": "Bulb 18 = 2 · 9 is switched by 1, 3 and 9, so it ends on.",
     "diagnostic": {
       "question": "Which step in counting the bulbs needs practice?",
@@ -391474,7 +391474,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-math-prize-for-girls-18": {
     "practiceCard": "fundamental-theorem-arithmetic",
-    "insight": "Which primes can the three pairs share?",
+    "insight": "The three pairs share three different primes, so each number is a multiple of two of them, which keeps the primes small.",
     "check": "30, 42, 35: the pairs share 6, 5 and 7, and all three share nothing.",
     "diagnostic": {
       "question": "Which step in counting the subsets needs practice?",
@@ -393054,7 +393054,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-math-prize-for-girls-3": {
     "practiceCard": "cross-section-method",
-    "insight": "Which point of the cube must the plane contain?",
+    "insight": "A plane that halves the volume goes through the center, so it also contains the mirror images of the two given points.",
     "check": "The half diagonals are √3 and √2, and 3 + 2 = 5 is the square of a side.",
     "diagnostic": {
       "question": "Which step in finding the area of the cut needs practice?",
@@ -393366,7 +393366,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-math-prize-for-girls-12": {
     "practiceCard": "double-angle",
-    "insight": "How do 21° and 42° belong together?",
+    "insight": "42° is twice 21°, so the double angle formula turns the right side into the same kind of product.",
     "check": "Both sides are about 0.0523.",
     "diagnostic": {
       "question": "Which step in solving the equation needs practice?",
@@ -393401,7 +393401,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-math-prize-for-girls-13": {
     "practiceCard": "vietas-general",
-    "insight": "Where is the center of the four roots?",
+    "insight": "The mean of the four roots is the center of the parallelogram, and moving it to the origin leaves only even powers.",
     "check": "The roots are √3 + i, -√3 + i, i + 2√3 i and i - 2√3 i. Their sum is 4i.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
@@ -393506,7 +393506,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-math-prize-for-girls-16": {
     "practiceCard": "line-forms",
-    "insight": "Which lines can the snail walk on?",
+    "insight": "The snail can only walk on certain lines with slopes 3, −3, 1/3 and −1/3, so look at the triangles that they form.",
     "check": "The lines y = 3x, y = -3x + 2 and x = 3y - 2 make such a triangle: its area is 1/60.",
     "diagnostic": {
       "question": "Which step in finding the smallest area needs practice?",
@@ -393646,7 +393646,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-math-prize-for-girls-20": {
     "practiceCard": "angle-addition",
-    "insight": "How does a change when n goes up by 6?",
+    "insight": "When n grows by 6 the angle turns by a half circle, so the unit vectors change their sign and the sum repeats in blocks.",
     "check": "a₁, ..., a₆ are 3, 10, 21, 36, 55, 78.",
     "diagnostic": {
       "question": "Which step in finding the value needs practice?",
@@ -393681,7 +393681,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-math-prize-for-girls-1": {
     "practiceCard": "isosceles-trapezoid",
-    "insight": "How much longer is the long base than the short one?",
+    "insight": "With angles of 45° the long base is 10 inches longer than the short one, and each outer edge has one more long base than short ones.",
     "check": "10 · (10 + 5/19) + 9 · 5/19 = 100 + 95/19 = 105.",
     "diagnostic": {
       "question": "Which step in finding the maximum needs practice?",
@@ -393715,7 +393715,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-math-prize-for-girls-2": {
     "practiceCard": "vietas-general",
-    "insight": "What is the sum of the three x-coordinates?",
+    "insight": "The three x-coordinates add up to −3, so the middle one, their mean, is −1.",
     "check": "For k = 13 the equation is 2(x + 1)(x² + 2x - 4) = 0, with the solutions -1 and -1 ± √5.",
     "diagnostic": {
       "question": "Which step in finding k needs practice?",
@@ -393749,7 +393749,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-math-prize-for-girls-3": {
     "practiceCard": "complementary-counting",
-    "insight": "Can a set and its complement both be used?",
+    "insight": "A set and its complement have no common element, so at most half of all subsets can be used.",
     "check": "Two sets with 8 elements each have at least 8 + 8 - 14 = 2 elements in common.",
     "diagnostic": {
       "question": "Which step in finding the smallest union needs practice?",
@@ -393784,7 +393784,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-math-prize-for-girls-4": {
     "practiceCard": "equilateral-triangle-facts",
-    "insight": "Which figure do the six points form?",
+    "insight": "The six points form a regular hexagon, and the two triangles make a star in it whose middle is a third of the hexagon.",
     "check": "Each large triangle is half of the hexagon, so it has 1/3 of the area. The middle is 2/3 of that: 2/9.",
     "diagnostic": {
       "question": "Which step in finding the fraction needs practice?",
@@ -393958,7 +393958,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-math-prize-for-girls-9": {
     "practiceCard": "casework-method",
-    "insight": "How many cells of the inner ring are paired with cells of the outer ring?",
+    "insight": "Sort by how many cells of the inner ring are paired outward; the pieces left over must have even length.",
     "check": "The number of inner cells paired outward is even, because the rest of the inner ring is covered in pairs.",
     "diagnostic": {
       "question": "Which step in counting the tilings needs practice?",
@@ -393993,7 +393993,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-math-prize-for-girls-10": {
     "practiceCard": "modular-basics",
-    "insight": "How far is 4099 from a perfect cube?",
+    "insight": "4099 is 16³ + 3, so −16 is one cube root of 3, and the cube roots of unity give the other two.",
     "check": "520 + 3595 + 4083 = 8198 = 2 · 4099, as it must be when there is no x² term.",
     "diagnostic": {
       "question": "Which step in finding all solutions needs practice?",
@@ -394028,7 +394028,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-math-prize-for-girls-11": {
     "practiceCard": "basic-probability",
-    "insight": "Where can the right angle be?",
+    "insight": "The right angle is either the given angle or at another corner, and there the cosine must be rational, so the angle is 60°.",
     "check": "For a = 8, b = 4 and 60° the third side is √48, and 48 + 16 = 64.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -394097,7 +394097,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-math-prize-for-girls-13": {
     "practiceCard": "mobius-transformations",
-    "insight": "On which curve do all points f(t) with real t lie?",
+    "insight": "For real t all points f(t) lie on one circle, so the angle at Q is decided by the chord PR and the diameter.",
     "check": "P = 9 + 10i and R = 9 + 9i, so PR = 1.",
     "diagnostic": {
       "question": "Which step in finding the value needs practice?",
@@ -394132,7 +394132,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-math-prize-for-girls-14": {
     "practiceCard": "eulers-polyhedron-formula",
-    "insight": "What does the solid with these five corners look like?",
+    "insight": "The five points are two tetrahedra glued along a triangle, so only one pair of corners is not joined by an edge.",
     "check": "1 + 3 + 6 = 10 pairs: the tips, two middle points, a tip and a middle point.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -394167,7 +394167,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-math-prize-for-girls-15": {
     "practiceCard": "casework-method",
-    "insight": "At which points besides the corners of the square do the triangles meet?",
+    "insight": "The angles add up to 720°, so besides the corners of the square the triangles meet at one inner point or at two points on edges.",
     "check": "15 + 30 + 45 + 60 + 75 + 90 = 315, 22.5 + 67.5 = 90, 135 + 150 = 285, and 315 + 90 + 285 = 690.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -394306,7 +394306,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-math-prize-for-girls-19": {
     "practiceCard": "lte-lemma",
-    "insight": "For which k is the factor a multiple of 5?",
+    "insight": "4^k − 1 is a multiple of 5 only for even k, and then lifting the exponent counts the factors 5.",
     "check": "16⁵ - 1 = 1048575 = 25 · 41943.",
     "diagnostic": {
       "question": "Which step in finding the exponent of 5 needs practice?",
@@ -397216,7 +397216,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-math-prize-for-girls-2": {
     "practiceCard": "figure-symmetries",
-    "insight": "Where does the middle part of the path cross the diagonal?",
+    "insight": "The path is symmetric about the center of the square, so the center is the midpoint of its middle part.",
     "check": "1 + 1/4 - 3/4 = 1/2, and that is the square of AO.",
     "diagnostic": {
       "question": "Which step in finding the cosine needs practice?",
@@ -397287,7 +397287,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-math-prize-for-girls-4": {
     "practiceCard": "casework-method",
-    "insight": "Which row patterns are not used?",
+    "insight": "A row has only 8 patterns with 12 black squares in all, so look at the two patterns that are not used.",
     "check": "The 8 patterns have 0, 1, 1, 1, 2, 2, 2, 3 black squares, with the sum 12.",
     "diagnostic": {
       "question": "Which step in counting the colorings needs practice?",
@@ -397322,7 +397322,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-math-prize-for-girls-5": {
     "practiceCard": "odd-even-functions",
-    "insight": "The two turning points are opposite each other. What does this say about the cubic?",
+    "insight": "A cubic is symmetric about the point halfway between its turning points, so here it has only odd powers.",
     "check": "f(x) = (x³ - 300x)/200 gives f(-10) = (-1000 + 3000)/200 = 10.",
     "diagnostic": {
       "question": "Which step in finding the leading coefficient needs practice?",
@@ -397357,7 +397357,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-math-prize-for-girls-6": {
     "practiceCard": "orthogonal-circles",
-    "insight": "What kind of quadrilateral is OAQB?",
+    "insight": "The right angles make OAQB a square with side 1, which gives the distance between the two centers.",
     "check": "The angle POQ is about 20.7°, less than 45°, as it must be for a line that meets D.",
     "diagnostic": {
       "question": "Which step in finding the value needs practice?",
@@ -397426,7 +397426,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-math-prize-for-girls-8": {
     "practiceCard": "vector-bash",
-    "insight": "How far is the centroid of a right triangle from the center?",
+    "insight": "The centroid of a right triangle is a third of the radius from the center, and for obtuse triangles it is farther away.",
     "check": "In a right triangle two of the vectors cancel, and OG is exactly 1/3.",
     "diagnostic": {
       "question": "Which step in finding the fraction needs practice?",
@@ -397496,7 +397496,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-math-prize-for-girls-10": {
     "practiceCard": "casework-method",
-    "insight": "For a fixed larger number, between which values do the differences lie?",
+    "insight": "For a fixed larger number the differences lie in a range of their own, so they almost never repeat.",
     "check": "For a = 5 the values with b at most 3 are 5 - 1 = 4 and 5 - 2 = 3.",
     "diagnostic": {
       "question": "Which step in counting the integers needs practice?",
@@ -397531,7 +397531,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-math-prize-for-girls-11": {
     "practiceCard": "factor-remainder-theorem",
-    "insight": "What does each root say about divisors of 256 and 135?",
+    "insight": "For each root r, 4 − r divides 256 and 5 − r divides 135, which leaves only a few integers.",
     "check": "15 = 16 - 1 and 3 = 4 - 1 are the powers of 2, less one, that divide 135.",
     "diagnostic": {
       "question": "Which step in finding the roots needs practice?",
@@ -397566,7 +397566,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-math-prize-for-girls-12": {
     "practiceCard": "inscribed-angle-theorem",
-    "insight": "How do the peaks divide the half circle?",
+    "insight": "Reflecting every second peak turns the path into chords, and the peaks divide the half circle into equal arcs.",
     "check": "The total is about 14.93. For r = 1 the first segment is sin 30°/sin 75° = 0.518 long.",
     "diagnostic": {
       "question": "Which step in finding the total distance needs practice?",
@@ -397601,7 +397601,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-math-prize-for-girls-13": {
     "practiceCard": "finite-differences",
-    "insight": "Which combination of eight values of a degree 6 polynomial is always 0?",
+    "insight": "The seventh difference of a polynomial of degree 6 is 0, which gives p(7) from the seven known values.",
     "check": "1 + 42 + 315 + 700 + 525 + 126 + 7 = 1716.",
     "diagnostic": {
       "question": "Which step in finding p(7) needs practice?",
@@ -397636,7 +397636,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-math-prize-for-girls-14": {
     "practiceCard": "double-counting",
-    "insight": "How many triples of subsets can one element serve?",
+    "insight": "One element can serve only one triple of subsets, so the number of triples is at most 2024.",
     "check": "In the example each subset has C(23, 2) = 253 elements.",
     "diagnostic": {
       "question": "Which step in finding the largest collection needs practice?",
@@ -397775,7 +397775,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-math-prize-for-girls-18": {
     "practiceCard": "distance-3d",
-    "insight": "The 24 points fit into ordinary space. Which solid do they form?",
+    "insight": "All points have the same coordinate sum, so they lie in ordinary space and form a solid with square faces or sections.",
     "check": "The solid is a truncated octahedron. Its 6 square faces are the squares with third coordinate 2 or -2 and their relatives.",
     "diagnostic": {
       "question": "Which step in counting the squares needs practice?",
@@ -397810,7 +397810,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-math-prize-for-girls-19": {
     "practiceCard": "double-angle",
-    "insight": "Which formula has 2a/(1 - a²) in it?",
+    "insight": "With a = tan θ the rule becomes tan(45° - 2θ), so only the angle has to be followed.",
     "check": "tan 30° = 0.577 in the formula gives (1 - 1.155 - 0.333)/(1 + 1.155 - 0.333) = -0.268 = tan(-15°).",
     "diagnostic": {
       "question": "Which step in finding A needs practice?",
@@ -397845,7 +397845,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-math-prize-for-girls-20": {
     "practiceCard": "median-to-hypotenuse",
-    "insight": "How does the bisector at C lie between the median and the altitude?",
+    "insight": "The median and the altitude make equal angles with the two legs, so the bisector at C also bisects the angle between them.",
     "check": "CM = 185.5, CO = 157.5 and MO = 98: 98² + 157.5² = 185.5².",
     "diagnostic": {
       "question": "Which step in finding the hypotenuse needs practice?",
@@ -397881,7 +397881,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-math-prize-for-girls-1": {
     "practiceCard": "averages-to-totals",
-    "insight": "Where does Katrine's honey come from in the end?",
+    "insight": "Katrine gives all her honey away, so what she has at the end is 1/99 of what the others had.",
     "check": "The others have 1980 pounds, and 1980/99 = 20.",
     "diagnostic": {
       "question": "Which step in finding the amount needs practice?",
@@ -397916,7 +397916,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-math-prize-for-girls-2": {
     "practiceCard": "inclusion-exclusion",
-    "insight": "Which regions of a diagram with three circles are allowed?",
+    "insight": "A number counts when exactly one or all three of 2, 3 and 5 divide it, and inclusion and exclusion finds both groups.",
     "check": "In each block of 30 numbers, 14 are multiples of exactly one and 1 of all three.",
     "diagnostic": {
       "question": "Which step in counting the numbers needs practice?",
@@ -398020,7 +398020,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-math-prize-for-girls-5": {
     "practiceCard": "folded-paper",
-    "insight": "Which segments are equal after the fold?",
+    "insight": "The fold keeps lengths, so the image of B is as far from C as D is, which makes an isosceles triangle.",
     "check": "24° + 33° + 33° = 90°.",
     "diagnostic": {
       "question": "Which step in finding the angle needs practice?",
@@ -398196,7 +398196,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-math-prize-for-girls-10": {
     "practiceCard": "casework-method",
-    "insight": "What does edge-to-edge mean for the lines of the tiling?",
+    "insight": "Edge-to-edge means full rows and columns, so every width must be twice or half of every height.",
     "check": "A width 4 next to a height 1/2 would be 8 times as long, so the two can't occur together.",
     "diagnostic": {
       "question": "Which step in counting the tilings needs practice?",
@@ -398231,7 +398231,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-math-prize-for-girls-11": {
     "practiceCard": "vietas-general",
-    "insight": "What are the numbers on the right side?",
+    "insight": "The right sides are seventh powers, so a polynomial of degree 7 has the zeros 1, 2, 3, 4 and 5.",
     "check": "15 = 1 + 2 + 3 + 4 + 5 and 120 = 1 · 2 · 3 · 4 · 5.",
     "diagnostic": {
       "question": "Which step in finding a needs practice?",
@@ -398265,7 +398265,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-math-prize-for-girls-12": {
     "practiceCard": "binets-formula",
-    "insight": "What is the sum of the two numbers modulo 1019?",
+    "insight": "The sum of the two numbers is 1 and their product −1 modulo 1019, so their powers behave like Fibonacci numbers.",
     "check": "526 · 494 + 1 = 259845 = 255 · 1019.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
@@ -398510,7 +398510,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-math-prize-for-girls-19": {
     "practiceCard": "tangent-circles",
-    "insight": "Which numbers must be rational when the sides are?",
+    "insight": "Integer sides make the tangents of the half angles rational, which forces x(x + 2y) and xy to be squares.",
     "check": "The three centers have the distances 85, 85 and 72, with the sum 242.",
     "diagnostic": {
       "question": "Which step in finding the smallest perimeter needs practice?",
@@ -398614,7 +398614,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-math-prize-for-girls-2": {
     "practiceCard": "similar-figures-ratios",
-    "insight": "What does the picture look like after two steps?",
+    "insight": "After two steps the picture repeats at half size, and the line cuts every copy in the same ratio.",
     "check": "The rectangles have the areas 1/2, 1/4, 1/8, ..., with the sum 1.",
     "diagnostic": {
       "question": "Which step in finding the fraction needs practice?",
@@ -398649,7 +398649,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-math-prize-for-girls-3": {
     "practiceCard": "eulers-totient",
-    "insight": "How are the two tangents connected?",
+    "insight": "The two tangents are reciprocals, so each value belongs to one reduced fraction of at most 1.",
     "check": "P = (2, 3) and P = (3, 2) and P = (6, 4) all give 13/6.",
     "diagnostic": {
       "question": "Which step in finding the size needs practice?",
@@ -398683,7 +398683,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-math-prize-for-girls-5": {
     "practiceCard": "inversions-adjacent-swaps",
-    "insight": "When do two of the lines meet on the right?",
+    "insight": "Two lines meet on the right exactly when their slopes are in the wrong order, so count orders with two wrong pairs.",
     "check": "For three slopes the orders have 0, 1, 1, 2, 2, 3 wrong pairs.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -398717,7 +398717,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-math-prize-for-girls-6": {
     "practiceCard": "eulers-criterion",
-    "insight": "Is there a number whose square is -1 modulo 101?",
+    "insight": "10² is −1 modulo 101, so a sum of two squares factors like a difference of squares.",
     "check": "One solution is u = 77, v = 43: 77² + 43² = 7778 = 77 · 101 + 1.",
     "diagnostic": {
       "question": "Which step in counting the triples needs practice?",
@@ -398787,7 +398787,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-math-prize-for-girls-8": {
     "practiceCard": "intercept-theorem",
-    "insight": "How long do the shadows of the two parallel sides get?",
+    "insight": "Each parallel side is stretched by a factor that depends on its height, and the two shadows must become equally long.",
     "check": "With the light at (144, 96, 120) both shadows go from y = -24 to y = 24.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
@@ -398927,7 +398927,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-math-prize-for-girls-12": {
     "practiceCard": "states-recursion-prob",
-    "insight": "Which pairs of positions are really different?",
+    "insight": "By symmetry only a few pairs of positions differ, and one move turns them into each other with the roles swapped.",
     "check": "v = 4 - 65/19 = 11/19, and 13/19 + 4 · 11/19 = 57/19 = 3.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
@@ -398961,7 +398961,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-math-prize-for-girls-14": {
     "practiceCard": "linear-recurrence",
-    "insight": "How are the first and the last factor connected with the missing one?",
+    "insight": "The first and the last factor differ by 4 times the middle one, so each term is a difference and the sum telescopes.",
     "check": "For n = 1: 13 - 1 = 12 = 4 · 3. The first term is 1/(1 · 1 · 2 · 5 · 8 · 13) = 1/1040.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
@@ -398996,7 +398996,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-math-prize-for-girls-15": {
     "practiceCard": "point-line-distance",
-    "insight": "For a fixed root, which pairs (b, c) are possible?",
+    "insight": "For a fixed root the pairs (b, c) form a line, and this line must meet the given disk.",
     "check": "For x = 7: 49 + 126 - 15 = 160, and 160² = 25600 = 512 · 50.",
     "diagnostic": {
       "question": "Which step in finding the largest root needs practice?",
@@ -399065,7 +399065,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2026-math-prize-for-girls-17": {
     "practiceCard": "dodecahedron-icosahedron",
-    "insight": "What are the angles of one of the pentagons?",
+    "insight": "The angles of a pentagon come from the angles between neighboring vertices, and on a sphere the angles give the area.",
     "check": "θ is about 63.43°, so A is about 0.747. Twelve pentagons cover 8.97 of the sphere's area 12.57, and 20 triangles the rest.",
     "diagnostic": {
       "question": "Which step in finding cos A needs practice?",
