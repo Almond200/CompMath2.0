@@ -130,7 +130,7 @@ def main():
         wrong = [s for s, v in every.items() if now[s] != (v[0], 'manual') or manual['ratings'].get(refs[s]) != list(v) or refs[s] not in before]
         wrong += [m for m in want if m in register and register[m].get('ratingReview') != review(m)]
         if wrong:
-            sys.exit(f'Ratings disagree with the published results for {len(wrong)} problems, e.g. {wrong[0]}')
+            sys.exit(f'Ratings disagree with the published results for {len(wrong)} problems, e.g. {wrong[0]}. If only the register entry is new, --apply fills it in')
         print(f'Published results: {len(want)} problems and {len(every) - len(want)} copies match.')
         return
     if '--undo' in sys.argv:

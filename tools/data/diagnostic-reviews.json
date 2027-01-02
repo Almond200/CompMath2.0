@@ -284168,7 +284168,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1030,
+      "elo": 930,
+      "reason": "Official results: answered right by 84.97% on the 2011 AMC 10A and answered right by 89.73% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-2": {
     "subject": "algebra",
@@ -284182,7 +284187,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1020,
+      "elo": 900,
+      "reason": "Official results: answered right by 87.13% on the 2011 AMC 10A and answered right by 90.1% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-3": {
     "subject": "algebra",
@@ -284196,7 +284206,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1120,
+      "elo": 1250,
+      "reason": "Official results: answered right by 60.97% on the 2011 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-4": {
     "subject": "algebra",
@@ -284210,7 +284225,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1020,
+      "elo": 1290,
+      "reason": "Official results: answered right by 58.63% on the 2011 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-5": {
     "subject": "algebra",
@@ -284224,7 +284244,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1310,
+      "elo": 1280,
+      "reason": "Official results: answered right by 55.88% on the 2011 AMC 10A and answered right by 73.2% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-6": {
     "subject": "combinatorics",
@@ -284238,7 +284263,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 910,
+      "elo": 1610,
+      "reason": "Official results: answered right by 31.27% on the 2011 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-7": {
     "subject": "algebra",
@@ -284252,7 +284282,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1210,
+      "elo": 1470,
+      "reason": "Official results: answered right by 40.38% on the 2011 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-8": {
     "subject": "algebra",
@@ -284266,7 +284301,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1180,
+      "elo": 1260,
+      "reason": "Official results: answered right by 61.63% on the 2011 AMC 10A and answered right by 71.92% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-9": {
     "subject": "geometry",
@@ -284280,7 +284320,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1150,
+      "elo": 1580,
+      "reason": "Official results: answered right by 33.85% on the 2011 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-10": {
     "subject": "number theory",
@@ -284294,7 +284339,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1650,
+      "elo": 1710,
+      "reason": "Official results: answered right by 24.77% on the 2011 AMC 10A and answered right by 33.11% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-11": {
     "subject": "geometry",
@@ -284308,7 +284358,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1670,
+      "elo": 1630,
+      "reason": "Official results: answered right by 28.64% on the 2011 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-12": {
     "subject": "algebra",
@@ -284322,7 +284377,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1310,
+      "elo": 1150,
+      "reason": "Official results: answered right by 70.56% on the 2011 AMC 10A and answered right by 81.3% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-13": {
     "subject": "combinatorics",
@@ -284336,7 +284396,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1530,
+      "elo": 1640,
+      "reason": "Official results: answered right by 28.78% on the 2011 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-14": {
     "subject": "combinatorics",
@@ -284350,7 +284415,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1510,
+      "elo": 1600,
+      "reason": "Official results: answered right by 29.4% on the 2011 AMC 10A and answered right by 42.2% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-15": {
     "subject": "algebra",
@@ -284364,7 +284434,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1580,
+      "reason": "Official results: answered right by 32.34% on the 2011 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-16": {
     "subject": "algebra",
@@ -284378,7 +284453,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1730,
+      "elo": 1880,
+      "reason": "Official results: answered right by 15.68% on the 2011 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-17": {
     "subject": "algebra",
@@ -284392,7 +284472,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1530,
+      "elo": 1180,
+      "reason": "Official results: answered right by 65.56% on the 2011 AMC 10A and answered right by 79.88% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-18": {
     "subject": "geometry",
@@ -284406,7 +284491,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1910,
+      "elo": 1770,
+      "reason": "Official results: answered right by 19.35% on the 2011 AMC 10A and answered right by 29.21% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-19": {
     "subject": "number theory",
@@ -284420,7 +284510,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2130,
+      "reason": "Official results: answered right by 9.39% on the 2011 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-20": {
     "subject": "combinatorics",
@@ -284434,7 +284529,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2090,
+      "elo": 2140,
+      "reason": "Official results: answered right by 8.93% on the 2011 AMC 10A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-21": {
     "subject": "combinatorics",
@@ -284448,7 +284548,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2380,
+      "reason": "Official results: answered right by 6.93% on the 2011 AMC 10A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-23": {
     "subject": "algebra",
@@ -284462,7 +284567,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2360,
+      "elo": 1840,
+      "reason": "Official results: answered right by 18.46% on the 2011 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-24": {
     "subject": "geometry",
@@ -284476,7 +284586,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2630,
+      "elo": 2630,
+      "reason": "Official results: answered right by 3.45% on the 2011 AMC 10A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10a-25": {
     "subject": "geometry",
@@ -284490,7 +284605,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2730,
+      "elo": 2730,
+      "reason": "Official results: answered right by 4.06% on the 2011 AMC 10A and answered right by 4.19% on the 2011 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-1": {
     "subject": "algebra",
@@ -284504,7 +284624,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 970,
+      "elo": 870,
+      "reason": "Official results: answered right by 90.8% on the 2011 AMC 10B and answered right by 95.12% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-2": {
     "subject": "algebra",
@@ -284518,7 +284643,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1190,
+      "reason": "Official results: answered right by 75.74% on the 2011 AMC 10B and answered right by 84.47% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-3": {
     "subject": "algebra",
@@ -284532,7 +284662,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1020,
+      "elo": 1170,
+      "reason": "Official results: answered right by 77.23% on the 2011 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-4": {
     "subject": "algebra",
@@ -284546,7 +284681,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1180,
+      "elo": 1320,
+      "reason": "Official results: answered right by 65.07% on the 2011 AMC 10B and answered right by 73.42% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-5": {
     "subject": "number theory",
@@ -284560,7 +284700,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1250,
+      "elo": 1400,
+      "reason": "Official results: answered right by 57.23% on the 2011 AMC 10B and answered right by 69.35% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-6": {
     "subject": "algebra",
@@ -284574,7 +284719,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1390,
+      "elo": 1150,
+      "reason": "Official results: answered right by 78.61% on the 2011 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-7": {
     "subject": "geometry",
@@ -284588,7 +284738,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1270,
+      "elo": 1480,
+      "reason": "Official results: answered right by 49.8% on the 2011 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-8": {
     "subject": "combinatorics",
@@ -284602,7 +284757,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1120,
+      "elo": 1280,
+      "reason": "Official results: answered right by 67.46% on the 2011 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-9": {
     "subject": "geometry",
@@ -284616,7 +284776,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1530,
+      "elo": 1530,
+      "reason": "Official results: answered right by 45.03% on the 2011 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-10": {
     "subject": "algebra",
@@ -284630,7 +284795,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1530,
+      "elo": 1590,
+      "reason": "Official results: answered right by 43.38% on the 2011 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-11": {
     "subject": "combinatorics",
@@ -284644,7 +284814,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1320,
+      "elo": 1740,
+      "reason": "Official results: answered right by 27.2% on the 2011 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-12": {
     "subject": "algebra",
@@ -284658,7 +284833,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1590,
+      "reason": "Official results: answered right by 40.04% on the 2011 AMC 10B and answered right by 49.94% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-13": {
     "subject": "combinatorics",
@@ -284672,7 +284852,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1760,
+      "reason": "Official results: answered right by 26.56% on the 2011 AMC 10B and answered right by 44.25% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-14": {
     "subject": "algebra",
@@ -284686,7 +284871,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1560,
+      "reason": "Official results: answered right by 44.52% on the 2011 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-15": {
     "subject": "algebra",
@@ -284700,7 +284890,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1530,
+      "elo": 1510,
+      "reason": "Official results: answered right by 50.59% on the 2011 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-16": {
     "subject": "geometry",
@@ -284714,7 +284909,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1850,
+      "elo": 1690,
+      "reason": "Official results: answered right by 30.32% on the 2011 AMC 10B and answered right by 40.95% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-17": {
     "subject": "geometry",
@@ -284728,7 +284928,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1920,
+      "elo": 1650,
+      "reason": "Official results: answered right by 35.11% on the 2011 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-18": {
     "subject": "geometry",
@@ -284742,7 +284947,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1750,
+      "elo": 1750,
+      "reason": "Official results: answered right by 27.08% on the 2011 AMC 10B and answered right by 33.62% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-19": {
     "subject": "algebra",
@@ -284756,7 +284966,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1830,
+      "elo": 1750,
+      "reason": "Official results: answered right by 27.24% on the 2011 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-20": {
     "subject": "geometry",
@@ -284770,7 +284985,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2150,
+      "elo": 1940,
+      "reason": "Official results: answered right by 16.53% on the 2011 AMC 10B and answered right by 20.88% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-21": {
     "subject": "combinatorics",
@@ -284784,7 +285004,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2000,
+      "reason": "Official results: answered right by 13.25% on the 2011 AMC 10B and answered right by 18.85% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-22": {
     "subject": "geometry",
@@ -284798,7 +285023,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2340,
+      "elo": 2240,
+      "reason": "Official results: answered right by 6.96% on the 2011 AMC 10B and answered right by 10.94% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-23": {
     "subject": "number theory",
@@ -284812,7 +285042,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2070,
+      "elo": 2170,
+      "reason": "Official results: answered right by 9.64% on the 2011 AMC 10B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-10b-25": {
     "subject": "geometry",
@@ -284826,7 +285061,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2670,
+      "elo": 2250,
+      "reason": "Official results: answered right by 6.47% on the 2011 AMC 10B and answered right by 5.14% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-2": {
     "subject": "combinatorics",
@@ -284840,7 +285080,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1090,
+      "elo": 550,
+      "reason": "Official results: answered right by 98.64% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-9": {
     "subject": "combinatorics",
@@ -284854,7 +285099,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1910,
+      "reason": "Official results: answered right by 20.35% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-12": {
     "subject": "algebra",
@@ -284868,7 +285118,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1830,
+      "elo": 1920,
+      "reason": "Official results: answered right by 18.78% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-13": {
     "subject": "geometry",
@@ -284882,7 +285137,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1850,
+      "elo": 2170,
+      "reason": "Official results: answered right by 8.25% on the 2011 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-14": {
     "subject": "combinatorics",
@@ -284896,7 +285156,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1940,
+      "elo": 2140,
+      "reason": "Official results: answered right by 9.01% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-15": {
     "subject": "geometry",
@@ -284910,7 +285175,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2120,
+      "elo": 2050,
+      "reason": "Official results: answered right by 11% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-17": {
     "subject": "geometry",
@@ -284924,7 +285194,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2070,
+      "reason": "Official results: answered right by 11.38% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-18": {
     "subject": "algebra",
@@ -284938,7 +285213,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2090,
+      "elo": 1780,
+      "reason": "Official results: answered right by 24.59% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-19": {
     "subject": "algebra",
@@ -284952,7 +285232,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2060,
+      "reason": "Official results: answered right by 9.74% on the 2011 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-20": {
     "subject": "algebra",
@@ -284966,7 +285251,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2280,
+      "elo": 2280,
+      "reason": "Official results: answered right by 6.83% on the 2011 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-21": {
     "subject": "algebra",
@@ -284980,7 +285270,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2520,
+      "elo": 2520,
+      "reason": "Official results: answered right by 1.91% on the 2011 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-23": {
     "subject": "algebra",
@@ -284994,7 +285289,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2810,
+      "elo": 2810,
+      "reason": "Official results: answered right by 4.75% on the 2011 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-24": {
     "subject": "geometry",
@@ -285008,7 +285308,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2710,
+      "elo": 2710,
+      "reason": "Official results: answered right by 6.56% on the 2011 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12a-25": {
     "subject": "geometry",
@@ -285022,7 +285327,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 3090,
+      "elo": 3090,
+      "reason": "Official results: answered right by 3.14% on the 2011 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12b-5": {
     "subject": "number theory",
@@ -285036,7 +285346,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1240,
+      "elo": 1620,
+      "reason": "Official results: answered right by 48.44% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12b-6": {
     "subject": "geometry",
@@ -285050,7 +285365,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1490,
+      "elo": 1620,
+      "reason": "Official results: answered right by 48.33% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12b-7": {
     "subject": "algebra",
@@ -285064,7 +285384,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1450,
+      "elo": 1500,
+      "reason": "Official results: answered right by 60.76% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12b-11": {
     "subject": "combinatorics",
@@ -285078,7 +285403,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1760,
+      "elo": 1820,
+      "reason": "Official results: answered right by 32.7% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12b-14": {
     "subject": "geometry",
@@ -285092,7 +285422,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1960,
+      "elo": 2170,
+      "reason": "Official results: answered right by 10.93% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12b-15": {
     "subject": "number theory",
@@ -285106,7 +285441,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 2120,
+      "reason": "Official results: answered right by 14.42% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12b-17": {
     "subject": "algebra",
@@ -285120,7 +285460,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2230,
+      "elo": 2080,
+      "reason": "Official results: answered right by 14.6% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12b-20": {
     "subject": "geometry",
@@ -285134,7 +285479,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2470,
+      "elo": 2440,
+      "reason": "Official results: answered right by 6.28% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12b-21": {
     "subject": "number theory",
@@ -285148,7 +285498,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2430,
+      "elo": 2270,
+      "reason": "Official results: answered right by 7.42% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12b-23": {
     "subject": "combinatorics",
@@ -285162,7 +285517,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2640,
+      "elo": 2250,
+      "reason": "Official results: answered right by 9.75% on the 2011 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12b-24": {
     "subject": "algebra",
@@ -285176,7 +285536,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2770,
+      "elo": 2770,
+      "reason": "Official results: answered right by 3.22% on the 2011 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-amc-12b-25": {
     "subject": "algebra",
@@ -285190,7 +285555,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Official results: answered right by 3.83% on the 2011 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2011-aime-i-1": {
     "subject": "algebra",
@@ -285610,7 +285980,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 620,
+      "elo": 590,
+      "reason": "Official results: answered right by 94.41% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-2": {
     "subject": "algebra",
@@ -285624,7 +285999,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 860,
+      "elo": 1010,
+      "reason": "Official results: answered right by 70.34% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-3": {
     "subject": "algebra",
@@ -285638,7 +286018,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1040,
+      "elo": 1060,
+      "reason": "Official results: answered right by 64.41% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-4": {
     "subject": "algebra",
@@ -285652,7 +286037,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 970,
+      "elo": 1160,
+      "reason": "Official results: answered right by 58.75% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-5": {
     "subject": "algebra",
@@ -285666,7 +286056,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1020,
+      "elo": 1070,
+      "reason": "Official results: answered right by 68.05% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-6": {
     "subject": "geometry",
@@ -285680,7 +286075,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 810,
+      "elo": 1000,
+      "reason": "Official results: answered right by 73.8% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-7": {
     "subject": "algebra",
@@ -285694,7 +286094,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1410,
+      "reason": "Official results: answered right by 32.15% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-8": {
     "subject": "algebra",
@@ -285708,7 +286113,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1350,
+      "elo": 1500,
+      "reason": "Official results: answered right by 23.37% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-9": {
     "subject": "algebra",
@@ -285722,7 +286132,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1210,
+      "elo": 1310,
+      "reason": "Official results: answered right by 40.32% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-10": {
     "subject": "geometry",
@@ -285736,7 +286151,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1280,
+      "elo": 1560,
+      "reason": "Official results: answered right by 27.51% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-11": {
     "subject": "algebra",
@@ -285750,7 +286170,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1150,
+      "elo": 1120,
+      "reason": "Official results: answered right by 60.65% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-12": {
     "subject": "algebra",
@@ -285764,7 +286189,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1490,
+      "reason": "Official results: answered right by 24.91% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-13": {
     "subject": "algebra",
@@ -285778,7 +286208,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1310,
+      "elo": 1520,
+      "reason": "Official results: answered right by 25.8% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-14": {
     "subject": "number theory",
@@ -285792,7 +286227,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1210,
+      "elo": 1360,
+      "reason": "Official results: answered right by 39.15% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-15": {
     "subject": "algebra",
@@ -285806,7 +286246,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1450,
+      "elo": 1330,
+      "reason": "Official results: answered right by 37.61% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-16": {
     "subject": "geometry",
@@ -285820,7 +286265,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1250,
+      "elo": 1670,
+      "reason": "Official results: answered right by 19.95% on the 2010 AMC 8. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-17": {
     "subject": "geometry",
@@ -285834,7 +286284,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Official results: answered right by 18.77% on the 2010 AMC 8. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-18": {
     "subject": "geometry",
@@ -285848,7 +286303,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1490,
+      "elo": 1380,
+      "reason": "Official results: answered right by 37.44% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-19": {
     "subject": "geometry",
@@ -285862,7 +286322,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1640,
+      "elo": 1370,
+      "reason": "Official results: answered right by 33.96% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-20": {
     "subject": "combinatorics",
@@ -285876,7 +286341,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1860,
+      "elo": 1430,
+      "reason": "Official results: answered right by 31.96% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-21": {
     "subject": "algebra",
@@ -285890,7 +286360,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1770,
+      "elo": 1380,
+      "reason": "Official results: answered right by 35.42% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-22": {
     "subject": "number theory",
@@ -285904,7 +286379,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1510,
+      "elo": 1620,
+      "reason": "Official results: answered right by 21.16% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-23": {
     "subject": "geometry",
@@ -285918,7 +286398,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1600,
+      "reason": "Official results: answered right by 22.78% on the 2010 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-24": {
     "subject": "algebra",
@@ -285932,7 +286417,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1730,
+      "elo": 1750,
+      "reason": "Official results: answered right by 17.19% on the 2010 AMC 8. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-8-25": {
     "subject": "combinatorics",
@@ -285946,7 +286436,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Official results: answered right by 18.41% on the 2010 AMC 8. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-1": {
     "subject": "algebra",
@@ -285960,7 +286455,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 810,
+      "elo": 980,
+      "reason": "Official results: answered right by 91.61% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-2": {
     "subject": "geometry",
@@ -285974,7 +286474,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1120,
+      "elo": 1210,
+      "reason": "Official results: answered right by 80.41% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-3": {
     "subject": "algebra",
@@ -285988,7 +286493,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1210,
+      "elo": 790,
+      "reason": "Official results: answered right by 95.96% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-4": {
     "subject": "algebra",
@@ -286002,7 +286512,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1280,
+      "elo": 1230,
+      "reason": "Official results: answered right by 80.14% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-5": {
     "subject": "geometry",
@@ -286016,7 +286531,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1210,
+      "elo": 1340,
+      "reason": "Official results: answered right by 70.22% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-6": {
     "subject": "algebra",
@@ -286030,7 +286550,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1270,
+      "elo": 1460,
+      "reason": "Official results: answered right by 60.84% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-7": {
     "subject": "geometry",
@@ -286044,7 +286569,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1470,
+      "elo": 1660,
+      "reason": "Official results: answered right by 43.6% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-8": {
     "subject": "algebra",
@@ -286058,7 +286588,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1520,
+      "reason": "Official results: answered right by 53.55% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-9": {
     "subject": "number theory",
@@ -286072,7 +286607,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1530,
+      "elo": 1420,
+      "reason": "Official results: answered right by 60% on the 2010 AMC 10A and answered right by 76.97% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-10": {
     "subject": "algebra",
@@ -286086,7 +286626,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1730,
+      "elo": 1840,
+      "reason": "Official results: answered right by 25.82% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-11": {
     "subject": "algebra",
@@ -286100,7 +286645,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1530,
+      "elo": 1860,
+      "reason": "Official results: answered right by 21.03% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-12": {
     "subject": "geometry",
@@ -286114,7 +286664,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1670,
+      "elo": 1950,
+      "reason": "Official results: answered right by 15.34% on the 2010 AMC 10A and answered right by 24.84% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-13": {
     "subject": "algebra",
@@ -286128,7 +286683,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1540,
+      "reason": "Official results: answered right by 50.88% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-14": {
     "subject": "geometry",
@@ -286142,7 +286702,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1910,
+      "elo": 1910,
+      "reason": "Official results: answered right by 24.84% on the 2010 AMC 10A and answered right by 29.36% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-15": {
     "subject": "combinatorics",
@@ -286156,7 +286721,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1630,
+      "reason": "Official results: answered right by 43.27% on the 2010 AMC 10A and answered right by 52.01% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-16": {
     "subject": "geometry",
@@ -286170,7 +286740,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1850,
+      "elo": 1860,
+      "reason": "Official results: answered right by 25.11% on the 2010 AMC 10A and answered right by 24.65% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-17": {
     "subject": "geometry",
@@ -286184,7 +286759,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2040,
+      "elo": 1650,
+      "reason": "Official results: answered right by 39.29% on the 2010 AMC 10A and answered right by 55.2% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-18": {
     "subject": "combinatorics",
@@ -286198,7 +286778,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2150,
+      "elo": 2470,
+      "reason": "Official results: answered right by 5.58% on the 2010 AMC 10A and answered right by 6.36% on the 2010 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-19": {
     "subject": "geometry",
@@ -286212,7 +286797,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2210,
+      "elo": 2470,
+      "reason": "Official results: answered right by 5.24% on the 2010 AMC 10A and answered right by 6.4% on the 2010 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-20": {
     "subject": "geometry",
@@ -286226,7 +286816,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2320,
+      "elo": 1950,
+      "reason": "Official results: answered right by 18.15% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-21": {
     "subject": "algebra",
@@ -286240,7 +286835,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2320,
+      "elo": 2080,
+      "reason": "Official results: answered right by 10.38% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-22": {
     "subject": "geometry",
@@ -286254,7 +286854,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2410,
+      "elo": 2170,
+      "reason": "Official results: answered right by 10.08% on the 2010 AMC 10A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-23": {
     "subject": "combinatorics",
@@ -286268,7 +286873,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2490,
+      "elo": 2340,
+      "reason": "Official results: answered right by 6.17% on the 2010 AMC 10A and answered right by 7.31% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10a-25": {
     "subject": "number theory",
@@ -286282,7 +286892,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2690,
+      "elo": 2690,
+      "reason": "Official results: answered right by 7.55% on the 2010 AMC 10A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-1": {
     "subject": "algebra",
@@ -286296,7 +286911,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 810,
+      "elo": 880,
+      "reason": "Official results: answered right by 89.79% on the 2010 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-2": {
     "subject": "algebra",
@@ -286310,7 +286930,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1090,
+      "elo": 1080,
+      "reason": "Official results: answered right by 82.18% on the 2010 AMC 10B and answered right by 85.48% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-3": {
     "subject": "combinatorics",
@@ -286324,7 +286949,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 970,
+      "elo": 1290,
+      "reason": "Official results: answered right by 64.1% on the 2010 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-4": {
     "subject": "algebra",
@@ -286338,7 +286968,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1120,
+      "elo": 1210,
+      "reason": "Official results: answered right by 70.67% on the 2010 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-5": {
     "subject": "algebra",
@@ -286352,7 +286987,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1350,
+      "elo": 1460,
+      "reason": "Official results: answered right by 49.2% on the 2010 AMC 10B and answered right by 57.87% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-6": {
     "subject": "geometry",
@@ -286366,7 +287006,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1210,
+      "elo": 1280,
+      "reason": "Official results: answered right by 65.22% on the 2010 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-7": {
     "subject": "geometry",
@@ -286380,7 +287025,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1470,
+      "elo": 1260,
+      "reason": "Official results: answered right by 67.69% on the 2010 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-8": {
     "subject": "algebra",
@@ -286394,7 +287044,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1270,
+      "elo": 1570,
+      "reason": "Official results: answered right by 41.39% on the 2010 AMC 10B and answered right by 46.39% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-9": {
     "subject": "algebra",
@@ -286408,7 +287063,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1440,
+      "elo": 1380,
+      "reason": "Official results: answered right by 53.78% on the 2010 AMC 10B and answered right by 69.75% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-10": {
     "subject": "algebra",
@@ -286422,7 +287082,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1550,
+      "elo": 1340,
+      "reason": "Official results: answered right by 57.46% on the 2010 AMC 10B and answered right by 71.9% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-11": {
     "subject": "algebra",
@@ -286436,7 +287101,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1840,
+      "reason": "Official results: answered right by 19.8% on the 2010 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-12": {
     "subject": "combinatorics",
@@ -286450,7 +287120,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1670,
+      "elo": 1560,
+      "reason": "Official results: answered right by 38.94% on the 2010 AMC 10B and answered right by 53.34% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-13": {
     "subject": "algebra",
@@ -286464,7 +287139,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1910,
+      "elo": 1780,
+      "reason": "Official results: answered right by 20.14% on the 2010 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-14": {
     "subject": "algebra",
@@ -286478,7 +287158,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1640,
+      "elo": 1710,
+      "reason": "Official results: answered right by 28.56% on the 2010 AMC 10B and answered right by 37.82% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-15": {
     "subject": "number theory",
@@ -286492,7 +287177,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1670,
+      "elo": 1290,
+      "reason": "Official results: answered right by 64.62% on the 2010 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-16": {
     "subject": "geometry",
@@ -286506,7 +287196,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2040,
+      "elo": 2040,
+      "reason": "Official results: answered right by 12.39% on the 2010 AMC 10B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-17": {
     "subject": "algebra",
@@ -286520,7 +287215,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1650,
+      "reason": "Official results: answered right by 29.38% on the 2010 AMC 10B and answered right by 44.57% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-18": {
     "subject": "number theory",
@@ -286534,7 +287234,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 2350,
+      "reason": "Official results: answered right by 6.88% on the 2010 AMC 10B and answered right by 9.35% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-19": {
     "subject": "geometry",
@@ -286548,7 +287253,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2110,
+      "elo": 2020,
+      "reason": "Official results: answered right by 11.99% on the 2010 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-20": {
     "subject": "geometry",
@@ -286562,7 +287272,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2210,
+      "elo": 2110,
+      "reason": "Official results: answered right by 7.71% on the 2010 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-21": {
     "subject": "number theory",
@@ -286576,7 +287291,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1770,
+      "elo": 2120,
+      "reason": "Official results: answered right by 7.79% on the 2010 AMC 10B and answered right by 13.46% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-22": {
     "subject": "combinatorics",
@@ -286590,7 +287310,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2040,
+      "elo": 1940,
+      "reason": "Official results: answered right by 14.37% on the 2010 AMC 10B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-24": {
     "subject": "algebra",
@@ -286604,7 +287329,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2430,
+      "elo": 2320,
+      "reason": "Official results: answered right by 4.73% on the 2010 AMC 10B and answered right by 8.41% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-10b-25": {
     "subject": "algebra",
@@ -286618,7 +287348,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2570,
+      "elo": 2570,
+      "reason": "Official results: answered right by 5.56% on the 2010 AMC 10B and answered right by 5.1% on the 2010 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-1": {
     "subject": "algebra",
@@ -286632,7 +287367,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1020,
+      "elo": 1150,
+      "reason": "Official results: answered right by 90.54% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-2": {
     "subject": "algebra",
@@ -286646,7 +287386,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1220,
+      "elo": 1020,
+      "reason": "Official results: answered right by 94.35% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-3": {
     "subject": "geometry",
@@ -286660,7 +287405,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1700,
+      "reason": "Official results: answered right by 46.86% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-4": {
     "subject": "algebra",
@@ -286674,7 +287424,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1320,
+      "elo": 1450,
+      "reason": "Official results: answered right by 72.72% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-5": {
     "subject": "algebra",
@@ -286688,7 +287443,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1850,
+      "reason": "Official results: answered right by 32.83% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-10": {
     "subject": "algebra",
@@ -286702,7 +287462,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1660,
+      "elo": 1860,
+      "reason": "Official results: answered right by 30.48% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-11": {
     "subject": "algebra",
@@ -286716,7 +287481,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1760,
+      "elo": 1850,
+      "reason": "Official results: answered right by 29.91% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-13": {
     "subject": "geometry",
@@ -286730,7 +287500,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1840,
+      "elo": 2180,
+      "reason": "Official results: answered right by 11.77% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-15": {
     "subject": "combinatorics",
@@ -286744,7 +287519,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 2240,
+      "reason": "Official results: answered right by 9.81% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-18": {
     "subject": "combinatorics",
@@ -286758,7 +287538,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2130,
+      "elo": 2310,
+      "reason": "Official results: answered right by 8.05% on the 2010 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-20": {
     "subject": "algebra",
@@ -286772,7 +287557,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2190,
+      "reason": "Official results: answered right by 11.44% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-21": {
     "subject": "algebra",
@@ -286786,7 +287576,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2520,
+      "reason": "Official results: answered right by 2.77% on the 2010 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-22": {
     "subject": "algebra",
@@ -286800,7 +287595,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2520,
+      "reason": "Official results: answered right by 5.25% on the 2010 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12a-25": {
     "subject": "combinatorics",
@@ -286814,7 +287614,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2770,
+      "elo": 2340,
+      "reason": "Official results: answered right by 6.02% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12b-2": {
     "subject": "geometry",
@@ -286828,7 +287633,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1130,
+      "elo": 1020,
+      "reason": "Official results: answered right by 88.09% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12b-9": {
     "subject": "number theory",
@@ -286842,7 +287652,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1770,
+      "elo": 2090,
+      "reason": "Official results: answered right by 17.25% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12b-12": {
     "subject": "algebra",
@@ -286856,7 +287671,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1750,
+      "elo": 1680,
+      "reason": "Official results: answered right by 39.98% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12b-13": {
     "subject": "algebra",
@@ -286870,7 +287690,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1810,
+      "elo": 1950,
+      "reason": "Official results: answered right by 18.87% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12b-14": {
     "subject": "algebra",
@@ -286884,7 +287709,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1920,
+      "elo": 2230,
+      "reason": "Official results: answered right by 10.64% on the 2010 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12b-15": {
     "subject": "algebra",
@@ -286898,7 +287728,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2320,
+      "elo": 2360,
+      "reason": "Official results: answered right by 6.08% on the 2010 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12b-18": {
     "subject": "combinatorics",
@@ -286912,7 +287747,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2280,
+      "elo": 2090,
+      "reason": "Official results: answered right by 15.11% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12b-20": {
     "subject": "algebra",
@@ -286926,7 +287766,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2490,
+      "elo": 2540,
+      "reason": "Official results: answered right by 4.53% on the 2010 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12b-22": {
     "subject": "geometry",
@@ -286940,7 +287785,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2670,
+      "elo": 2670,
+      "reason": "Official results: answered right by 4.95% on the 2010 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12b-23": {
     "subject": "algebra",
@@ -286954,7 +287804,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2670,
+      "elo": 2670,
+      "reason": "Official results: answered right by 2.07% on the 2010 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12b-24": {
     "subject": "algebra",
@@ -286968,7 +287823,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2570,
+      "elo": 2350,
+      "reason": "Official results: answered right by 5.93% on the 2010 AMC 12B. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-amc-12b-25": {
     "subject": "number theory",
@@ -286982,7 +287842,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 2890,
+      "elo": 2890,
+      "reason": "Official results: answered right by 4.3% on the 2010 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2010-aime-i-1": {
     "subject": "number theory",
@@ -287416,7 +288281,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 620,
+      "elo": 600,
+      "reason": "Official results: answered right by 94.77% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-2": {
     "subject": "algebra",
@@ -287430,7 +288300,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 700,
+      "elo": 840,
+      "reason": "Official results: answered right by 87.53% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-3": {
     "subject": "algebra",
@@ -287444,7 +288319,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 810,
+      "elo": 900,
+      "reason": "Official results: answered right by 82.15% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-4": {
     "subject": "combinatorics",
@@ -287458,7 +288338,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 970,
+      "elo": 1060,
+      "reason": "Official results: answered right by 68.36% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-5": {
     "subject": "algebra",
@@ -287472,7 +288357,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1020,
+      "elo": 1170,
+      "reason": "Official results: answered right by 58.24% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-6": {
     "subject": "algebra",
@@ -287486,7 +288376,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1120,
+      "elo": 1090,
+      "reason": "Official results: answered right by 68.39% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-7": {
     "subject": "geometry",
@@ -287500,7 +288395,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1150,
+      "elo": 1320,
+      "reason": "Official results: answered right by 39.38% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-8": {
     "subject": "algebra",
@@ -287514,7 +288414,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1170,
+      "elo": 1450,
+      "reason": "Official results: answered right by 27.27% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-9": {
     "subject": "geometry",
@@ -287528,7 +288433,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1380,
+      "reason": "Official results: answered right by 37.85% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-10": {
     "subject": "combinatorics",
@@ -287542,7 +288452,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1230,
+      "elo": 1250,
+      "reason": "Official results: answered right by 47.95% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-11": {
     "subject": "algebra",
@@ -287556,7 +288471,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1540,
+      "elo": 1410,
+      "reason": "Official results: answered right by 33.25% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-12": {
     "subject": "combinatorics",
@@ -287570,7 +288490,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1370,
+      "elo": 1310,
+      "reason": "Official results: answered right by 43.15% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-13": {
     "subject": "combinatorics",
@@ -287584,7 +288509,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1180,
+      "elo": 1000,
+      "reason": "Official results: answered right by 74.85% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-14": {
     "subject": "algebra",
@@ -287598,7 +288528,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1540,
+      "elo": 1680,
+      "reason": "Official results: answered right by 12.91% on the 2009 AMC 8. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-15": {
     "subject": "algebra",
@@ -287612,7 +288547,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1470,
+      "elo": 1510,
+      "reason": "Official results: answered right by 32.43% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-16": {
     "subject": "combinatorics",
@@ -287626,7 +288566,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 2030,
+      "reason": "Official results: answered right by 14.6% on the 2009 AMC 8. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-17": {
     "subject": "number theory",
@@ -287640,7 +288585,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1650,
+      "elo": 1620,
+      "reason": "Official results: answered right by 23.76% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-18": {
     "subject": "combinatorics",
@@ -287654,7 +288604,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1380,
+      "reason": "Official results: answered right by 39.92% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-19": {
     "subject": "geometry",
@@ -287668,7 +288623,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1650,
+      "reason": "Official results: answered right by 22.99% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-21": {
     "subject": "algebra",
@@ -287682,7 +288642,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1590,
+      "elo": 1740,
+      "reason": "Official results: answered right by 14% on the 2009 AMC 8. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-22": {
     "subject": "combinatorics",
@@ -287696,7 +288661,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1650,
+      "elo": 1640,
+      "reason": "Official results: answered right by 22.53% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-23": {
     "subject": "algebra",
@@ -287710,7 +288680,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1850,
+      "elo": 1530,
+      "reason": "Official results: answered right by 27.59% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-24": {
     "subject": "number theory",
@@ -287724,7 +288699,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1880,
+      "elo": 2030,
+      "reason": "Official results: answered right by 15.42% on the 2009 AMC 8. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-8-25": {
     "subject": "geometry",
@@ -287738,7 +288718,12 @@
       "figure": "not done"
     },
     "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
-    "sources": []
+    "sources": [],
+    "ratingReview": {
+      "previous": 1870,
+      "elo": 1750,
+      "reason": "Official results: answered right by 20.23% on the 2009 AMC 8. The rating comes from that share; the problem was not solved again for it."
+    }
   },
   "2009-amc-10a-1": {
     "subject": "algebra",
