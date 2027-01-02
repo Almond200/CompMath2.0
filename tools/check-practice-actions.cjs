@@ -49,7 +49,10 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert.equal(await notes.getByRole('combobox',{name:'Recommendation type'}).count(),0);
  await missedLink.click();
  const marker = p.locator('.review-mistake'), steps = p.locator('.review-next');
- const defaultSteps = await steps.innerText();
+ // A problem with a follow-up adds advice for the chosen reasons in a block of its own; the rest of Next steps stays.
+ const fixedSteps = () => steps.evaluate(el => [...el.querySelectorAll('*')]
+  .filter(node => !node.children.length && !node.closest('[data-review-guidance]')).map(node => node.textContent).join('\n'));
+ const defaultSteps = await fixedSteps();
  await marker.locator('summary').click();
  assert(await marker.getByText(/Your selections only personalize recommendations for this Practice set and don’t affect Arena/).isVisible());
  const deselect = marker.getByRole('button',{name:'Deselect all',exact:true});
@@ -57,7 +60,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert(await marker.getByRole('button',{name:/Ran out of time/}).isVisible());
  await marker.locator('[data-mistake-reason="starting"]').click();
  await marker.locator('summary').filter({hasText:'2 selected'}).waitFor();
- assert.equal(await steps.innerText(),defaultSteps);
+ assert.equal(await fixedSteps(),defaultSteps);
  assert.equal(await marker.evaluate(el=>getComputedStyle(el).borderTopWidth),'0px');
  await p.getByRole('link',{name:'Back to Results overview'}).click();
  await missedLink.waitFor();
