@@ -33,7 +33,7 @@ The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WH
 **Four jobs, one after the other** (owner, 2027-01-02; they go on after every usage limit, and the work stops when they are done):
 1. The odd ratings: done.
 2. The 2026 papers that were not posted on 2026-12-25 (PUMaC, SMT, Calgary Junior, MATHCOUNTS National): looked for again on 2027-01-02, and none is posted. PUMaC and SMT show only results.
-3. Mark your mistake and key ideas for the AMC and AIME: 2,217 of 4,059 problems done (copies count once), newest years first. Each problem is solved again.
+3. Mark your mistake and key ideas for the AMC and AIME: 2,318 of 4,059 problems done (copies count once), newest years first. Each problem is solved again.
 4. Key ideas written as questions: done, all 2,064 reworded so that they say the idea.
 
 ### The ratings
