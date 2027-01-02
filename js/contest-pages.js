@@ -337,7 +337,7 @@ window.AppContestPages = function (app) {
   const statementFile = p => { const a = archiveStatement(p); return a ? `${a.dir}/${p.year}` : p.year; };
   // Bumped by tools/fetch-live-statements.py whenever the statement files change, so a browser that
   // cached an older file loads the new one.
-  const STATEMENTS_V = 160;
+  const STATEMENTS_V = 161;
   const statementLoads = {};
   function loadStatements(file) {
     if (!statementLoads[file]) {
@@ -929,7 +929,7 @@ window.AppContestPages = function (app) {
     const label = p.solAops ? "Open the solutions on AoPS" :
       p.solKind === "answer-key" ? "Open the official answer key" : "Open the official solution";
     const noteId = gradingNote ? `grading-note-${p.slug}` : "";
-    const note = gradingNote ? `<strong>Grading note.</strong> ${escapeAttr(gradingNote)}` :
+    const note = gradingNote ? `<strong>Grading note.</strong> ${window.PlainMath.html(gradingNote)}` :
       p.solAops ? "The Art of Problem Solving wiki's page for this problem, with solutions by its community." :
       /^ARML/.test(p.fam) ? `The contest's official booklet, open at the Individual round's solutions${p.num ? `; this is problem I-${p.num}` : ""}.` :
       officialSolutionNote(p);
@@ -1060,7 +1060,7 @@ window.AppContestPages = function (app) {
     // The grading note stands beside the official solution here as in the review (owner, 2026-12-22):
     // the reader who opens a solution with another answer learns why the app's differs. It comes with the solution file (tools/build-problem-catalog.cjs).
     const note = p.gradingNote;
-    const inner = (note && !p.solUrl ? `<p class="prob-note"><strong>Grading note.</strong> ${escapeAttr(note)}</p>` : "")
+    const inner = (note && !p.solUrl ? `<p class="prob-note"><strong>Grading note.</strong> ${window.PlainMath.html(note)}</p>` : "")
       + chainInnerHtml(p, "", {gradingNote:note});
     // A small "+ Show" / "- Hide" beside the heading opens and closes the strategy, like the
     // new-list + (owner, 2026-10-31). Click to show starts it closed; Shown starts it open.

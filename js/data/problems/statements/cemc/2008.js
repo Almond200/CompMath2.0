@@ -98,7 +98,7 @@ An equal number of apples and pears are rotten.
 
 $\frac23$ of all of the apples are rotten.
 
-$\frac34$ of all of the the pears are rotten.
+$\frac34$ of all of the pears are rotten.
 
 What fraction of the total number of pieces of fruit in the box is rotten?
 

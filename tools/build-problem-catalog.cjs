@@ -178,6 +178,23 @@ for (const [decade, solutions] of [...prose].sort(([a], [b]) => a - b)) {
 html = html.replace(/(<!-- start generated solution assets -->\n)[\s\S]*?(    <!-- end generated solution assets -->)/,
   (_, start, end) => start + solutionScripts.join('\n') + '\n' + end);
 assert(html.includes(solutionScripts[0]), 'Missing solution asset markers in index.html');
+// The key ideas and Mark your mistake questions, one file a year, so that a page loads only those it shows.
+require('../js/data/problems/review-guidance.js');
+const reviewYears = new Map();
+for (const [slug, guide] of Object.entries(window.MATH_REVIEW_GUIDANCE)) {
+  assert(!aliases[slug], `A follow-up belongs to the canonical problem: ${slug}`);
+  const year = slug.slice(0, 4);
+  if (!reviewYears.has(year)) reviewYears.set(year, {});
+  reviewYears.get(year)[slug] = guide;
+}
+const reviewScripts = [...reviewYears].sort(([a], [b]) => a - b).map(([year, guides]) => {
+  const file = `reviews/${year}.js`;
+  files[file] = generated + `Object.assign(window.MATH_REVIEW_GUIDANCE ||= {}, ${objectLines(guides)});\n`;
+  return `    <script data-group="reviews" data-year="${year}" src="js/data/problems/${file}?v=${hash(files[file])}"></script>`;
+});
+html = html.replace(/(<!-- start generated review assets -->\n)[\s\S]*?(    <!-- end generated review assets -->)/,
+  (_, start, end) => start + reviewScripts.join('\n') + '\n' + end);
+assert(html.includes(reviewScripts[0]), 'Missing review asset markers in index.html');
 const check = process.argv.includes('--check');
 for (const [file, data] of Object.entries(files)) {
   const dest = path.join(root, 'js/data/problems', file);

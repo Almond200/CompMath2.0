@@ -44,6 +44,13 @@
     if (data && data.version !== VERSION) throw new Error("Unsupported activity version");
     return data;
   }
+  // The follow-ups load by year (js/asset-loader.js). Ask for those of some problems before reading them:
+  // `guidanceRequirements` waits a moment at most, `loadGuidance` until they are there or can't be loaded.
+  const canonicalItems = items => items.map(item => root.ProblemCatalog?.canonicalId(root.MATH_PROBLEM_CATALOG, item) || item);
+  const guidanceMissing = item => !!root.AppAssets?.missingReviews(canonicalItems([item])).length;
+  const loadGuidance = items => root.AppAssets ? root.AppAssets.loadReviews(canonicalItems(items)) : Promise.resolve();
+  const guidanceRequirements = items => root.AppAssets ? root.AppAssets.reviewRequirements(canonicalItems(items)) : [];
+  const markGuidance = marks => Promise.all(guidanceRequirements(marks.filter(event => event.diagnosis || event.followUps).map(event => event.item)));
   // Keep answers under their original reason so changing a mark withdraws its evidence.
   function guidanceFor(item) {
     const canonical = root.ProblemCatalog?.canonicalId(root.MATH_PROBLEM_CATALOG, item) || item;
@@ -55,6 +62,11 @@
   }
   function reviewMark(item, reasons, answers, retry = false, diagnosis) {
     const mistakes = mistakeReasons(reasons, retry);
+    // Without the problem's follow-up file, its saved answers are kept as they are.
+    if (guidanceMissing(item)) {
+      const kept = Object.fromEntries(Object.entries(answers || {}).filter(([reason]) => mistakes.includes(reason)));
+      return { mistakes, ...(mistakes.length && diagnosis && {diagnosis}), ...(Object.keys(kept).length ? {followUps:kept} : {}) };
+    }
     const steps = guidanceFor(item)?.steps || [];
     const followUps = {};
     for (const reason of mistakes) {
@@ -74,8 +86,9 @@
   async function reviewMarksFor(source, setId, storage = root.localStorage) {
     const events = root.StudyStorage?.enabled ? await root.StudyStorage.readActivity("mistake") : entries(readStored(storage));
     const prefix = mistakePrefix(source, setId);
-    return new Map(events.filter(event => event.type === "mistake" && event.id.startsWith(prefix))
-      .map(event => [event.item, reviewMark(event.item, event.outcome, event.followUps, false, event.diagnosis)]).filter(([, mark]) => mark.mistakes.length));
+    const own = events.filter(event => event.type === "mistake" && event.id.startsWith(prefix));
+    await markGuidance(own);
+    return new Map(own.map(event => [event.item, reviewMark(event.item, event.outcome, event.followUps, false, event.diagnosis)]).filter(([, mark]) => mark.mistakes.length));
   }
   async function mistakesFor(source, setId, storage) {
     const marks = await reviewMarksFor(source, setId, storage);
@@ -130,6 +143,7 @@
     } else try { events = entries(readStored(storage)); } catch (error) {}
     const mistakes = new Map([...events, ...marks].filter(event => event.type === "mistake" && (event.source === "arena" || event.source === "practice"))
       .map(event => [event.id, event]));
+    await markGuidance([...mistakes.values()]);
     events = events.filter(event => event.type !== "mistake");
     try { if (practice) sets = practice.read(storage); } catch (error) {}
     for (const set of sets) {
@@ -163,7 +177,7 @@
     return events.map(event => event.kind === "problem" ? { ...event, canonicalId: canonical(event.item) } : event)
       .sort((a, b) => (a.at ?? 0) - (b.at ?? 0));
   }
-  const api = { KEY, guidanceFor, diagnosticChoice, merge, record, sawProblem, history, practiceReviewHistory, mistakeReasons, mistakeBoost, canMarkMistake, saveMistakes, reviewMarksFor, mistakesFor, keepsNewerMistake };
+  const api = { KEY, guidanceFor, guidanceMissing, loadGuidance, guidanceRequirements, diagnosticChoice, merge, record, sawProblem, history, practiceReviewHistory, mistakeReasons, mistakeBoost, canMarkMistake, saveMistakes, reviewMarksFor, mistakesFor, keepsNewerMistake };
   if (typeof module !== "undefined") module.exports = api;
   else root.LearningActivity = api;
 })(typeof window === "undefined" ? globalThis : window);

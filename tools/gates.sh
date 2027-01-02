@@ -16,6 +16,7 @@ node tests/problem-catalog.cjs
 node tools/check-twins.cjs --check || exit 1   # one question in two papers is linked, with one topic, card list and rating
 node tests/learning-activity.cjs
 node tests/arena.cjs
+node tests/plain-math.cjs                  # typed formulas in key ideas, follow-ups and grading notes
 python3 tools/build-topic-tree.py --check || exit 1   # js/data/topic-tree.js matches TOPIC-TREE.md
 python3 tools/hmmt-results.py --check || exit 1   # HMMT ratings match the official solve counts
 python3 tools/pumac-results.py --check || exit 1  # and PUMaC, 2015 to 2025

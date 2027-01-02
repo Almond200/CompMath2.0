@@ -36,6 +36,7 @@ node tests/search-index.cjs         # the card search's semantic index covers ev
 node tests/problem-difficulty.cjs
 node tests/mock-contests.cjs
 node tests/card-text.cjs             # raw LaTeX comparisons and linked prose survive HTML insertion
+node tests/plain-math.cjs            # typed formulas in key ideas, follow-ups and grading notes (also in gates.sh)
 node tools/practice-gaps.js --check     # every card has two practice problems
 $JSC tools/validate-problem-db.js
 ```

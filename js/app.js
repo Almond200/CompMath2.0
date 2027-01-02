@@ -4735,8 +4735,9 @@
       trend.innerHTML = window.ArenaView.ratingPreview(stats) || '<p class="hp-empty">Your rating trend starts after your first rated set.</p>';
     }).catch(() => { trend.innerHTML = '<p class="hp-empty">Rating trend couldn’t load.</p>'; });
     try {
-      const [history] = await Promise.all([activity.history({arenaState, kind:"problem", practiceMistakes: state.mockStudy === "on" || state.setStudy === "on"}), loadProblems(),
-        loadAssets("practice").catch(() => {})]);   // the mistake notes refine what is recommended
+      // Practice results are graded, and marked mistakes read, with these files.
+      await Promise.all([loadProblems(), loadAssets("practice").catch(() => {})]);
+      const history = await activity.history({arenaState, kind:"problem", practiceMistakes: state.mockStudy === "on" || state.setStudy === "on"});
       if (!board.isConnected) return;
       const rated = history.filter(studyEventIncluded);
       const rows = arena.studyRecommendations(rated, slug => PROBLEM_BY_SLUG[slug], Date.now(), row => studyItem(row)).slice(0, 2);
@@ -4970,6 +4971,7 @@
       reviewExplanation: practiceExplanationHtml,
       mistakeReviewHtml: (outcome, retry) => mistakeReviewHtml(activity.canMarkMistake(outcome, retry), {solvedOnRetry:outcome === "correct" && retry}),
       nextStepsHtml, wireMistakeReview, studyTypeFilterHtml, studyItem, studyTasksHtml,
+      reviewReady: slug => Promise.all(activity.guidanceRequirements([slug])),
       studyCardPractice: (id, elo) => cardPracticeLink(id, "Practice this card", undefined, elo),
       loadExplanation: p => Promise.all(solutionRequirements([p.year])),
       showPrompt: (p, hideCredit) => showStatement(p, ".arena-st", true, hideCredit),
@@ -5548,6 +5550,8 @@
         try { set = practiceSessions.read(localStorage).find(entry => entry.id === id); } catch (error) {}
       }
       if (set) requirements.push(...solutionRequirements(set.slugs.map(slug => +slug.slice(0, 4))));
+      // Aliases, and so the year of a copy's follow-up, are in the problem catalog: the page asks once that is there.
+      if (set && problemsReady) requirements.push(...activity.guidanceRequirements(set.slugs));
     }
     if (route.type === "space" && ["practice", "arena"].includes(route.name) || route.type === "problems" || route.type === "special" && route.name === "statistics") requireGroup("practice");
     if (route.name === "arena") requireGroup("arena");

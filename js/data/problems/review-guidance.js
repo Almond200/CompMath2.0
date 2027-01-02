@@ -13130,10 +13130,10 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-fall-amc-12a-25": {
-    practiceCard: "uniform-overcount",
-    insight: "A common translation preserves distinct entries and cycles their sum through all residues.",
-    check: "Check the shift argument on an odd composite modulus as well as a prime.",
-    diagnostic: {
+    "practiceCard": "uniform-overcount",
+    "insight": "A common translation preserves distinct entries and cycles their sum through all residues.",
+    "check": "Check the shift argument on an odd composite modulus as well as a prime.",
+    "diagnostic": {
       "question": "What made the residue count difficult?",
       "choices": {
         "concept": {
@@ -13173,13 +13173,13 @@ window.MATH_REVIEW_GUIDANCE = {
           "label": "None of these describes my difficulty."
         }
       }
-    },
+    }
   },
   "2018-amc-10b-20": {
-    practiceCard: "linear-recurrence",
-    insight: "The terms grow, but their six-step increments repeat.",
-    check: "Test the jump on two indices six apart before applying it to 2018.",
-    diagnostic: {
+    "practiceCard": "linear-recurrence",
+    "insight": "The terms grow, but their six-step increments repeat.",
+    "check": "Test the jump on two indices six apart before applying it to 2018.",
+    "diagnostic": {
       "question": "Which step in the recurrence needs another look?",
       "choices": {
         "concept": {
@@ -13219,13 +13219,13 @@ window.MATH_REVIEW_GUIDANCE = {
           "label": "None of these describes my difficulty."
         }
       }
-    },
+    }
   },
   "1999-aime-7": {
-    practiceCard: "complementary-counting",
-    insight: "Count the multiples of one label, then decide whether that count brings the switch back to A.",
-    check: "Separate products with zero factors of two from products with exactly one.",
-    diagnostic: {
+    "practiceCard": "complementary-counting",
+    "insight": "Count the multiples of one label, then decide whether that count brings the switch back to A.",
+    "check": "Separate products with zero factors of two from products with exactly one.",
+    "diagnostic": {
       "question": "Where did the switch count become difficult?",
       "choices": {
         "concept": {
@@ -13265,83 +13265,83 @@ window.MATH_REVIEW_GUIDANCE = {
           "label": "None of these describes my difficulty."
         }
       }
-    },
+    }
   },
   "2019-amc-8-1": {
-    insight: "Buy as many whole sandwiches as the budget allows, then use the leftover money for drinks.",
-    practiceCard: "floor-basics",
-    steps: [
+    "insight": "Buy as many whole sandwiches as the budget allows, then use the leftover money for drinks.",
+    "practiceCard": "floor-basics",
+    "steps": [
       {
-        card: "floor-basics",
-        step: "Finding the greatest whole number of sandwiches",
-        attempt: "I divided the budget by the sandwich price and got a decimal.",
-        tip: "Round the affordable sandwich count down before spending the balance on drinks."
+        "card": "floor-basics",
+        "step": "Finding the greatest whole number of sandwiches",
+        "attempt": "I divided the budget by the sandwich price and got a decimal.",
+        "tip": "Round the affordable sandwich count down before spending the balance on drinks."
       },
       {
-        card: "organized-listing",
-        step: "Tracking the money left for drinks",
-        attempt: "I tried combinations of sandwiches and drinks.",
-        tip: "Start with the most sandwiches possible and track the remaining dollars in a second column."
+        "card": "organized-listing",
+        "step": "Tracking the money left for drinks",
+        "attempt": "I tried combinations of sandwiches and drinks.",
+        "tip": "Start with the most sandwiches possible and track the remaining dollars in a second column."
       }
     ],
-    check: "Count both kinds of items, then check that one more sandwich would exceed the budget."
+    "check": "Count both kinds of items, then check that one more sandwich would exceed the budget."
   },
   "2019-amc-8-20": {
-    insight: "The expression inside the outer square can have either sign, and each resulting positive square has two roots.",
-    practiceCard: "absolute-value-rules",
-    steps: [
+    "insight": "The expression inside the outer square can have either sign, and each resulting positive square has two roots.",
+    "practiceCard": "absolute-value-rules",
+    "steps": [
       {
-        card: "absolute-value-rules",
-        step: "Taking both square-root branches",
-        attempt: "I took the positive square root of the outside square.",
-        tip: "Write both possible values of the inner expression before solving either equation."
+        "card": "absolute-value-rules",
+        "step": "Taking both square-root branches",
+        "attempt": "I took the positive square root of the outside square.",
+        "tip": "Write both possible values of the inner expression before solving either equation."
       },
       {
-        card: "organized-listing",
-        step: "Counting distinct roots",
-        attempt: "I expanded the equation or tested possible roots.",
-        tip: "Keep a separate list of roots for each inner value, then count the distinct entries."
+        "card": "organized-listing",
+        "step": "Counting distinct roots",
+        "attempt": "I expanded the equation or tested possible roots.",
+        "tip": "Keep a separate list of roots for each inner value, then count the distinct entries."
       }
     ],
-    check: "List the distinct roots from both branches and substitute them into the original equation."
+    "check": "List the distinct roots from both branches and substitute them into the original equation."
   },
   "2017-amc-10a-16": {
-    insight: "At any return time, the horses at the start are exactly those whose lap times divide that time.",
-    practiceCard: "lcm-common-multiples",
-    steps: [
+    "insight": "At any return time, the horses at the start are exactly those whose lap times divide that time.",
+    "practiceCard": "lcm-common-multiples",
+    "steps": [
       {
-        card: "lcm-common-multiples",
-        step: "Connecting lap times to common multiples",
-        attempt: "I tried finding when all ten horses return.",
-        tip: "Fix a time first and identify exactly which lap times divide it."
+        "card": "lcm-common-multiples",
+        "step": "Connecting lap times to common multiples",
+        "attempt": "I tried finding when all ten horses return.",
+        "tip": "Fix a time first and identify exactly which lap times divide it."
       },
       {
-        card: "organized-listing",
-        step: "Proving the return time is earliest",
-        attempt: "I tested return times but lost track of the horses.",
-        tip: "List eligible divisors for each smaller time to justify the minimum."
+        "card": "organized-listing",
+        "step": "Proving the return time is earliest",
+        "attempt": "I tested return times but lost track of the horses.",
+        "tip": "List eligible divisors for each smaller time to justify the minimum."
       }
     ],
-    check: "Check the smaller times for minimality, then report the digit sum of the first qualifying time."
+    "check": "Check the smaller times for minimality, then report the digit sum of the first qualifying time."
   },
   "2017-amc-10a-19": {
-    insight: "Seat Alice first, since her allowed neighbors determine whether the end seats and interior seats need different counts.",
-    practiceCard: "casework-method",
-    steps: [
+    "insight": "Seat Alice first, since her allowed neighbors determine whether the end seats and interior seats need different counts.",
+    "practiceCard": "casework-method",
+    "steps": [
       {
-        card: "casework-method",
-        step: "Splitting by Alice’s position",
-        attempt: "I tried placing people from left to right.",
-        tip: "Place Alice first and separate end seats from interior seats."
+        "card": "casework-method",
+        "step": "Splitting by Alice’s position",
+        "attempt": "I tried placing people from left to right.",
+        "tip": "Place Alice first and separate end seats from interior seats."
       },
       {
-        card: "permutations-combinations",
-        step: "Counting arrangements inside a case",
-        attempt: "I chose Alice’s neighbors but got stuck filling the seats.",
-        tip: "Fix the neighbors, then count the orders of the distinct people still free."
+        "card": "permutations-combinations",
+        "step": "Counting arrangements inside a case",
+        "attempt": "I chose Alice’s neighbors but got stuck filling the seats.",
+        "tip": "Fix the neighbors, then count the orders of the distinct people still free."
       }
     ],
-    check: "Check each case against all three forbidden adjacencies and count swaps of distinct people."
+    "check": "Check each case against all three forbidden adjacencies and count swaps of distinct people."
   },
   "2018-pumac-division-b-geometry-2": {
     "practiceCard": "pythagorean-theorem",
@@ -13375,23 +13375,23 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2018-amc-10b-16": {
-    insight: "A cube differs from its base by the product of three consecutive integers, so replacing every cube by its base preserves the sum modulo six.",
-    practiceCard: "consecutive-product-factorial",
-    steps: [
+    "insight": "A cube differs from its base by the product of three consecutive integers, so replacing every cube by its base preserves the sum modulo six.",
+    "practiceCard": "consecutive-product-factorial",
+    "steps": [
       {
-        card: "consecutive-product-factorial",
-        step: "Proving divisibility by six",
-        attempt: "I tried to recover the individual sequence terms.",
-        tip: "Factor each cube minus its base and locate factors of two and three."
+        "card": "consecutive-product-factorial",
+        "step": "Proving divisibility by six",
+        "attempt": "I tried to recover the individual sequence terms.",
+        "tip": "Factor each cube minus its base and locate factors of two and three."
       },
       {
-        card: "cycle-hunting",
-        step: "Finding the final power modulo six",
-        attempt: "I reduced the cubes but tried to calculate the large power.",
-        tip: "Write the first few residues of powers of two and match the exponent’s parity."
+        "card": "cycle-hunting",
+        "step": "Finding the final power modulo six",
+        "attempt": "I reduced the cubes but tried to calculate the large power.",
+        "tip": "Write the first few residues of powers of two and match the exponent’s parity."
       }
     ],
-    check: "Write out the first two powers of 2 modulo 6 and check which residue belongs to an even exponent."
+    "check": "Write out the first two powers of 2 modulo 6 and check which residue belongs to an even exponent."
   },
   "2018-pumac-division-a-number-theory-1": {
     "practiceCard": "modular-basics",
@@ -13425,7 +13425,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2018-amc-10b-17": {
-    diagnostic: {
+    "diagnostic": {
       "question": "Which part of the octagon argument would you like to work on?",
       "choices": {
         "concept": {
@@ -13466,83 +13466,89 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     },
-    insight: "The equal octagon sides and equal bottom setbacks force all four corner right triangles to have matching legs.",
-    practiceCard: "pythagorean-theorem",
-    steps: [
+    "insight": "The equal octagon sides and equal bottom setbacks force all four corner right triangles to have matching legs.",
+    "practiceCard": "pythagorean-theorem",
+    "steps": [
       {
-        card: "pythagorean-theorem",
-        step: "Setting up the corner right triangle",
-        attempt: "I tried using the whole rectangle’s diagonal.",
-        tip: "Draw a single corner triangle and express its two legs using the octagon side."
+        "card": "pythagorean-theorem",
+        "step": "Setting up the corner right triangle",
+        "attempt": "I tried using the whole rectangle’s diagonal.",
+        "tip": "Draw a single corner triangle and express its two legs using the octagon side."
       },
       {
-        card: "triangle-congruence",
-        step: "Proving the corner lengths match",
-        attempt: "I assumed the four corners matched from the picture.",
-        tip: "Start with the given equal setbacks and compare the bottom triangles by hypotenuse and leg."
+        "card": "triangle-congruence",
+        "step": "Proving the corner lengths match",
+        "attempt": "I assumed the four corners matched from the picture.",
+        "tip": "Start with the given equal setbacks and compare the bottom triangles by hypotenuse and leg."
       },
       {
-        card: "quadratic-formula",
-        step: "Solving the side-length equation",
-        attempt: "I found a quadratic but could not extract the side length.",
-        tip: "Solve the side-length quadratic and use the rectangle to reject the negative root."
+        "card": "quadratic-formula",
+        "step": "Solving the side-length equation",
+        "attempt": "I found a quadratic but could not extract the side length.",
+        "tip": "Solve the side-length quadratic and use the rectangle to reject the negative root."
       }
     ],
-    check: "Check that the positive root fits inside the rectangle and that the sum of the requested coefficients includes the negative constant.",
-    practiceChoices: [
-      ["pythagorean-theorem", "Setting up a right triangle"],
-      ["triangle-congruence", "Proving that the corner lengths match"]
+    "check": "Check that the positive root fits inside the rectangle and that the sum of the requested coefficients includes the negative constant.",
+    "practiceChoices": [
+      [
+        "pythagorean-theorem",
+        "Setting up a right triangle"
+      ],
+      [
+        "triangle-congruence",
+        "Proving that the corner lengths match"
+      ]
     ]
   },
   "2007-aime-i-9": {
-    insight: "The two tangency points divide the hypotenuse into two exterior-angle tangent lengths and a middle segment equal to one circle diameter.",
-    practiceCard: "tangent-facts",
-    steps: [
+    "insight": "The two tangency points divide the hypotenuse into two exterior-angle tangent lengths and a middle segment equal to one circle diameter.",
+    "practiceCard": "tangent-facts",
+    "steps": [
       {
-        card: "tangent-facts",
-        step: "Locating the tangency points",
-        attempt: "I drew the circles but did not know which lengths to mark.",
-        tip: "Drop the perpendicular radii to the hypotenuse and split it at their feet."
+        "card": "tangent-facts",
+        "step": "Locating the tangency points",
+        "attempt": "I drew the circles but did not know which lengths to mark.",
+        "tip": "Drop the perpendicular radii to the hypotenuse and split it at their feet."
       },
       {
-        card: "half-angle",
-        step: "Expressing the end lengths using the radius",
-        attempt: "I found the hypotenuse but could not express the two end segments.",
-        tip: "Draw the exterior angle bisector to a circle center and write a half-angle tangent ratio."
+        "card": "half-angle",
+        "step": "Expressing the end lengths using the radius",
+        "attempt": "I found the hypotenuse but could not express the two end segments.",
+        "tip": "Draw the exterior angle bisector to a circle center and write a half-angle tangent ratio."
       },
       {
-        card: "tangent-circles",
-        step: "Finding the middle segment between the two feet",
-        attempt: "I worked with each circle separately.",
-        tip: "Join the centers and project that segment onto the common tangent."
+        "card": "tangent-circles",
+        "step": "Finding the middle segment between the two feet",
+        "attempt": "I worked with each circle separately.",
+        "tip": "Join the centers and project that segment onto the common tangent."
       }
     ],
-    check: "Check that the three lengths add to the hypotenuse and that the final answer uses the reduced radius fraction."
+    "check": "Check that the three lengths add to the hypotenuse and that the final answer uses the reduced radius fraction."
   },
   "2007-aime-i-14": {
-    insight: "Writing the same symmetric expression for neighboring pairs reveals a constant and turns the product recurrence into a linear one.",
-    practiceCard: "invariants-coloring",
-    steps: [
+    "insight": "Writing the same symmetric expression for neighboring pairs reveals a constant and turns the product recurrence into a linear one.",
+    "practiceCard": "invariants-coloring",
+    "steps": [
       {
-        card: "invariants-coloring",
-        step: "Finding an expression preserved between pairs",
-        attempt: "I generated more terms and the numbers grew too large.",
-        tip: "Use the product relation to rewrite the same symmetric quotient for two adjacent pairs."
+        "card": "invariants-coloring",
+        "step": "Finding an expression preserved between pairs",
+        "attempt": "I generated more terms and the numbers grew too large.",
+        "tip": "Use the product relation to rewrite the same symmetric quotient for two adjacent pairs."
       },
       {
-        card: "linear-recurrence",
-        step: "Converting the invariant into a growth argument",
-        attempt: "I found a constant ratio expression but did not know how to use it.",
-        tip: "Rearrange the invariant into a linear recurrence and compare successive positive terms."
+        "card": "linear-recurrence",
+        "step": "Converting the invariant into a growth argument",
+        "attempt": "I found a constant ratio expression but did not know how to use it.",
+        "tip": "Rearrange the invariant into a linear recurrence and compare successive positive terms."
       },
       {
-        card: "floor-basics",
-        step: "Bounding the final quotient",
-        attempt: "I approximated the quotient and rounded it.",
-        tip: "Write the quotient as an integer minus a positive fraction and bound that fraction strictly below one."
+        "card": "floor-basics",
+        "step": "Bounding the final quotient",
+        "attempt": "I approximated the quotient and rounded it.",
+        "tip": "Write the quotient as an integer minus a positive fraction and bound that fraction strictly below one."
       }
     ],
-    check: "Bound the correction to the integer strictly between zero and one before taking the floor."
+    "check": "Bound the correction to the integer strictly between zero and one before taking the floor."
   },
   "2015-utah-state-math-contest-junior-16": {
     "practiceCard": "sign-chart",
@@ -26272,7 +26278,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How long is the common chord if the second radius is 17? [power-of-a-point]"
+          "task": "How long is the common chord if the second radius is 17?",
+          "card": "power-of-a-point"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -37912,7 +37919,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-ahsme-10": {
     "insight": "The side of the large square is a length plus a width, which is half a rectangle's perimeter.",
-    "check": "With rectangles 5 by 2, the small square is 3 by 3 and 4 * 10 + 9 = 49.",
+    "check": "With rectangles 5 by 2, the small square is 3 by 3 and 4 · 10 + 9 = 49.",
     "diagnostic": {
       "question": "Which step in finding the area of the large square needs practice?",
       "choices": {
@@ -37963,7 +37970,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1998-ahsme-15": {
     "practiceCard": "regular-hexagon-area",
     "insight": "A regular hexagon is six equilateral triangles, and areas of similar figures go with the square of the side.",
-    "check": "(sqrt(3)/4) * 6 = (3 sqrt(3))/2, which is the area of a regular hexagon of side 1.",
+    "check": "(sqrt(3)/4) · 6 = (3 sqrt(3))/2, which is the area of a regular hexagon of side 1.",
     "diagnostic": {
       "question": "Which step in comparing the two sides needs practice?",
       "choices": {
@@ -38245,9 +38252,9 @@ window.MATH_REVIEW_GUIDANCE = {
   "1997-ahsme-26": {
     "practiceCard": "inscribed-angle-theorem",
     "insight": "An angle that is half of a central angle puts C on the circle around P.",
-    "check": "The diameter through D is cut into pieces 1 and 5, and 1 * 5 = 5.",
+    "check": "The diameter through D is cut into pieces 1 and 5, and 1 · 5 = 5.",
     "diagnostic": {
-      "question": "Which step in finding the product AD * CD needs practice?",
+      "question": "Which step in finding the product AD · CD needs practice?",
       "choices": {
         "recognition": {
           "label": "Seeing the circle",
@@ -38378,7 +38385,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1996-ahsme-8": {
     "practiceCard": "exponent-laws",
     "insight": "Dividing the equations removes the unknown factor k and leaves one power of 2.",
-    "check": "With 2^r = 5, k = 3/5 and k * 4^r = (3/5) * 25 = 15.",
+    "check": "With 2^r = 5, k = 3/5 and k · 4^r = (3/5) · 25 = 15.",
     "diagnostic": {
       "question": "Which step in solving for r needs practice?",
       "choices": {
@@ -38409,7 +38416,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1996-ahsme-11": {
     "practiceCard": "pythagorean-theorem",
     "insight": "Every segment reaches the same distances from the center, so together they fill a ring.",
-    "check": "The ring's area is pi times the square of half the segment, 1 * 1, whatever the radius of the circle is.",
+    "check": "The ring's area is pi times the square of half the segment, 1 · 1, whatever the radius of the circle is.",
     "diagnostic": {
       "question": "Which step in finding the area of the region needs practice?",
       "choices": {
@@ -38619,7 +38626,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1995-ahsme-3": {
     "insight": "Prices just below a round number are easier to add as the round number less a few cents.",
-    "check": "29.98 * 3 = 89.94, and 89.94 + 9.98 = 99.92.",
+    "check": "29.98 · 3 = 89.94, and 89.94 + 9.98 = 99.92.",
     "diagnostic": {
       "question": "Which step in comparing the two prices needs practice?",
       "choices": {
@@ -38819,7 +38826,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1994-ahsme-2": {
     "practiceCard": "setting-up-proportions",
     "insight": "Both rows are cut by the same line, so the areas in both rows have the same ratio.",
-    "check": "The products along the diagonals agree: 6 * 35 = 210 = 14 * 15.",
+    "check": "The products along the diagonals agree: 6 · 35 = 210 = 14 · 15.",
     "diagnostic": {
       "question": "Which step in finding the missing area needs practice?",
       "choices": {
@@ -39221,7 +39228,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1993-ahsme-21": {
     "practiceCard": "arithmetic-series",
     "insight": "Each sum gives one term of the sequence directly, the middle one.",
-    "check": "a_1 = 7 - 8 * 2/3 = 5/3, and a_18 = 5/3 + 17 * 2/3 = 13.",
+    "check": "a_1 = 7 - 8 · 2/3 = 5/3, and a_18 = 5/3 + 17 · 2/3 = 13.",
     "diagnostic": {
       "question": "Which step in finding k needs practice?",
       "choices": {
@@ -39433,7 +39440,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2026-hmmt-february-algebra-and-number-theory-9": {
     "practiceCard": "double-counting",
     "insight": "Collecting equal exponents turns the sum into a count, and pairing j with 101 - j settles the count.",
-    "check": "For the smaller prime 3 in place of 101, the same formula gives 1 * (1 - 1/7) = 6/7.",
+    "check": "For the smaller prime 3 in place of 101, the same formula gives 1 · (1 - 1/7) = 6/7.",
     "diagnostic": {
       "question": "Which step in evaluating the sum needs practice?",
       "choices": {
@@ -39465,7 +39472,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2026-hmmt-february-algebra-and-number-theory-10": {
     "practiceCard": "prime-divides-binomial",
     "insight": "Modulo p the central binomial coefficients become the coefficients of a finite binomial expansion.",
-    "check": "-7 * 289 = -2023, and 4 - (-2023) = 2027.",
+    "check": "-7 · 289 = -2023, and 4 - (-2023) = 2027.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
       "choices": {
@@ -39501,7 +39508,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2026-hmmt-february-combinatorics-7": {
     "practiceCard": "casework-method",
     "insight": "A plane cuts the two bases in parallel lines, so the two runs of vertices must be nearly centered on each other.",
-    "check": "Equal parity: 5 * 5 + 4 * 4 = 41 pairs. Different parity: 2 * 5 * 4 = 40 pairs.",
+    "check": "Equal parity: 5 · 5 + 4 · 4 = 41 pairs. Different parity: 2 · 5 · 4 = 40 pairs.",
     "diagnostic": {
       "question": "Which step in counting the sets needs practice?",
       "choices": {
@@ -39993,7 +40000,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2026-hmmt-november-theme-1": {
     "practiceCard": "factor-pair-counting",
     "insight": "A shared height must divide both areas, which leaves two cases.",
-    "check": "60 + 28 + 49 + 88 = 225 = 15 * 15.",
+    "check": "60 + 28 + 49 + 88 = 225 = 15 · 15.",
     "diagnostic": {
       "question": "Which step in finding the fourth area needs practice?",
       "choices": {
@@ -40118,7 +40125,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2026-hmmt-november-theme-9": {
     "practiceCard": "subtract-and-factor",
     "insight": "The difference and the sum of the equations both factor, one with l - 1 and the other with l + 1.",
-    "check": "19 * 10 * 36 + 36 + 10 = 6886 and 190 + 36 + 360 = 586.",
+    "check": "19 · 10 · 36 + 36 + 10 = 6886 and 190 + 36 + 360 = 586.",
     "diagnostic": {
       "question": "Which step in solving the system needs practice?",
       "choices": {
@@ -40182,7 +40189,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-hmmt-february-algebra-and-number-theory-5": {
     "practiceCard": "binomial-theorem",
     "insight": "The differences of the powers are multiples of the square roots of 2 and 6, which cannot cancel each other.",
-    "check": "uv = 1 and (u - v)^2 = 8, so u^3 - v^3 = (u - v)(u^2 + 1 + v^2) = 2 sqrt(2) * 11.",
+    "check": "uv = 1 and (u - v)^2 = 8, so u^3 - v^3 = (u - v)(u^2 + 1 + v^2) = 2 sqrt(2) · 11.",
     "diagnostic": {
       "question": "Which step in finding Q needs practice?",
       "choices": {
@@ -40244,7 +40251,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-hmmt-february-algebra-and-number-theory-9": {
     "practiceCard": "primitive-roots",
     "insight": "Summing over all residues picks out one coefficient, and multiplying by x moves the wanted one into that place.",
-    "check": "31395 = 15 * 2027 + 990, and 2027 - 990 = 1037.",
+    "check": "31395 = 15 · 2027 + 990, and 2027 - 990 = 1037.",
     "diagnostic": {
       "question": "Which step in finding the coefficient needs practice?",
       "choices": {
@@ -40311,7 +40318,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-hmmt-february-combinatorics-6": {
     "practiceCard": "rectangles-in-grid",
     "insight": "Being apart means being apart in at least one direction, which calls for inclusion-exclusion.",
-    "check": "In a 3 by 3 grid the same formula gives 2 * 1 * 36 - 2 = 70.",
+    "check": "In a 3 by 3 grid the same formula gives 2 · 1 · 36 - 2 = 70.",
     "diagnostic": {
       "question": "Which step in counting the pairs needs practice?",
       "choices": {
@@ -40343,7 +40350,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-hmmt-february-combinatorics-7": {
     "practiceCard": "proof-by-contradiction",
     "insight": "The condition forces the string to be a row of blocks, each one word written three times.",
-    "check": "For two letters the formula gives 2 * 2! = 4: aaabbb, bbbaaa, ababab, bababa.",
+    "check": "For two letters the formula gives 2 · 2! = 4: aaabbb, bbbaaa, ababab, bababa.",
     "diagnostic": {
       "question": "Which step in counting the arrangements needs practice?",
       "choices": {
@@ -40363,7 +40370,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count the arrangements for three letters and compare with 2^2 * 3!."
+          "task": "Count the arrangements for three letters and compare with 2^2 · 3!."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -40473,7 +40480,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-hmmt-february-geometry-1": {
     "practiceCard": "equilateral-triangle-facts",
     "insight": "Extending one side of the small triangle makes a 120 degree triangle whose two sides are the given 14 and 16.",
-    "check": "Heights and horizontal distances give the same: (sqrt(3)/2 * 30)^2 + 1^2 = 675 + 1 = 676.",
+    "check": "Heights and horizontal distances give the same: (sqrt(3)/2 · 30)^2 + 1^2 = 675 + 1 = 676.",
     "diagnostic": {
       "question": "Which step in finding AD needs practice?",
       "choices": {
@@ -40532,7 +40539,7 @@ window.MATH_REVIEW_GUIDANCE = {
     "insight": "The parallel diameters make the two pairs of semicircles similar, so the middle radius is the geometric mean.",
     "check": "AC and CB are 10 + 4 sqrt(5) and 10 - 4 sqrt(5), about 18.9 and 1.06.",
     "diagnostic": {
-      "question": "Which step in finding AC * CB needs practice?",
+      "question": "Which step in finding AC · CB needs practice?",
       "choices": {
         "recognition": {
           "label": "Seeing the similar figures",
@@ -40594,7 +40601,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-hmmt-february-geometry-8": {
     "practiceCard": "parallelogram-vertices",
     "insight": "Reflecting D in the midpoint M puts a point on line AB from which both secants can be measured.",
-    "check": "The product is 12 on both lines: 2 * 6 and sqrt(6) * 2 sqrt(6). The radius 5 is not needed.",
+    "check": "The product is 12 on both lines: 2 · 6 and sqrt(6) · 2 sqrt(6). The radius 5 is not needed.",
     "diagnostic": {
       "question": "Which step in finding MD needs practice?",
       "choices": {
@@ -40625,7 +40632,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-hmmt-february-geometry-9": {
     "practiceCard": "perpendicular-bisector-locus",
     "insight": "The right angle at X makes the lines from the midpoint of AB to the two circumcenters perpendicular.",
-    "check": "x is about 19.17, and 14.17 * 10.17 is about 144.",
+    "check": "x is about 19.17, and 14.17 · 10.17 is about 144.",
     "diagnostic": {
       "question": "Which step in finding AB needs practice?",
       "choices": {
@@ -40786,7 +40793,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-hmmt-november-theme-1": {
     "practiceCard": "weighted-average",
     "insight": "The percentage in the full flask B says directly how much was poured.",
-    "check": "The total mercury is 0.79 + 0.21 = 1 liter, where 0.21 = 0.3 * 0.7 stays in flask B.",
+    "check": "The total mercury is 0.79 + 0.21 = 1 liter, where 0.21 = 0.3 · 0.7 stays in flask B.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
       "choices": {
@@ -40917,7 +40924,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2024-hmmt-february-algebra-and-number-theory-2": {
     "practiceCard": "arithmetic-series",
     "insight": "The difference of the two sums factors into two triangular numbers.",
-    "check": "For 5 and 16: 80 * 81/2 = 3240 and 15 * 136 = 2040, and 3240 - 2040 = 1200.",
+    "check": "For 5 and 16: 80 · 81/2 = 3240 and 15 · 136 = 2040, and 3240 - 2040 = 1200.",
     "diagnostic": {
       "question": "Which step in finding a + b needs practice?",
       "choices": {
@@ -41062,7 +41069,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2024-hmmt-february-combinatorics-1": {
     "practiceCard": "bijection-method",
     "insight": "The number 20 cannot be made from a mixture of 4s and 5s, so the rectangle splits into full columns.",
-    "check": "6 * 4 = 24 and 4 + 4 * 5 = 24, and 8, 12, 16 or 20 taken away from 24 leaves no multiple of 5.",
+    "check": "6 · 4 = 24 and 4 + 4 · 5 = 24, and 8, 12, 16 or 20 taken away from 24 leaves no multiple of 5.",
     "diagnostic": {
       "question": "Which step in counting the divisions needs practice?",
       "choices": {
@@ -41734,7 +41741,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-hmmt-february-algebra-and-number-theory-5": {
     "practiceCard": "cryptarithms",
     "insight": "The two numbers are cyclic shifts of each other, so ten times one minus the other is 9999 times the moved digit.",
-    "check": "4599 = 73 * 63 and 5994 = 74 * 81.",
+    "check": "4599 = 73 · 63 and 5994 = 74 · 81.",
     "diagnostic": {
       "question": "Which step in finding the digits needs practice?",
       "choices": {
@@ -41891,7 +41898,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-hmmt-february-combinatorics-10": {
     "practiceCard": "symmetry-probability",
     "insight": "The condition means the steps decrease, and the gaps between random points are equally likely in every order.",
-    "check": "For n = 1 the formula gives 1, and for n = 2 it gives C(4,1)/(2 * 4) = 1/2, as a direct area shows.",
+    "check": "For n = 1 the formula gives 1, and for n = 2 it gives C(4,1)/(2 · 4) = 1/2, as a direct area shows.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
       "choices": {
@@ -41959,7 +41966,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-hmmt-february-geometry-5": {
     "practiceCard": "triangle-similarity",
     "insight": "The two other corners are mirror images in line BC, so the center divides BC externally in the ratio 5 to 9.",
-    "check": "CM = 63/2 and 12/9 * 63/2 = 42, the same height.",
+    "check": "CM = 63/2 and 12/9 · 63/2 = 42, the same height.",
     "diagnostic": {
       "question": "Which step in finding the side of the square needs practice?",
       "choices": {
@@ -42154,7 +42161,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-hmmt-november-general-7": {
     "practiceCard": "add-all-equations",
     "insight": "The sum of the first two equations factors, and the third equation gives the sum of the two factors.",
-    "check": "12 * 3 + 4 = 40, 12 * 4 + 3 = 51; and 6 * 5.4 + 7.6 = 40, 6 * 7.6 + 5.4 = 51.",
+    "check": "12 · 3 + 4 = 40, 12 · 4 + 3 = 51; and 6 · 5.4 + 7.6 = 40, 6 · 7.6 + 5.4 = 51.",
     "diagnostic": {
       "question": "Which step in solving the system needs practice?",
       "choices": {
@@ -42217,7 +42224,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-hmmt-november-theme-8": {
     "practiceCard": "casework-method",
     "insight": "Nine evenly spaced feared numbers with step below 100 need a long run of them, and the first long run is 1300 to 1399.",
-    "check": "1301 + 7 * 14 = 1399 and 1301 + 8 * 14 = 1413, which ends in 13.",
+    "check": "1301 + 7 · 14 = 1399 and 1301 + 8 · 14 = 1413, which ends in 13.",
     "diagnostic": {
       "question": "Which step in finding the smallest n needs practice?",
       "choices": {
@@ -42316,7 +42323,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2022-hmmt-february-algebra-and-number-theory-6": {
     "practiceCard": "lcm-common-multiples",
     "insight": "The value at the largest prime power passes its divisibility on to f(20).",
-    "check": "20 = 4 * 5 raises the power of 2 in L from 4 to 6 and the power of 5 from 1 to 2.",
+    "check": "20 = 4 · 5 raises the power of 2 in L from 4 to 6 and the power of 5 from 1 to 2.",
     "diagnostic": {
       "question": "Which step in finding f(20) needs practice?",
       "choices": {
@@ -42384,7 +42391,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2022-hmmt-february-algebra-and-number-theory-10": {
     "practiceCard": "legendres-formula",
     "insight": "For each prime the partial sums return to zero only at special multiples of the prime, spaced in a self-similar way.",
-    "check": "230 = 2 * 125 - 4 * 5 for p = 5 and 230 = 10 * 23 for p = 23.",
+    "check": "230 = 2 · 125 - 4 · 5 for p = 5 and 230 = 10 · 23 for p = 23.",
     "diagnostic": {
       "question": "Which step in finding the smallest n needs practice?",
       "choices": {
@@ -42771,7 +42778,7 @@ window.MATH_REVIEW_GUIDANCE = {
       "choices": {
         "recognition": {
           "label": "Finding the fourth product",
-          "task": "Combine the three given products to get PA * PD."
+          "task": "Combine the three given products to get PA · PD."
         },
         "starting": {
           "label": "Comparing the angles",
@@ -42875,7 +42882,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2022-hmmt-february-geometry-9": {
     "practiceCard": "barycentric-coordinates",
     "insight": "The area of the moving triangle is a quadratic form, so its values at vertices and midpoints determine the value at the centroid.",
-    "check": "4 * 2061 = 8244 and 8244 + 9 = 8253 = 9 * 917.",
+    "check": "4 · 2061 = 8244 and 8244 + 9 = 8253 = 9 · 917.",
     "diagnostic": {
       "question": "Which step in finding the largest area needs practice?",
       "choices": {
@@ -43006,7 +43013,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2022-hmmt-november-general-10": {
     "practiceCard": "fencepost-counting",
     "insight": "Follow the two numbers as x grows, and count the moments when something changes.",
-    "check": "600^4 = 1296 * 10^8 has four significant digits, so it is not counted.",
+    "check": "600^4 = 1296 · 10^8 has four significant digits, so it is not counted.",
     "diagnostic": {
       "question": "Which step in counting the pairs needs practice?",
       "choices": {
@@ -43191,7 +43198,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2022-hmmt-november-theme-8": {
     "practiceCard": "subtract-and-factor",
     "insight": "Adding the equations in pairs gives three products whose factors all have the same sum.",
-    "check": "1 * 4 + 6 * 16 = 100, 1 * 6 + 4 * 16 = 70 and 1 * 16 + 4 * 6 = 40.",
+    "check": "1 · 4 + 6 · 16 = 100, 1 · 6 + 4 · 16 = 70 and 1 · 16 + 4 · 6 = 40.",
     "diagnostic": {
       "question": "Which step in finding a, b, c and d needs practice?",
       "choices": {
@@ -43299,7 +43306,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-hmmt-february-algebra-and-number-theory-10": {
     "practiceCard": "p-adic-valuation",
     "insight": "The set is determined prime by prime, and the least density is one over the sum of divisors of a number up to 100.",
-    "check": "252 * 396 = 99792 and 252 * 397 = 100044.",
+    "check": "252 · 396 = 99792 and 252 · 397 = 100044.",
     "diagnostic": {
       "question": "Which step in finding the minimum needs practice?",
       "choices": {
@@ -43367,7 +43374,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-hmmt-february-combinatorics-6": {
     "practiceCard": "unfold-the-bounces",
     "insight": "Every reflection and every crossing adds one region, and unfolding the square turns both into lattice points on a segment.",
-    "check": "For A = 1, B = 2 the path makes a V shape: one reflection and 3 regions, as (2 * 3)/2 gives.",
+    "check": "For A = 1, B = 2 the path makes a V shape: one reflection and 3 regions, as (2 · 3)/2 gives.",
     "diagnostic": {
       "question": "Which step in finding the smallest n needs practice?",
       "choices": {
@@ -43708,7 +43715,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-hmmt-november-theme-2": {
     "practiceCard": "drawing-without-replacement",
     "insight": "The number of white balls cancels, and what is left says that N(N - 1) is a multiple of 100.",
-    "check": "19 * 6/(25 * 24) = 114/600 = 19 percent.",
+    "check": "19 · 6/(25 · 24) = 114/600 = 19 percent.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
       "choices": {
@@ -43735,7 +43742,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-hmmt-november-theme-3": {
     "practiceCard": "equal-chords-arcs",
     "insight": "The equal sides make ACDF a rectangle, and the given area fixes the ratio of its side to the height of the triangle.",
-    "check": "The rectangle has area 144 * 108 = 15552 = 6 * 2592.",
+    "check": "The rectangle has area 144 · 108 = 15552 = 6 · 2592.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
       "choices": {
@@ -43832,7 +43839,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-hmmt-november-theme-7": {
     "practiceCard": "setting-up-proportions",
     "insight": "The common factor of the two boxes divides 240, which leaves a short list to test.",
-    "check": "280 : 800 = 7 : 20, and 100 * 7 + 20 = 720.",
+    "check": "280 : 800 = 7 : 20, and 100 · 7 + 20 = 720.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
       "choices": {
@@ -43963,7 +43970,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-hmmt-february-algebra-and-number-theory-2": {
     "practiceCard": "sfft",
     "insight": "After clearing denominators, adding 2020^2 to both sides makes the left side a product.",
-    "check": "1515/505 * 808/1212 = 3 * 2/3 = 2.",
+    "check": "1515/505 · 808/1212 = 3 · 2/3 = 2.",
     "diagnostic": {
       "question": "Which step in finding a and b needs practice?",
       "choices": {
@@ -44058,7 +44065,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-hmmt-february-algebra-and-number-theory-9": {
     "practiceCard": "products-over-roots",
     "insight": "The square of Q is a product over all pairs of roots, and that product can be written with P alone.",
-    "check": "For n = 4 in place of 2020 the same formula gives 4 * 8 = 32, which a direct computation confirms.",
+    "check": "For n = 4 in place of 2020 the same formula gives 4 · 8 = 32, which a direct computation confirms.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
       "choices": {
@@ -44622,7 +44629,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-hmmt-february-algebra-and-number-theory-10": {
     "practiceCard": "quadratic-formula",
     "insight": "The rounded square root hides a simple recurrence, and dividing it by its terms makes the sum telescope.",
-    "check": "The next terms are 2 * 4 * 23 - 3 = 181 and 2 * 23 * 181 - 4 = 8322.",
+    "check": "The next terms are 2 · 4 · 23 - 3 = 181 and 2 · 23 · 181 - 4 = 8322.",
     "diagnostic": {
       "question": "Which step in evaluating the sum needs practice?",
       "choices": {
@@ -44749,7 +44756,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-hmmt-february-combinatorics-8": {
     "practiceCard": "proof-by-contradiction",
     "insight": "Four colors run out quickly, so N can have only a few divisors.",
-    "check": "The number 12 = 2^2 * 3 has 192 colorings.",
+    "check": "The number 12 = 2^2 · 3 has 192 colorings.",
     "diagnostic": {
       "question": "Which step in finding the maximum needs practice?",
       "choices": {
@@ -44911,7 +44918,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-hmmt-february-algebra-and-number-theory-10": {
     "practiceCard": "abs-triangle-inequality",
     "insight": "In the limit only roots of unity count, so the question is about the exponents modulo 12.",
-    "check": "256 * 81 = 20736 and 151 * 71 = 10721 = 20736 - 10015.",
+    "check": "256 · 81 = 20736 and 151 · 71 = 10721 = 20736 - 10015.",
     "diagnostic": {
       "question": "Which step in finding the limit needs practice?",
       "choices": {
@@ -45033,7 +45040,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-hmmt-february-combinatorics-7": {
     "practiceCard": "proving-both-directions",
     "insight": "A small number moves left by at most one place per round, so it must start within the first 2i places.",
-    "check": "For n = 4 the formula gives 3! * 2! = 12.",
+    "check": "For n = 4 the formula gives 3! · 2! = 12.",
     "diagnostic": {
       "question": "Which step in counting the permutations needs practice?",
       "choices": {
@@ -45100,7 +45107,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-hmmt-february-combinatorics-10": {
     "practiceCard": "handshake-lemma",
     "insight": "Counting border edges by their end points gives a bound, and a parity argument lowers it by one.",
-    "check": "49998 is 2 * 24999, close to one border for each lattice point.",
+    "check": "49998 is 2 · 24999, close to one border for each lattice point.",
     "diagnostic": {
       "question": "Which step in finding the maximum needs practice?",
       "choices": {
@@ -45807,7 +45814,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-hmmt-february-combinatorics-4": {
     "practiceCard": "states-recursion-prob",
     "insight": "Subtracting two neighboring recursions turns the sum into a simple product.",
-    "check": "For 10 rocks the product 1/5 * 6/10 = 3/25 agrees with (1 + 1/5)/10.",
+    "check": "For 10 rocks the product 1/5 · 6/10 = 3/25 agrees with (1 + 1/5)/10.",
     "diagnostic": {
       "question": "Which step in finding a + b needs practice?",
       "choices": {
@@ -45818,7 +45825,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "Counting factors of 5",
-          "task": "Count the factors 5 in 5 * 10 * ... * 2015.",
+          "task": "Count the factors 5 in 5 · 10 · ... · 2015.",
           "card": "legendres-formula"
         },
         "carelessness": {
@@ -45898,7 +45905,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-hmmt-february-geometry-4": {
     "practiceCard": "triangle-similarity",
     "insight": "Both trapezoids share the angle where BC and AD meet, so its tangent cancels.",
-    "check": "The power of X agrees: 32/5 * 42/5 = 28/5 * 48/5 = 1344/25.",
+    "check": "The power of X agrees: 32/5 · 42/5 = 28/5 · 48/5 = 1344/25.",
     "diagnostic": {
       "question": "Which step in finding the ratio needs practice?",
       "choices": {
@@ -45989,7 +45996,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-hmmt-february-geometry-10": {
     "practiceCard": "completing-the-square",
     "insight": "Replacing y by the root turns both the curve and the line into circles.",
-    "check": "At this point y(8 - y) = 8/5 * 32/5 = 256/25, so the root is 16/5, as needed.",
+    "check": "At this point y(8 - y) = 8/5 · 32/5 = 256/25, so the root is 16/5, as needed.",
     "diagnostic": {
       "question": "Which step in finding the point P needs practice?",
       "choices": {
@@ -46052,7 +46059,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2016-hmmt-february-algebra-9": {
     "practiceCard": "determinant-basics",
     "insight": "A signed sum over all permutations is a determinant, and this matrix has the symmetry of a cycle.",
-    "check": "For n = 5 the formula gives 1 * 2^4 = 16, and for n = 7 it gives 3 * 2^6 = 192.",
+    "check": "For n = 5 the formula gives 1 · 2^4 = 16, and for n = 7 it gives 3 · 2^6 = 192.",
     "diagnostic": {
       "question": "Which step in evaluating the sum needs practice?",
       "choices": {
@@ -46439,7 +46446,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2016-hmmt-february-geometry-10": {
     "practiceCard": "radical-axis",
     "insight": "The perpendicular to the line of centers is the radical axis, and two of its points are easy to find.",
-    "check": "a is about 2.18, and a^2 = 4.737 satisfies 3 * 22.44 - 14 * 4.737 - 1 = 0 up to rounding.",
+    "check": "a is about 2.18, and a^2 = 4.737 satisfies 3 · 22.44 - 14 · 4.737 - 1 = 0 up to rounding.",
     "diagnostic": {
       "question": "Which step in finding BC needs practice?",
       "choices": {
@@ -46643,7 +46650,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2017-hmmt-february-combinatorics-9": {
     "practiceCard": "double-counting",
     "insight": "Counting the differences element by element gives a bound that a binary construction reaches exactly.",
-    "check": "2 * 1024/2047 - 1 = 1/2047, so the bound is 2048.",
+    "check": "2 · 1024/2047 - 1 = 1/2047, so the bound is 2048.",
     "diagnostic": {
       "question": "Which step in finding the largest size needs practice?",
       "choices": {
@@ -46860,7 +46867,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-hmmt-february-algebra-and-combinatorics-17": {
     "practiceCard": "triangular-numbers",
     "insight": "Multiplying by x - 1 twice turns the triangular numbers into a short expression.",
-    "check": "With 5 in place of 2011, P(x) = x^2 + 3x + 6 and the product is 775 = 25 * 31.",
+    "check": "With 5 in place of 2011, P(x) = x^2 + 3x + 6 and the product is 775 = 25 · 31.",
     "diagnostic": {
       "question": "Which step in evaluating the product needs practice?",
       "choices": {
@@ -46929,7 +46936,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-hmmt-february-algebra-1": {
     "practiceCard": "induction",
     "insight": "Every new copy of f doubles the number of pieces but keeps their height.",
-    "check": "For one copy the length is 2 * sqrt(1/4 + 1) = sqrt(5) = sqrt(4 + 1).",
+    "check": "For one copy the length is 2 · sqrt(1/4 + 1) = sqrt(5) = sqrt(4 + 1).",
     "diagnostic": {
       "question": "Which step in finding the length needs practice?",
       "choices": {
@@ -47148,7 +47155,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-hmmt-february-combinatorics-9": {
     "practiceCard": "extremal-principle",
     "insight": "Once every free spot is next to a car, the rest is filled in random order.",
-    "check": "For 5 spots the same reasoning gives 1/5 * 1/3 = 1/15.",
+    "check": "For 5 spots the same reasoning gives 1/5 · 1/3 = 1/15.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
       "choices": {
@@ -47222,7 +47229,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-hmmt-february-geometry-1": {
     "practiceCard": "triangle-area-standard",
     "insight": "The area fixes the height of E above BC.",
-    "check": "The area of ECD is 1/2 * 1 * 4/3 = 2/3, one third of 2.",
+    "check": "The area of ECD is 1/2 · 1 · 4/3 = 2/3, one third of 2.",
     "diagnostic": {
       "question": "Which step in finding DE needs practice?",
       "choices": {
@@ -47488,7 +47495,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-hmmt-february-geometry-10": {
     "practiceCard": "triangle-inequality",
     "insight": "Two steps can increase the distance from the origin by at most 2.",
-    "check": "The distance of the points from the origin is 1006 * 2 = 2012.",
+    "check": "The distance of the points from the origin is 1006 · 2 = 2012.",
     "diagnostic": {
       "question": "Which step in finding the points needs practice?",
       "choices": {
@@ -47606,7 +47613,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-hmmt-february-combinatorics-7": {
     "practiceCard": "extremal-principle",
     "insight": "Each round lets the best remaining seed get worse by at most 3, and the last two rounds need extra care.",
-    "check": "With 8 players the same count gives 3 * 3 - 1 = 8, and a computer search agrees that all 8 can win.",
+    "check": "With 8 players the same count gives 3 · 3 - 1 = 8, and a computer search agrees that all 8 can win.",
     "diagnostic": {
       "question": "Which step in counting the possible winners needs practice?",
       "choices": {
@@ -47670,7 +47677,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-hmmt-february-combinatorics-10": {
     "practiceCard": "tail-sum-expectation",
     "insight": "Reflection turns the maximum into the final position.",
-    "check": "With 3 flips the formula gives -1/2 + 2 * 3/4 = 1, and the eight sequences have maxima adding up to 8.",
+    "check": "With 3 flips the formula gives -1/2 + 2 · 3/4 = 1, and the eight sequences have maxima adding up to 8.",
     "diagnostic": {
       "question": "Which step in finding the expected maximum needs practice?",
       "choices": {
@@ -47729,7 +47736,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-hmmt-february-geometry-2": {
     "practiceCard": "pythagorean-theorem",
     "insight": "The unknown height cancels in the difference of the two squares.",
-    "check": "Ptolemy's theorem gives the same: AC^2 - BC^2 = AB * CD = 24.",
+    "check": "Ptolemy's theorem gives the same: AC^2 - BC^2 = AB · CD = 24.",
     "diagnostic": {
       "question": "Which step in finding AE needs practice?",
       "choices": {
@@ -48017,7 +48024,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-hmmt-february-combinatorics-and-geometry-6": {
     "practiceCard": "modular-basics",
     "insight": "All tallies that are not multiples of 7 are equally good for the player to roll.",
-    "check": "6/11 = 1/6 + 5/6 * 5/11 = 11/66 + 25/66 = 36/66.",
+    "check": "6/11 = 1/6 + 5/6 · 5/11 = 11/66 + 25/66 = 36/66.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
       "choices": {
@@ -48698,7 +48705,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2010-hmmt-february-combinatorics-10": {
     "practiceCard": "pigeonhole-argument",
     "insight": "Two rows with eight different numbers leave too little room in the columns.",
-    "check": "49 = 3 * 16 + 1: three numbers of its own for each row and one shared number.",
+    "check": "49 = 3 · 16 + 1: three numbers of its own for each row and one shared number.",
     "diagnostic": {
       "question": "Which step in finding the maximum needs practice?",
       "choices": {
@@ -53849,7 +53856,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-pumac-division-a-number-theory-7": {
     "practiceCard": "exponent-tracking",
     "insight": "The hardest divisor is the one that leaves out only the smallest prime power, and this gives a formula for f.",
-    "check": "For b = 448 = 7 * 64: f(b) = 64, and 2023 * 448 divided by its smallest part 49 is 289 * 64.",
+    "check": "For b = 448 = 7 · 64: f(b) = 64, and 2023 · 448 divided by its smallest part 49 is 289 · 64.",
     "diagnostic": {
       "question": "Which step in counting the numbers b needs practice?",
       "choices": {
@@ -71227,7 +71234,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2016-pumac-division-a-number-theory-2": {
     "practiceCard": "finite-differences",
     "insight": "Each row is found from the differences of the row before.",
-    "check": "The third row starts 1, 5, 13, 25, and 1 + 2 * 3 * 2 = 13.",
+    "check": "The third row starts 1, 5, 13, 25, and 1 + 2 · 3 · 2 = 13.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
       "choices": {
@@ -78610,7 +78617,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-pumac-division-a-combinatorics-8": {
     "practiceCard": "permutation-cycle-structure",
     "insight": "The third step undoes the relabeling of the first step, so only the cycle lengths of the rule survive.",
-    "check": "70 ways to split into two groups of 4, halved, times 6 times 6: 35 * 36 = 1260.",
+    "check": "70 ways to split into two groups of 4, halved, times 6 times 6: 35 · 36 = 1260.",
     "diagnostic": {
       "question": "Which step in counting the final orders needs practice?",
       "choices": {
@@ -78924,7 +78931,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-pumac-division-a-algebra-4": {
     "practiceCard": "vietas-general",
     "insight": "The product of the roots already contains c, so either c is 0 or ab = -1.",
-    "check": "1 + (-1) + 1 = 1 and 1 * (-1) * 1 = -1.",
+    "check": "1 + (-1) + 1 = 1 and 1 · (-1) · 1 = -1.",
     "diagnostic": {
       "question": "Which step in finding the minimum needs practice?",
       "choices": {
@@ -79091,7 +79098,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-pumac-division-a-combinatorics-4": {
     "practiceCard": "complementary-counting",
     "insight": "Four bishops can fill only one diagonal with three, so the bad cases don't overlap.",
-    "check": "The long diagonal: 10 * 20 + 5 = 205.",
+    "check": "The long diagonal: 10 · 20 + 5 = 205.",
     "diagnostic": {
       "question": "Which step in counting the placements needs practice?",
       "choices": {
@@ -79161,7 +79168,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-pumac-division-a-combinatorics-8": {
     "practiceCard": "tree-basics",
     "insight": "A network with exactly one trip between any two cities is a tree, and its leaves can be moved.",
-    "check": "For k = 4: six pairs of branches with 4 * 4 = 16 pairs of cities each.",
+    "check": "For k = 4: six pairs of branches with 4 · 4 = 16 pairs of cities each.",
     "diagnostic": {
       "question": "Which step in finding the maximum needs practice?",
       "choices": {
@@ -79446,7 +79453,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-pumac-division-a-number-theory-8": {
     "practiceCard": "power-sums",
     "insight": "Sums of cubes are squares, so the equation becomes a Pell equation with one more square condition.",
-    "check": "T_7 = 28, 12 * 28^2 + 1 = 9409 = 97^2 and T_96 = 4656 = 48 * 97.",
+    "check": "T_7 = 28, 12 · 28^2 + 1 = 9409 = 97^2 and T_96 = 4656 = 48 · 97.",
     "diagnostic": {
       "question": "Which step in finding all pairs needs practice?",
       "choices": {
@@ -79878,7 +79885,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2010-pumac-division-a-geometry-6": {
     "practiceCard": "equal-chords-arcs",
     "insight": "Equal angles in circles of the same size have equal chords.",
-    "check": "AM^2 = 2 * 10 = 20, and 20 + 80 = 100.",
+    "check": "AM^2 = 2 · 10 = 20, and 20 + 80 = 100.",
     "diagnostic": {
       "question": "Which step in finding x^2 needs practice?",
       "choices": {
@@ -79902,7 +79909,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Reflect B in the line AN and use the point on the semicircle. [folded-paper]"
+          "task": "Reflect B in the line AN and use the point on the semicircle.",
+          "card": "folded-paper"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -80367,7 +80375,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2008-pumac-division-a-algebra-5": {
     "practiceCard": "double-summation",
     "insight": "Count how often each fraction 1/i appears.",
-    "check": "For n = 2: 1 + 3/2 = 5/2, and 3 * 3/2 - 2 = 5/2.",
+    "check": "For n = 2: 1 + 3/2 = 5/2, and 3 · 3/2 - 2 = 5/2.",
     "diagnostic": {
       "question": "Which step in finding the formula needs practice?",
       "choices": {
@@ -80397,7 +80405,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2008-pumac-division-a-algebra-8": {
     "practiceCard": "finite-differences",
     "insight": "Products of consecutive numbers carry the divisibility, so use them in place of powers.",
-    "check": "f(1) = 1 + 1 + 34 + 36 = 72 and f(2) = 64 + 16 + 136 + 72 = 288 = 4 * 72.",
+    "check": "f(1) = 1 + 1 + 34 + 36 = 72 and f(2) = 64 + 16 + 136 + 72 = 288 = 4 · 72.",
     "diagnostic": {
       "question": "Which step in finding the polynomial needs practice?",
       "choices": {
@@ -80433,7 +80441,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2008-pumac-division-a-algebra-10": {
     "practiceCard": "wlog-symmetry",
     "insight": "The square of the largest number divides the sum of the other two cubes.",
-    "check": "(1, 2, 3): 1 + 8 + 27 = 36 = (1 * 2 * 3)^2.",
+    "check": "(1, 2, 3): 1 + 8 + 27 = 36 = (1 · 2 · 3)^2.",
     "diagnostic": {
       "question": "Which step in finding all n needs practice?",
       "choices": {
@@ -80468,7 +80476,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2008-pumac-division-b-algebra-1": {
     "practiceCard": "exponent-laws",
     "insight": "Everything in the fraction is a power of 2.",
-    "check": "4 * 64 = 256, and 256 / 8 = 32.",
+    "check": "4 · 64 = 256, and 256 / 8 = 32.",
     "diagnostic": {
       "question": "Which step in computing x needs practice?",
       "choices": {
@@ -80626,7 +80634,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2008-pumac-division-a-combinatorics-8": {
     "practiceCard": "modular-basics",
     "insight": "The condition says that the map is linear, up to a shift.",
-    "check": "With one characteristic there are 3 cards, and the count 3 * 2 = 6 is every permutation.",
+    "check": "With one characteristic there are 3 cards, and the count 3 · 2 = 6 is every permutation.",
     "diagnostic": {
       "question": "Which step in counting the permutations needs practice?",
       "choices": {
@@ -80685,7 +80693,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the Laplacian matrix and one determinant. [matrix-tree-theorem]"
+          "task": "Use the Laplacian matrix and one determinant.",
+          "card": "matrix-tree-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -80696,7 +80705,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2008-pumac-division-b-combinatorics-1": {
     "practiceCard": "conditional-probability",
     "insight": "Multiply the chances of the three draws, and take one gumball away each time.",
-    "check": "9/92 is about 0.098, a little more than 0.4 * 0.6 * 0.4 = 0.096 with replacement.",
+    "check": "9/92 is about 0.098, a little more than 0.4 · 0.6 · 0.4 = 0.096 with replacement.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
       "choices": {
@@ -80715,7 +80724,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count ordered choices and divide by 25 * 24 * 23."
+          "task": "Count ordered choices and divide by 25 · 24 · 23."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -81054,7 +81063,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find ab and solve the quadratic equation with the roots a and b. [vietas-quadratic]"
+          "task": "Find ab and solve the quadratic equation with the roots a and b.",
+          "card": "vietas-quadratic"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -81343,7 +81353,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-smt-general-4": {
     "practiceCard": "absolute-value-rules",
     "insight": "One absolute value of a product is enough, so there are two cubic equations.",
-    "check": "At x = -1: 2 * 1 - 2 = 0. At x = 2: 1 * 2 - 2 = 0.",
+    "check": "At x = -1: 2 · 1 - 2 = 0. At x = 2: 1 · 2 - 2 = 0.",
     "diagnostic": {
       "question": "Which step in finding the rational roots needs practice?",
       "choices": {
@@ -81444,7 +81454,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-smt-algebra-4": {
     "practiceCard": "sfft",
     "insight": "The coefficients 1, -2, 4 belong to a product of three equal kinds of factors.",
-    "check": "(1, 3, 3): 9 + 4 * 7 = 37 and 2 * (3 + 3 + 9) + 7 = 37.",
+    "check": "(1, 3, 3): 9 + 4 · 7 = 37 and 2 · (3 + 3 + 9) + 7 = 37.",
     "diagnostic": {
       "question": "Which step in finding all triples needs practice?",
       "choices": {
@@ -81679,7 +81689,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-smt-geometry-2": {
     "practiceCard": "midsegment-theorem",
     "insight": "The long base is twice the short one, so its midpoint cuts the figure into equal triangles.",
-    "check": "The height on the side 15 is 11.2, and (15 + 30)/2 * 11.2 = 252.",
+    "check": "The height on the side 15 is 11.2, and (15 + 30)/2 · 11.2 = 252.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
       "choices": {
@@ -82052,7 +82062,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-smt-general-11": {
     "practiceCard": "work-rates",
     "insight": "Write all speeds in problems per hour.",
-    "check": "8 + 6 + 2 = 16 problems per hour, and 3 * 16 = 48.",
+    "check": "8 + 6 + 2 = 16 problems per hour, and 3 · 16 = 48.",
     "diagnostic": {
       "question": "Which step in finding the number of problems needs practice?",
       "choices": {
@@ -82143,7 +82153,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-smt-algebra-1": {
     "practiceCard": "linear-elimination",
     "insight": "Every car has two wheels and one dollar more than a motorcycle.",
-    "check": "37 * 2 + 63 * 4 = 74 + 252 = 326.",
+    "check": "37 · 2 + 63 · 4 = 74 + 252 = 326.",
     "diagnostic": {
       "question": "Which step in finding the money needs practice?",
       "choices": {
@@ -82339,7 +82349,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-smt-geometry-3": {
     "practiceCard": "angle-bisector-theorem",
     "insight": "The bisector gives the side AC, and the area gives the angle.",
-    "check": "0.5 * 10 * 20 * sin 30 degrees = 50.",
+    "check": "0.5 · 10 · 20 · sin 30 degrees = 50.",
     "diagnostic": {
       "question": "Which step in finding the angle needs practice?",
       "choices": {
@@ -82587,7 +82597,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-smt-general-12": {
     "practiceCard": "age-problems",
     "insight": "Go back to the time of the theft: two powers of 2.",
-    "check": "44 + 28 = 72 and 32 * 16 = 512 = 2^9.",
+    "check": "44 + 28 = 72 and 32 · 16 = 512 = 2^9.",
     "diagnostic": {
       "question": "Which step in finding the age needs practice?",
       "choices": {
@@ -82754,7 +82764,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-smt-algebra-8": {
     "practiceCard": "binomial-theorem",
     "insight": "The numbers 9^k and the factor 3 come from powers of the square root of 3 times i.",
-    "check": "For n = 3 the sums are 3 and 3 * 1, so there is equality, and sin 180 degrees = 0.",
+    "check": "For n = 3 the sums are 3 and 3 · 1, so there is equality, and sin 180 degrees = 0.",
     "diagnostic": {
       "question": "Which step in counting the values of n needs practice?",
       "choices": {
@@ -83039,7 +83049,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-smt-general-1": {
     "practiceCard": "circle-basics",
     "insight": "The total length depends only on the total of the heights.",
-    "check": "A troll of average height has a bridge of length 4 pi, and 75 * 4 = 300.",
+    "check": "A troll of average height has a bridge of length 4 pi, and 75 · 4 = 300.",
     "diagnostic": {
       "question": "Which step in finding the total length needs practice?",
       "choices": {
@@ -83197,7 +83207,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-smt-general-10": {
     "practiceCard": "chicken-mcnugget",
     "insight": "After five possible numbers in a row, all larger numbers are possible.",
-    "check": "39 = 5 * 11 - 5 - 11.",
+    "check": "39 = 5 · 11 - 5 - 11.",
     "diagnostic": {
       "question": "Which step in finding the largest number needs practice?",
       "choices": {
@@ -83227,7 +83237,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-smt-general-12": {
     "practiceCard": "basic-probability",
     "insight": "Find the chance of equal numbers first and halve the rest.",
-    "check": "Directly: 2 * 1 + 3 * 3 + 4 * 6 = 35 of 100 cases.",
+    "check": "Directly: 2 · 1 + 3 · 3 + 4 · 6 = 35 of 100 cases.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
       "choices": {
@@ -83294,7 +83304,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-smt-general-18": {
     "practiceCard": "sfft",
     "insight": "First find x and y, and then look for two numbers with a given sum and product.",
-    "check": "26 * 2 + 26 + 2 = 80.",
+    "check": "26 · 2 + 26 + 2 = 80.",
     "diagnostic": {
       "question": "Which step in finding a and b needs practice?",
       "choices": {
@@ -83325,7 +83335,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-smt-general-23": {
     "practiceCard": "complementary-counting",
     "insight": "Isosceles triangles are easy to count by their top corner.",
-    "check": "In a square every triangle is isosceles: 4 * 1 of 4.",
+    "check": "In a square every triangle is isosceles: 4 · 1 of 4.",
     "diagnostic": {
       "question": "Which step in finding the probability needs practice?",
       "choices": {
@@ -83344,7 +83354,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "Canceling",
-          "task": "Use 2018 = 2 * 1009 and 2019 = 3 * 673.",
+          "task": "Use 2018 = 2 · 1009 and 2019 = 3 · 673.",
           "card": "permutations-combinations"
         },
         "different": {
@@ -83630,7 +83640,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-smt-geometry-6": {
     "practiceCard": "inscribed-angle-theorem",
     "insight": "Show that the angle at G stays the same. Then G is on a fixed circle through A and B.",
-    "check": "65/8 is also the circumradius of the triangle with the sides 13, 14 and 15: 13 * 14 * 15/(4 * 84).",
+    "check": "65/8 is also the circumradius of the triangle with the sides 13, 14 and 15: 13 · 14 · 15/(4 · 84).",
     "diagnostic": {
       "question": "Which step in finding the angle at G needs practice?",
       "choices": {
@@ -83798,7 +83808,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-smt-general-3": {
     "practiceCard": "pythagorean-theorem",
     "insight": "The sum of the sides is enough. The sides themselves aren't needed.",
-    "check": "The sides are 8 and 15: 8 * 15 = 120 and 64 + 225 = 289.",
+    "check": "The sides are 8 and 15: 8 · 15 = 120 and 64 + 225 = 289.",
     "diagnostic": {
       "question": "Which step in finding a + b needs practice?",
       "choices": {
@@ -84187,7 +84197,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2022-smt-discrete-8": {
     "practiceCard": "multiplicative-order",
     "insight": "The order of 20 leaves only primes that are 1 more than a multiple of 44, and 401.",
-    "check": "89 = 2 * 44 + 1, and 401 = 20^2 + 1.",
+    "check": "89 = 2 · 44 + 1, and 401 = 20^2 + 1.",
     "diagnostic": {
       "question": "Which step in finding the primes needs practice?",
       "choices": {
@@ -84295,7 +84305,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2022-smt-geometry-6": {
     "practiceCard": "incircle-tangent-lengths",
     "insight": "Turn the areas into lengths on two sides, and the tangent lengths finish the work.",
-    "check": "For an equilateral triangle the product is 1/2 * 1/2 = 1/4 = sin^2(30 degrees).",
+    "check": "For an equilateral triangle the product is 1/2 · 1/2 = 1/4 = sin^2(30 degrees).",
     "diagnostic": {
       "question": "Which step in finding the product needs practice?",
       "choices": {
@@ -87551,7 +87561,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-smt-discrete-8": {
     "practiceCard": "expected-value",
     "insight": "The chance that c is at least n is simple, so add the steps of the Fibonacci numbers.",
-    "check": "The first terms 1 * 3/4 + 0 * 7/16 + 1 * 15/64 + ... grow to about 1.727.",
+    "check": "The first terms 1 · 3/4 + 0 · 7/16 + 1 · 15/64 + ... grow to about 1.727.",
     "diagnostic": {
       "question": "Which step in writing the expected value as a sum needs practice?",
       "choices": {
@@ -87610,7 +87620,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the height from the area of the triangle. [herons-formula]"
+          "task": "Find the height from the area of the triangle.",
+          "card": "herons-formula"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -87693,7 +87704,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-smt-geometry-9": {
     "practiceCard": "tangent-facts",
     "insight": "P and Q are the midpoints of two tangents, so every point of PQ is as far from B as its tangent to the excircle is long.",
-    "check": "The value is about 0.857, and SB = 1.059 * 0.809 = 0.857.",
+    "check": "The value is about 0.857, and SB = 1.059 · 0.809 = 0.857.",
     "diagnostic": {
       "question": "Which step in finding ST needs practice?",
       "choices": {
@@ -87764,7 +87775,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-smt-general-1": {
     "practiceCard": "circle-basics",
     "insight": "Both letters are made of two equal pieces, so one piece of each is enough.",
-    "check": "4 * 9 pi = 36 pi.",
+    "check": "4 · 9 pi = 36 pi.",
     "diagnostic": {
       "question": "Which step in setting the areas equal needs practice?",
       "choices": {
@@ -88526,7 +88537,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-smt-algebra-1": {
     "practiceCard": "percent-change",
     "insight": "The total doesn't change, so the change in percent belongs to a fixed number of beans.",
-    "check": "1% of 24000 is 240, and 2.5 * 240 = 600.",
+    "check": "1% of 24000 is 240, and 2.5 · 240 = 600.",
     "diagnostic": {
       "question": "Which step in finding the change needs practice?",
       "choices": {
@@ -88766,7 +88777,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use Lagrange's formula and read off the coefficients. [lagrange-interpolation-formula]"
+          "task": "Use Lagrange's formula and read off the coefficients.",
+          "card": "lagrange-interpolation-formula"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -89016,7 +89028,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Turn triangle AQE by 90 degrees around E to see AQ + DQ = EQ * sqrt(2)."
+          "task": "Turn triangle AQE by 90 degrees around E to see AQ + DQ = EQ · sqrt(2)."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -89101,7 +89113,7 @@ window.MATH_REVIEW_GUIDANCE = {
       "choices": {
         "starting": {
           "label": "The factor",
-          "task": "Write 9! as 9 * 8!.",
+          "task": "Write 9! as 9 · 8!.",
           "card": "factor-out-factorial"
         },
         "concept": {
@@ -89317,7 +89329,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1998-pascal-contest-8": {
     "practiceCard": "averages-to-totals",
     "insight": "Go from the average to the total.",
-    "check": "12 * 5 = 60.",
+    "check": "12 · 5 = 60.",
     "diagnostic": {
       "question": "Which step in finding the new average needs practice?",
       "choices": {
@@ -89347,7 +89359,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1998-pascal-contest-9": {
     "practiceCard": "exponent-laws",
     "insight": "Only the first factor is halved, not the power of 10.",
-    "check": "2 * 6 = 12, and 12 * 10^29 = 1.2 * 10^30.",
+    "check": "2 · 6 = 12, and 12 · 10^29 = 1.2 · 10^30.",
     "diagnostic": {
       "question": "Which step in halving the number needs practice?",
       "choices": {
@@ -89357,7 +89369,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "The power",
-          "task": "Write 0.6 * 10^30 with a number from 1 to 10 in front.",
+          "task": "Write 0.6 · 10^30 with a number from 1 to 10 in front.",
           "card": "exponent-laws"
         },
         "carelessness": {
@@ -89366,7 +89378,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Halve 1.2 * 10^2 = 120 and write the result in the same way."
+          "task": "Halve 1.2 · 10^2 = 120 and write the result in the same way."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -89458,7 +89470,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-pascal-contest-13": {
     "insight": "Add up the distance of all wheels, and then share it.",
-    "check": "5 * 60 = 3 * 100.",
+    "check": "5 · 60 = 3 · 100.",
     "diagnostic": {
       "question": "Which step in finding the distance for one wheel needs practice?",
       "choices": {
@@ -89655,7 +89667,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the distance from Q to a corner of its own face first, and then use one more right triangle. [pythagorean-theorem]"
+          "task": "Find the distance from Q to a corner of its own face first, and then use one more right triangle.",
+          "card": "pythagorean-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -89683,7 +89696,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Try 123 * 999 first and look at the digits."
+          "task": "Try 123 · 999 first and look at the digits."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -89694,7 +89707,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1998-pascal-contest-25": {
     "practiceCard": "equilateral-triangle-facts",
     "insight": "Shifted rows sit closer together, so more rows fit.",
-    "check": "114 * 0.8660 + 1 = 99.7, less than 100.",
+    "check": "114 · 0.8660 + 1 = 99.7, less than 100.",
     "diagnostic": {
       "question": "Which step in counting the rows needs practice?",
       "choices": {
@@ -89725,7 +89738,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-pascal-contest-1": {
     "insight": "Multiply before you add or subtract.",
-    "check": "2 * 10 = 20.",
+    "check": "2 · 10 = 20.",
     "diagnostic": {
       "question": "Which step in computing the fraction needs practice?",
       "choices": {
@@ -89749,7 +89762,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-pascal-contest-2": {
     "insight": "Look at the first factor before you compute the second one.",
-    "check": "0 * 3 = 0.",
+    "check": "0 · 3 = 0.",
     "diagnostic": {
       "question": "Which step in computing the product needs practice?",
       "choices": {
@@ -89773,7 +89786,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-pascal-contest-3": {
     "insight": "Get the square alone first.",
-    "check": "4 * 36 = 144.",
+    "check": "4 · 36 = 144.",
     "diagnostic": {
       "question": "Which step in solving the equation needs practice?",
       "choices": {
@@ -89801,7 +89814,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-pascal-contest-4": {
     "insight": "Work out the number first.",
-    "check": "22 = 2 * 11.",
+    "check": "22 = 2 · 11.",
     "diagnostic": {
       "question": "Which step in finding the divisor needs practice?",
       "choices": {
@@ -89957,7 +89970,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1999-pascal-contest-10": {
     "insight": "Write the numbers out before you add.",
-    "check": "1.01 * 1000 = 1010.",
+    "check": "1.01 · 1000 = 1010.",
     "diagnostic": {
       "question": "Which step in writing the sum needs practice?",
       "choices": {
@@ -90190,7 +90203,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1999-pascal-contest-20": {
     "practiceCard": "last-digit-patterns",
     "insight": "Only the last digits of the factors matter.",
-    "check": "The first two factors are 6 and 126, and 6 * 126 = 756.",
+    "check": "The first two factors are 6 and 126, and 6 · 126 = 756.",
     "diagnostic": {
       "question": "Which step in finding the last digit needs practice?",
       "choices": {
@@ -90280,7 +90293,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1999-pascal-contest-25": {
     "practiceCard": "common-tangent-lengths",
     "insight": "Look at horizontal and vertical distances of the centers.",
-    "check": "With r = 12: 4 * 12 + 11^2 = 48 + 121 = 169.",
+    "check": "With r = 12: 4 · 12 + 11^2 = 48 + 121 = 169.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
       "choices": {
@@ -90536,7 +90549,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-pascal-contest-11": {
     "insight": "Put the shirts into groups of three.",
-    "check": "8 * 14.50 + 4 = 120.",
+    "check": "8 · 14.50 + 4 = 120.",
     "diagnostic": {
       "question": "Which step in finding the price of a group needs practice?",
       "choices": {
@@ -90651,7 +90664,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2000-pascal-contest-16": {
     "practiceCard": "varignons-theorem",
     "insight": "Take the two white corners away from the inner square.",
-    "check": "The shaded hexagon has the widths 4, 8 and 4 at the heights 2, 0 and -2: 2 * 6 * 2 = 24.",
+    "check": "The shaded hexagon has the widths 4, 8 and 4 at the heights 2, 0 and -2: 2 · 6 · 2 = 24.",
     "diagnostic": {
       "question": "Which step in finding the white corners needs practice?",
       "choices": {
@@ -90708,7 +90721,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-pascal-contest-18": {
     "insight": "The height of the figure appears in two ways.",
-    "check": "With w = 1 the five rectangles have the area 15, and 5 * 3 = 15.",
+    "check": "With w = 1 the five rectangles have the area 15, and 5 · 3 = 15.",
     "diagnostic": {
       "question": "Which step in comparing the sides needs practice?",
       "choices": {
@@ -90859,7 +90872,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-pascal-contest-1": {
     "insight": "Multiply first, then subtract, then divide.",
-    "check": "2 * 9 = 18.",
+    "check": "2 · 9 = 18.",
     "diagnostic": {
       "question": "Which step in computing the fraction needs practice?",
       "choices": {
@@ -91068,7 +91081,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2001-pascal-contest-10": {
     "practiceCard": "averages-to-totals",
     "insight": "Find Ruth's average and her number of games.",
-    "check": "18 * 9 = 162, and 18 halves are 9 more.",
+    "check": "18 · 9 = 162, and 18 halves are 9 more.",
     "diagnostic": {
       "question": "Which step in finding Ruth's points needs practice?",
       "choices": {
@@ -91252,7 +91265,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-pascal-contest-1": {
     "insight": "Work out the top and the bottom first.",
-    "check": "3 * 6 = 18.",
+    "check": "3 · 6 = 18.",
     "diagnostic": {
       "question": "Which step in computing the fraction needs practice?",
       "choices": {
@@ -91276,7 +91289,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-pascal-contest-2": {
     "insight": "Read 50% as one half.",
-    "check": "2 * 1001 = 2002.",
+    "check": "2 · 1001 = 2002.",
     "diagnostic": {
       "question": "Which step in taking 50% needs practice?",
       "choices": {
@@ -91324,7 +91337,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-pascal-contest-4": {
     "insight": "Work from the inside of the bracket to the outside.",
-    "check": "6 * 6 = 36.",
+    "check": "6 · 6 = 36.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -91404,7 +91417,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-pascal-contest-7": {
     "insight": "Do one step after the other.",
-    "check": "5/6 * 2/5 = 1/3, and a third of 240 is 80.",
+    "check": "5/6 · 2/5 = 1/3, and a third of 240 is 80.",
     "diagnostic": {
       "question": "Which step in finding the fractions needs practice?",
       "choices": {
@@ -91455,7 +91468,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-pascal-contest-9": {
     "practiceCard": "rectangles-in-grid",
     "insight": "Rectangles with the same height have areas in the ratio of their widths.",
-    "check": "6 * 25 = 15 * 10.",
+    "check": "6 · 25 = 15 · 10.",
     "diagnostic": {
       "question": "Which step in finding the shaded area needs practice?",
       "choices": {
@@ -91508,7 +91521,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-pascal-contest-11": {
     "insight": "Both sides have the same length.",
-    "check": "8 + 16 = 24 = 3 * 8.",
+    "check": "8 + 16 = 24 = 3 · 8.",
     "diagnostic": {
       "question": "Which step in finding the side needs practice?",
       "choices": {
@@ -91655,7 +91668,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-pascal-contest-16": {
     "practiceCard": "last-digit-patterns",
     "insight": "An odd multiple of 5 always ends in 5.",
-    "check": "125 * 49 = 6125 ends in 5.",
+    "check": "125 · 49 = 6125 ends in 5.",
     "diagnostic": {
       "question": "Which step in finding the last digit needs practice?",
       "choices": {
@@ -91860,7 +91873,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-pascal-contest-2": {
     "insight": "Find the factor from the first two numbers.",
-    "check": "3 * 162 = 486.",
+    "check": "3 · 162 = 486.",
     "diagnostic": {
       "question": "Which step in finding the factor needs practice?",
       "choices": {
@@ -91884,7 +91897,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-pascal-contest-3": {
     "insight": "Multiply before you add.",
-    "check": "3 * 7 = 21.",
+    "check": "3 · 7 = 21.",
     "diagnostic": {
       "question": "Which step in computing the fraction needs practice?",
       "choices": {
@@ -92042,7 +92055,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-pascal-contest-11": {
     "insight": "After putting in the numbers only k is unknown.",
-    "check": "8 - 6 * 2/3 = 8 - 4 = 4.",
+    "check": "8 - 6 · 2/3 = 8 - 4 = 4.",
     "diagnostic": {
       "question": "Which step in finding k needs practice?",
       "choices": {
@@ -92183,7 +92196,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-pascal-contest-18": {
     "practiceCard": "averages-to-totals",
     "insight": "Write the sum before and after.",
-    "check": "17 * 7 = 119, 119 - 11 = 108 and 108/18 = 6.",
+    "check": "17 · 7 = 119, 119 - 11 = 108 and 108/18 = 6.",
     "diagnostic": {
       "question": "Which step in writing the equation needs practice?",
       "choices": {
@@ -92242,7 +92255,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-pascal-contest-21": {
     "insight": "The last light turns green latest, and the first one ends earliest.",
-    "check": "90 - 7 * 10 = 20.",
+    "check": "90 - 7 · 10 = 20.",
     "diagnostic": {
       "question": "Which step in finding the common green time needs practice?",
       "choices": {
@@ -93856,7 +93869,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-pascal-contest-3": {
     "practiceCard": "lcm-common-multiples",
     "insight": "Go through the multiples of the largest denominator.",
-    "check": "36 = 4 * 9 = 2 * 18.",
+    "check": "36 = 4 · 9 = 2 · 18.",
     "diagnostic": {
       "question": "Which step in finding the denominator needs practice?",
       "choices": {
@@ -94019,7 +94032,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-pascal-contest-9": {
     "insight": "Go through the edge.",
-    "check": "6 * 16 = 96.",
+    "check": "6 · 16 = 96.",
     "diagnostic": {
       "question": "Which step in finding the edge needs practice?",
       "choices": {
@@ -94095,7 +94108,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-pascal-contest-12": {
     "insight": "Replace every triangle by what it weighs.",
-    "check": "With squares of weight 1: dot 3, triangle 5, and 3 * 5 = 5 * 3.",
+    "check": "With squares of weight 1: dot 3, triangle 5, and 3 · 5 = 5 · 3.",
     "diagnostic": {
       "question": "Which step in comparing the weights needs practice?",
       "choices": {
@@ -94249,7 +94262,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-pascal-contest-22": {
     "practiceCard": "prism-pyramid-volumes",
     "insight": "Find the volume of the water from the picture at the end.",
-    "check": "400 * 6.5625 = 2625.",
+    "check": "400 · 6.5625 = 2625.",
     "diagnostic": {
       "question": "Which step in finding the volume of the water needs practice?",
       "choices": {
@@ -94279,7 +94292,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-pascal-contest-23": {
     "practiceCard": "basic-probability",
     "insight": "The toll can be paid exactly when a quarter is among the two coins.",
-    "check": "1 pair of quarters and 2 * 4 pairs with one quarter make 9.",
+    "check": "1 pair of quarters and 2 · 4 pairs with one quarter make 9.",
     "diagnostic": {
       "question": "Which step in counting the good pairs needs practice?",
       "choices": {
@@ -94377,7 +94390,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-pascal-contest-1": {
     "insight": "Add on top and below first, and then divide.",
-    "check": "7 * 30 = 210.",
+    "check": "7 · 30 = 210.",
     "diagnostic": {
       "question": "Which step in computing the fraction needs practice?",
       "choices": {
@@ -94583,7 +94596,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-pascal-contest-11": {
     "insight": "A prime number has only two factors.",
-    "check": "13 * 4 = 52 and 4 * 1 = 4.",
+    "check": "13 · 4 = 52 and 4 · 1 = 4.",
     "diagnostic": {
       "question": "Which step in finding the numbers needs practice?",
       "choices": {
@@ -94638,7 +94651,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2005-pascal-contest-13": {
     "practiceCard": "painted-cubes",
     "insight": "All eight cubes look the same, so one is enough.",
-    "check": "6 * 4 = 24 red squares and 8 * 6 = 48 squares in all.",
+    "check": "6 · 4 = 24 red squares and 8 · 6 = 48 squares in all.",
     "diagnostic": {
       "question": "Which step in finding the fraction needs practice?",
       "choices": {
@@ -94663,7 +94676,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-pascal-contest-17": {
     "insight": "Count how many sides of the squares are on the outside.",
-    "check": "45 * 15 = 675.",
+    "check": "45 · 15 = 675.",
     "diagnostic": {
       "question": "Which step in finding the side needs practice?",
       "choices": {
@@ -94783,7 +94796,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-pascal-contest-1": {
     "insight": "Work out the top and the bottom first.",
-    "check": "20 * 30 = 600.",
+    "check": "20 · 30 = 600.",
     "diagnostic": {
       "question": "Which step in computing the fraction needs practice?",
       "choices": {
@@ -94856,7 +94869,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2006-pascal-contest-5": {
     "practiceCard": "prism-pyramid-volumes",
     "insight": "Find the volume first.",
-    "check": "4 * 4 * 4 = 64.",
+    "check": "4 · 4 · 4 = 64.",
     "diagnostic": {
       "question": "Which step in finding the edge needs practice?",
       "choices": {
@@ -94913,7 +94926,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-pascal-contest-7": {
     "insight": "Go from squares to triangles to circles.",
-    "check": "With squares of weight 3: triangle 6, circle 4, and 4 * 3 = 3 * 4.",
+    "check": "With squares of weight 3: triangle 6, circle 4, and 4 · 3 = 3 · 4.",
     "diagnostic": {
       "question": "Which step in comparing the weights needs practice?",
       "choices": {
@@ -94967,7 +94980,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-pascal-contest-9": {
     "insight": "Half of the perimeter is one length and one width.",
-    "check": "2 * (8 + 4) = 24.",
+    "check": "2 · (8 + 4) = 24.",
     "diagnostic": {
       "question": "Which step in finding the width needs practice?",
       "choices": {
@@ -95190,7 +95203,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-pascal-contest-20": {
     "insight": "The length of PQRS appears in two ways.",
-    "check": "w is about 23.1, and 34.6 * 23.1 = 800.",
+    "check": "w is about 23.1, and 34.6 · 23.1 = 800.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
       "choices": {
@@ -95571,7 +95584,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-pascal-contest-10": {
     "insight": "Work out one letter after the other.",
-    "check": "X is two thirds of M: 2 * 223 = 446.",
+    "check": "X is two thirds of M: 2 · 223 = 446.",
     "diagnostic": {
       "question": "Which step in finding X needs practice?",
       "choices": {
@@ -95862,7 +95875,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-pascal-contest-1": {
     "insight": "Work out both parts, and then reduce.",
-    "check": "9 = 3 * 3 and 24 = 3 * 8.",
+    "check": "9 = 3 · 3 and 24 = 3 · 8.",
     "diagnostic": {
       "question": "Which step in computing the fraction needs practice?",
       "choices": {
@@ -95901,7 +95914,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use (5 - 4)(5 + 4). [difference-of-squares]"
+          "task": "Use (5 - 4)(5 + 4).",
+          "card": "difference-of-squares"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -96079,7 +96093,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-pascal-contest-12": {
     "insight": "Half of the perimeter is one length and one width.",
-    "check": "2 * (17 + 11) = 56.",
+    "check": "2 · (17 + 11) = 56.",
     "diagnostic": {
       "question": "Which step in finding the sides needs practice?",
       "choices": {
@@ -96196,7 +96210,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2008-pascal-contest-18": {
     "practiceCard": "coins-and-prices",
     "insight": "Use as many quarters as the condition allows.",
-    "check": "7 * 25 + 9 * 10 = 175 + 90 = 265.",
+    "check": "7 · 25 + 9 · 10 = 175 + 90 = 265.",
     "diagnostic": {
       "question": "Which step in listing the cases needs practice?",
       "choices": {
@@ -96417,7 +96431,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-pascal-contest-4": {
     "insight": "Find the number of all students first.",
-    "check": "18 * 28 = 540 - 36 = 504.",
+    "check": "18 · 28 = 540 - 36 = 504.",
     "diagnostic": {
       "question": "Which step in finding the absent students needs practice?",
       "choices": {
@@ -96431,7 +96445,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Work out 18 * 30 and correct it."
+          "task": "Work out 18 · 30 and correct it."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -97090,7 +97104,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-pascal-contest-16": {
     "insight": "The height of the box is the side of the cut squares.",
-    "check": "5 * 4 * 3 = 60.",
+    "check": "5 · 4 · 3 = 60.",
     "diagnostic": {
       "question": "Which step in finding the sheet needs practice?",
       "choices": {
@@ -97234,7 +97248,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-pascal-contest-1": {
     "insight": "Bracket, then multiplication, then addition.",
-    "check": "22 - 4 = 18 = 6 * 3.",
+    "check": "22 - 4 = 18 = 6 · 3.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -97337,7 +97351,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-pascal-contest-7": {
     "practiceCard": "joined-shapes-perimeter",
     "insight": "Each joint hides two faces.",
-    "check": "As a 3 by 1 by 1 box: 4 * 3 + 2 * 1 = 14.",
+    "check": "As a 3 by 1 by 1 box: 4 · 3 + 2 · 1 = 14.",
     "diagnostic": {
       "question": "Which step in finding the surface needs practice?",
       "choices": {
@@ -97446,7 +97460,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-pascal-contest-13": {
     "insight": "Move the window of four terms along by one each time.",
-    "check": "Each new term is twice the last one minus the term that drops out: 2 * 34 - 2 = 66.",
+    "check": "Each new term is twice the last one minus the term that drops out: 2 · 34 - 2 = 66.",
     "diagnostic": {
       "question": "Which step in finding the eighth term needs practice?",
       "choices": {
@@ -97592,7 +97606,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-pascal-contest-21": {
     "insight": "Only every second level doubles. Count those levels.",
-    "check": "Level D is the second doubling, and it has 4 = 2 * 2 dots.",
+    "check": "Level D is the second doubling, and it has 4 = 2 · 2 dots.",
     "diagnostic": {
       "question": "Which step in counting the doublings needs practice?",
       "choices": {
@@ -97650,7 +97664,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-pascal-contest-1": {
     "insight": "Finish the top of the fraction before dividing.",
-    "check": "2 * 8 = 16 = 1 + 15.",
+    "check": "2 · 8 = 16 = 1 + 15.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -97952,7 +97966,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-pascal-contest-19": {
     "insight": "Rectangles of the same height have areas in the ratio of their widths.",
-    "check": "9 * 15 = 10 * 13.5 = 135.",
+    "check": "9 · 15 = 10 · 13.5 = 135.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
       "choices": {
@@ -98007,7 +98021,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-pascal-contest-22": {
     "practiceCard": "circle-basics",
     "insight": "One circle is the overlap plus one crescent.",
-    "check": "The two circles together have 648 pi = 2 * 216 pi + 216 pi.",
+    "check": "The two circles together have 648 pi = 2 · 216 pi + 216 pi.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
       "choices": {
@@ -98041,7 +98055,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-pascal-contest-23": {
     "practiceCard": "prism-pyramid-volumes",
     "insight": "With equal heights, the two bases act like one base of area 8 + pi.",
-    "check": "11.14 * 7.2 is about 80.2.",
+    "check": "11.14 · 7.2 is about 80.2.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
       "choices": {
@@ -98158,7 +98172,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-pascal-contest-2": {
     "insight": "Per item means divided by the number of items.",
-    "check": "8 * 3.25 = 26.",
+    "check": "8 · 3.25 = 26.",
     "diagnostic": {
       "question": "Which step in choosing the operation needs practice?",
       "choices": {
@@ -98435,7 +98449,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-pascal-contest-15": {
     "practiceCard": "exponent-laws",
     "insight": "Write 64 as a power of 4.",
-    "check": "4^6 = 4096 = 64 * 64.",
+    "check": "4^6 = 4096 = 64 · 64.",
     "diagnostic": {
       "question": "Which step in finding n needs practice?",
       "choices": {
@@ -98514,7 +98528,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-pascal-contest-19": {
     "insight": "Equal stripes mean that the shaded part is 4/7 of the area.",
-    "check": "Each stripe is 5 by 70, and 4 * 350 = 1400.",
+    "check": "Each stripe is 5 by 70, and 4 · 350 = 1400.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
       "choices": {
@@ -98580,7 +98594,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-pascal-contest-1": {
     "insight": "Work out both brackets, then subtract.",
-    "check": "46 + 2 = 48 = 8 * 6.",
+    "check": "46 + 2 = 48 = 8 · 6.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -98630,7 +98644,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-pascal-contest-3": {
     "insight": "Percent means out of each hundred, and 200 has two hundreds.",
-    "check": "0.3 * 200 = 60.",
+    "check": "0.3 · 200 = 60.",
     "diagnostic": {
       "question": "Which step in finding the percent needs practice?",
       "choices": {
@@ -98844,7 +98858,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-pascal-contest-12": {
     "insight": "Three blocks make 2 units.",
-    "check": "6 * 2/3 = 4.",
+    "check": "6 · 2/3 = 4.",
     "diagnostic": {
       "question": "Which step in counting the blocks needs practice?",
       "choices": {
@@ -98950,7 +98964,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-pascal-contest-17": {
     "insight": "Write both surfaces and set them equal.",
-    "check": "2 * (600 + 840 + 1260) = 5400.",
+    "check": "2 · (600 + 840 + 1260) = 5400.",
     "diagnostic": {
       "question": "Which step in finding L needs practice?",
       "choices": {
@@ -98979,7 +98993,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2014-pascal-contest-18": {
     "practiceCard": "number-of-divisors",
     "insight": "Equal ratios give a fixed product.",
-    "check": "36 = 2^2 * 3^2 has 3 * 3 = 9 divisors.",
+    "check": "36 = 2^2 · 3^2 has 3 · 3 = 9 divisors.",
     "diagnostic": {
       "question": "Which step in counting the pairs needs practice?",
       "choices": {
@@ -99009,7 +99023,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2014-pascal-contest-19": {
     "practiceCard": "basic-probability",
     "insight": "Count the ordered pairs for each product.",
-    "check": "1, 9 and 16 come from one pair each: 3 + 5 * 2 + 3 = 16, with 2, 3, 6, 8 and 12 twice.",
+    "check": "1, 9 and 16 come from one pair each: 3 + 5 · 2 + 3 = 16, with 2, 3, 6, 8 and 12 twice.",
     "diagnostic": {
       "question": "Which step in counting the products needs practice?",
       "choices": {
@@ -99024,7 +99038,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "Equal numbers",
-          "task": "2 * 2 is one pair, not two."
+          "task": "2 · 2 is one pair, not two."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -99123,7 +99137,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "One case only",
-          "task": "5 * 4 * 3 * 3 misses equal opposite colours."
+          "task": "5 · 4 · 3 · 3 misses equal opposite colours."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -99138,7 +99152,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2014-pascal-contest-23": {
     "practiceCard": "distance-3d",
     "insight": "The three directions are at right angles, so the squares of the lengths add up.",
-    "check": "For n = 17 the distance is 2 * 17 = 34.",
+    "check": "For n = 17 the distance is 2 · 17 = 34.",
     "diagnostic": {
       "question": "Which step in finding the distance needs practice?",
       "choices": {
@@ -99153,7 +99167,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "A square",
-          "task": "68n = 4 * 17n must be a square."
+          "task": "68n = 4 · 17n must be a square."
         },
         "carelessness": {
           "label": "The smallest n",
@@ -99206,7 +99220,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-pascal-contest-1": {
     "insight": "Work out the top and the bottom first.",
-    "check": "5 * 7 = 35.",
+    "check": "5 · 7 = 35.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -99421,7 +99435,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-pascal-contest-10": {
     "practiceCard": "exponent-laws",
     "insight": "Start with the inner root.",
-    "check": "8 * 8 = 64.",
+    "check": "8 · 8 = 64.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -99722,7 +99736,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-pascal-contest-22": {
     "insight": "The two rows of costs are in the same ratio.",
-    "check": "The price is 397.50/150 = 2.65 per square metre, so y = 17, x = 28 and 28 * 17 * 2.65 = 1261.40.",
+    "check": "The price is 397.50/150 = 2.65 per square metre, so y = 17, x = 28 and 28 · 17 · 2.65 = 1261.40.",
     "diagnostic": {
       "question": "Which step in finding z needs practice?",
       "choices": {
@@ -99750,7 +99764,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-pascal-contest-24": {
     "insight": "Compare what does not depend on the drawing: the number of lines, the triangles, and the dots with 3 lines.",
-    "check": "The four numbers of lines at the dots 3, 3, 3, 3, 2, 2 add up to 16 = 2 * 8.",
+    "check": "The four numbers of lines at the dots 3, 3, 3, 3, 2, 2 add up to 16 = 2 · 8.",
     "diagnostic": {
       "question": "Which step in comparing the drawings needs practice?",
       "choices": {
@@ -99782,7 +99796,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-pascal-contest-25": {
     "insight": "Go backwards: an integer is in V if none of the rows that could make it exists.",
-    "check": "2 * 1365 + 1 = 5 * 546 + 1 = 7 * 390 + 1 = 2731.",
+    "check": "2 · 1365 + 1 = 5 · 546 + 1 = 7 · 390 + 1 = 2731.",
     "diagnostic": {
       "question": "Which step in tracing the integers needs practice?",
       "choices": {
@@ -100902,7 +100916,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use coordinates with the origin at S to find the relation again. [coordinate-bash]"
+          "task": "Use coordinates with the origin at S to find the relation again.",
+          "card": "coordinate-bash"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -101596,7 +101611,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Prove that 4 sin 18 cos 36 = 1. [special-trig-values]"
+          "task": "Prove that 4 sin 18 cos 36 = 1.",
+          "card": "special-trig-values"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -101900,7 +101916,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2016-pascal-contest-2": {
     "practiceCard": "exponent-laws",
     "insight": "Work out all five.",
-    "check": "4 * 4 is more than 4 * 2.",
+    "check": "4 · 4 is more than 4 · 2.",
     "diagnostic": {
       "question": "Which step in comparing the values needs practice?",
       "choices": {
@@ -101911,7 +101927,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "The power",
-          "task": "4 squared is 4 * 4, not 4 * 2."
+          "task": "4 squared is 4 · 4, not 4 · 2."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -101977,7 +101993,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-pascal-contest-5": {
     "insight": "Find the size of one step first.",
-    "check": "From m to n there are 11 steps, and 11 * 5 = 55.",
+    "check": "From m to n there are 11 steps, and 11 · 5 = 55.",
     "diagnostic": {
       "question": "Which step in reading the scale needs practice?",
       "choices": {
@@ -102091,7 +102107,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-pascal-contest-10": {
     "insight": "Count in faces. The size of the cube doesn't matter.",
-    "check": "The surface is 6 * 4 = 24 and the shaded area is 3 * 2 = 6.",
+    "check": "The surface is 6 · 4 = 24 and the shaded area is 3 · 2 = 6.",
     "diagnostic": {
       "question": "Which step in finding the fraction needs practice?",
       "choices": {
@@ -102321,7 +102337,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-pascal-contest-1": {
     "insight": "Work out the top and the bottom first.",
-    "check": "3 * 4 = 12.",
+    "check": "3 · 4 = 12.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -102498,7 +102514,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2017-pascal-contest-11": {
     "practiceCard": "time-per-leg",
     "insight": "The one hour is a difference of times, so find the times.",
-    "check": "15 * 2 = 30.",
+    "check": "15 · 2 = 30.",
     "diagnostic": {
       "question": "Which step in finding the speed needs practice?",
       "choices": {
@@ -102528,7 +102544,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2017-pascal-contest-13": {
     "practiceCard": "working-backwards",
     "insight": "Undo the steps in the opposite order.",
-    "check": "(9 + 7) * 2 - 4 = 28.",
+    "check": "(9 + 7) · 2 - 4 = 28.",
     "diagnostic": {
       "question": "Which step in going back needs practice?",
       "choices": {
@@ -102814,7 +102830,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-pascal-contest-2": {
     "insight": "Subtract 18 first, which gives a round number.",
-    "check": "2 * 1010 = 2020.",
+    "check": "2 · 1010 = 2020.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -102838,7 +102854,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-pascal-contest-4": {
     "insight": "Count the charges first.",
-    "check": "156 * 0.80 = 124.80, minus 156 * 0.02 = 3.12, gives 121.68.",
+    "check": "156 · 0.80 = 124.80, minus 156 · 0.02 = 3.12, gives 121.68.",
     "diagnostic": {
       "question": "Which step in finding the cost needs practice?",
       "choices": {
@@ -102852,7 +102868,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Estimate with 150 * 0.80 and compare with the choices."
+          "task": "Estimate with 150 · 0.80 and compare with the choices."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -102942,7 +102958,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-pascal-contest-9": {
     "insight": "List the cubes: 1, 8, 27.",
-    "check": "2 * 2 * 2 = 8, and 2 is not 8.",
+    "check": "2 · 2 · 2 = 8, and 2 is not 8.",
     "diagnostic": {
       "question": "Which step in finding the numbers needs practice?",
       "choices": {
@@ -103226,7 +103242,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-pascal-contest-22": {
     "practiceCard": "handshakes-diagonals",
     "insight": "Count the ends of the wires in two ways.",
-    "check": "The example has 8 nodes and 12 wires: 3 * 8 = 2 * 12.",
+    "check": "The example has 8 nodes and 12 wires: 3 · 8 = 2 · 12.",
     "diagnostic": {
       "question": "Which step in counting the nodes needs practice?",
       "choices": {
@@ -103293,7 +103309,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-pascal-contest-1": {
     "insight": "Multiply first, then add.",
-    "check": "4 * 3 = 12.",
+    "check": "4 · 3 = 12.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -103303,7 +103319,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "From left to right",
-          "task": "(6 + 2) * 3 is wrong."
+          "task": "(6 + 2) · 3 is wrong."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -103317,7 +103333,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-pascal-contest-2": {
     "insight": "A square has four equal sides.",
-    "check": "4 * 7 = 28.",
+    "check": "4 · 7 = 28.",
     "diagnostic": {
       "question": "Which step in finding the side needs practice?",
       "choices": {
@@ -103706,7 +103722,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-pascal-contest-22": {
     "practiceCard": "arithmetic-series",
     "insight": "Write every number with the smaller integer n.",
-    "check": "The average of the numbers is (2120 + 9998)/2 = 6059, and 79 * 6059 = 478661.",
+    "check": "The average of the numbers is (2120 + 9998)/2 = 6059, and 79 · 6059 = 478661.",
     "diagnostic": {
       "question": "Which step in adding the numbers needs practice?",
       "choices": {
@@ -103808,7 +103824,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-pascal-contest-1": {
     "insight": "Count one arm, then the arms.",
-    "check": "5 * 5 = 25.",
+    "check": "5 · 5 = 25.",
     "diagnostic": {
       "question": "Which step in counting the symbols needs practice?",
       "choices": {
@@ -103856,7 +103872,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-pascal-contest-3": {
     "insight": "Solve for x, then answer the question.",
-    "check": "2 * 5 + 6 = 16.",
+    "check": "2 · 5 + 6 = 16.",
     "diagnostic": {
       "question": "Which step in solving for x needs practice?",
       "choices": {
@@ -103881,7 +103897,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-pascal-contest-4": {
     "practiceCard": "factor-pair-counting",
     "insight": "List the pairs with the product 24.",
-    "check": "3 * 8 = 24 and 3 + 8 = 11.",
+    "check": "3 · 8 = 24 and 3 + 8 = 11.",
     "diagnostic": {
       "question": "Which step in finding the integers needs practice?",
       "choices": {
@@ -103896,7 +103912,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the difference from (sum)^2 - 4 * product."
+          "task": "Find the difference from (sum)^2 - 4 · product."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -103906,7 +103922,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-pascal-contest-5": {
     "insight": "-1 and +1 cancel, so the perimeter is 2x + 7.",
-    "check": "2 * 10 + 7 = 27.",
+    "check": "2 · 10 + 7 = 27.",
     "diagnostic": {
       "question": "Which step in adding the sides needs practice?",
       "choices": {
@@ -104153,7 +104169,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-pascal-contest-23": {
     "practiceCard": "scoring-rules",
     "insight": "A tie always belongs to two players.",
-    "check": "In the first table the points are 28 = 4 * 5 + 2 * 4, with 4 wins and 2 ties.",
+    "check": "In the first table the points are 28 = 4 · 5 + 2 · 4, with 4 wins and 2 ties.",
     "diagnostic": {
       "question": "Which step in reading the scores needs practice?",
       "choices": {
@@ -104274,7 +104290,7 @@ window.MATH_REVIEW_GUIDANCE = {
       "choices": {
         "starting": {
           "label": "Split",
-          "task": "4 * 13 and 4 * 0.25."
+          "task": "4 · 13 and 4 · 0.25."
         },
         "concept": {
           "label": "Add",
@@ -104348,7 +104364,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-pascal-contest-6": {
     "insight": "Find both areas and subtract.",
-    "check": "The new parts are 2 * 13 + 2 * 10 + 2 * 2 = 50.",
+    "check": "The new parts are 2 · 13 + 2 · 10 + 2 · 2 = 50.",
     "diagnostic": {
       "question": "Which step in comparing the areas needs practice?",
       "choices": {
@@ -104362,7 +104378,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "The corner",
-          "task": "It adds 2 * 2 more to the two strips."
+          "task": "It adds 2 · 2 more to the two strips."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -104377,7 +104393,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-pascal-contest-7": {
     "practiceCard": "percent-change",
     "insight": "Split 110% into 100% and 10%.",
-    "check": "1.1 * 500 = 550.",
+    "check": "1.1 · 500 = 550.",
     "diagnostic": {
       "question": "Which step in finding the percent needs practice?",
       "choices": {
@@ -104403,7 +104419,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-pascal-contest-8": {
     "practiceCard": "working-backwards",
     "insight": "Undo the last step first.",
-    "check": "(19 - 2) * 5 = 85.",
+    "check": "(19 - 2) · 5 = 85.",
     "diagnostic": {
       "question": "Which step in going back needs practice?",
       "choices": {
@@ -104457,7 +104473,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-pascal-contest-11": {
     "practiceCard": "defined-operation",
     "insight": "Each number is once the base and once the exponent.",
-    "check": "72 = 2^3 * 3^2.",
+    "check": "72 = 2^3 · 3^2.",
     "diagnostic": {
       "question": "Which step in using the rule needs practice?",
       "choices": {
@@ -104597,7 +104613,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "The product",
-          "task": "6 * 5 * 4 * 3 * 2."
+          "task": "6 · 5 · 4 · 3 · 2."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -104713,7 +104729,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-pascal-contest-1": {
     "insight": "21 is the average of 20 and 22.",
-    "check": "2 * 21 = 42.",
+    "check": "2 · 21 = 42.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -105250,7 +105266,7 @@ window.MATH_REVIEW_GUIDANCE = {
       "choices": {
         "starting": {
           "label": "The power",
-          "task": "2 * 2 * 2 is 8."
+          "task": "2 · 2 · 2 is 8."
         },
         "carelessness": {
           "label": "The order",
@@ -105424,7 +105440,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-pascal-contest-13": {
     "insight": "Rate means change divided by time.",
-    "check": "11 * 1.8 = 19.8.",
+    "check": "11 · 1.8 = 19.8.",
     "diagnostic": {
       "question": "Which step in finding the rate needs practice?",
       "choices": {
@@ -105754,7 +105770,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2024-pascal-contest-4": {
     "practiceCard": "calendar-problems",
     "insight": "Go by whole weeks first.",
-    "check": "17 - 1 = 16 = 2 * 7 + 2.",
+    "check": "17 - 1 = 16 = 2 · 7 + 2.",
     "diagnostic": {
       "question": "Which step in finding the weekday needs practice?",
       "choices": {
@@ -105924,7 +105940,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2024-pascal-contest-11": {
     "practiceCard": "assume-all-one-kind",
     "insight": "Start with all baskets of the smaller kind.",
-    "check": "6 * 3 + 4 * 2 = 26.",
+    "check": "6 · 3 + 4 · 2 = 26.",
     "diagnostic": {
       "question": "Which step in counting the baskets needs practice?",
       "choices": {
@@ -106071,7 +106087,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2024-pascal-contest-20": {
     "practiceCard": "bound-and-construct",
     "insight": "Look at the last two digits and the first digit. All others can be 9.",
-    "check": "25 * 7999999 = 199999975, and 1 + 6 * 9 + 7 + 5 = 67.",
+    "check": "25 · 7999999 = 199999975, and 1 + 6 · 9 + 7 + 5 = 67.",
     "diagnostic": {
       "question": "Which step in finding the maximum needs practice?",
       "choices": {
@@ -106166,7 +106182,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-pascal-contest-1": {
     "insight": "A product with 0 is 0.",
-    "check": "2 * (0 + 5) = 10.",
+    "check": "2 · (0 + 5) = 10.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -106176,7 +106192,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "Times 0",
-          "task": "2 * 0 is 0, not 2."
+          "task": "2 · 0 is 0, not 2."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -106214,7 +106230,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-pascal-contest-3": {
     "insight": "Three equal numbers added are 3 times that number.",
-    "check": "54 = 3 * 18.",
+    "check": "54 = 3 · 18.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
       "choices": {
@@ -106269,7 +106285,7 @@ window.MATH_REVIEW_GUIDANCE = {
       "choices": {
         "starting": {
           "label": "The value",
-          "task": "Work out 4 * 4 * 4.",
+          "task": "Work out 4 · 4 · 4.",
           "card": "exponent-laws"
         },
         "concept": {
@@ -106345,7 +106361,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-pascal-contest-12": {
     "practiceCard": "extremal-principle",
     "insight": "Give every other number its least value.",
-    "check": "9 * 1 + 21 = 30.",
+    "check": "9 · 1 + 21 = 30.",
     "diagnostic": {
       "question": "Which step in finding the largest number needs practice?",
       "choices": {
@@ -106619,7 +106635,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-pascal-contest-25": {
     "practiceCard": "divisibility-rules",
     "insight": "Each letter stands once in each kind of place, so only A + B + C matters.",
-    "check": "36 = 4 * 9, and 4 and 9 have no common factor.",
+    "check": "36 = 4 · 9, and 4 and 9 have no common factor.",
     "diagnostic": {
       "question": "Which step in finding the condition needs practice?",
       "choices": {
@@ -106657,7 +106673,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-pascal-contest-12": {
     "insight": "Add the two regions.",
-    "check": "6 * 6 = 36.",
+    "check": "6 · 6 = 36.",
     "diagnostic": {
       "question": "Which step in finding the side needs practice?",
       "choices": {
@@ -106691,7 +106707,7 @@ window.MATH_REVIEW_GUIDANCE = {
       "choices": {
         "starting": {
           "label": "The square",
-          "task": "0.3 * 0.3 has two places after the point."
+          "task": "0.3 · 0.3 has two places after the point."
         },
         "carelessness": {
           "label": "The place",
@@ -106710,7 +106726,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1998-cayley-contest-3": {
     "practiceCard": "exponent-laws",
     "insight": "Count the factors a.",
-    "check": "With a = 2 and small exponents, 2^2 * 2^3/2 = 16 = 2^4.",
+    "check": "With a = 2 and small exponents, 2^2 · 2^3/2 = 16 = 2^4.",
     "diagnostic": {
       "question": "Which step in using the rules needs practice?",
       "choices": {
@@ -106725,7 +106741,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "Not multiplying",
-          "task": "9 * 15 would belong to a power of a power."
+          "task": "9 · 15 would belong to a power of a power."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -106740,7 +106756,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1998-cayley-contest-4": {
     "practiceCard": "factor-pair-counting",
     "insight": "The further apart the factors, the larger the sum.",
-    "check": "1 * 100 = 100 and 1 + 100 = 101.",
+    "check": "1 · 100 = 100 and 1 + 100 = 101.",
     "diagnostic": {
       "question": "Which step in finding the largest sum needs practice?",
       "choices": {
@@ -106766,7 +106782,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1998-cayley-contest-5": {
     "practiceCard": "triangle-area-standard",
     "insight": "The diagonal cuts the rectangle into two equal halves.",
-    "check": "1/2 * 12 * 5 = 30.",
+    "check": "1/2 · 12 · 5 = 30.",
     "diagnostic": {
       "question": "Which step in finding the other side needs practice?",
       "choices": {
@@ -106795,7 +106811,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-cayley-contest-6": {
     "insight": "A solution makes the equation true.",
-    "check": "7 * 2 - 3 = 11.",
+    "check": "7 · 2 - 3 = 11.",
     "diagnostic": {
       "question": "Which step in finding q needs practice?",
       "choices": {
@@ -106877,7 +106893,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "1998-cayley-contest-13": {
     "insight": "Go through the edge.",
-    "check": "6 * 9 = 54.",
+    "check": "6 · 9 = 54.",
     "diagnostic": {
       "question": "Which step in finding the edge needs practice?",
       "choices": {
@@ -107109,7 +107125,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use 7^2 - 5^2 = 2 * 12 as a shortcut."
+          "task": "Use 7^2 - 5^2 = 2 · 12 as a shortcut."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -107414,7 +107430,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1999-cayley-contest-25": {
     "practiceCard": "exponent-laws",
     "insight": "Three powers of 3 add up to a power of 3 only if they are equal.",
-    "check": "2 * 45 = 3 * 30 = 5 * 18 = 90 and 7 * 13 = 91.",
+    "check": "2 · 45 = 3 · 30 = 5 · 18 = 90 and 7 · 13 = 91.",
     "diagnostic": {
       "question": "Which step in finding the exponents needs practice?",
       "choices": {
@@ -107433,7 +107449,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "Adding powers",
-          "task": "3 * 3^m is 3^(m + 1)."
+          "task": "3 · 3^m is 3^(m + 1)."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -107620,7 +107636,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2000-cayley-contest-9": {
     "practiceCard": "arithmetic-series",
     "insight": "Each negative number has its opposite in the sum.",
-    "check": "There are 54 terms with the average (-50 + 56)/2 = 3, and 54 * 3 = 162.",
+    "check": "There are 54 terms with the average (-50 + 56)/2 = 3, and 54 · 3 = 162.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
       "choices": {
@@ -107738,7 +107754,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2000-cayley-contest-14": {
     "practiceCard": "periodic-sequences",
     "insight": "Two neighbouring groups of four share three boxes.",
-    "check": "The boxes are 5, 4, 2, 3, 5, 4, 2, 3, and so on: 5 * 4 * 2 * 3 = 120.",
+    "check": "The boxes are 5, 4, 2, 3, 5, 4, 2, 3, and so on: 5 · 4 · 2 · 3 = 120.",
     "diagnostic": {
       "question": "Which step in finding the pattern needs practice?",
       "choices": {
@@ -107998,7 +108014,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-cayley-contest-2": {
     "insight": "Multiply first, then cancel.",
-    "check": "3.75 * 3.33 is about 12.5.",
+    "check": "3.75 · 3.33 is about 12.5.",
     "diagnostic": {
       "question": "Which step in multiplying needs practice?",
       "choices": {
@@ -108134,7 +108150,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2001-cayley-contest-12": {
     "insight": "Add the members, the first calls and the second calls.",
-    "check": "258 = 6 * 43 = 6(1 + 6 + 36).",
+    "check": "258 = 6 · 43 = 6(1 + 6 + 36).",
     "diagnostic": {
       "question": "Which step in counting the people needs practice?",
       "choices": {
@@ -108289,7 +108305,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2001-cayley-contest-25": {
     "practiceCard": "tangent-circles",
     "insight": "The two tangents are mirror images in the line of centres.",
-    "check": "The distance from B = (3 + 2 * 1.732, 1) is (14.196 - 11.196 - 1)/2 = 1.",
+    "check": "The distance from B = (3 + 2 · 1.732, 1) is (14.196 - 11.196 - 1)/2 = 1.",
     "diagnostic": {
       "question": "Which step in finding the line needs practice?",
       "choices": {
@@ -108348,7 +108364,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-cayley-contest-2": {
     "insight": "The square of a sum is not the sum of the squares.",
-    "check": "The difference is 2 * 2 * 3 = 12.",
+    "check": "The difference is 2 · 2 · 3 = 12.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -108373,7 +108389,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-cayley-contest-5": {
     "practiceCard": "exponent-laws",
     "insight": "Equal bases: add the exponents.",
-    "check": "1/4 * 1/2 * 1 * 2 * 4 = 1.",
+    "check": "1/4 · 1/2 · 1 · 2 · 4 = 1.",
     "diagnostic": {
       "question": "Which step in adding the exponents needs practice?",
       "choices": {
@@ -108517,7 +108533,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-cayley-contest-12": {
     "practiceCard": "percent-change",
     "insight": "The second percent is of the new price.",
-    "check": "1.4 * 0.7 = 0.98.",
+    "check": "1.4 · 0.7 = 0.98.",
     "diagnostic": {
       "question": "Which step in finding the price needs practice?",
       "choices": {
@@ -108607,7 +108623,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-cayley-contest-21": {
     "practiceCard": "circle-basics",
     "insight": "The arc gives the radius.",
-    "check": "Half of arc times radius: 1/2 * 2 pi * 4 = 4 pi.",
+    "check": "Half of arc times radius: 1/2 · 2 pi · 4 = 4 pi.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
       "choices": {
@@ -108803,7 +108819,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-cayley-contest-7": {
     "insight": "One quarter has no letter. It gives the common sum.",
-    "check": "3 * 75 - (69 + 66 + 36) = 225 - 171 = 54.",
+    "check": "3 · 75 - (69 + 66 + 36) = 225 - 171 = 54.",
     "diagnostic": {
       "question": "Which step in finding the letters needs practice?",
       "choices": {
@@ -108831,7 +108847,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-cayley-contest-8": {
     "insight": "Go from the perimeter to the side, then to the area.",
-    "check": "4 * 15 = 60.",
+    "check": "4 · 15 = 60.",
     "diagnostic": {
       "question": "Which step in finding the side needs practice?",
       "choices": {
@@ -108920,7 +108936,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-cayley-contest-13": {
     "practiceCard": "trapezoid-parallelogram-areas",
     "insight": "Subtract the two white triangles.",
-    "check": "DYBX is a parallelogram with the side 2 and the height 10: 2 * 10 = 20.",
+    "check": "DYBX is a parallelogram with the side 2 and the height 10: 2 · 10 = 20.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
       "choices": {
@@ -108949,7 +108965,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-cayley-contest-14": {
     "insight": "Find the length of 4 steps of Jim.",
-    "check": "One step of Jim is 0.375 m, and 24 * 0.375 = 9.",
+    "check": "One step of Jim is 0.375 m, and 24 · 0.375 = 9.",
     "diagnostic": {
       "question": "Which step in comparing the steps needs practice?",
       "choices": {
@@ -109008,7 +109024,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-cayley-contest-20": {
     "practiceCard": "break-even-plans",
     "insight": "Find what is saved on each 100 km.",
-    "check": "238 * 1.68 = 399.84.",
+    "check": "238 · 1.68 = 399.84.",
     "diagnostic": {
       "question": "Which step in finding the distance needs practice?",
       "choices": {
@@ -110096,7 +110112,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "List all sums for n = 2. [complete-subset-sums]"
+          "task": "List all sums for n = 2.",
+          "card": "complete-subset-sums"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -110167,7 +110184,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check the result with 3 disks by a drawing. [small-cases-pattern]"
+          "task": "Check the result with 3 disks by a drawing.",
+          "card": "small-cases-pattern"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -111099,7 +111117,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "For which fraction in place of 2/9 is the whole disk inside? [geometric-probability]"
+          "task": "For which fraction in place of 2/9 is the whole disk inside?",
+          "card": "geometric-probability"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -111259,7 +111278,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do the same with the values 5 and 6 only. [inversions-adjacent-swaps]"
+          "task": "Do the same with the values 5 and 6 only.",
+          "card": "inversions-adjacent-swaps"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -111492,7 +111512,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-cayley-contest-11": {
     "practiceCard": "working-backwards",
     "insight": "Start at the end, where two numbers of a rule are known.",
-    "check": "3/2, 2, 3, 6, 18: 3/2 * 2 = 3, 2 * 3 = 6 and 3 * 6 = 18.",
+    "check": "3/2, 2, 3, 6, 18: 3/2 · 2 = 3, 2 · 3 = 6 and 3 · 6 = 18.",
     "diagnostic": {
       "question": "Which step in going back needs practice?",
       "choices": {
@@ -111551,7 +111571,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-cayley-contest-13": {
     "insight": "Go from perimeter to area and back.",
-    "check": "22 * 22 - 18 * 18 = 4 * 40 = 160.",
+    "check": "22 · 22 - 18 · 18 = 4 · 40 = 160.",
     "diagnostic": {
       "question": "Which step in finding the larger side needs practice?",
       "choices": {
@@ -111804,7 +111824,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2005-cayley-contest-2": {
     "practiceCard": "telescoping",
     "insight": "Cancel before you multiply.",
-    "check": "0.8 * 0.833 * 0.857 * 0.875 * 0.889 is about 0.444.",
+    "check": "0.8 · 0.833 · 0.857 · 0.875 · 0.889 is about 0.444.",
     "diagnostic": {
       "question": "Which step in cancelling needs practice?",
       "choices": {
@@ -111829,7 +111849,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-cayley-contest-3": {
     "insight": "Find the largest multiple of 17 that is not above 70.",
-    "check": "70 = 4 * 17 + 2.",
+    "check": "70 = 4 · 17 + 2.",
     "diagnostic": {
       "question": "Which step in dividing with remainder needs practice?",
       "choices": {
@@ -111865,7 +111885,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "The cube",
-          "task": "9 * 81."
+          "task": "9 · 81."
         },
         "carelessness": {
           "label": "Not 1",
@@ -111883,7 +111903,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-cayley-contest-6": {
     "insight": "Count the hours of all volunteers together.",
-    "check": "384 * 15 = 5760.",
+    "check": "384 · 15 = 5760.",
     "diagnostic": {
       "question": "Which step in finding the rate needs practice?",
       "choices": {
@@ -111897,7 +111917,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do it with fractions: 18 * 8/12 * 40/32."
+          "task": "Do it with fractions: 18 · 8/12 · 40/32."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -111937,7 +111957,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-cayley-contest-9": {
     "insight": "Take away the white corner.",
-    "check": "The triangle is 1/2 * 1/2 * 1/2 = 1/8 of the rectangle.",
+    "check": "The triangle is 1/2 · 1/2 · 1/2 = 1/8 of the rectangle.",
     "diagnostic": {
       "question": "Which step in finding the shaded part needs practice?",
       "choices": {
@@ -112051,7 +112071,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-cayley-contest-13": {
     "insight": "Full laps don't count.",
-    "check": "6 * 400 = 2400.",
+    "check": "6 · 400 = 2400.",
     "diagnostic": {
       "question": "Which step in finding his place needs practice?",
       "choices": {
@@ -112084,7 +112104,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2005-cayley-contest-16": {
     "practiceCard": "periodic-sequences",
     "insight": "Write the numbers until they repeat.",
-    "check": "94 = 3 * 31 + 1.",
+    "check": "94 = 3 · 31 + 1.",
     "diagnostic": {
       "question": "Which step in finding the pattern needs practice?",
       "choices": {
@@ -112227,7 +112247,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the value of (1/2 + 1/2) * 1/2 and compare."
+          "task": "Find the value of (1/2 + 1/2) · 1/2 and compare."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -112312,7 +112332,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2006-cayley-contest-5": {
     "practiceCard": "geometric-series",
     "insight": "Divide two neighbours to find the factor.",
-    "check": "0.02 * 20 = 0.4.",
+    "check": "0.02 · 20 = 0.4.",
     "diagnostic": {
       "question": "Which step in finding the factor needs practice?",
       "choices": {
@@ -112327,7 +112347,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "Decimal places",
-          "task": "0.4 * 2 is 0.8, and times 10 it is 8."
+          "task": "0.4 · 2 is 0.8, and times 10 it is 8."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -112342,7 +112362,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2006-cayley-contest-6": {
     "practiceCard": "triangle-area-standard",
     "insight": "The height over a level base is the y-coordinate.",
-    "check": "10 * 24 = 240.",
+    "check": "10 · 24 = 240.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
       "choices": {
@@ -112457,7 +112477,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-cayley-contest-17": {
     "insight": "Dividing by w is allowed because w is positive.",
-    "check": "27 = 9 * 3.",
+    "check": "27 = 9 · 3.",
     "diagnostic": {
       "question": "Which step in finding w needs practice?",
       "choices": {
@@ -112548,7 +112568,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2006-cayley-contest-20": {
     "practiceCard": "same-base-area-ratio",
     "insight": "Compare the heights over the common base OP.",
-    "check": "1/2 * 12 * 9 = 54 and 1/2 * 12 * 3 = 18.",
+    "check": "1/2 · 12 · 9 = 54 and 1/2 · 12 · 3 = 18.",
     "diagnostic": {
       "question": "Which step in finding T needs practice?",
       "choices": {
@@ -112781,7 +112801,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2007-cayley-contest-9": {
     "practiceCard": "trapezoid-parallelogram-areas",
     "insight": "The area of the rectangle gives the height.",
-    "check": "The other part has (4 + 6)/2 * 5 = 25, and 15 + 25 = 40.",
+    "check": "The other part has (4 + 6)/2 · 5 = 25, and 15 + 25 = 40.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
       "choices": {
@@ -112964,7 +112984,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2007-cayley-contest-19": {
     "practiceCard": "shoelace-formula",
     "insight": "Draw the box around the figure.",
-    "check": "The shoelace formula gives 1/2 * |-1 - 13 - 8 + 4| = 9.",
+    "check": "The shoelace formula gives 1/2 · |-1 - 13 - 8 + 4| = 9.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
       "choices": {
@@ -113879,7 +113899,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do the same for four players with 1, 2, 3 and 4 dollars. [constructive-counting]"
+          "task": "Do the same for four players with 1, 2, 3 and 4 dollars.",
+          "card": "constructive-counting"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -114360,7 +114381,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find TC : TB for the other touching point T. [incircle-tangent-lengths]"
+          "task": "Find TC : TB for the other touching point T.",
+          "card": "incircle-tangent-lengths"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -115202,7 +115224,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find a term of the sequence that must be 0. [casework-method]"
+          "task": "Find a term of the sequence that must be 0.",
+          "card": "casework-method"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -115284,7 +115307,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-cayley-contest-1": {
     "insight": "Work out the top first.",
-    "check": "10 * 9 = 90 = 10 * 10 - 10.",
+    "check": "10 · 9 = 90 = 10 · 10 - 10.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -115393,7 +115416,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-cayley-contest-6": {
     "practiceCard": "circle-basics",
     "insight": "Area and angle of a sector grow together.",
-    "check": "Five such sectors fill the circle: 5 * 72 = 360.",
+    "check": "Five such sectors fill the circle: 5 · 72 = 360.",
     "diagnostic": {
       "question": "Which step in finding the angle needs practice?",
       "choices": {
@@ -115448,7 +115471,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-cayley-contest-10": {
     "insight": "The product of the three areas is the square of the volume.",
-    "check": "The edges are 4, 3 and 2: 4 * 3 = 12, 3 * 2 = 6 and 4 * 2 = 8.",
+    "check": "The edges are 4, 3 and 2: 4 · 3 = 12, 3 · 2 = 6 and 4 · 2 = 8.",
     "diagnostic": {
       "question": "Which step in finding the volume needs practice?",
       "choices": {
@@ -115570,7 +115593,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2009-cayley-contest-16": {
     "insight": "Write the height with the small square.",
-    "check": "24 + 6 = 30 and 4 * 6 = 24.",
+    "check": "24 + 6 = 30 and 4 · 6 = 24.",
     "diagnostic": {
       "question": "Which step in finding the sides needs practice?",
       "choices": {
@@ -115599,7 +115622,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-cayley-contest-17": {
     "practiceCard": "counting-blocks",
     "insight": "Two opposite visible faces always give 7. Only the others can be chosen.",
-    "check": "The visible faces are 6 * 2 + 3 + 2 + 2 + 2 = 21.",
+    "check": "The visible faces are 6 · 2 + 3 + 2 + 2 + 2 = 21.",
     "diagnostic": {
       "question": "Which step in counting the visible faces needs practice?",
       "choices": {
@@ -115793,7 +115816,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-cayley-contest-25": {
     "practiceCard": "bezouts-identity",
     "insight": "The area of the triangle depends only on mq - np and mn.",
-    "check": "For m = 34, n = 15: 34 * 4 - 15 * 9 = 1, and 1/1020 is less than 0.001.",
+    "check": "For m = 34, n = 15: 34 · 4 - 15 · 9 = 1, and 1/1020 is less than 0.001.",
     "diagnostic": {
       "question": "Which step in finding the condition needs practice?",
       "choices": {
@@ -115900,7 +115923,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-cayley-contest-5": {
     "insight": "Area is length times width, so divide.",
-    "check": "3/5 * 5/9 = 1/3.",
+    "check": "3/5 · 5/9 = 1/3.",
     "diagnostic": {
       "question": "Which step in finding the width needs practice?",
       "choices": {
@@ -115957,7 +115980,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2010-cayley-contest-7": {
     "practiceCard": "averages-to-totals",
     "insight": "The mean is the third integer.",
-    "check": "7 + 8 + 9 + 10 + 11 = 45 = 5 * 9.",
+    "check": "7 + 8 + 9 + 10 + 11 = 45 = 5 · 9.",
     "diagnostic": {
       "question": "Which step in finding the integers needs practice?",
       "choices": {
@@ -115982,7 +116005,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-cayley-contest-8": {
     "insight": "The triangle has half the side as both legs.",
-    "check": "It is 1/2 * 1/2 * 1/2 = 1/8 of 900.",
+    "check": "It is 1/2 · 1/2 · 1/2 = 1/8 of 900.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
       "choices": {
@@ -116070,7 +116093,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-cayley-contest-15": {
     "insight": "Go from loonies to dimes by mass, then to dollars.",
-    "check": "The mass of one dollar in loonies buys 40 cents in dimes, and 0.4 * 400 = 160.",
+    "check": "The mass of one dollar in loonies buys 40 cents in dimes, and 0.4 · 400 = 160.",
     "diagnostic": {
       "question": "Which step in comparing the bags needs practice?",
       "choices": {
@@ -116156,7 +116179,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-cayley-contest-2": {
     "insight": "Multiply the known factors first.",
-    "check": "-1 * 2 * -3 * 4 = 24.",
+    "check": "-1 · 2 · -3 · 4 = 24.",
     "diagnostic": {
       "question": "Which step in solving for x needs practice?",
       "choices": {
@@ -116207,7 +116230,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-cayley-contest-4": {
     "practiceCard": "working-backwards",
     "insight": "Undo the last step first.",
-    "check": "3 * 7 - 5 = 16.",
+    "check": "3 · 7 - 5 = 16.",
     "diagnostic": {
       "question": "Which step in going back needs practice?",
       "choices": {
@@ -116728,7 +116751,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-cayley-contest-11": {
     "insight": "Find the pay for one hour first.",
-    "check": "18 + 90 * 0.25 = 18 + 22.50 = 40.50.",
+    "check": "18 + 90 · 0.25 = 18 + 22.50 = 40.50.",
     "diagnostic": {
       "question": "Which step in finding the pay needs practice?",
       "choices": {
@@ -116756,7 +116779,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-cayley-contest-12": {
     "insight": "The coordinates are the sides of the rectangle.",
-    "check": "q = 6 and 15 * 6 = 90.",
+    "check": "q = 6 and 15 · 6 = 90.",
     "diagnostic": {
       "question": "Which step in finding p needs practice?",
       "choices": {
@@ -116911,7 +116934,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-cayley-contest-23": {
     "practiceCard": "special-right-triangles",
     "insight": "Draw OQ. It is a radius too.",
-    "check": "With the parallel sides: (6 root 2 + 12 root 2)/2 * 6 root 2 = 108.",
+    "check": "With the parallel sides: (6 root 2 + 12 root 2)/2 · 6 root 2 = 108.",
     "diagnostic": {
       "question": "Which step in finding the pieces needs practice?",
       "choices": {
@@ -116974,7 +116997,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-cayley-contest-1": {
     "insight": "Work out the top and the bottom first.",
-    "check": "3 * 4 = 12.",
+    "check": "3 · 4 = 12.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -117048,7 +117071,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-cayley-contest-5": {
     "insight": "Look only at what is added.",
-    "check": "30 * 5 - 20 * 5 = 50.",
+    "check": "30 · 5 - 20 · 5 = 50.",
     "diagnostic": {
       "question": "Which step in finding the increase needs practice?",
       "choices": {
@@ -117253,7 +117276,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-cayley-contest-22": {
     "practiceCard": "triangle-area-standard",
     "insight": "Add two triangles and take one away.",
-    "check": "With P = (0, 0), T = (-2, 2) and R = (3, 4): 1/2 * |-2 * 4 - 3 * 2| = 7.",
+    "check": "With P = (0, 0), T = (-2, 2) and R = (3, 4): 1/2 · |-2 · 4 - 3 · 2| = 7.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
       "choices": {
@@ -117378,7 +117401,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-cayley-contest-2": {
     "insight": "The factor 6 is on both sides.",
-    "check": "24 = 6 * 4.",
+    "check": "24 = 6 · 4.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
       "choices": {
@@ -117392,7 +117415,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do it with 2 * 3 * 4 = 8x."
+          "task": "Do it with 2 · 3 · 4 = 8x."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -117457,7 +117480,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2014-cayley-contest-8": {
     "practiceCard": "pythagorean-theorem",
     "insight": "10, 24, 26 is twice 5, 12, 13.",
-    "check": "100 + 576 = 676 = 26 * 26.",
+    "check": "100 + 576 = 676 = 26 · 26.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
       "choices": {
@@ -117540,7 +117563,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-cayley-contest-12": {
     "insight": "Write both brackets with y.",
-    "check": "For y = 1, x = 2: 1 * 5 = 5.",
+    "check": "For y = 1, x = 2: 1 · 5 = 5.",
     "diagnostic": {
       "question": "Which step in simplifying needs practice?",
       "choices": {
@@ -117598,7 +117621,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-cayley-contest-14": {
     "insight": "Each GB has 24 MB more than 1000.",
-    "check": "300 * 24 = 7200.",
+    "check": "300 · 24 = 7200.",
     "diagnostic": {
       "question": "Which step in comparing the sizes needs practice?",
       "choices": {
@@ -117612,7 +117635,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "7.2 GB",
-          "task": "7200 MB are a little less than 7.2 GB, since 7.2 * 1024 = 7372.8."
+          "task": "7200 MB are a little less than 7.2 GB, since 7.2 · 1024 = 7372.8."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -117657,7 +117680,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2014-cayley-contest-17": {
     "practiceCard": "circle-basics",
     "insight": "Go once around the figure and count the arcs and the edges.",
-    "check": "Three pieces have 6 radii, and 2 * 2 of them are glued.",
+    "check": "Three pieces have 6 radii, and 2 · 2 of them are glued.",
     "diagnostic": {
       "question": "Which step in going around the figure needs practice?",
       "choices": {
@@ -117734,7 +117757,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find 5 * 2015 - 3 * 2015."
+          "task": "Find 5 · 2015 - 3 · 2015."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -117744,7 +117767,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2015-cayley-contest-2": {
     "insight": "Take each root on its own.",
-    "check": "1 * 1 = 1 and 3 * 3 = 9.",
+    "check": "1 · 1 = 1 and 3 · 3 = 9.",
     "diagnostic": {
       "question": "Which step in adding the roots needs practice?",
       "choices": {
@@ -117769,7 +117792,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-cayley-contest-3": {
     "practiceCard": "prism-pyramid-volumes",
     "insight": "Volume is base times height.",
-    "check": "2 * 5 * 3 = 30.",
+    "check": "2 · 5 · 3 = 30.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
       "choices": {
@@ -118255,7 +118278,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2016-cayley-contest-4": {
     "insight": "Count the steps in one metre.",
-    "check": "24 * 1/2 = 12.",
+    "check": "24 · 1/2 = 12.",
     "diagnostic": {
       "question": "Which step in finding the steps needs practice?",
       "choices": {
@@ -118470,7 +118493,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2016-cayley-contest-21": {
     "practiceCard": "averages-to-totals",
     "insight": "Extra points are shared by all games before.",
-    "check": "15 * 20 + 36 = 336 = 16 * 21 and 336 + 38 = 374 = 17 * 22.",
+    "check": "15 · 20 + 36 = 336 = 16 · 21 and 336 + 38 = 374 = 17 · 22.",
     "diagnostic": {
       "question": "Which step in finding the number of games needs practice?",
       "choices": {
@@ -118620,7 +118643,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2017-cayley-contest-3": {
     "insight": "Each sphere is as high as its diameter.",
-    "check": "2 * (10 + 20 + 30) = 120.",
+    "check": "2 · (10 + 20 + 30) = 120.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
       "choices": {
@@ -118699,7 +118722,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2017-cayley-contest-7": {
     "practiceCard": "defined-operation",
     "insight": "Put a = 2 and b = 7 into the rule.",
-    "check": "ab(a - b) = 14 * (-5) = -70.",
+    "check": "ab(a - b) = 14 · (-5) = -70.",
     "diagnostic": {
       "question": "Which step in using the rule needs practice?",
       "choices": {
@@ -119000,7 +119023,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-cayley-contest-1": {
     "insight": "Work out the right side first.",
-    "check": "3 * 4 = 12.",
+    "check": "3 · 4 = 12.",
     "diagnostic": {
       "question": "Which step in solving for n needs practice?",
       "choices": {
@@ -119014,7 +119037,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do it with 3n = 5 * 6."
+          "task": "Do it with 3n = 5 · 6."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -119052,7 +119075,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-cayley-contest-3": {
     "insight": "Find the length of one part.",
-    "check": "S is the fifth mark: 5 * 0.25 = 1.25.",
+    "check": "S is the fifth mark: 5 · 0.25 = 1.25.",
     "diagnostic": {
       "question": "Which step in reading the line needs practice?",
       "choices": {
@@ -119081,7 +119104,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-cayley-contest-4": {
     "practiceCard": "exponent-laws",
     "insight": "Write 9 as a power of 3.",
-    "check": "81 * 81 = 6561 = 3^8.",
+    "check": "81 · 81 = 6561 = 3^8.",
     "diagnostic": {
       "question": "Which step in changing the base needs practice?",
       "choices": {
@@ -119194,7 +119217,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-cayley-contest-11": {
     "insight": "You don't need the height of the trapezoid.",
-    "check": "The height is 1.5, and (4 + 1)/2 * 1.5 = 3.75.",
+    "check": "The height is 1.5, and (4 + 1)/2 · 1.5 = 3.75.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
       "choices": {
@@ -119218,7 +119241,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-cayley-contest-12": {
     "insight": "Go from Zeds to Exes to Wyes.",
-    "check": "One Exe is 14.5 Wyes, and 16 * 14.5 = 232.",
+    "check": "One Exe is 14.5 Wyes, and 16 · 14.5 = 232.",
     "diagnostic": {
       "question": "Which step in changing the coins needs practice?",
       "choices": {
@@ -119521,7 +119544,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-cayley-contest-4": {
     "insight": "Each number has its reciprocal in the product.",
-    "check": "2/3 * 3/2 = 1.",
+    "check": "2/3 · 3/2 = 1.",
     "diagnostic": {
       "question": "Which step in computing the product needs practice?",
       "choices": {
@@ -119545,7 +119568,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-cayley-contest-5": {
     "insight": "You can go from 10d to 2d directly.",
-    "check": "d = 52 and 2 * 52 = 104.",
+    "check": "d = 52 and 2 · 52 = 104.",
     "diagnostic": {
       "question": "Which step in finding 2d needs practice?",
       "choices": {
@@ -119624,7 +119647,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-cayley-contest-9": {
     "practiceCard": "exponent-laws",
     "insight": "Sort the product by letters.",
-    "check": "p = q = 2 and r = 1: 4 * 2 * 2 = 16.",
+    "check": "p = q = 2 and r = 1: 4 · 2 · 2 = 16.",
     "diagnostic": {
       "question": "Which step in sorting the product needs practice?",
       "choices": {
@@ -119742,7 +119765,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-cayley-contest-15": {
     "practiceCard": "slope-to-a-point",
     "insight": "The product of the slopes is -1.",
-    "check": "(2, 8) and (4, -1): 2 * 4 - 8 = 0.",
+    "check": "(2, 8) and (4, -1): 2 · 4 - 8 = 0.",
     "diagnostic": {
       "question": "Which step in finding s needs practice?",
       "choices": {
@@ -121368,7 +121391,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-cayley-contest-1": {
     "insight": "Zero divided by any other number is 0.",
-    "check": "0 * 40 = 0.",
+    "check": "0 · 40 = 0.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -121392,7 +121415,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-cayley-contest-2": {
     "insight": "Put both numbers in and multiply first.",
-    "check": "x(y - 1) = 3 * 3 = 9.",
+    "check": "x(y - 1) = 3 · 3 = 9.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -121546,7 +121569,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-cayley-contest-9": {
     "insight": "Count the shaded squares in the first rows: 0, 1, 2, 3.",
-    "check": "2020 + 2019 = 4039 = 2 * 2020 - 1.",
+    "check": "2020 + 2019 = 4039 = 2 · 2020 - 1.",
     "diagnostic": {
       "question": "Which step in finding the pattern needs practice?",
       "choices": {
@@ -121634,7 +121657,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-cayley-contest-14": {
     "insight": "Two negative numbers give a positive product.",
-    "check": "24 * 7 = 168.",
+    "check": "24 · 7 = 168.",
     "diagnostic": {
       "question": "Which step in comparing the cases needs practice?",
       "choices": {
@@ -121648,7 +121671,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "210",
-          "task": "6 * 5 * 7 would need a positive 6."
+          "task": "6 · 5 · 7 would need a positive 6."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -121802,7 +121825,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-cayley-contest-2": {
     "insight": "You don't need the whole product.",
-    "check": "542 * 3 = 1626.",
+    "check": "542 · 3 = 1626.",
     "diagnostic": {
       "question": "Which step in finding the digit needs practice?",
       "choices": {
@@ -121812,7 +121835,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "recognition": {
           "label": "Why",
-          "task": "540 * 3 ends in 0."
+          "task": "540 · 3 ends in 0."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -122032,7 +122055,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-cayley-contest-13": {
     "insight": "Compare 3x + 2y with 2x + 2y.",
-    "check": "y = 48, and 3 * 28 + 2 * 48 = 180.",
+    "check": "y = 48, and 3 · 28 + 2 · 48 = 180.",
     "diagnostic": {
       "question": "Which step in finding x needs practice?",
       "choices": {
@@ -122119,7 +122142,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-cayley-contest-19": {
     "practiceCard": "circle-basics",
     "insight": "Find one space with a square of centres.",
-    "check": "3 * 0.858 + 12.566 = 15.14.",
+    "check": "3 · 0.858 + 12.566 = 15.14.",
     "diagnostic": {
       "question": "Which step in finding the area needs practice?",
       "choices": {
@@ -122388,7 +122411,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-cayley-contest-7": {
     "insight": "Find the angle between neighbours.",
-    "check": "A, C and E form an equilateral triangle, and 3 * 120 = 360.",
+    "check": "A, C and E form an equilateral triangle, and 3 · 120 = 360.",
     "diagnostic": {
       "question": "Which step in finding the angle needs practice?",
       "choices": {
@@ -122446,13 +122469,13 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-cayley-contest-13": {
     "insight": "Go from the volume to the side.",
-    "check": "4 * 4 * 4 = 64.",
+    "check": "4 · 4 · 4 = 64.",
     "diagnostic": {
       "question": "Which step in finding the side needs practice?",
       "choices": {
         "starting": {
           "label": "The small side",
-          "task": "2 * 2 * 2 is 8."
+          "task": "2 · 2 · 2 is 8."
         },
         "concept": {
           "label": "The large cube",
@@ -122543,7 +122566,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2022-cayley-contest-19": {
     "practiceCard": "triangle-area-standard",
     "insight": "Both triangles have the corner (3, 0).",
-    "check": "At d = 9 the height is 12, and 1/2 * 6 * 12 = 36.",
+    "check": "At d = 9 the height is 12, and 1/2 · 6 · 12 = 36.",
     "diagnostic": {
       "question": "Which step in finding the areas needs practice?",
       "choices": {
@@ -122577,7 +122600,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2022-cayley-contest-23": {
     "practiceCard": "complementary-counting",
     "insight": "Even and odd sums are almost equally many.",
-    "check": "For two people: 5 * 5 + 4 * 4 = 41 = (81 + 1)/2.",
+    "check": "For two people: 5 · 5 + 4 · 4 = 41 = (81 + 1)/2.",
     "diagnostic": {
       "question": "Which step in counting the even sums needs practice?",
       "choices": {
@@ -122666,7 +122689,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-cayley-contest-2": {
     "insight": "The right side is three times 9.",
-    "check": "27 = 3 * 9.",
+    "check": "27 = 3 · 9.",
     "diagnostic": {
       "question": "Which step in solving for n needs practice?",
       "choices": {
@@ -122802,7 +122825,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2023-cayley-contest-7": {
     "insight": "Go from the surface to one face to the edge.",
-    "check": "6 * 4 = 24.",
+    "check": "6 · 4 = 24.",
     "diagnostic": {
       "question": "Which step in finding the edge needs practice?",
       "choices": {
@@ -122859,7 +122882,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-cayley-contest-9": {
     "practiceCard": "percent-change",
     "insight": "The second percent is of the larger number.",
-    "check": "160 * 0.625 = 100.",
+    "check": "160 · 0.625 = 100.",
     "diagnostic": {
       "question": "Which step in comparing the percents needs practice?",
       "choices": {
@@ -123001,7 +123024,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-cayley-contest-17": {
     "practiceCard": "time-per-leg",
     "insight": "Find Megan's time first.",
-    "check": "80 * 5/4 = 100 and 75 * 4/3 = 100.",
+    "check": "80 · 5/4 = 100 and 75 · 4/3 = 100.",
     "diagnostic": {
       "question": "Which step in finding the times needs practice?",
       "choices": {
@@ -123091,7 +123114,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-cayley-contest-23": {
     "practiceCard": "pythagorean-theorem",
     "insight": "Use the sum of the coordinates to measure along the sides.",
-    "check": "The square of 10 root 5 is 500, and 22.36 * 22.36 is about 500.",
+    "check": "The square of 10 root 5 is 500, and 22.36 · 22.36 is about 500.",
     "diagnostic": {
       "question": "Which step in finding the legs needs practice?",
       "choices": {
@@ -123125,7 +123148,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-cayley-contest-1": {
     "insight": "Multiply before you add.",
-    "check": "2 * (0 + 4) = 8.",
+    "check": "2 · (0 + 4) = 8.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -123135,11 +123158,11 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "From left to right",
-          "task": "(0 + 2) * 4 gives 8 only by chance."
+          "task": "(0 + 2) · 4 gives 8 only by chance."
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do it with 2 * 1 + 2 * 4."
+          "task": "Do it with 2 · 1 + 2 · 4."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -123288,7 +123311,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2024-cayley-contest-10": {
     "practiceCard": "basic-probability",
     "insight": "Write 12 as a product of two numbers from 1 to 6.",
-    "check": "1 * 12 is not possible.",
+    "check": "1 · 12 is not possible.",
     "diagnostic": {
       "question": "Which step in counting the rolls needs practice?",
       "choices": {
@@ -123341,7 +123364,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-cayley-contest-12": {
     "insight": "Go from Zeds to Exes to Wyes.",
-    "check": "One Exe is 14.5 Wyes, and 16 * 14.5 = 232.",
+    "check": "One Exe is 14.5 Wyes, and 16 · 14.5 = 232.",
     "diagnostic": {
       "question": "Which step in changing the toys needs practice?",
       "choices": {
@@ -123400,7 +123423,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2024-cayley-contest-14": {
     "practiceCard": "averages-to-totals",
     "insight": "Turn the average into a total.",
-    "check": "8 * 90 + 150 = 870.",
+    "check": "8 · 90 + 150 = 870.",
     "diagnostic": {
       "question": "Which step in finding the total needs practice?",
       "choices": {
@@ -123429,7 +123452,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-cayley-contest-15": {
     "insight": "Each cut counts twice.",
-    "check": "For a square with the side 3 cut in the middle: 4 * 6 = 24.",
+    "check": "For a square with the side 3 cut in the middle: 4 · 6 = 24.",
     "diagnostic": {
       "question": "Which step in adding the perimeters needs practice?",
       "choices": {
@@ -123653,7 +123676,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "Swapped",
-          "task": "5 * 8 + 4 * 4 = 56 is wrong."
+          "task": "5 · 8 + 4 · 4 = 56 is wrong."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -123668,7 +123691,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-cayley-contest-4": {
     "practiceCard": "averages-to-totals",
     "insight": "The numbers added to n cancel.",
-    "check": "14 + 16 + 18 + 20 = 68 = 4 * 17.",
+    "check": "14 + 16 + 18 + 20 = 68 = 4 · 17.",
     "diagnostic": {
       "question": "Which step in finding the average needs practice?",
       "choices": {
@@ -123747,7 +123770,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-cayley-contest-10": {
     "insight": "Work out all five.",
-    "check": "0.5 * 0.5 = 0.25.",
+    "check": "0.5 · 0.5 = 0.25.",
     "diagnostic": {
       "question": "Which step in comparing the values needs practice?",
       "choices": {
@@ -124003,7 +124026,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2025-cayley-contest-24": {
     "insight": "Write each area with the distance from the centre.",
-    "check": "The square of x is 9000000 * 0.55536 and the square of y is 9000000 * 0.52360.",
+    "check": "The square of x is 9000000 · 0.55536 and the square of y is 9000000 · 0.52360.",
     "diagnostic": {
       "question": "Which step in finding x and y needs practice?",
       "choices": {
@@ -124050,7 +124073,7 @@ window.MATH_REVIEW_GUIDANCE = {
           "card": "graph-coloring"
         },
         "carelessness": {
-          "label": "4 * 3^5",
+          "label": "4 · 3^5",
           "task": "The last petal also touches the first."
         },
         "different": {
@@ -126436,7 +126459,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "Average of averages",
-          "task": "5 * 10.50 = 52.50 is wrong."
+          "task": "5 · 10.50 = 52.50 is wrong."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -126505,7 +126528,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1999-fermat-contest-14": {
     "practiceCard": "similar-figures-ratios",
     "insight": "Find the slope of the line first.",
-    "check": "As a difference of triangles: 1/2 * 5 * 2.5 - 1/2 * 2 * 1 = 6.25 - 1 = 5.25.",
+    "check": "As a difference of triangles: 1/2 · 5 · 2.5 - 1/2 · 2 · 1 = 6.25 - 1 = 5.25.",
     "diagnostic": {
       "question": "Which step in finding the heights needs practice?",
       "choices": {
@@ -126535,7 +126558,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "1999-fermat-contest-16": {
     "practiceCard": "line-forms",
     "insight": "Compare the three pairs of numbers.",
-    "check": "Then q = 2 * 5/7 = 10/7, and both lines meet the x-axis at 5/3.",
+    "check": "Then q = 2 · 5/7 = 10/7, and both lines meet the x-axis at 5/3.",
     "diagnostic": {
       "question": "Which step in comparing the equations needs practice?",
       "choices": {
@@ -126651,7 +126674,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2000-fermat-contest-7": {
     "practiceCard": "arithmetic-series",
     "insight": "Each negative term has its opposite in the series.",
-    "check": "There are 204 terms with the mean 4.5: 204 * 4.5 = 918.",
+    "check": "There are 204 terms with the mean 4.5: 204 · 4.5 = 918.",
     "diagnostic": {
       "question": "Which step in adding the series needs practice?",
       "choices": {
@@ -126741,7 +126764,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2000-fermat-contest-13": {
     "insight": "Compare the height on the left and on the right.",
-    "check": "The area is 15 w^2 = 5 * 3w * w.",
+    "check": "The area is 15 w^2 = 5 · 3w · w.",
     "diagnostic": {
       "question": "Which step in comparing the sides needs practice?",
       "choices": {
@@ -127073,7 +127096,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2001-fermat-contest-25": {
     "practiceCard": "handshakes-diagonals",
     "insight": "Count the segments that start at red dots.",
-    "check": "For the blue dots: 2 corners, 16 edge dots and 30 inner ones have 4 + 48 + 120 = 172 ends, and 2 * 37 + 98 = 172.",
+    "check": "For the blue dots: 2 corners, 16 edge dots and 30 inner ones have 4 + 48 + 120 = 172 ends, and 2 · 37 + 98 = 172.",
     "diagnostic": {
       "question": "Which step in counting the segments needs practice?",
       "choices": {
@@ -127106,7 +127129,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-fermat-contest-1": {
     "insight": "Square first, then multiply.",
-    "check": "2 * 9 = 18.",
+    "check": "2 · 9 = 18.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -127120,7 +127143,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "Two traps",
-          "task": "(5 - 2) * 9 = 27 and 5 - 6^2 = -31 are wrong."
+          "task": "(5 - 2) · 9 = 27 and 5 - 6^2 = -31 are wrong."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -127135,7 +127158,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-fermat-contest-2": {
     "practiceCard": "exponent-laws",
     "insight": "Work out the powers first.",
-    "check": "5 * 6 = 30.",
+    "check": "5 · 6 = 30.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -127188,13 +127211,13 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2002-fermat-contest-5": {
     "insight": "Compare areas, not lengths.",
-    "check": "Both sides are 40%, and 0.4 * 0.4 = 0.16.",
+    "check": "Both sides are 40%, and 0.4 · 0.4 = 0.16.",
     "diagnostic": {
       "question": "Which step in comparing the areas needs practice?",
       "choices": {
         "starting": {
           "label": "Areas",
-          "task": "20 * 40 and 50 * 100."
+          "task": "20 · 40 and 50 · 100."
         },
         "concept": {
           "label": "Percent",
@@ -127241,7 +127264,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-fermat-contest-9": {
     "practiceCard": "basic-probability",
     "insight": "Divide 20 by 3 and drop the rest.",
-    "check": "6 * 3 = 18 and 7 * 3 = 21.",
+    "check": "6 · 3 = 18 and 7 · 3 = 21.",
     "diagnostic": {
       "question": "Which step in counting the multiples needs practice?",
       "choices": {
@@ -127295,7 +127318,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-fermat-contest-17": {
     "practiceCard": "weighted-average",
     "insight": "Start as if all had the lower age.",
-    "check": "80 * 21 + 60 * 28 = 1680 + 1680 = 3360 = 140 * 24.",
+    "check": "80 · 21 + 60 · 28 = 1680 + 1680 = 3360 = 140 · 24.",
     "diagnostic": {
       "question": "Which step in comparing the groups needs practice?",
       "choices": {
@@ -127476,7 +127499,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2003-fermat-contest-2": {
     "insight": "Put in a = 5.",
-    "check": "a(a + b) = 5 * 12 = 60.",
+    "check": "a(a + b) = 5 · 12 = 60.",
     "diagnostic": {
       "question": "Which step in solving for b needs practice?",
       "choices": {
@@ -127557,7 +127580,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-fermat-contest-7": {
     "practiceCard": "prism-pyramid-volumes",
     "insight": "Find how much the water rises.",
-    "check": "800 * 20 = 16000 = 12000 + 4000.",
+    "check": "800 · 20 = 16000 = 12000 + 4000.",
     "diagnostic": {
       "question": "Which step in finding the depth needs practice?",
       "choices": {
@@ -127587,7 +127610,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-fermat-contest-8": {
     "practiceCard": "line-forms",
     "insight": "You don't need the point D.",
-    "check": "-11/3 * 3/11 = -1.",
+    "check": "-11/3 · 3/11 = -1.",
     "diagnostic": {
       "question": "Which step in finding the slope needs practice?",
       "choices": {
@@ -127787,7 +127810,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-fermat-contest-2": {
     "practiceCard": "exponent-laws",
     "insight": "Work out the powers first.",
-    "check": "9 * 9 = 81.",
+    "check": "9 · 9 = 81.",
     "diagnostic": {
       "question": "Which step in computing the root needs practice?",
       "choices": {
@@ -127841,7 +127864,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-fermat-contest-4": {
     "practiceCard": "prism-pyramid-volumes",
     "insight": "Find the mass of the whole loaf.",
-    "check": "One piece has 72 cubic centimetres, and 2 * 72 = 144.",
+    "check": "One piece has 72 cubic centimetres, and 2 · 72 = 144.",
     "diagnostic": {
       "question": "Which step in finding the mass needs practice?",
       "choices": {
@@ -127898,7 +127921,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-fermat-contest-6": {
     "insight": "Go to one third of a jug first.",
-    "check": "36 cans are 12 times 3 cans, and 12 * 2/3 = 8.",
+    "check": "36 cans are 12 times 3 cans, and 12 · 2/3 = 8.",
     "diagnostic": {
       "question": "Which step in finding the cans needs practice?",
       "choices": {
@@ -127927,7 +127950,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-fermat-contest-8": {
     "practiceCard": "reading-graphs",
     "insight": "The line starts at 10 L, not at 0.",
-    "check": "40 * 0.915 = 36.60.",
+    "check": "40 · 0.915 = 36.60.",
     "diagnostic": {
       "question": "Which step in reading the graph needs practice?",
       "choices": {
@@ -128075,7 +128098,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-fermat-contest-16": {
     "practiceCard": "circle-basics",
     "insight": "Add the overlap to both sides.",
-    "check": "3.1416 * 2.76^2 is about 23.9.",
+    "check": "3.1416 · 2.76^2 is about 23.9.",
     "diagnostic": {
       "question": "Which step in comparing the areas needs practice?",
       "choices": {
@@ -128134,7 +128157,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2004-fermat-contest-19": {
     "insight": "Count all income in full prices.",
-    "check": "890 * 80.90 = 72001.",
+    "check": "890 · 80.90 = 72001.",
     "diagnostic": {
       "question": "Which step in setting up the equation needs practice?",
       "choices": {
@@ -128193,7 +128216,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-fermat-contest-23": {
     "practiceCard": "triangle-area-standard",
     "insight": "Cut the triangle along AP.",
-    "check": "s = 32.5 * 65/25 = 84.5, and 1/2 * 84.5 * 60 = 2535.",
+    "check": "s = 32.5 · 65/25 = 84.5, and 1/2 · 84.5 · 60 = 2535.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
       "choices": {
@@ -128337,7 +128360,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2005-fermat-contest-8": {
     "practiceCard": "averages-to-totals",
     "insight": "Each of the oldest three is 4 years older than one of the youngest three.",
-    "check": "42 + 3 * 4 = 54.",
+    "check": "42 + 3 · 4 = 54.",
     "diagnostic": {
       "question": "Which step in finding the ages needs practice?",
       "choices": {
@@ -128394,7 +128417,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2005-fermat-contest-11": {
     "insight": "Find the sides one after the other.",
-    "check": "The areas 36 + 25 + 1 + 49 + 16 + 16 = 143 = 11 * 13.",
+    "check": "The areas 36 + 25 + 1 + 49 + 16 + 16 = 143 = 11 · 13.",
     "diagnostic": {
       "question": "Which step in finding the sides needs practice?",
       "choices": {
@@ -128514,7 +128537,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2005-fermat-contest-17": {
     "practiceCard": "prism-pyramid-volumes",
     "insight": "Compare the base areas.",
-    "check": "4 pi * 8 = 32 pi = 16 pi * 2.",
+    "check": "4 pi · 8 = 32 pi = 16 pi · 2.",
     "diagnostic": {
       "question": "Which step in finding the depth needs practice?",
       "choices": {
@@ -128603,7 +128626,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-fermat-contest-1": {
     "insight": "Bring the bottom to 100.",
-    "check": "20 * 0.05 = 1.",
+    "check": "20 · 0.05 = 1.",
     "diagnostic": {
       "question": "Which step in writing the decimal needs practice?",
       "choices": {
@@ -128621,7 +128644,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do it for 1/(4 * 25)."
+          "task": "Do it for 1/(4 · 25)."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -128655,7 +128678,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-fermat-contest-3": {
     "insight": "Work out all powers first.",
-    "check": "(10 - 6)(10 + 6) = 4 * 16 = 4^3.",
+    "check": "(10 - 6)(10 + 6) = 4 · 16 = 4^3.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -128831,7 +128854,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2006-fermat-contest-14": {
     "insight": "Put x = 2 and y = -4 into both equations.",
-    "check": "Adding both equations gives (p + 3) * 2 = 46 at once.",
+    "check": "Adding both equations gives (p + 3) · 2 = 46 at once.",
     "diagnostic": {
       "question": "Which step in finding p needs practice?",
       "choices": {
@@ -128890,7 +128913,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2006-fermat-contest-18": {
     "practiceCard": "circle-basics",
     "insight": "One rotation moves the bicycle by the circumference.",
-    "check": "1020 * 2.356 is about 2403.",
+    "check": "1020 · 2.356 is about 2403.",
     "diagnostic": {
       "question": "Which step in finding the rotations needs practice?",
       "choices": {
@@ -128919,7 +128942,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-fermat-contest-1": {
     "insight": "Work out the top and the bottom first.",
-    "check": "3 * 8 = 24.",
+    "check": "3 · 8 = 24.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -128943,7 +128966,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2007-fermat-contest-2": {
     "insight": "Find x first.",
-    "check": "7 * 4 = 28 and 4 + 5 = 9.",
+    "check": "7 · 4 = 28 and 4 + 5 = 9.",
     "diagnostic": {
       "question": "Which step in finding x and w needs practice?",
       "choices": {
@@ -129050,7 +129073,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2007-fermat-contest-12": {
     "practiceCard": "special-right-triangles",
     "insight": "Triangle QRS is isosceles.",
-    "check": "In triangle PRS: PS = 10 root 3 and PR = 30 = 10 root 3 * root 3.",
+    "check": "In triangle PRS: PS = 10 root 3 and PR = 30 = 10 root 3 · root 3.",
     "diagnostic": {
       "question": "Which step in finding QS needs practice?",
       "choices": {
@@ -129080,7 +129103,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2007-fermat-contest-15": {
     "practiceCard": "digit-sum-carries",
     "insight": "See what a carry does.",
-    "check": "206 * 2 = 412 has an odd digit.",
+    "check": "206 · 2 = 412 has an odd digit.",
     "diagnostic": {
       "question": "Which step in finding the digits needs practice?",
       "choices": {
@@ -129144,7 +129167,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2007-fermat-contest-18": {
     "practiceCard": "working-backwards",
     "insight": "Start with what Karen has now.",
-    "check": "Both start with 60. Karen: 48, then 24. Alphonso: 72, then 96 = 4 * 24.",
+    "check": "Both start with 60. Karen: 48, then 24. Alphonso: 72, then 96 = 4 · 24.",
     "diagnostic": {
       "question": "Which step in writing both numbers needs practice?",
       "choices": {
@@ -129263,7 +129286,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2007-fermat-contest-25": {
     "practiceCard": "basic-probability",
     "insight": "Write the condition with the difference and the sum.",
-    "check": "k = 4: b = 6, g = 10, and (30 + 90)/(16 * 15) = 1/2.",
+    "check": "k = 4: b = 6, g = 10, and (30 + 90)/(16 · 15) = 1/2.",
     "diagnostic": {
       "question": "Which step in finding the condition needs practice?",
       "choices": {
@@ -129300,7 +129323,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-fermat-contest-1": {
     "insight": "Work out the top and the bottom first.",
-    "check": "5 * 6 = 30.",
+    "check": "5 · 6 = 30.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -129384,7 +129407,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2008-fermat-contest-4": {
     "insight": "Take the empty truck away first.",
-    "check": "40 * 710 = 28400.",
+    "check": "40 · 710 = 28400.",
     "diagnostic": {
       "question": "Which step in finding the weight needs practice?",
       "choices": {
@@ -129968,7 +129991,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do the same for 3 terms in place of 4. [totient-divisor-sum]"
+          "task": "Do the same for 3 terms in place of 4.",
+          "card": "totient-divisor-sum"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -130455,7 +130479,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the next such n? [crt]"
+          "task": "What is the next such n?",
+          "card": "crt"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -131791,7 +131816,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-fermat-contest-1": {
     "practiceCard": "exponent-laws",
     "insight": "Work out the power first.",
-    "check": "3 * 3 * 3 = 27.",
+    "check": "3 · 3 · 3 = 27.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -131834,7 +131859,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do it with 3 * 4 + 8."
+          "task": "Do it with 3 · 4 + 8."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -131995,7 +132020,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-fermat-contest-17": {
     "practiceCard": "circle-basics",
     "insight": "The perimeter has an arc and a diameter.",
-    "check": "3.1416 * 3.890 + 7.780 = 20.0.",
+    "check": "3.1416 · 3.890 + 7.780 = 20.0.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
       "choices": {
@@ -132163,7 +132188,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2010-fermat-contest-4": {
     "insight": "Minus times minus gives plus.",
-    "check": "3 * 9 = 27.",
+    "check": "3 · 9 = 27.",
     "diagnostic": {
       "question": "Which step in computing x needs practice?",
       "choices": {
@@ -132256,7 +132281,7 @@ window.MATH_REVIEW_GUIDANCE = {
       "choices": {
         "starting": {
           "label": "Totals",
-          "task": "50 * 76 and 40 * 80.",
+          "task": "50 · 76 and 40 · 80.",
           "card": "averages-to-totals"
         },
         "concept": {
@@ -132373,7 +132398,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-fermat-contest-1": {
     "insight": "Multiply before you add.",
-    "check": "3 * 6 = 18.",
+    "check": "3 · 6 = 18.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -132401,7 +132426,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-fermat-contest-2": {
     "insight": "Write 77 as y.",
-    "check": "539 + 77 = 616 = 8 * 77.",
+    "check": "539 + 77 = 616 = 8 · 77.",
     "diagnostic": {
       "question": "Which step in simplifying needs practice?",
       "choices": {
@@ -132425,7 +132450,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2011-fermat-contest-3": {
     "insight": "Find the missing side first.",
-    "check": "24 * 8 = 192.",
+    "check": "24 · 8 = 192.",
     "diagnostic": {
       "question": "Which step in finding the side needs practice?",
       "choices": {
@@ -132495,7 +132520,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "The product",
-          "task": "8 * 9 * 10."
+          "task": "8 · 9 · 10."
         },
         "carelessness": {
           "label": "729",
@@ -132889,7 +132914,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2012-fermat-contest-5": {
     "insight": "The triangle is a quarter of the square.",
-    "check": "s = 20: 1/2 * 10 * 20 = 100.",
+    "check": "s = 20: 1/2 · 10 · 20 = 100.",
     "diagnostic": {
       "question": "Which step in comparing the areas needs practice?",
       "choices": {
@@ -133004,7 +133029,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-fermat-contest-9": {
     "practiceCard": "percent-change",
     "insight": "Find the first height.",
-    "check": "1.2 * 150 = 180.",
+    "check": "1.2 · 150 = 180.",
     "diagnostic": {
       "question": "Which step in finding the first height needs practice?",
       "choices": {
@@ -133034,7 +133059,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-fermat-contest-10": {
     "practiceCard": "exponent-laws",
     "insight": "Only the sum of a and b is fixed.",
-    "check": "a = 2, b = 4: 4 * 16 = 64.",
+    "check": "a = 2, b = 4: 4 · 16 = 64.",
     "diagnostic": {
       "question": "Which step in finding the sum needs practice?",
       "choices": {
@@ -133060,7 +133085,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-fermat-contest-12": {
     "practiceCard": "isosceles-triangle",
     "insight": "Start with the angles around U.",
-    "check": "60 + 60 + 3 * 80 = 360.",
+    "check": "60 + 60 + 3 · 80 = 360.",
     "diagnostic": {
       "question": "Which step in finding the angles needs practice?",
       "choices": {
@@ -133367,7 +133392,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-fermat-contest-9": {
     "practiceCard": "weighted-average",
     "insight": "Add the savings in dollars.",
-    "check": "The bicycle is 4/5 of the price: (4 * 20 + 10)/5 = 18.",
+    "check": "The bicycle is 4/5 of the price: (4 · 20 + 10)/5 = 18.",
     "diagnostic": {
       "question": "Which step in finding the savings needs practice?",
       "choices": {
@@ -133424,7 +133449,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-fermat-contest-11": {
     "insight": "The second fraction is of the remaining pages.",
-    "check": "240/15 = 16 and 4 * 16 = 64.",
+    "check": "240/15 = 16 and 4 · 16 = 64.",
     "diagnostic": {
       "question": "Which step in counting the pages needs practice?",
       "choices": {
@@ -133568,7 +133593,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-fermat-contest-21": {
     "insight": "Write all lengths with the sides of the smallest enclosure.",
-    "check": "The height is 50: 3 * 50 + 2 * 30 = 210.",
+    "check": "The height is 50: 3 · 50 + 2 · 30 = 210.",
     "diagnostic": {
       "question": "Which step in finding the lengths needs practice?",
       "choices": {
@@ -133654,7 +133679,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-fermat-contest-3": {
     "insight": "Simplify each bracket first.",
-    "check": "(2 + 2 - 2)(2 - 2 - 2) = 2 * (-2).",
+    "check": "(2 + 2 - 2)(2 - 2 - 2) = 2 · (-2).",
     "diagnostic": {
       "question": "Which step in simplifying needs practice?",
       "choices": {
@@ -133708,7 +133733,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-fermat-contest-6": {
     "insight": "Go from a half to a quarter.",
-    "check": "N = 32 and 0.75 * 32 = 24.",
+    "check": "N = 32 and 0.75 · 32 = 24.",
     "diagnostic": {
       "question": "Which step in finding the percent needs practice?",
       "choices": {
@@ -133821,7 +133846,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2014-fermat-contest-14": {
     "practiceCard": "linear-elimination",
     "insight": "Start as if all days were working days.",
-    "check": "5700 - 13 * 20 = 5440.",
+    "check": "5700 - 13 · 20 = 5440.",
     "diagnostic": {
       "question": "Which step in finding the days needs practice?",
       "choices": {
@@ -133885,7 +133910,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2014-fermat-contest-17": {
     "practiceCard": "averages-to-totals",
     "insight": "Take 3 items per employee away first.",
-    "check": "1500 + 15 + 51 = 1566 = 20 * 78.3.",
+    "check": "1500 + 15 + 51 = 1566 = 20 · 78.3.",
     "diagnostic": {
       "question": "Which step in finding the number needs practice?",
       "choices": {
@@ -134111,12 +134136,12 @@ window.MATH_REVIEW_GUIDANCE = {
           "task": "5."
         },
         "carelessness": {
-          "label": "2 * 7 at the top",
+          "label": "2 · 7 at the top",
           "task": "Don't add 3 and 4 first."
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do it with 2 * (3 + 4)."
+          "task": "Do it with 2 · (3 + 4)."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -134243,7 +134268,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-fermat-contest-15": {
     "practiceCard": "linear-elimination",
     "insight": "Start as if all answers were correct.",
-    "check": "36 * 4 - 9 = 135.",
+    "check": "36 · 4 - 9 = 135.",
     "diagnostic": {
       "question": "Which step in finding the number needs practice?",
       "choices": {
@@ -134277,7 +134302,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-fermat-contest-16": {
     "practiceCard": "altitude-hypotenuse",
     "insight": "Find the centre and the radius.",
-    "check": "The angle at R is a right angle, and t^2 = 4 * 16 = 64.",
+    "check": "The angle at R is a right angle, and t^2 = 4 · 16 = 64.",
     "diagnostic": {
       "question": "Which step in finding t needs practice?",
       "choices": {
@@ -134441,11 +134466,11 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "20",
-          "task": "You can't cancel only 16 * 20."
+          "task": "You can't cancel only 16 · 20."
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do it with 16 + 16 * 20 at the top."
+          "task": "Do it with 16 + 16 · 20 at the top."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -134510,7 +134535,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2016-fermat-contest-7": {
     "practiceCard": "exponent-laws",
     "insight": "Odd powers keep the minus, even powers lose it.",
-    "check": "-2 * -2 * -2 = -8.",
+    "check": "-2 · -2 · -2 = -8.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -134867,7 +134892,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "The product",
-          "task": "2 * 3 * 6."
+          "task": "2 · 3 · 6."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -135000,7 +135025,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2017-fermat-contest-17": {
     "practiceCard": "factor-pair-counting",
     "insight": "List all possible bases.",
-    "check": "9 * 16 = 16 * 9 = 24 * 6 = 144.",
+    "check": "9 · 16 = 16 · 9 = 24 · 6 = 144.",
     "diagnostic": {
       "question": "Which step in finding the bases needs practice?",
       "choices": {
@@ -135090,7 +135115,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2017-fermat-contest-25": {
     "practiceCard": "polynomial-division",
     "insight": "Find the quadratic equation for the square of r.",
-    "check": "20 * 23 + 3 * 13 = 499 and 33 * 23 + 11 * 13 + 121 = 1023.",
+    "check": "20 · 23 + 3 · 13 = 499 and 33 · 23 + 11 · 13 + 121 = 1023.",
     "diagnostic": {
       "question": "Which step in making the powers small needs practice?",
       "choices": {
@@ -135381,7 +135406,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2018-fermat-contest-15": {
     "insight": "Start with the products that have 5 and 7 in them.",
-    "check": "The grid is 7, 2, 4; 3, 9, 5; 1, 6, 8. The middle column: 2 * 9 * 6 = 108.",
+    "check": "The grid is 7, 2, 4; 3, 9, 5; 1, 6, 8. The middle column: 2 · 9 · 6 = 108.",
     "diagnostic": {
       "question": "Which step in finding the places needs practice?",
       "choices": {
@@ -135723,7 +135748,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2019-fermat-contest-16": {
     "insight": "Cut the figure into squares with the side y.",
-    "check": "7 * 36 = 252.",
+    "check": "7 · 36 = 252.",
     "diagnostic": {
       "question": "Which step in cutting the figure needs practice?",
       "choices": {
@@ -135808,7 +135833,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-fermat-contest-22": {
     "practiceCard": "pythagorean-theorem",
     "insight": "Write OV, OP and OT with one radius.",
-    "check": "20^2 = 16 * 25.",
+    "check": "20^2 = 16 · 25.",
     "diagnostic": {
       "question": "Which step in setting up the equation needs practice?",
       "choices": {
@@ -135897,7 +135922,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2020-fermat-contest-5": {
     "insight": "Work from the inside.",
-    "check": "3 * 3 = 9 and 9 * 9 = 81.",
+    "check": "3 · 3 = 9 and 9 · 9 = 81.",
     "diagnostic": {
       "question": "Which step in computing the value needs practice?",
       "choices": {
@@ -136221,7 +136246,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "Two traps",
-          "task": "5 * 5 + 2 = 27 and 5 * 7 = 35 add too early."
+          "task": "5 · 5 + 2 = 27 and 5 · 7 = 35 add too early."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -136235,7 +136260,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-fermat-contest-3": {
     "insight": "Write the percent as a fraction.",
-    "check": "4 * 15 = 60.",
+    "check": "4 · 15 = 60.",
     "diagnostic": {
       "question": "Which step in finding the percent needs practice?",
       "choices": {
@@ -136380,7 +136405,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-fermat-contest-18": {
     "practiceCard": "circle-basics",
     "insight": "Compare the squares of the sides.",
-    "check": "QR = 1: PQ = root 2, and 2 * 2 + 1 = 5.",
+    "check": "QR = 1: PQ = root 2, and 2 · 2 + 1 = 5.",
     "diagnostic": {
       "question": "Which step in comparing the areas needs practice?",
       "choices": {
@@ -136410,7 +136435,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-fermat-contest-19": {
     "insight": "Take the root with both signs.",
-    "check": "36 * (-5) = -180 and 20 * (-9) = -180.",
+    "check": "36 · (-5) = -180 and 20 · (-9) = -180.",
     "diagnostic": {
       "question": "Which step in finding both cases needs practice?",
       "choices": {
@@ -136438,7 +136463,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2021-fermat-contest-20": {
     "insight": "Look for the same angle twice at R.",
-    "check": "For theta = 30 degrees and s = 2: ST = 1, PQ = 2 - 1.5 = 0.5, and the area is 0.5 * 2 = 1.",
+    "check": "For theta = 30 degrees and s = 2: ST = 1, PQ = 2 - 1.5 = 0.5, and the area is 0.5 · 2 = 1.",
     "diagnostic": {
       "question": "Which step in finding the lengths needs practice?",
       "choices": {
@@ -136480,7 +136505,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Move the brackets to (6 + 3) * 6 - 12."
+          "task": "Move the brackets to (6 + 3) · 6 - 12."
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -136634,7 +136659,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2022-fermat-contest-7": {
     "insight": "Multiply each fraction by 6.",
-    "check": "6 * 11/6 = 11.",
+    "check": "6 · 11/6 = 11.",
     "diagnostic": {
       "question": "Which step in computing the product needs practice?",
       "choices": {
@@ -136648,7 +136673,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "carelessness": {
           "label": "3",
-          "task": "The products 1 * 1, 2 * 1/2, 3 * 1/3 are only a part."
+          "task": "The products 1 · 1, 2 · 1/2, 3 · 1/3 are only a part."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -136777,7 +136802,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2022-fermat-contest-19": {
     "practiceCard": "similar-figures-ratios",
     "insight": "PN is as long as QN.",
-    "check": "Similar triangles: QN = 10 * 20/16 = 12.5, and 16 - 12.5 = 3.5.",
+    "check": "Similar triangles: QN = 10 · 20/16 = 12.5, and 16 - 12.5 = 3.5.",
     "diagnostic": {
       "question": "Which step in finding RN needs practice?",
       "choices": {
@@ -136811,7 +136836,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2022-fermat-contest-24": {
     "practiceCard": "factor-remainder-theorem",
     "insight": "Write f with its two equal values.",
-    "check": "For (2, 3): a = 5 and f(6) = 5 * 4 * 3 + 17 = 77.",
+    "check": "For (2, 3): a = 5 and f(6) = 5 · 4 · 3 + 17 = 77.",
     "diagnostic": {
       "question": "Which step in finding the function needs practice?",
       "choices": {
@@ -138103,7 +138128,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Which part of the hexagon ABCDEF is the kite? [regular-hexagon-area]"
+          "task": "Which part of the hexagon ABCDEF is the kite?",
+          "card": "regular-hexagon-area"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -138357,7 +138383,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check it with the shoelace formula. [shoelace-formula]"
+          "task": "Check it with the shoelace formula.",
+          "card": "shoelace-formula"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -138505,7 +138532,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the volume too. [frustum-volume]"
+          "task": "Find the volume too.",
+          "card": "frustum-volume"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -138663,7 +138691,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "At what height do AC and BD cross? [pythagorean-theorem]"
+          "task": "At what height do AC and BD cross?",
+          "card": "pythagorean-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -139058,7 +139087,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the probability of three equal coins? [basic-probability]"
+          "task": "What is the probability of three equal coins?",
+          "card": "basic-probability"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -139264,7 +139294,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-fermat-contest-4": {
     "practiceCard": "estimating-answers",
     "insight": "Go from days to hours to minutes.",
-    "check": "One day has 1440 minutes, and 7 * 1440 = 10080.",
+    "check": "One day has 1440 minutes, and 7 · 1440 = 10080.",
     "diagnostic": {
       "question": "Which step in estimating the number needs practice?",
       "choices": {
@@ -139346,7 +139376,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-fermat-contest-12": {
     "practiceCard": "circle-basics",
     "insight": "Set both areas equal; pi cancels.",
-    "check": "1/2 * 16 * pi = 8 pi.",
+    "check": "1/2 · 16 · pi = 8 pi.",
     "diagnostic": {
       "question": "Which step in setting up the equation needs practice?",
       "choices": {
@@ -139438,7 +139468,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2023-fermat-contest-25": {
     "practiceCard": "circle-basics",
     "insight": "Unfold a side face into the plane of the top.",
-    "check": "4 * 11.45307 = 45.8123.",
+    "check": "4 · 11.45307 = 45.8123.",
     "diagnostic": {
       "question": "Which step in finding the area on one side face needs practice?",
       "choices": {
@@ -139524,7 +139554,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2024-fermat-contest-3": {
     "insight": "Compare the volumes.",
-    "check": "2 * 2 * 2 = 8.",
+    "check": "2 · 2 · 2 = 8.",
     "diagnostic": {
       "question": "Which step in counting the cubes needs practice?",
       "choices": {
@@ -139703,7 +139733,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2024-fermat-contest-15": {
     "practiceCard": "calendar-problems",
     "insight": "Take the full days out.",
-    "check": "8 * 24 = 192.",
+    "check": "8 · 24 = 192.",
     "diagnostic": {
       "question": "Which step in finding the time needs practice?",
       "choices": {
@@ -139795,7 +139825,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2024-fermat-contest-25": {
     "practiceCard": "permutations-combinations",
     "insight": "Find the ratio of neighbouring terms.",
-    "check": "4 + 16 = 20 and 5/2 * root 64 = 20.",
+    "check": "4 + 16 = 20 and 5/2 · root 64 = 20.",
     "diagnostic": {
       "question": "Which step in finding the ratio needs practice?",
       "choices": {
@@ -139965,7 +139995,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-fermat-contest-10": {
     "practiceCard": "linear-elimination",
     "insight": "Start with 3 students in each group.",
-    "check": "14 * 3 + 36 * 4 = 42 + 144 = 186.",
+    "check": "14 · 3 + 36 · 4 = 42 + 144 = 186.",
     "diagnostic": {
       "question": "Which step in finding the groups needs practice?",
       "choices": {
@@ -139995,7 +140025,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2025-fermat-contest-16": {
     "practiceCard": "circle-basics",
     "insight": "Write both sides with the radius.",
-    "check": "14 * 16 = 224.",
+    "check": "14 · 16 = 224.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
       "choices": {
@@ -140184,7 +140214,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What does a burger cost alone? [linear-elimination]"
+          "task": "What does a burger cost alone?",
+          "card": "linear-elimination"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -140656,7 +140687,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the radius if M is the midpoint of BC? [tangent-facts]"
+          "task": "What is the radius if M is the midpoint of BC?",
+          "card": "tangent-facts"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -140691,7 +140723,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How long is BC in both cases? [law-of-cosines]"
+          "task": "How long is BC in both cases?",
+          "card": "law-of-cosines"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -140721,7 +140754,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the probability that Bo wins? [expected-value]"
+          "task": "What is the probability that Bo wins?",
+          "card": "expected-value"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -141072,7 +141106,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is it for any three different digits? [divisibility-rules]"
+          "task": "What is it for any three different digits?",
+          "card": "divisibility-rules"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -141130,7 +141165,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Which triangle has two such points on one side? [isosceles-triangle]"
+          "task": "Which triangle has two such points on one side?",
+          "card": "isosceles-triangle"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -141760,7 +141796,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Which of the two figures has the larger area? [isoperimetric-facts]"
+          "task": "Which of the two figures has the larger area?",
+          "card": "isoperimetric-facts"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -141786,7 +141823,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the answer in space? [bound-and-construct]"
+          "task": "What is the answer in space?",
+          "card": "bound-and-construct"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -142009,7 +142047,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the area of the circle? [inradius-area]"
+          "task": "What is the area of the circle?",
+          "card": "inradius-area"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -142040,7 +142079,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Show it with the law of sines too. [law-of-sines]"
+          "task": "Show it with the law of sines too.",
+          "card": "law-of-sines"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -142813,7 +142853,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How long is AD? [isosceles-triangle]"
+          "task": "How long is AD?",
+          "card": "isosceles-triangle"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -142881,7 +142922,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-utah-state-math-contest-junior-6": {
     "practiceCard": "percent-change",
     "insight": "See how far 67 lies between 65 and 72.",
-    "check": "0.72 * 240 + 0.65 * 600 = 172.8 + 390 = 562.8 = 0.67 * 840.",
+    "check": "0.72 · 240 + 0.65 · 600 = 172.8 + 390 = 562.8 = 0.67 · 840.",
     "diagnostic": {
       "question": "Which step in finding the share needs practice?",
       "choices": {
@@ -142975,7 +143016,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-utah-state-math-contest-junior-11": {
     "practiceCard": "several-rates",
     "insight": "Write the distance in both directions.",
-    "check": "16 * 40 = 640.",
+    "check": "16 · 40 = 640.",
     "diagnostic": {
       "question": "Which step in setting up the equation needs practice?",
       "choices": {
@@ -143029,7 +143070,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-utah-state-math-contest-junior-14": {
     "practiceCard": "work-rates",
     "insight": "Count in weeks of one cow.",
-    "check": "45 * 40 = 1800.",
+    "check": "45 · 40 = 1800.",
     "diagnostic": {
       "question": "Which step in counting the grass needs practice?",
       "choices": {
@@ -143208,7 +143249,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-utah-state-math-contest-junior-23": {
     "practiceCard": "absolute-value-rules",
     "insight": "Test negative numbers and numbers between 0 and 1.",
-    "check": "For x = -2: 2 * 2 = 4.",
+    "check": "For x = -2: 2 · 2 = 4.",
     "diagnostic": {
       "question": "Which step in testing the statements needs practice?",
       "choices": {
@@ -143242,7 +143283,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-utah-state-math-contest-junior-24": {
     "practiceCard": "clock-angle",
     "insight": "Count how many turns one hand gains on the other.",
-    "check": "11 * 193 = 2123.",
+    "check": "11 · 193 = 2123.",
     "diagnostic": {
       "question": "Which step in counting the passes needs practice?",
       "choices": {
@@ -143551,7 +143592,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-utah-state-math-contest-senior-4": {
     "practiceCard": "log-rules",
     "insight": "Write 9, 25 and 4 as squares.",
-    "check": "3.170 * 2.930 * 0.861 = 8.0.",
+    "check": "3.170 · 2.930 · 0.861 = 8.0.",
     "diagnostic": {
       "question": "Which step in simplifying the logarithms needs practice?",
       "choices": {
@@ -143608,7 +143649,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-utah-state-math-contest-senior-8": {
     "practiceCard": "proportion-properties",
     "insight": "Measure to the middle of each block.",
-    "check": "2.5 * 116 = 290.",
+    "check": "2.5 · 116 = 290.",
     "diagnostic": {
       "question": "Which step in finding the distances needs practice?",
       "choices": {
@@ -143673,7 +143714,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-utah-state-math-contest-senior-13": {
     "practiceCard": "trailing-zeros",
     "insight": "Each zero needs a 5 and a 2.",
-    "check": "625 * 3 = 1875, and 3125 is too large.",
+    "check": "625 · 3 = 1875, and 3125 is too large.",
     "diagnostic": {
       "question": "Which step in counting the factors 5 needs practice?",
       "choices": {
@@ -143825,7 +143866,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-utah-state-math-contest-senior-23": {
     "practiceCard": "pythagorean-theorem",
     "insight": "Cut off the right triangle.",
-    "check": "2 root 510 is about 45.17, near half of 7 * 13.",
+    "check": "2 root 510 is about 45.17, near half of 7 · 13.",
     "diagnostic": {
       "question": "Which step in cutting the shape needs practice?",
       "choices": {
@@ -143856,7 +143897,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-utah-state-math-contest-senior-25": {
     "practiceCard": "law-of-sines",
     "insight": "Find the angles opposite both sides.",
-    "check": "1000 * 0.669/0.407 is about 1645.",
+    "check": "1000 · 0.669/0.407 is about 1645.",
     "diagnostic": {
       "question": "Which step in using the law of sines needs practice?",
       "choices": {
@@ -143890,7 +143931,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-utah-state-math-contest-senior-26": {
     "practiceCard": "arithmetic-series",
     "insight": "Write everything around the middle.",
-    "check": "164 + 205 = 369 and 328 + 369 + 410 = 1107 = 3 * 369.",
+    "check": "164 + 205 = 369 and 328 + 369 + 410 = 1107 = 3 · 369.",
     "diagnostic": {
       "question": "Which step in setting up the equation needs practice?",
       "choices": {
@@ -144042,7 +144083,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-utah-state-math-contest-senior-34": {
     "practiceCard": "averages-to-totals",
     "insight": "Look for a counterexample to each statement.",
-    "check": "21 * 43.81 is about 920 = 840 + 80.",
+    "check": "21 · 43.81 is about 920 = 840 + 80.",
     "diagnostic": {
       "question": "Which step in testing the statements needs practice?",
       "choices": {
@@ -144459,7 +144500,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "recognition": {
           "label": "Or sums",
-          "task": "1005 * 1005 and 1004 * 1005.",
+          "task": "1005 · 1005 and 1004 · 1005.",
           "card": "arithmetic-series"
         },
         "different": {
@@ -144506,7 +144547,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2010-utah-state-math-contest-junior-24": {
     "practiceCard": "permutations-combinations",
     "insight": "The digits decide the number.",
-    "check": "10 * 9 * 8/6 = 120.",
+    "check": "10 · 9 · 8/6 = 120.",
     "diagnostic": {
       "question": "Which step in counting the numbers needs practice?",
       "choices": {
@@ -144625,7 +144666,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2010-utah-state-math-contest-junior-28": {
     "practiceCard": "abs-value-relations",
     "insight": "Find where the graph meets the axes.",
-    "check": "Four triangles with 1/2 * 6 * 5 = 15.",
+    "check": "Four triangles with 1/2 · 6 · 5 = 15.",
     "diagnostic": {
       "question": "Which step in finding the shape needs practice?",
       "choices": {
@@ -144798,7 +144839,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2010-utah-state-math-contest-junior-39": {
     "practiceCard": "proportion-properties",
     "insight": "Use one editor's list as a sample.",
-    "check": "56 * 50/40 = 70.",
+    "check": "56 · 50/40 = 70.",
     "diagnostic": {
       "question": "Which step in estimating the total needs practice?",
       "choices": {
@@ -145112,7 +145153,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2010-utah-state-math-contest-senior-23": {
     "practiceCard": "pythagorean-theorem",
     "insight": "Drop a perpendicular from B.",
-    "check": "x = 4.5 * 0.5, y = 4.5 * 2: 11.25^2 - 6.75^2 = 81.",
+    "check": "x = 4.5 · 0.5, y = 4.5 · 2: 11.25^2 - 6.75^2 = 81.",
     "diagnostic": {
       "question": "Which step in setting up the equation needs practice?",
       "choices": {
@@ -145611,7 +145652,7 @@ window.MATH_REVIEW_GUIDANCE = {
       "choices": {
         "starting": {
           "label": "5 and 6",
-          "task": "3 + 2 and 3 * 2.",
+          "task": "3 + 2 and 3 · 2.",
           "card": "denesting-radicals"
         },
         "concept": {
@@ -145955,7 +145996,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-utah-state-math-contest-junior-5": {
     "practiceCard": "triangle-area-standard",
     "insight": "See that the triangle has a right angle.",
-    "check": "15 * 20 = 25 * 12.",
+    "check": "15 · 20 = 25 · 12.",
     "diagnostic": {
       "question": "Which step in finding the altitudes needs practice?",
       "choices": {
@@ -146072,7 +146113,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-utah-state-math-contest-junior-15": {
     "practiceCard": "linear-recurrence",
     "insight": "Solve the rule for the newest term.",
-    "check": "y_k = 10 * (-1)^k - 2^k: 10 - 64 = -54.",
+    "check": "y_k = 10 · (-1)^k - 2^k: 10 - 64 = -54.",
     "diagnostic": {
       "question": "Which step in computing the terms needs practice?",
       "choices": {
@@ -146128,7 +146169,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-utah-state-math-contest-junior-19": {
     "practiceCard": "pythagorean-theorem",
     "insight": "Only the upward part carries the weight.",
-    "check": "260 * 5/13 = 100.",
+    "check": "260 · 5/13 = 100.",
     "diagnostic": {
       "question": "Which step in finding the force needs practice?",
       "choices": {
@@ -146219,7 +146260,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-utah-state-math-contest-junior-26": {
     "practiceCard": "tangent-facts",
     "insight": "Two right angles at P and B.",
-    "check": "AB = 1.8, and AB * AC = 9 = AP^2.",
+    "check": "AB = 1.8, and AB · AC = 9 = AP^2.",
     "diagnostic": {
       "question": "Which step in using the right angles needs practice?",
       "choices": {
@@ -146337,7 +146378,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-utah-state-math-contest-senior-4": {
     "practiceCard": "percent-change",
     "insight": "Price times sales stays the same.",
-    "check": "p = 0.25: a decrease of 0.2, and 1.25 * 0.8 = 1.",
+    "check": "p = 0.25: a decrease of 0.2, and 1.25 · 0.8 = 1.",
     "diagnostic": {
       "question": "Which step in comparing the factors needs practice?",
       "choices": {
@@ -146515,7 +146556,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-utah-state-math-contest-senior-15": {
     "practiceCard": "average-speed",
     "insight": "Find both times.",
-    "check": "2 * 7 * 4/11 = 5.09.",
+    "check": "2 · 7 · 4/11 = 5.09.",
     "diagnostic": {
       "question": "Which step in finding the times needs practice?",
       "choices": {
@@ -147001,7 +147042,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-utah-state-math-contest-senior-14": {
     "practiceCard": "handshakes-diagonals",
     "insight": "Count the rounds and the pauses.",
-    "check": "45 * 3 = 135.",
+    "check": "45 · 3 = 135.",
     "diagnostic": {
       "question": "Which step in counting the rounds needs practice?",
       "choices": {
@@ -147031,7 +147072,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-utah-state-math-contest-senior-15": {
     "practiceCard": "pythagorean-theorem",
     "insight": "Only the upward part carries the weight.",
-    "check": "650 * 5/13 = 250.",
+    "check": "650 · 5/13 = 250.",
     "diagnostic": {
       "question": "Which step in finding the force needs practice?",
       "choices": {
@@ -147091,7 +147132,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-utah-state-math-contest-senior-22": {
     "practiceCard": "exponent-laws",
     "insight": "Replace 15 by 2^x.",
-    "check": "3.907 * 1.280 = 5.",
+    "check": "3.907 · 1.280 = 5.",
     "diagnostic": {
       "question": "Which step in joining the equations needs practice?",
       "choices": {
@@ -147619,7 +147660,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How many are there if reflections count as different? [burnsides-lemma]"
+          "task": "How many are there if reflections count as different?",
+          "card": "burnsides-lemma"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -152002,7 +152044,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What if she had run 25 km? [linear-elimination]"
+          "task": "What if she had run 25 km?",
+          "card": "linear-elimination"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -152141,7 +152184,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the angle OPA? [inscribed-angle-theorem]"
+          "task": "What is the angle OPA?",
+          "card": "inscribed-angle-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -152570,7 +152614,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What if there were 90 edges? [linear-elimination]"
+          "task": "What if there were 90 edges?",
+          "card": "linear-elimination"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -152943,7 +152988,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the area between the half-circle and the trapezoid? [thales-theorem]"
+          "task": "What is the area between the half-circle and the trapezoid?",
+          "card": "thales-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -153398,7 +153444,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-utah-state-math-contest-junior-20": {
     "practiceCard": "exponent-laws",
     "insight": "Look for the exponent 0.",
-    "check": "5 * 0 * 9 * 11 * 13 = 0, and x^0 = 1.",
+    "check": "5 · 0 · 9 · 11 · 13 = 0, and x^0 = 1.",
     "diagnostic": {
       "question": "Which step in using the exponents needs practice?",
       "choices": {
@@ -153454,7 +153500,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-utah-state-math-contest-junior-23": {
     "practiceCard": "inclusion-exclusion",
     "insight": "Begin with French.",
-    "check": "35 + 9 + S = 25 + 2 * 18 + 3 * 3 = 70 gives S = 26.",
+    "check": "35 + 9 + S = 25 + 2 · 18 + 3 · 3 = 70 gives S = 26.",
     "diagnostic": {
       "question": "Which step in using the circles needs practice?",
       "choices": {
@@ -153546,7 +153592,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-utah-state-math-contest-junior-26": {
     "practiceCard": "permutations-combinations",
     "insight": "Put A and B together.",
-    "check": "45/100 * 44/99 = 1/5.",
+    "check": "45/100 · 44/99 = 1/5.",
     "diagnostic": {
       "question": "Which step in counting the students needs practice?",
       "choices": {
@@ -153560,7 +153606,7 @@ window.MATH_REVIEW_GUIDANCE = {
           "card": "permutations-combinations"
         },
         "carelessness": {
-          "label": "11/100 * 34/99",
+          "label": "11/100 · 34/99",
           "task": "This is only one of the four events."
         },
         "different": {
@@ -153698,7 +153744,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-utah-state-math-contest-senior-14": {
     "practiceCard": "clock-angle",
     "insight": "Use the difference of the speeds.",
-    "check": "Minute hand at 6 * 38.18 = 229.1 degrees, hour hand at 210 + 19.1.",
+    "check": "Minute hand at 6 · 38.18 = 229.1 degrees, hour hand at 210 + 19.1.",
     "diagnostic": {
       "question": "Which step in finding the time needs practice?",
       "choices": {
@@ -153789,7 +153835,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-utah-state-math-contest-senior-23": {
     "practiceCard": "mean-median-mode",
     "insight": "Look for a counterexample to each statement.",
-    "check": "21 * 43.81 is about 920 = 840 + 80.",
+    "check": "21 · 43.81 is about 920 = 840 + 80.",
     "diagnostic": {
       "question": "Which step in testing the statements needs practice?",
       "choices": {
@@ -153920,7 +153966,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "recognition": {
           "label": "Or count all languages",
-          "task": "27 + 2 * 13 + 3 * 3."
+          "task": "27 + 2 · 13 + 3 · 3."
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -154081,7 +154127,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2014-utah-state-math-contest-junior-14": {
     "insight": "Multiply 2^(-x) into the sum.",
-    "check": "x = 2: pi^2/6 * 3/4 = pi^2/8 = 1 + 1/9 + 1/25 + ...",
+    "check": "x = 2: pi^2/6 · 3/4 = pi^2/8 = 1 + 1/9 + 1/25 + ...",
     "diagnostic": {
       "question": "Which step in multiplying out needs practice?",
       "choices": {
@@ -156465,7 +156511,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is DP? [british-flag-theorem]"
+          "task": "What is DP?",
+          "card": "british-flag-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -156670,7 +156717,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-utah-state-math-contest-junior-4": {
     "practiceCard": "angle-chasing",
     "insight": "Only the sum of the angles is needed.",
-    "check": "12 * 15 = 180.",
+    "check": "12 · 15 = 180.",
     "diagnostic": {
       "question": "Which step in using the angle sum needs practice?",
       "choices": {
@@ -156726,7 +156773,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-utah-state-math-contest-junior-7": {
     "practiceCard": "cone-formulas",
     "insight": "The solid is a cone with a cone cut out.",
-    "check": "1/3 * 9 pi * (6 - 2) = 12 pi.",
+    "check": "1/3 · 9 pi · (6 - 2) = 12 pi.",
     "diagnostic": {
       "question": "Which step in cutting the solid needs practice?",
       "choices": {
@@ -156899,7 +156946,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-utah-state-math-contest-junior-22": {
     "practiceCard": "exponent-laws",
     "insight": "Pair each 5 with a 2.",
-    "check": "25^25 * 2^60 is about 1.02 * 10^53.",
+    "check": "25^25 · 2^60 is about 1.02 · 10^53.",
     "diagnostic": {
       "question": "Which step in pairing the factors needs practice?",
       "choices": {
@@ -157277,7 +157324,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-utah-state-math-contest-senior-10": {
     "practiceCard": "log-rules",
     "insight": "The fractions are slopes of the diagonals.",
-    "check": "10 * (-1/10) = -1.",
+    "check": "10 · (-1/10) = -1.",
     "diagnostic": {
       "question": "Which step in seeing the slopes needs practice?",
       "choices": {
@@ -157308,7 +157355,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-utah-state-math-contest-senior-35": {
     "practiceCard": "pythagorean-theorem",
     "insight": "Work out both ways.",
-    "check": "0.0241/8.099 * 81 * 60 is about 14.5.",
+    "check": "0.0241/8.099 · 81 · 60 is about 14.5.",
     "diagnostic": {
       "question": "Which step in finding the ways needs practice?",
       "choices": {
@@ -157718,7 +157765,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2016-utah-state-math-contest-junior-27": {
     "practiceCard": "subset-sum-facts",
     "insight": "Count the kinds of bikes.",
-    "check": "4 * 38 + 4 * 37 = 300.",
+    "check": "4 · 38 + 4 · 37 = 300.",
     "diagnostic": {
       "question": "Which step in counting the kinds needs practice?",
       "choices": {
@@ -157999,7 +158046,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2016-utah-state-math-contest-senior-7": {
     "practiceCard": "change-of-base",
     "insight": "The 2 cancels.",
-    "check": "0.4307 * 6.9658 = 3.",
+    "check": "0.4307 · 6.9658 = 3.",
     "diagnostic": {
       "question": "Which step in joining the logarithms needs practice?",
       "choices": {
@@ -158377,7 +158424,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is f(100)? [eulers-totient]"
+          "task": "What is f(100)?",
+          "card": "eulers-totient"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -159190,7 +159238,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find DE from the inradius and the height too. [inradius-area]"
+          "task": "Find DE from the inradius and the height too.",
+          "card": "inradius-area"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -160023,7 +160072,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the condition for a right angle at the bottom? [special-right-triangles]"
+          "task": "What is the condition for a right angle at the bottom?",
+          "card": "special-right-triangles"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -160080,7 +160130,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How much is in the first cup just before the 20th transfer? [induction]"
+          "task": "How much is in the first cup just before the 20th transfer?",
+          "card": "induction"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -160544,7 +160595,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "recognition": {
           "label": "Or Heron",
-          "task": "root(80 * 30 * 30 * 20).",
+          "task": "root(80 · 30 · 30 · 20).",
           "card": "herons-formula"
         },
         "different": {
@@ -160678,7 +160729,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2017-utah-state-math-contest-junior-16": {
     "practiceCard": "arithmetic-series",
     "insight": "Count the numbers and find their mean.",
-    "check": "155 * 700 = 108500.",
+    "check": "155 · 700 = 108500.",
     "diagnostic": {
       "question": "Which step in counting the numbers needs practice?",
       "choices": {
@@ -160790,7 +160841,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2017-utah-state-math-contest-junior-27": {
     "practiceCard": "proportion-properties",
     "insight": "Rectangles in one row have the same height.",
-    "check": "60 * 80 = 100 * 48.",
+    "check": "60 · 80 = 100 · 48.",
     "diagnostic": {
       "question": "Which step in comparing the rows needs practice?",
       "choices": {
@@ -161420,7 +161471,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-utah-state-math-contest-junior-11": {
     "practiceCard": "arithmetic-series",
     "insight": "Find the last term.",
-    "check": "100 * 134.",
+    "check": "100 · 134.",
     "diagnostic": {
       "question": "Which step in finding the last term needs practice?",
       "choices": {
@@ -161671,7 +161722,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-utah-state-math-contest-junior-27": {
     "practiceCard": "proportion-properties",
     "insight": "Rectangles in one row have the same height.",
-    "check": "210 * 104 = 240 * 91.",
+    "check": "210 · 104 = 240 · 91.",
     "diagnostic": {
       "question": "Which step in comparing the rows needs practice?",
       "choices": {
@@ -161784,7 +161835,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-utah-state-math-contest-junior-34": {
     "practiceCard": "last-digit-patterns",
     "insight": "Find the cycle.",
-    "check": "3^1000 ends in 1, and 7 * 3 = 21.",
+    "check": "3^1000 ends in 1, and 7 · 3 = 21.",
     "diagnostic": {
       "question": "Which step in finding the cycle needs practice?",
       "choices": {
@@ -161923,7 +161974,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-utah-state-math-contest-senior-11": {
     "practiceCard": "circle-basics",
     "insight": "The angle is a fiftieth of a full turn.",
-    "check": "7.2 * 50 = 360.",
+    "check": "7.2 · 50 = 360.",
     "diagnostic": {
       "question": "Which step in finding the part needs practice?",
       "choices": {
@@ -162018,7 +162069,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "Or Heron",
-          "task": "root(9 * 4 * 4 * 1).",
+          "task": "root(9 · 4 · 4 · 1).",
           "card": "herons-formula"
         },
         "carelessness": {
@@ -162103,7 +162154,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-utah-state-math-contest-senior-32": {
     "practiceCard": "fundamental-theorem-arithmetic",
     "insight": "Look at the prime factors.",
-    "check": "4 * 5 * 5 = 100.",
+    "check": "4 · 5 · 5 = 100.",
     "diagnostic": {
       "question": "Which step in finding the prime factors needs practice?",
       "choices": {
@@ -162574,7 +162625,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Where does the line through both points meet the x-axis? Use the power of this point. [power-of-a-point]"
+          "task": "Where does the line through both points meet the x-axis? Use the power of this point.",
+          "card": "power-of-a-point"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -162661,7 +162713,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check the power of the crossing point. [power-of-a-point]"
+          "task": "Check the power of the crossing point.",
+          "card": "power-of-a-point"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -164378,7 +164431,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-utah-state-math-contest-junior-6": {
     "practiceCard": "casework-method",
     "insight": "Count the primes for each month by its length.",
-    "check": "5 * 11 = 55, minus 2 and 1.",
+    "check": "5 · 11 = 55, minus 2 and 1.",
     "diagnostic": {
       "question": "Which step in counting the days needs practice?",
       "choices": {
@@ -164413,7 +164466,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-utah-state-math-contest-junior-7": {
     "practiceCard": "work-rates",
     "insight": "Use idle hours as the unit.",
-    "check": "10 + 8 * 3.5 = 38.",
+    "check": "10 + 8 · 3.5 = 38.",
     "diagnostic": {
       "question": "Which step in counting the fuel needs practice?",
       "choices": {
@@ -164589,7 +164642,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-utah-state-math-contest-junior-19": {
     "practiceCard": "triangle-similarity",
     "insight": "The triangles at E are similar.",
-    "check": "13 * 6/5 = 15.6.",
+    "check": "13 · 6/5 = 15.6.",
     "diagnostic": {
       "question": "Which step in using similar triangles needs practice?",
       "choices": {
@@ -164763,7 +164816,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-utah-state-math-contest-junior-34": {
     "practiceCard": "circle-basics",
     "insight": "The covered area is a disk.",
-    "check": "3.14 * 10000 = 31400.",
+    "check": "3.14 · 10000 = 31400.",
     "diagnostic": {
       "question": "Which step in finding the radius needs practice?",
       "choices": {
@@ -164789,7 +164842,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-utah-state-math-contest-junior-35": {
     "practiceCard": "percent-change",
     "insight": "Find the factor that undoes the decrease.",
-    "check": "p = 20: 25%, and 0.8 * 1.25 = 1.",
+    "check": "p = 20: 25%, and 0.8 · 1.25 = 1.",
     "diagnostic": {
       "question": "Which step in finding the factor needs practice?",
       "choices": {
@@ -164849,7 +164902,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-utah-state-math-contest-junior-37": {
     "practiceCard": "linear-elimination",
     "insight": "Name the middle integer.",
-    "check": "2 * 6 = 12 and 10 + 22 - 20 = 12.",
+    "check": "2 · 6 = 12 and 10 + 22 - 20 = 12.",
     "diagnostic": {
       "question": "Which step in setting up the equation needs practice?",
       "choices": {
@@ -165635,7 +165688,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-utah-state-math-contest-junior-4": {
     "practiceCard": "proportion-properties",
     "insight": "Change the radius first.",
-    "check": "3.14 * 2500 = 7850.",
+    "check": "3.14 · 2500 = 7850.",
     "diagnostic": {
       "question": "Which step in using the scale needs practice?",
       "choices": {
@@ -165661,7 +165714,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-utah-state-math-contest-junior-6": {
     "practiceCard": "weighted-average",
     "insight": "Compare the distances to 15%.",
-    "check": "6 + 7.5 = 13.5 = 0.15 * 90.",
+    "check": "6 + 7.5 = 13.5 = 0.15 · 90.",
     "diagnostic": {
       "question": "Which step in balancing the mixture needs practice?",
       "choices": {
@@ -165860,7 +165913,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-utah-state-math-contest-junior-15": {
     "practiceCard": "last-digit-patterns",
     "insight": "Find the cycle.",
-    "check": "3^1000 ends in 1, and 3 * 7 = 21.",
+    "check": "3^1000 ends in 1, and 3 · 7 = 21.",
     "diagnostic": {
       "question": "Which step in finding the cycle needs practice?",
       "choices": {
@@ -166059,7 +166112,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-utah-state-math-contest-junior-29": {
     "practiceCard": "linear-elimination",
     "insight": "Write the formula and set both equal.",
-    "check": "9/5 * (-40) = -72, and -72 + 32 = -40.",
+    "check": "9/5 · (-40) = -72, and -72 + 32 = -40.",
     "diagnostic": {
       "question": "Which step in finding the formula needs practice?",
       "choices": {
@@ -166201,7 +166254,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-utah-state-math-contest-junior-35": {
     "practiceCard": "permutations-combinations",
     "insight": "Open one box after another.",
-    "check": "1 * 3/4 * 2/4 * 1/4.",
+    "check": "1 · 3/4 · 2/4 · 1/4.",
     "diagnostic": {
       "question": "Which step in counting the results needs practice?",
       "choices": {
@@ -166257,7 +166310,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-utah-state-math-contest-junior-37": {
     "practiceCard": "numeral-as-polynomial",
     "insight": "Add the digits column by column.",
-    "check": "15 * 111 = 1665.",
+    "check": "15 · 111 = 1665.",
     "diagnostic": {
       "question": "Which step in finding the column sums needs practice?",
       "choices": {
@@ -166437,7 +166490,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-utah-state-math-contest-senior-5": {
     "practiceCard": "herons-formula",
     "insight": "Work out half the perimeter.",
-    "check": "21, 22, 41: root(42 * 21 * 20 * 1) = 132.8 = 42 root 10.",
+    "check": "21, 22, 41: root(42 · 21 · 20 · 1) = 132.8 = 42 root 10.",
     "diagnostic": {
       "question": "Which step in using Heron needs practice?",
       "choices": {
@@ -166467,7 +166520,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-utah-state-math-contest-senior-8": {
     "practiceCard": "modular-basics",
     "insight": "Take the full turns out.",
-    "check": "4 + 50 = 54 = 4 * 12 + 6.",
+    "check": "4 + 50 = 54 = 4 · 12 + 6.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
       "choices": {
@@ -166641,7 +166694,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-utah-state-math-contest-senior-19": {
     "practiceCard": "regular-octahedron",
     "insight": "Cut the octahedron into two pyramids.",
-    "check": "4/3 * 6 = 8.",
+    "check": "4/3 · 6 = 8.",
     "diagnostic": {
       "question": "Which step in finding the octahedron needs practice?",
       "choices": {
@@ -166703,7 +166756,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-utah-state-math-contest-senior-25": {
     "practiceCard": "stewarts-theorem",
     "insight": "Two triangles share the line CD.",
-    "check": "cos A = (36 + 16 - 25)/48 = 9/16, and 36 + 1 - 12 * 9/16 = 30.25.",
+    "check": "cos A = (36 + 16 - 25)/48 = 9/16, and 36 + 1 - 12 · 9/16 = 30.25.",
     "diagnostic": {
       "question": "Which step in using the sides needs practice?",
       "choices": {
@@ -166845,7 +166898,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-utah-state-math-contest-senior-32": {
     "practiceCard": "law-of-cosines",
     "insight": "Halve the angle.",
-    "check": "9130 * 1.732 * 2 is about 31600.",
+    "check": "9130 · 1.732 · 2 is about 31600.",
     "diagnostic": {
       "question": "Which step in finding half the width needs practice?",
       "choices": {
@@ -166904,7 +166957,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-utah-state-math-contest-senior-34": {
     "practiceCard": "change-of-base",
     "insight": "The chain goes from c to c.",
-    "check": "3 * 1/3 = 1.",
+    "check": "3 · 1/3 = 1.",
     "diagnostic": {
       "question": "Which step in joining the chain needs practice?",
       "choices": {
@@ -167446,7 +167499,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is p(5)? Check with differences. [finite-differences]"
+          "task": "What is p(5)? Check with differences.",
+          "card": "finite-differences"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -167633,7 +167687,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What would Don's straight distance be if these were straight distances? [british-flag-theorem]"
+          "task": "What would Don's straight distance be if these were straight distances?",
+          "card": "british-flag-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -168971,7 +169026,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find AG : GH : HF with similar triangles. [triangle-similarity]"
+          "task": "Find AG : GH : HF with similar triangles.",
+          "card": "triangle-similarity"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -169194,7 +169250,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-columbus-state-tournament-18": {
     "practiceCard": "averages-to-totals",
     "insight": "Work with totals.",
-    "check": "41 * 140 = 5740.",
+    "check": "41 · 140 = 5740.",
     "diagnostic": {
       "question": "Which step in finding the totals needs practice?",
       "choices": {
@@ -169337,7 +169393,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-columbus-state-tournament-26": {
     "practiceCard": "absolute-value-rules",
     "insight": "Find the four corners.",
-    "check": "2 * 77 * 26 = 2 * 2002.",
+    "check": "2 · 77 · 26 = 2 · 2002.",
     "diagnostic": {
       "question": "Which step in finding the diagonals needs practice?",
       "choices": {
@@ -169367,7 +169423,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-columbus-state-tournament-29": {
     "practiceCard": "tangent-facts",
     "insight": "Split one side at the points of contact.",
-    "check": "2 * 0.732 + 2 * 1.268 = 4.",
+    "check": "2 · 0.732 + 2 · 1.268 = 4.",
     "diagnostic": {
       "question": "Which step in splitting the side needs practice?",
       "choices": {
@@ -169398,7 +169454,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-columbus-state-tournament-33": {
     "practiceCard": "weighted-average",
     "insight": "Compare the distances to 70%.",
-    "check": "4.9 + 3.5 = 8.4 = 0.7 * 12.",
+    "check": "4.9 + 3.5 = 8.4 = 0.7 · 12.",
     "diagnostic": {
       "question": "Which step in balancing the mixture needs practice?",
       "choices": {
@@ -169434,7 +169490,7 @@ window.MATH_REVIEW_GUIDANCE = {
       "choices": {
         "starting": {
           "label": "The height",
-          "task": "Its square is 3 * 12.",
+          "task": "Its square is 3 · 12.",
           "card": "altitude-hypotenuse"
         },
         "concept": {
@@ -169488,7 +169544,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-columbus-state-tournament-38": {
     "practiceCard": "conic-tangent-lines",
     "insight": "Use the equation of the tangent.",
-    "check": "Radius slope -4/3, tangent slope 3/4: 0.8 + 0.6 * 0.75 = 1.25.",
+    "check": "Radius slope -4/3, tangent slope 3/4: 0.8 + 0.6 · 0.75 = 1.25.",
     "diagnostic": {
       "question": "Which step in finding the tangent needs practice?",
       "choices": {
@@ -169544,7 +169600,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-columbus-state-tournament-44": {
     "practiceCard": "functional-substitution",
     "insight": "Replace x by 1 - x and solve for f(x).",
-    "check": "x = 5/3 and -2/3: f(-2/3) = 49/19, and 7/19 + 5/3 * 49/19 = 14/3.",
+    "check": "x = 5/3 and -2/3: f(-2/3) = 49/19, and 7/19 + 5/3 · 49/19 = 14/3.",
     "diagnostic": {
       "question": "Which step in finding the second equation needs practice?",
       "choices": {
@@ -169574,7 +169630,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-columbus-state-tournament-47": {
     "practiceCard": "pythagorean-identities",
     "insight": "Find the tangent and draw a triangle.",
-    "check": "20 * 21/29 = 21 * 20/29.",
+    "check": "20 · 21/29 = 21 · 20/29.",
     "diagnostic": {
       "question": "Which step in finding the triangle needs practice?",
       "choices": {
@@ -169634,7 +169690,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2002-columbus-state-tournament-50": {
     "practiceCard": "inscribed-angle-theorem",
     "insight": "Take DC as the base.",
-    "check": "Sides 6 and 6 with 120 degrees: 18 * 0.866 = 15.59.",
+    "check": "Sides 6 and 6 with 120 degrees: 18 · 0.866 = 15.59.",
     "diagnostic": {
       "question": "Which step in finding base and height needs practice?",
       "choices": {
@@ -169670,7 +169726,7 @@ window.MATH_REVIEW_GUIDANCE = {
       "choices": {
         "starting": {
           "label": "Split",
-          "task": "21 = 3 * 7.",
+          "task": "21 = 3 · 7.",
           "card": "exponent-laws"
         },
         "carelessness": {
@@ -169716,7 +169772,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-columbus-state-tournament-4": {
     "practiceCard": "line-forms",
     "insight": "Turn the slope and change its sign.",
-    "check": "-2/3 * 3/2 = -1.",
+    "check": "-2/3 · 3/2 = -1.",
     "diagnostic": {
       "question": "Which step in turning the slope needs practice?",
       "choices": {
@@ -169802,7 +169858,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-columbus-state-tournament-10": {
     "practiceCard": "prism-pyramid-volumes",
     "insight": "Change all lengths to yards first.",
-    "check": "18 * 9 * 2/3 = 108 cubic feet, and 108/27 = 4.",
+    "check": "18 · 9 · 2/3 = 108 cubic feet, and 108/27 = 4.",
     "diagnostic": {
       "question": "Which step in changing the units needs practice?",
       "choices": {
@@ -169832,7 +169888,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-columbus-state-tournament-11": {
     "practiceCard": "defined-operation",
     "insight": "Put the numbers in, term by term.",
-    "check": "2*3*2, 3*2*1 and 4*3*1.",
+    "check": "2·3·2, 3·2·1 and 4·3·1.",
     "diagnostic": {
       "question": "Which step in putting the numbers in needs practice?",
       "choices": {
@@ -169948,7 +170004,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-columbus-state-tournament-27": {
     "practiceCard": "proportion-properties",
     "insight": "Areas in one row are as the widths.",
-    "check": "6 * 18 = 9 * 12.",
+    "check": "6 · 18 = 9 · 12.",
     "diagnostic": {
       "question": "Which step in comparing the rows needs practice?",
       "choices": {
@@ -169974,7 +170030,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-columbus-state-tournament-28": {
     "practiceCard": "quadratic-formula",
     "insight": "Look at the lawn that is left inside.",
-    "check": "52 * 45 = 2340.",
+    "check": "52 · 45 = 2340.",
     "diagnostic": {
       "question": "Which step in setting up the equation needs practice?",
       "choices": {
@@ -170034,7 +170090,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-columbus-state-tournament-32": {
     "practiceCard": "circle-basics",
     "insight": "Use the angle in radians.",
-    "check": "36.87 degrees: 36.87/360 * 16 pi = 5.148.",
+    "check": "36.87 degrees: 36.87/360 · 16 pi = 5.148.",
     "diagnostic": {
       "question": "Which step in finding the angle needs practice?",
       "choices": {
@@ -170064,7 +170120,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-columbus-state-tournament-34": {
     "practiceCard": "weighted-average",
     "insight": "Compare the distances to 20%.",
-    "check": "2.4 + 3.6 = 6 = 0.2 * 30.",
+    "check": "2.4 + 3.6 = 6 = 0.2 · 30.",
     "diagnostic": {
       "question": "Which step in balancing the mixture needs practice?",
       "choices": {
@@ -170124,7 +170180,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-columbus-state-tournament-36": {
     "practiceCard": "digit-count",
     "insight": "Compare with powers of 10.",
-    "check": "2^10 = 1024 has 4 digits, 10 * 0.301 = 3.01.",
+    "check": "2^10 = 1024 has 4 digits, 10 · 0.301 = 3.01.",
     "diagnostic": {
       "question": "Which step in finding the power of 10 needs practice?",
       "choices": {
@@ -170150,7 +170206,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-columbus-state-tournament-38": {
     "practiceCard": "law-of-sines",
     "insight": "Find the angle C first.",
-    "check": "BC = 1.5 root 2 + 0.5 root 6 = 3.346, and root 6 * sin 75 / sin 45 = 3.346.",
+    "check": "BC = 1.5 root 2 + 0.5 root 6 = 3.346, and root 6 · sin 75 / sin 45 = 3.346.",
     "diagnostic": {
       "question": "Which step in finding the angle C needs practice?",
       "choices": {
@@ -170186,7 +170242,7 @@ window.MATH_REVIEW_GUIDANCE = {
       "choices": {
         "starting": {
           "label": "The choice",
-          "task": "50 = 25 * 2.",
+          "task": "50 = 25 · 2.",
           "card": "functional-substitution"
         },
         "carelessness": {
@@ -170206,7 +170262,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-columbus-state-tournament-41": {
     "practiceCard": "trapezoid-special-segments",
     "insight": "Areas are as the squares of the parallel sides.",
-    "check": "The height is 4. MN is 8/3 below AB: 3 * 8/3 = 8, half of 16.",
+    "check": "The height is 4. MN is 8/3 below AB: 3 · 8/3 = 8, half of 16.",
     "diagnostic": {
       "question": "Which step in comparing the areas needs practice?",
       "choices": {
@@ -170318,7 +170374,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2003-columbus-state-tournament-46": {
     "practiceCard": "tangent-circles",
     "insight": "Look at the distance of the centers.",
-    "check": "r = 0.586: 0.828 * 1.414 = 1.172 = 2r.",
+    "check": "r = 0.586: 0.828 · 1.414 = 1.172 = 2r.",
     "diagnostic": {
       "question": "Which step in comparing the centers needs practice?",
       "choices": {
@@ -170405,7 +170461,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-columbus-state-tournament-3": {
     "practiceCard": "cube",
     "insight": "Divide by 6 first.",
-    "check": "6 * 81 = 486.",
+    "check": "6 · 81 = 486.",
     "diagnostic": {
       "question": "Which step in finding the new edge needs practice?",
       "choices": {
@@ -170513,13 +170569,13 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-columbus-state-tournament-14": {
     "practiceCard": "arithmetic-series",
     "insight": "Split the sum.",
-    "check": "2004 * 401/2 = 401802.",
+    "check": "2004 · 401/2 = 401802.",
     "diagnostic": {
       "question": "Which step in splitting the sum needs practice?",
       "choices": {
         "starting": {
           "label": "The k's",
-          "task": "A fifth of 2004 * 2005/2.",
+          "task": "A fifth of 2004 · 2005/2.",
           "card": "arithmetic-series"
         },
         "concept": {
@@ -170599,7 +170655,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-columbus-state-tournament-21": {
     "practiceCard": "equilateral-triangle-facts",
     "insight": "Start at the center of the square.",
-    "check": "1.414 * 2.732 = 3.864.",
+    "check": "1.414 · 2.732 = 3.864.",
     "diagnostic": {
       "question": "Which step in finding the distance from the center needs practice?",
       "choices": {
@@ -170655,7 +170711,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-columbus-state-tournament-26": {
     "practiceCard": "telescoping",
     "insight": "Factor each term.",
-    "check": "Up to 1/3^2: 3/4 * 8/9 = 2/3 = 4/6.",
+    "check": "Up to 1/3^2: 3/4 · 8/9 = 2/3 = 4/6.",
     "diagnostic": {
       "question": "Which step in factoring the terms needs practice?",
       "choices": {
@@ -170876,7 +170932,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-columbus-state-tournament-36": {
     "practiceCard": "similar-figures-ratios",
     "insight": "Write the sides with a factor k.",
-    "check": "33 * 44/2 = 726.",
+    "check": "33 · 44/2 = 726.",
     "diagnostic": {
       "question": "Which step in finding the factor needs practice?",
       "choices": {
@@ -170962,7 +171018,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-columbus-state-tournament-45": {
     "practiceCard": "exponent-laws",
     "insight": "Put b = 5a in and take the root.",
-    "check": "a = 1.993: 1.993^10 = 989 and 125 * 7.92 = 989.",
+    "check": "a = 1.993: 1.993^10 = 989 and 125 · 7.92 = 989.",
     "diagnostic": {
       "question": "Which step in comparing the powers needs practice?",
       "choices": {
@@ -170992,7 +171048,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2004-columbus-state-tournament-46": {
     "practiceCard": "trapezoid-special-segments",
     "insight": "Write MN and MP with the same ratio.",
-    "check": "MP = 6 * 0.4 = 2.4.",
+    "check": "MP = 6 · 0.4 = 2.4.",
     "diagnostic": {
       "question": "Which step in finding the ratio needs practice?",
       "choices": {
@@ -171673,7 +171729,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "When will the sum of their ages be 60? [linear-elimination]"
+          "task": "When will the sum of their ages be 60?",
+          "card": "linear-elimination"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -171807,7 +171864,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "On which curve does the midpoint of AB move? [circle-equation]"
+          "task": "On which curve does the midpoint of AB move?",
+          "card": "circle-equation"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -173189,7 +173247,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the perimeter of the pentagon? [isosceles-trapezoid]"
+          "task": "What is the perimeter of the pentagon?",
+          "card": "isosceles-trapezoid"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -173791,7 +173850,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "The cases",
-          "task": "1 * 2005 and 5 * 401."
+          "task": "1 · 2005 and 5 · 401."
         },
         "recognition": {
           "label": "Half the sum",
@@ -173836,7 +173895,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2005-columbus-state-tournament-18": {
     "practiceCard": "weighted-average",
     "insight": "Compare the distances to 4 dollars.",
-    "check": "180 + 100 = 280 = 4 * 70.",
+    "check": "180 + 100 = 280 = 4 · 70.",
     "diagnostic": {
       "question": "Which step in balancing the mixture needs practice?",
       "choices": {
@@ -173862,7 +173921,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2005-columbus-state-tournament-19": {
     "practiceCard": "trig-telescoping-product",
     "insight": "Multiply by the sine.",
-    "check": "0.809 * 0.309 = 0.25.",
+    "check": "0.809 · 0.309 = 0.25.",
     "diagnostic": {
       "question": "Which step in multiplying by the sine needs practice?",
       "choices": {
@@ -173922,7 +173981,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2005-columbus-state-tournament-21": {
     "practiceCard": "arithmetic-series",
     "insight": "The mean is the middle term.",
-    "check": "From -195 to 205: the sum is 401 * 5.",
+    "check": "From -195 to 205: the sum is 401 · 5.",
     "diagnostic": {
       "question": "Which step in finding the middle needs practice?",
       "choices": {
@@ -174270,7 +174329,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2005-columbus-state-tournament-50": {
     "practiceCard": "regular-octagon",
     "insight": "Compare AF with the side HG.",
-    "check": "0.414 * 2.414 = 1.",
+    "check": "0.414 · 2.414 = 1.",
     "diagnostic": {
       "question": "Which step in splitting the diagonal needs practice?",
       "choices": {
@@ -174540,7 +174599,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2006-columbus-state-tournament-14": {
     "practiceCard": "log-rules",
     "insight": "Split the exponent.",
-    "check": "4 * 2/3 = 8/3 = 2/3 + 2.",
+    "check": "4 · 2/3 = 8/3 = 2/3 + 2.",
     "diagnostic": {
       "question": "Which step in splitting the exponent needs practice?",
       "choices": {
@@ -174618,7 +174677,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2006-columbus-state-tournament-18": {
     "practiceCard": "arithmetic-series",
     "insight": "Write the sum of the layers.",
-    "check": "6 to 24: 10 * 15 = 150 = 40 + 110.",
+    "check": "6 to 24: 10 · 15 = 150 = 40 + 110.",
     "diagnostic": {
       "question": "Which step in summing the layers needs practice?",
       "choices": {
@@ -174675,7 +174734,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2006-columbus-state-tournament-24": {
     "practiceCard": "drawing-without-replacement",
     "insight": "Start with the two blue chips.",
-    "check": "10 * 6 = 60.",
+    "check": "10 · 6 = 60.",
     "diagnostic": {
       "question": "Which step in finding the number of blue chips needs practice?",
       "choices": {
@@ -174705,7 +174764,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2006-columbus-state-tournament-27": {
     "practiceCard": "arithmetic-series",
     "insight": "Subtract the multiples of 3.",
-    "check": "The pairs 1 + 2, 4 + 5 up to 97 + 98 have the sum 33 * 99 = 3267, and 100 + 101 = 201.",
+    "check": "The pairs 1 + 2, 4 + 5 up to 97 + 98 have the sum 33 · 99 = 3267, and 100 + 101 = 201.",
     "diagnostic": {
       "question": "Which step in subtracting the multiples needs practice?",
       "choices": {
@@ -174789,7 +174848,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2006-columbus-state-tournament-32": {
     "practiceCard": "equilateral-triangle-facts",
     "insight": "Find the side from the radius.",
-    "check": "Three triangles with 1, 1 and 120 degrees: 3 * root 3/4.",
+    "check": "Three triangles with 1, 1 and 120 degrees: 3 · root 3/4.",
     "diagnostic": {
       "question": "Which step in finding the side needs practice?",
       "choices": {
@@ -174955,7 +175014,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2006-columbus-state-tournament-41": {
     "practiceCard": "cone-formulas",
     "insight": "Cancel pi and r.",
-    "check": "r = 3, h = 4: 24 pi over 12 pi = 2, and 3 * 8/12 = 2.",
+    "check": "r = 3, h = 4: 24 pi over 12 pi = 2, and 3 · 8/12 = 2.",
     "diagnostic": {
       "question": "Which step in writing the formulas needs practice?",
       "choices": {
@@ -174981,7 +175040,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2006-columbus-state-tournament-42": {
     "practiceCard": "cone-formulas",
     "insight": "Find the missing volume.",
-    "check": "45 + 3 * 115.9 = 392.7, just above 392.699.",
+    "check": "45 + 3 · 115.9 = 392.7, just above 392.699.",
     "diagnostic": {
       "question": "Which step in finding the volume needs practice?",
       "choices": {
@@ -175181,7 +175240,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2007-columbus-state-tournament-9": {
     "practiceCard": "arithmetic-series",
     "insight": "Write all prices with the first one.",
-    "check": "60 = 5 * 12.",
+    "check": "60 = 5 · 12.",
     "diagnostic": {
       "question": "Which step in setting up the equation needs practice?",
       "choices": {
@@ -175293,7 +175352,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2007-columbus-state-tournament-15": {
     "practiceCard": "disproof-by-counterexample",
     "insight": "Test with 1 and 4.",
-    "check": "4 * 9 = 36.",
+    "check": "4 · 9 = 36.",
     "diagnostic": {
       "question": "Which step in testing the operations needs practice?",
       "choices": {
@@ -175631,7 +175690,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2007-columbus-state-tournament-37": {
     "practiceCard": "basic-probability",
     "insight": "Count the good pairs for each a.",
-    "check": "9 * 223 = 2007.",
+    "check": "9 · 223 = 2007.",
     "diagnostic": {
       "question": "Which step in counting the pairs needs practice?",
       "choices": {
@@ -175641,7 +175700,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "All pairs",
-          "task": "9 * 223.",
+          "task": "9 · 223.",
           "card": "basic-probability"
         },
         "carelessness": {
@@ -175827,7 +175886,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2005-columbus-state-tournament-49": {
     "practiceCard": "triangle-13-14-15",
     "insight": "Move one leg next to the other.",
-    "check": "Parallelogram 10 * 11.2 = 112, and 112 + 84 = 196.",
+    "check": "Parallelogram 10 · 11.2 = 112, and 112 + 84 = 196.",
     "diagnostic": {
       "question": "Which step in finding the height needs practice?",
       "choices": {
@@ -176468,7 +176527,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the area of the rectangle divided by 169? [difference-of-squares]"
+          "task": "What is the area of the rectangle divided by 169?",
+          "card": "difference-of-squares"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -176520,7 +176580,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the area for 9 subsquares, with the circle through the 4 corner centers? [circle-basics]"
+          "task": "What is the area for 9 subsquares, with the circle through the 4 corner centers?",
+          "card": "circle-basics"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -176624,7 +176685,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is x for the area 7? [coordinate-bash]"
+          "task": "What is x for the area 7?",
+          "card": "coordinate-bash"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -177430,7 +177492,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Solve it with the power of an end point of the chord. [power-of-a-point]"
+          "task": "Solve it with the power of an end point of the chord.",
+          "card": "power-of-a-point"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -177884,7 +177947,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Where does the line meet the x-axis? [line-forms]"
+          "task": "Where does the line meet the x-axis?",
+          "card": "line-forms"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -179082,7 +179146,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2008-columbus-state-tournament-6": {
     "practiceCard": "weighted-average",
     "insight": "Compare the distances to 70%.",
-    "check": "9 + 5 = 14 = 0.7 * 20.",
+    "check": "9 + 5 = 14 = 0.7 · 20.",
     "diagnostic": {
       "question": "Which step in balancing the mixture needs practice?",
       "choices": {
@@ -179168,7 +179232,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2008-columbus-state-tournament-10": {
     "practiceCard": "trapezoid-special-segments",
     "insight": "Compare the triangles at the poles.",
-    "check": "From the other pole: 16 * 3/5 = 9.6. Or 16 * 24/40.",
+    "check": "From the other pole: 16 · 3/5 = 9.6. Or 16 · 24/40.",
     "diagnostic": {
       "question": "Which step in finding the similar triangles needs practice?",
       "choices": {
@@ -179198,7 +179262,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2008-columbus-state-tournament-13": {
     "practiceCard": "linear-elimination",
     "insight": "Multiply out the second area.",
-    "check": "12 * 12 = 144.",
+    "check": "12 · 12 = 144.",
     "diagnostic": {
       "question": "Which step in setting up the equations needs practice?",
       "choices": {
@@ -179258,7 +179322,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2008-columbus-state-tournament-18": {
     "practiceCard": "exponent-laws",
     "insight": "Write everything with the base 2, twice.",
-    "check": "2^(8/3) = 6.35 and 4 * 2^(2/3) = 6.35.",
+    "check": "2^(8/3) = 6.35 and 4 · 2^(2/3) = 6.35.",
     "diagnostic": {
       "question": "Which step in comparing the exponents needs practice?",
       "choices": {
@@ -179370,7 +179434,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2008-columbus-state-tournament-25": {
     "practiceCard": "tangent-circles",
     "insight": "Find the distances of the centers.",
-    "check": "Half the perimeter is 21: root(21 * 8 * 7 * 6) = 84.",
+    "check": "Half the perimeter is 21: root(21 · 8 · 7 · 6) = 84.",
     "diagnostic": {
       "question": "Which step in finding the distances needs practice?",
       "choices": {
@@ -179522,7 +179586,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2008-columbus-state-tournament-36": {
     "practiceCard": "mass-points",
     "insight": "Use weights at the corners.",
-    "check": "Menelaus on CEB with the line A-P-D: CP/PE * EA/AB * BD/DC = 1, so CP/PE = 7/4 * 4.",
+    "check": "Menelaus on CEB with the line A-P-D: CP/PE · EA/AB · BD/DC = 1, so CP/PE = 7/4 · 4.",
     "diagnostic": {
       "question": "Which step in placing the weights needs practice?",
       "choices": {
@@ -179946,7 +180010,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-columbus-state-tournament-19": {
     "practiceCard": "change-of-base",
     "insight": "Join the first two factors.",
-    "check": "b = 10, a = 100: 1 * 2 divided by -2.",
+    "check": "b = 10, a = 100: 1 · 2 divided by -2.",
     "diagnostic": {
       "question": "Which step in joining the logarithms needs practice?",
       "choices": {
@@ -179972,7 +180036,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-columbus-state-tournament-21": {
     "practiceCard": "pythagorean-identities",
     "insight": "Write everything with the sine.",
-    "check": "8/3 = 3 * 8/9.",
+    "check": "8/3 = 3 · 8/9.",
     "diagnostic": {
       "question": "Which step in finding the quadratic needs practice?",
       "choices": {
@@ -180172,7 +180236,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2009-columbus-state-tournament-35": {
     "practiceCard": "defined-operation",
     "insight": "Go down to equal numbers.",
-    "check": "For numbers without a common factor a#b = 3ab: 3 * 21 = 63.",
+    "check": "For numbers without a common factor a#b = 3ab: 3 · 21 = 63.",
     "diagnostic": {
       "question": "Which step in going down step by step needs practice?",
       "choices": {
@@ -181039,7 +181103,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-columbus-state-tournament-4": {
     "practiceCard": "line-forms",
     "insight": "Find both slopes.",
-    "check": "8/6 = 4/3, and -3/4 * 4/3 = -1.",
+    "check": "8/6 = 4/3, and -3/4 · 4/3 = -1.",
     "diagnostic": {
       "question": "Which step in finding the slopes needs practice?",
       "choices": {
@@ -181380,7 +181444,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-columbus-state-tournament-35": {
     "practiceCard": "thales-theorem",
     "insight": "Check for a right angle.",
-    "check": "Median formula: (2 * 100 + 2 * 576 - 676)/4 = 169.",
+    "check": "Median formula: (2 · 100 + 2 · 576 - 676)/4 = 169.",
     "diagnostic": {
       "question": "Which step in finding the right angle needs practice?",
       "choices": {
@@ -181488,7 +181552,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-columbus-state-tournament-47": {
     "practiceCard": "angle-between-lines",
     "insight": "Find the two slopes.",
-    "check": "2 * arctan(0.7071) = 70.53 degrees, cos = 0.333.",
+    "check": "2 · arctan(0.7071) = 70.53 degrees, cos = 0.333.",
     "diagnostic": {
       "question": "Which step in finding the slopes needs practice?",
       "choices": {
@@ -181716,7 +181780,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-columbus-state-tournament-13": {
     "practiceCard": "reduction-identities",
     "insight": "Pair the angles.",
-    "check": "tan 30 * tan 60 = 1.",
+    "check": "tan 30 · tan 60 = 1.",
     "diagnostic": {
       "question": "Which step in pairing the factors needs practice?",
       "choices": {
@@ -182024,7 +182088,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-columbus-state-tournament-30": {
     "practiceCard": "tangent-lines-from-point",
     "insight": "Find OC first.",
-    "check": "C's power: 16 * (16 - 7) = 144, since BC cuts the circle again 7 from B.",
+    "check": "C's power: 16 · (16 - 7) = 144, since BC cuts the circle again 7 from B.",
     "diagnostic": {
       "question": "Which step in finding OC needs practice?",
       "choices": {
@@ -182084,7 +182148,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-columbus-state-tournament-34": {
     "practiceCard": "linear-recurrence",
     "insight": "Replace each square by a sum.",
-    "check": "1.618^4 = 6.854 = 3 * 1.618 + 2.",
+    "check": "1.618^4 = 6.854 = 3 · 1.618 + 2.",
     "diagnostic": {
       "question": "Which step in reducing the powers needs practice?",
       "choices": {
@@ -182110,7 +182174,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-columbus-state-tournament-35": {
     "practiceCard": "pythagorean-theorem",
     "insight": "Choose a quarter of the side as the unit.",
-    "check": "The parallelogram AGCE has the area 1 * 4 = 5 * 4/5.",
+    "check": "The parallelogram AGCE has the area 1 · 4 = 5 · 4/5.",
     "diagnostic": {
       "question": "Which step in finding the distance of the lines needs practice?",
       "choices": {
@@ -182220,7 +182284,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2012-columbus-state-tournament-39": {
     "practiceCard": "point-line-distance",
     "insight": "Go from the center straight to the line.",
-    "check": "3 * 1.2 + 4 * 1.6 = 10, so the distance is 2/5.",
+    "check": "3 · 1.2 + 4 · 1.6 = 10, so the distance is 2/5.",
     "diagnostic": {
       "question": "Which step in finding the direction needs practice?",
       "choices": {
@@ -182499,7 +182563,7 @@ window.MATH_REVIEW_GUIDANCE = {
   },
   "2013-columbus-state-tournament-7": {
     "insight": "The first room is no extra room.",
-    "check": "n = 2: 70.50 * 2 = 141.",
+    "check": "n = 2: 70.50 · 2 = 141.",
     "diagnostic": {
       "question": "Which step in counting the extra rooms needs practice?",
       "choices": {
@@ -182528,7 +182592,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-columbus-state-tournament-9": {
     "practiceCard": "am-gm",
     "insight": "Find a and b from the sum and the product.",
-    "check": "8 + 2 = 10 and 8 * 2 = 16.",
+    "check": "8 + 2 = 10 and 8 · 2 = 16.",
     "diagnostic": {
       "question": "Which step in finding the numbers needs practice?",
       "choices": {
@@ -182584,7 +182648,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-columbus-state-tournament-12": {
     "practiceCard": "exponent-laws",
     "insight": "Find 3^(3y) first.",
-    "check": "The product 3^(2-3y) * 3^(2+3y) is 81.",
+    "check": "The product 3^(2-3y) · 3^(2+3y) is 81.",
     "diagnostic": {
       "question": "Which step in finding the power needs practice?",
       "choices": {
@@ -182670,7 +182734,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-columbus-state-tournament-16": {
     "practiceCard": "vertex-form",
     "insight": "Use the symmetry.",
-    "check": "y = -2(x + 1)(x - 4): at 3 it is -2 * 4 * (-1) = 8.",
+    "check": "y = -2(x + 1)(x - 4): at 3 it is -2 · 4 · (-1) = 8.",
     "diagnostic": {
       "question": "Which step in finding the mirror line needs practice?",
       "choices": {
@@ -183089,7 +183153,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-columbus-state-tournament-46": {
     "practiceCard": "special-right-triangles",
     "insight": "Both outer tangents are symmetric to the line of the centers.",
-    "check": "Distance of (3, 3) from L: (root 3 * 3 + 3 - 14.196)/2 = -3.",
+    "check": "Distance of (3, 3) from L: (root 3 · 3 + 3 - 14.196)/2 = -3.",
     "diagnostic": {
       "question": "Which step in finding the angle of L needs practice?",
       "choices": {
@@ -183150,7 +183214,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2013-columbus-state-tournament-50": {
     "practiceCard": "similar-figures-ratios",
     "insight": "Cut the trapezoid into three triangles.",
-    "check": "PQ = 6: the slope is 4/6, and at B 1 * 4/6 = 2/3.",
+    "check": "PQ = 6: the slope is 4/6, and at B 1 · 4/6 = 2/3.",
     "diagnostic": {
       "question": "Which step in cutting the trapezoid needs practice?",
       "choices": {
@@ -183176,7 +183240,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2011-columbus-state-tournament-36": {
     "practiceCard": "permutations-combinations",
     "insight": "Choose each color apart.",
-    "check": "In order: 3 * 6 * 5 * 4/(11 * 10 * 9) = 360/990.",
+    "check": "In order: 3 · 6 · 5 · 4/(11 · 10 · 9) = 360/990.",
     "diagnostic": {
       "question": "Which step in counting the draws needs practice?",
       "choices": {
@@ -183614,7 +183678,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What are the coordinates of B and C? [angle-bisector-theorem]"
+          "task": "What are the coordinates of B and C?",
+          "card": "angle-bisector-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -184180,7 +184245,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the answer if S lies between 3 and 18? [pigeonhole-argument]"
+          "task": "What is the answer if S lies between 3 and 18?",
+          "card": "pigeonhole-argument"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -185123,7 +185189,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "concept": {
           "label": "The fifth power",
-          "task": "5 * 5 * root 5."
+          "task": "5 · 5 · root 5."
         },
         "carelessness": {
           "label": "5 root 5",
@@ -185168,7 +185234,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2014-columbus-state-tournament-12": {
     "practiceCard": "percent-change",
     "insight": "Choose 8 units.",
-    "check": "9/8 * 8/9 = 1.",
+    "check": "9/8 · 8/9 = 1.",
     "diagnostic": {
       "question": "Which step in choosing the base needs practice?",
       "choices": {
@@ -185310,7 +185376,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2014-columbus-state-tournament-20": {
     "practiceCard": "vietas-general",
     "insight": "Divide by the leading coefficient.",
-    "check": "19 * 106 = 2014.",
+    "check": "19 · 106 = 2014.",
     "diagnostic": {
       "question": "Which step in reading the product needs practice?",
       "choices": {
@@ -185548,13 +185614,13 @@ window.MATH_REVIEW_GUIDANCE = {
   "2014-columbus-state-tournament-38": {
     "practiceCard": "triangular-numbers",
     "insight": "Factor 111.",
-    "check": "18 * 37 = 666.",
+    "check": "18 · 37 = 666.",
     "diagnostic": {
       "question": "Which step in finding the factor 37 needs practice?",
       "choices": {
         "starting": {
           "label": "Factor",
-          "task": "111 = 3 * 37."
+          "task": "111 = 3 · 37."
         },
         "concept": {
           "label": "Two candidates",
@@ -185688,7 +185754,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-columbus-state-tournament-1": {
     "practiceCard": "repeating-decimals",
     "insight": "Make the denominator 9999.",
-    "check": "224 * 9 = 2016.",
+    "check": "224 · 9 = 2016.",
     "diagnostic": {
       "question": "Which step in finding the period needs practice?",
       "choices": {
@@ -185749,7 +185815,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-columbus-state-tournament-8": {
     "practiceCard": "percent-change",
     "insight": "Divide by both factors.",
-    "check": "3.49 * 1.029 = 3.591.",
+    "check": "3.49 · 1.029 = 3.591.",
     "diagnostic": {
       "question": "Which step in undoing the factors needs practice?",
       "choices": {
@@ -185811,7 +185877,7 @@ window.MATH_REVIEW_GUIDANCE = {
           "card": "same-base-area-ratio"
         },
         "carelessness": {
-          "label": "5 * 8/3",
+          "label": "5 · 8/3",
           "task": "Products belong to another figure."
         },
         "different": {
@@ -185948,7 +186014,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-columbus-state-tournament-23": {
     "practiceCard": "vietas-general",
     "insight": "Use the equation for each root.",
-    "check": "The sum is -2016 * 2015.",
+    "check": "The sum is -2016 · 2015.",
     "diagnostic": {
       "question": "Which step in replacing the powers needs practice?",
       "choices": {
@@ -186096,7 +186162,7 @@ window.MATH_REVIEW_GUIDANCE = {
       "choices": {
         "starting": {
           "label": "One order",
-          "task": "0.6 * 0.16."
+          "task": "0.6 · 0.16."
         },
         "concept": {
           "label": "Three orders",
@@ -186180,7 +186246,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-columbus-state-tournament-38": {
     "practiceCard": "circle-basics",
     "insight": "One turn is one circumference.",
-    "check": "275 * 11.52 feet = 3168 feet a minute, and 60 mph are 5280.",
+    "check": "275 · 11.52 feet = 3168 feet a minute, and 60 mph are 5280.",
     "diagnostic": {
       "question": "Which step in finding the way of one turn needs practice?",
       "choices": {
@@ -186382,7 +186448,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2016-columbus-state-tournament-1": {
     "practiceCard": "line-forms",
     "insight": "Find both slopes.",
-    "check": "-3/2 * 2/3 = -1.",
+    "check": "-3/2 · 2/3 = -1.",
     "diagnostic": {
       "question": "Which step in finding the slopes needs practice?",
       "choices": {
@@ -186438,7 +186504,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2016-columbus-state-tournament-3": {
     "practiceCard": "complex-basics",
     "insight": "Divide the exponent by 4.",
-    "check": "4 * 504 = 2016.",
+    "check": "4 · 504 = 2016.",
     "diagnostic": {
       "question": "Which step in finding the remainder needs practice?",
       "choices": {
@@ -186710,7 +186776,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2016-columbus-state-tournament-20": {
     "practiceCard": "change-of-base",
     "insight": "Simplify the root first.",
-    "check": "a = 100, b = 10: 4 * 1/2 * 2 divided by 2.",
+    "check": "a = 100, b = 10: 4 · 1/2 · 2 divided by 2.",
     "diagnostic": {
       "question": "Which step in simplifying the top needs practice?",
       "choices": {
@@ -186788,7 +186854,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2016-columbus-state-tournament-28": {
     "practiceCard": "exponent-laws",
     "insight": "Find 9^x first.",
-    "check": "3^(1-2x) * 9^(1+x) = 3^3 = 27.",
+    "check": "3^(1-2x) · 9^(1+x) = 3^3 = 27.",
     "diagnostic": {
       "question": "Which step in finding the power needs practice?",
       "choices": {
@@ -186814,7 +186880,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2016-columbus-state-tournament-30": {
     "practiceCard": "telescoping",
     "insight": "Write each factor as one fraction.",
-    "check": "Up to 1/3: 2 * 3/2 * 4/3 = 4.",
+    "check": "Up to 1/3: 2 · 3/2 · 4/3 = 4.",
     "diagnostic": {
       "question": "Which step in canceling needs practice?",
       "choices": {
@@ -187185,7 +187251,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2015-columbus-state-tournament-14": {
     "practiceCard": "relative-motion",
     "insight": "Find how far the car moves against the truck.",
-    "check": "60 mi/h are 88 feet per second, so 44 feet in 6 seconds are 7.33/88 * 60 = 5 mi/h.",
+    "check": "60 mi/h are 88 feet per second, so 44 feet in 6 seconds are 7.33/88 · 60 = 5 mi/h.",
     "diagnostic": {
       "question": "Which step in finding the distance to gain needs practice?",
       "choices": {
@@ -187437,7 +187503,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How far is D from the middle line? [pythagorean-theorem]"
+          "task": "How far is D from the middle line?",
+          "card": "pythagorean-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -187494,7 +187561,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check the condition with sines for 100 degrees. [law-of-sines]"
+          "task": "Check the condition with sines for 100 degrees.",
+          "card": "law-of-sines"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -188556,7 +188624,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Who is the last of 1000 students? [base-conversion]"
+          "task": "Who is the last of 1000 students?",
+          "card": "base-conversion"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -189873,7 +189942,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How large would a full circle with this ribbon be? [isoperimetric-facts]"
+          "task": "How large would a full circle with this ribbon be?",
+          "card": "isoperimetric-facts"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -190476,7 +190546,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How long is XY if AB = 1? [law-of-cosines]"
+          "task": "How long is XY if AB = 1?",
+          "card": "law-of-cosines"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -191294,7 +191365,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is (sin x + sin(-x))^2? [double-angle]"
+          "task": "What is (sin x + sin(-x))^2?",
+          "card": "double-angle"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -191553,7 +191625,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the area of the trapezoid? [trapezoid-parallelogram-areas]"
+          "task": "What is the area of the trapezoid?",
+          "card": "trapezoid-parallelogram-areas"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -193291,7 +193364,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2017-columbus-state-tournament-33": {
     "practiceCard": "telescoping",
     "insight": "Write each factor as one fraction.",
-    "check": "The first two factors: 3/2 * 4/3 = 4/2.",
+    "check": "The first two factors: 3/2 · 4/3 = 4/2.",
     "diagnostic": {
       "question": "Which step in seeing what cancels needs practice?",
       "choices": {
@@ -193321,7 +193394,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2017-columbus-state-tournament-37": {
     "practiceCard": "triangular-numbers",
     "insight": "Count the terms up to the last k.",
-    "check": "63 * 64 / 2 = 2016.",
+    "check": "63 · 64 / 2 = 2016.",
     "diagnostic": {
       "question": "Which step in counting the terms needs practice?",
       "choices": {
@@ -193381,7 +193454,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2017-columbus-state-tournament-39": {
     "practiceCard": "am-gm",
     "insight": "Solve for the sine.",
-    "check": "2^3 - 3 * 2 = 2 gives the same value for the sum of cubes.",
+    "check": "2^3 - 3 · 2 = 2 gives the same value for the sum of cubes.",
     "diagnostic": {
       "question": "Which step in solving for the sine needs practice?",
       "choices": {
@@ -193584,7 +193657,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-columbus-state-tournament-3": {
     "practiceCard": "gcd-lcm-product",
     "insight": "Use the product rule.",
-    "check": "3 * 450 = 1350.",
+    "check": "3 · 450 = 1350.",
     "diagnostic": {
       "question": "Which step in knowing the product rule needs practice?",
       "choices": {
@@ -193610,7 +193683,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-columbus-state-tournament-4": {
     "practiceCard": "percent-change",
     "insight": "Take numbers for the volumes.",
-    "check": "8/7 * 7/8 = 1.",
+    "check": "8/7 · 7/8 = 1.",
     "diagnostic": {
       "question": "Which step in taking the new base needs practice?",
       "choices": {
@@ -193662,7 +193735,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2018-columbus-state-tournament-18": {
     "practiceCard": "sfft",
     "insight": "Bring everything to one side and factor.",
-    "check": "15 * 21 = 315 and 351 - 36 = 315.",
+    "check": "15 · 21 = 315 and 351 - 36 = 315.",
     "diagnostic": {
       "question": "Which step in factoring the equation needs practice?",
       "choices": {
@@ -194166,7 +194239,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-columbus-state-tournament-14": {
     "practiceCard": "arithmetic-series",
     "insight": "Write all terms with the first one.",
-    "check": "a_1 = 334: 6 * 337 - 334 - 670 - 1008 = 10.",
+    "check": "a_1 = 334: 6 · 337 - 334 - 670 - 1008 = 10.",
     "diagnostic": {
       "question": "Which step in writing the terms with a_1 needs practice?",
       "choices": {
@@ -194574,7 +194647,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2019-columbus-state-tournament-47": {
     "practiceCard": "generalized-binomial-series",
     "insight": "Use the series of 1/(1 - x)^3.",
-    "check": "k = 1: 10. By hand: 3 * 3 + 1 = 10.",
+    "check": "k = 1: 10. By hand: 3 · 3 + 1 = 10.",
     "diagnostic": {
       "question": "Which step in finding the coefficient needs practice?",
       "choices": {
@@ -194838,7 +194911,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-columbus-state-tournament-19": {
     "practiceCard": "arithmetic-series",
     "insight": "Count the days.",
-    "check": "The last day has 133 eggs: 67 * (1 + 133)/2 = 4489.",
+    "check": "The last day has 133 eggs: 67 · (1 + 133)/2 = 4489.",
     "diagnostic": {
       "question": "Which step in counting the days needs practice?",
       "choices": {
@@ -195015,7 +195088,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-columbus-state-tournament-37": {
     "practiceCard": "difference-of-squares",
     "insight": "Multiply by 1 - 1/2.",
-    "check": "a_0 a_1 = 3/2 * 5/4 = 15/8 = 2 - 1/8, and 2^2 - 1 = 3.",
+    "check": "a_0 a_1 = 3/2 · 5/4 = 15/8 = 2 - 1/8, and 2^2 - 1 = 3.",
     "diagnostic": {
       "question": "Which step in finding the extra factor needs practice?",
       "choices": {
@@ -195076,7 +195149,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2020-columbus-state-tournament-41": {
     "practiceCard": "sfft",
     "insight": "Factor the equation.",
-    "check": "The divisor 1: x = 2019, y = 2020^2 - 2020, and 1/2019 - 1/(2019 * 2020) = 1/2020.",
+    "check": "The divisor 1: x = 2019, y = 2020^2 - 2020, and 1/2019 - 1/(2019 · 2020) = 1/2020.",
     "diagnostic": {
       "question": "Which step in factoring the equation needs practice?",
       "choices": {
@@ -195290,7 +195363,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-columbus-state-tournament-1": {
     "practiceCard": "vietas-quadratic",
     "insight": "See the equation as a quadratic in x^2.",
-    "check": "The constant is 3107 - 1891 = 1216 = 64 * 19.",
+    "check": "The constant is 3107 - 1891 = 1216 = 64 · 19.",
     "diagnostic": {
       "question": "Which step in reading the quadratic needs practice?",
       "choices": {
@@ -195380,7 +195453,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-columbus-state-tournament-11": {
     "practiceCard": "line-forms",
     "insight": "Write the points L and M with m.",
-    "check": "m is about 1.618: L = (0.618, 1), M has the height 0.382, and 0.5 * 1.618 * 0.618 = 0.5.",
+    "check": "m is about 1.618: L = (0.618, 1), M has the height 0.382, and 0.5 · 1.618 · 0.618 = 0.5.",
     "diagnostic": {
       "question": "Which step in writing the points with m needs practice?",
       "choices": {
@@ -195493,7 +195566,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-columbus-state-tournament-19": {
     "practiceCard": "coordinate-bash",
     "insight": "Cut the dodecagon into 12 equal triangles.",
-    "check": "OA is about 1.386 and OB about 1.333, so it is close to a regular dodecagon with the area 3 * 1.85 = 5.5, and 5.54/10.39 = 0.533.",
+    "check": "OA is about 1.386 and OB about 1.333, so it is close to a regular dodecagon with the area 3 · 1.85 = 5.5, and 5.54/10.39 = 0.533.",
     "diagnostic": {
       "question": "Which step in finding the corners A and B needs practice?",
       "choices": {
@@ -195528,7 +195601,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-columbus-state-tournament-20": {
     "practiceCard": "centroid-division",
     "insight": "Show that G and H cut the diagonal in three equal parts.",
-    "check": "With coordinates: G = (1/3, 1/3), and DGE has the area 1/2 * 1/2 * 1/3 = 1/12.",
+    "check": "With coordinates: G = (1/3, 1/3), and DGE has the area 1/2 · 1/2 · 1/3 = 1/12.",
     "diagnostic": {
       "question": "Which step in finding G and H needs practice?",
       "choices": {
@@ -195614,7 +195687,7 @@ window.MATH_REVIEW_GUIDANCE = {
   "2021-columbus-state-tournament-26": {
     "practiceCard": "comparing-coefficients",
     "insight": "Put in small numbers.",
-    "check": "a = 2, b = 1, c = 0: 243 = 33 + 5 * 3 * 2 * 1 * (5 + 2) = 33 + 210.",
+    "check": "a = 2, b = 1, c = 0: 243 = 33 + 5 · 3 · 2 · 1 · (5 + 2) = 33 + 210.",
     "diagnostic": {
       "question": "Which step in choosing test numbers needs practice?",
       "choices": {
@@ -223250,7 +223323,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the area of a triangle with the sides 6, 7, 8. [herons-formula]"
+          "task": "Find the area of a triangle with the sides 6, 7, 8.",
+          "card": "herons-formula"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -228922,7 +228996,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do the same with four runners. [casework-method]"
+          "task": "Do the same with four runners.",
+          "card": "casework-method"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -229285,7 +229360,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do the same with three colors. [permutations-combinations]"
+          "task": "Do the same with three colors.",
+          "card": "permutations-combinations"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -229315,7 +229391,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do the same for 4 votes to 4. [constructive-counting]"
+          "task": "Do the same for 4 votes to 4.",
+          "card": "constructive-counting"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -229380,7 +229457,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do the same with two dice. [basic-probability]"
+          "task": "Do the same with two dice.",
+          "card": "basic-probability"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -229452,7 +229530,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Does the length 30 matter for the ratio? Try BC = 15. [triangle-similarity]"
+          "task": "Does the length 30 matter for the ratio? Try BC = 15.",
+          "card": "triangle-similarity"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -229634,7 +229713,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the product modulo 25. [multiplicative-order]"
+          "task": "Find the product modulo 25.",
+          "card": "multiplicative-order"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -229674,7 +229754,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do the same modulo 5 for n = 2 and 3. [modular-inverse]"
+          "task": "Do the same modulo 5 for n = 2 and 3.",
+          "card": "modular-inverse"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -230740,7 +230821,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find CP for AP = 45. [inscribed-angle-theorem]"
+          "task": "Find CP for AP = 45.",
+          "card": "inscribed-angle-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -239125,7 +239207,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do the same for 3 circles in an equilateral triangle with side 1. [regular-tetrahedron]"
+          "task": "Do the same for 3 circles in an equilateral triangle with side 1.",
+          "card": "regular-tetrahedron"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -240327,7 +240410,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do the same with 4a in place of 9a. [difference-of-squares]"
+          "task": "Do the same with 4a in place of 9a.",
+          "card": "difference-of-squares"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -244411,7 +244495,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How far is B from O? [pythagorean-theorem]"
+          "task": "How far is B from O?",
+          "card": "pythagorean-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -282683,7 +282768,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the sum of the cubes of the roots? [vietas-general]"
+          "task": "What is the sum of the cubes of the roots?",
+          "card": "vietas-general"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -290313,7 +290399,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the angle ACB in the two cases? [inscribed-angle-theorem]"
+          "task": "What is the angle ACB in the two cases?",
+          "card": "inscribed-angle-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -290930,7 +291017,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is (a + b + c)? [add-all-equations]"
+          "task": "What is (a + b + c)?",
+          "card": "add-all-equations"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -290955,7 +291043,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What was the number that Luke forgot? [triangular-numbers]"
+          "task": "What was the number that Luke forgot?",
+          "card": "triangular-numbers"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -292494,7 +292583,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is AD? [ptolemys-theorem]"
+          "task": "What is AD?",
+          "card": "ptolemys-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -292559,7 +292649,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How many grids have no such line? [complementary-counting]"
+          "task": "How many grids have no such line?",
+          "card": "complementary-counting"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -292940,7 +293031,7 @@ window.MATH_REVIEW_GUIDANCE = {
           "task": "How many differences can there be at most?"
         },
         "timing": {
-          "label": "Example",
+          "label": "Most differences",
           "task": "Which set has all differences different?",
           "card": "extremal-principle"
         },
@@ -304031,7 +304122,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is 1/(1*4) + 1/(2*5) + 1/(3*6) + ...?"
+          "task": "What is 1/(1·4) + 1/(2·5) + 1/(3·6) + ...?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -304092,7 +304183,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is n for the product 21 * 22 * 23?"
+          "task": "What is n for the product 21 · 22 · 23?"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -323643,7 +323734,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the product for x^3 - 5? [roots-of-unity]"
+          "task": "What is the product for x^3 - 5?",
+          "card": "roots-of-unity"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -323906,7 +323998,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the probability that all three couples sit together? [inclusion-exclusion]"
+          "task": "What is the probability that all three couples sit together?",
+          "card": "inclusion-exclusion"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -324400,7 +324493,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the average number of points of four high cards? [expected-value]"
+          "task": "What is the average number of points of four high cards?",
+          "card": "expected-value"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -324706,7 +324800,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "For which x and y is xy/(x + y) = 2? [sfft]"
+          "task": "For which x and y is xy/(x + y) = 2?",
+          "card": "sfft"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -325070,7 +325165,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the product of the four roots? [vietas-general]"
+          "task": "What is the product of the four roots?",
+          "card": "vietas-general"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -347655,7 +347751,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How many perfect squares greater than 1 divide 9^9? [number-of-divisors]"
+          "task": "How many perfect squares greater than 1 divide 9^9?",
+          "card": "number-of-divisors"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -347738,7 +347835,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What are a and b? [pythagorean-theorem]"
+          "task": "What are a and b?",
+          "card": "pythagorean-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -348304,7 +348402,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How many of the numbers are odd and begin with 4? [multiset-permutations]"
+          "task": "How many of the numbers are odd and begin with 4?",
+          "card": "multiset-permutations"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -348446,7 +348545,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the tangent for the hypotenuse 10 and the area 24? [double-angle]"
+          "task": "What is the tangent for the hypotenuse 10 and the area 24?",
+          "card": "double-angle"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -352436,7 +352536,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is p(10)? [lagrange-interpolation]"
+          "task": "What is p(10)?",
+          "card": "lagrange-interpolation"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -352588,7 +352689,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How long is PQ? [law-of-cosines]"
+          "task": "How long is PQ?",
+          "card": "law-of-cosines"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -353064,7 +353166,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is the answer if n has 2004 digits? [gcd-power-minus-one]"
+          "task": "What is the answer if n has 2004 digits?",
+          "card": "gcd-power-minus-one"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -366032,7 +366135,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "What is a_0? [binomial-row-sums]"
+          "task": "What is a_0?",
+          "card": "binomial-row-sums"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -366309,7 +366413,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "How large is angle BAC, whatever angle ABC is? [thales-theorem]"
+          "task": "How large is angle BAC, whatever angle ABC is?",
+          "card": "thales-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -418802,7 +418907,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the product formula with cos 2a and cos 2b. [sum-difference-angle-product]"
+          "task": "Use the product formula with cos 2a and cos 2b.",
+          "card": "sum-difference-angle-product"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -420492,7 +420598,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Cut the hexagon into six triangles at O. Which angles do they have there? [trig-area]"
+          "task": "Cut the hexagon into six triangles at O. Which angles do they have there?",
+          "card": "trig-area"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -420779,7 +420886,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count the numbers from 0 to 999 without the digit 9. [complementary-counting]"
+          "task": "Count the numbers from 0 to 999 without the digit 9.",
+          "card": "complementary-counting"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -421044,7 +421152,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the radius of the inner sphere from the volume and the surface area. [insphere-radius]"
+          "task": "Find the radius of the inner sphere from the volume and the surface area.",
+          "card": "insphere-radius"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -421809,7 +421918,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Write both distances with the hours since 1:30. [several-rates]"
+          "task": "Write both distances with the hours since 1:30.",
+          "card": "several-rates"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -421900,7 +422010,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Each student's average rises by 2. How much does Ash bring above 14? [averages-before-after]"
+          "task": "Each student's average rises by 2. How much does Ash bring above 14?",
+          "card": "averages-before-after"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -422238,7 +422349,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Draw AE. What is its length, and which angles has triangle ADE? [special-right-triangles]"
+          "task": "Draw AE. What is its length, and which angles has triangle ADE?",
+          "card": "special-right-triangles"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -422395,7 +422507,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use tangent lengths: both pieces of the line of sight are tangents from the two people. [tangent-lines-from-point]"
+          "task": "Use tangent lengths: both pieces of the line of sight are tangents from the two people.",
+          "card": "tangent-lines-from-point"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -422460,7 +422573,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "The centers of the three large circles form a triangle 3, 4, 5. Use coordinates there. [tangent-circle-packing]"
+          "task": "The centers of the three large circles form a triangle 3, 4, 5. Use coordinates there.",
+          "card": "tangent-circle-packing"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -422491,7 +422605,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "In triangle BDC the bisector divides DC in the ratio BD : BC. [angle-bisector-theorem]"
+          "task": "In triangle BDC the bisector divides DC in the ratio BD : BC.",
+          "card": "angle-bisector-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -422801,7 +422916,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Start with the test for 9: 2A + 3B. What does it say about A? [digit-manipulation]"
+          "task": "Start with the test for 9: 2A + 3B. What does it say about A?",
+          "card": "digit-manipulation"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -422989,7 +423105,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Choose which 3 of the 9 bands go to the three tallest. [symmetry-probability]"
+          "task": "Choose which 3 of the 9 bands go to the three tallest.",
+          "card": "symmetry-probability"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -423143,7 +423260,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the volume formula for a cut pyramid with the sides 1, 2 and 2, 3. [prism-pyramid-volumes]"
+          "task": "Use the volume formula for a cut pyramid with the sides 1, 2 and 2, 3.",
+          "card": "prism-pyramid-volumes"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -423246,7 +423364,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "List the 28 numbers by the place or places of the smaller digits. [conditional-probability]"
+          "task": "List the 28 numbers by the place or places of the smaller digits.",
+          "card": "conditional-probability"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -424170,7 +424289,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use Ptolemy: when is OA · s + OB · s equal to OC · s? [ptolemy-equilateral]"
+          "task": "Use Ptolemy: when is OA · s + OB · s equal to OC · s?",
+          "card": "ptolemy-equilateral"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -424236,7 +424356,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use coordinates with A = (0, 0) and add up the heptagon with the shoelace formula. [shoelace-formula]"
+          "task": "Use coordinates with A = (0, 0) and add up the heptagon with the shoelace formula.",
+          "card": "shoelace-formula"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -424873,7 +424994,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Is 2025 in the set or not? Treat the two cases. [casework-method]"
+          "task": "Is 2025 in the set or not? Treat the two cases.",
+          "card": "casework-method"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -426843,7 +426965,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use a square with side 2 as the parallelogram. [coordinate-bash]"
+          "task": "Use a square with side 2 as the parallelogram.",
+          "card": "coordinate-bash"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -427156,7 +427279,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use Descartes' formula with the floor as a circle of curvature 0. [descartes-circle-theorem]"
+          "task": "Use Descartes' formula with the floor as a circle of curvature 0.",
+          "card": "descartes-circle-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -427442,7 +427566,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the lowest point of the curve; it lies on the axis. [comparing-coefficients]"
+          "task": "Find the lowest point of the curve; it lies on the axis.",
+          "card": "comparing-coefficients"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -428357,7 +428482,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Read it as a product of two vectors. [cauchy-schwarz]"
+          "task": "Read it as a product of two vectors.",
+          "card": "cauchy-schwarz"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -431548,7 +431674,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Write w = a + bi and solve for a^2. When is there a solution? [vietas-quadratic]"
+          "task": "Write w = a + bi and solve for a^2. When is there a solution?",
+          "card": "vietas-quadratic"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -432020,7 +432147,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Think of the triangle 3, 5, 7. Which angle does it have? [law-of-cosines-special-triangles]"
+          "task": "Think of the triangle 3, 5, 7. Which angle does it have?",
+          "card": "law-of-cosines-special-triangles"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -432249,7 +432377,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Choose the 5 places of the men: 7 diameters, at most one man on each. [symmetry-probability]"
+          "task": "Choose the 5 places of the men: 7 diameters, at most one man on each.",
+          "card": "symmetry-probability"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -432484,7 +432613,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use coordinates with A at the origin and AB on the axis. [coordinate-bash]"
+          "task": "Use coordinates with A at the origin and AB on the axis.",
+          "card": "coordinate-bash"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -432785,7 +432915,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "The common angle has a known cotangent: the sum of the cotangents of A, B and C. [brocard-angle]"
+          "task": "The common angle has a known cotangent: the sum of the cotangents of A, B and C.",
+          "card": "brocard-angle"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -432821,7 +432952,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the symmetry: if (x, y, z) is a solution, so are all rearrangements. [symmetric-polynomial-strategies]"
+          "task": "Use the symmetry: if (x, y, z) is a solution, so are all rearrangements.",
+          "card": "symmetric-polynomial-strategies"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -434609,7 +434741,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Mirror P in the axis and use the trapezoids with the four points. [ptolemys-theorem]"
+          "task": "Mirror P in the axis and use the trapezoids with the four points.",
+          "card": "ptolemys-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -436730,7 +436863,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use Eisenstein numbers: 73 = 81 - 72 + 64, and square. [binary-quadratic-forms]"
+          "task": "Use Eisenstein numbers: 73 = 81 - 72 + 64, and square.",
+          "card": "binary-quadratic-forms"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -437204,7 +437338,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "After dividing by 210: how many solutions has a sum of four equal to 9? [stars-and-bars]"
+          "task": "After dividing by 210: how many solutions has a sum of four equal to 9?",
+          "card": "stars-and-bars"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -438418,7 +438553,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find one segment from the 60 degree sector. [regular-hexagon-area]"
+          "task": "Find one segment from the 60 degree sector.",
+          "card": "regular-hexagon-area"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -440788,7 +440924,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the similar triangles AXD and CYB to split the sum. [triangle-similarity]"
+          "task": "Use the similar triangles AXD and CYB to split the sum.",
+          "card": "triangle-similarity"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -441082,7 +441219,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count paths instead: how many paths of 1, 2, 3 moves stay inside? [walk-counting-dp]"
+          "task": "Count paths instead: how many paths of 1, 2, 3 moves stay inside?",
+          "card": "walk-counting-dp"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -441691,7 +441829,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Put the center of the large circle at the origin and P = (t, 0). [coordinate-bash]"
+          "task": "Put the center of the large circle at the origin and P = (t, 0).",
+          "card": "coordinate-bash"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -442369,7 +442508,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the rule for rectangles in space twice. [british-flag-theorem]"
+          "task": "Use the rule for rectangles in space twice.",
+          "card": "british-flag-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -445776,7 +445916,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Turn the direction (5, 3) by 45 degrees: add it to itself turned by 90. [rotated-line-angle]"
+          "task": "Turn the direction (5, 3) by 45 degrees: add it to itself turned by 90.",
+          "card": "rotated-line-angle"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -446453,7 +446594,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "For three: use that each number's conjugate is its reciprocal. [vietas-general]"
+          "task": "For three: use that each number's conjugate is its reciprocal.",
+          "card": "vietas-general"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -446731,7 +446873,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Write the sum over k and use the rule for sums of products. [vandermonde]"
+          "task": "Write the sum over k and use the rule for sums of products.",
+          "card": "vandermonde"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -447027,7 +447170,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "m must divide 20^10. How many divisors has it? [factor-pair-counting]"
+          "task": "m must divide 20^10. How many divisors has it?",
+          "card": "factor-pair-counting"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -450622,7 +450766,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use symmetry: how many pairs have a difference of 1 or -1? [symmetry-probability]"
+          "task": "Use symmetry: how many pairs have a difference of 1 or -1?",
+          "card": "symmetry-probability"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -450718,7 +450863,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Sort the paths to (1, 1) by the number of diagonal moves. [basic-probability]"
+          "task": "Sort the paths to (1, 1) by the number of diagonal moves.",
+          "card": "basic-probability"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -453031,7 +453177,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Cut with the area of ADE = 30: how does AF divide it? [shared-angle-area-ratio]"
+          "task": "Cut with the area of ADE = 30: how does AF divide it?",
+          "card": "shared-angle-area-ratio"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -455503,7 +455650,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Let the diagonal be halved at P and use cosines at P for all four sides. [law-of-cosines]"
+          "task": "Let the diagonal be halved at P and use cosines at P for all four sides.",
+          "card": "law-of-cosines"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -456812,7 +456960,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Compare the chances of Amelia and Blaine in one round: 1/3 and 4/15. [geometric-series]"
+          "task": "Compare the chances of Amelia and Blaine in one round: 1/3 and 4/15.",
+          "card": "geometric-series"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -457186,7 +457335,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the average speed of the trip first. [average-speed]"
+          "task": "Find the average speed of the trip first.",
+          "card": "average-speed"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -457426,7 +457576,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use coordinates and the distance of E from AD. [coordinate-bash]"
+          "task": "Use coordinates and the distance of E from AD.",
+          "card": "coordinate-bash"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -457552,7 +457703,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the side of the large triangle with the cosine rule. [law-cosines-60-120]"
+          "task": "Find the side of the large triangle with the cosine rule.",
+          "card": "law-cosines-60-120"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -457583,7 +457735,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Try 4! = 24: which divisors are odd? [basic-probability]"
+          "task": "Try 4! = 24: which divisors are odd?",
+          "card": "basic-probability"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -458473,7 +458626,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the sum of the roots: it is the same for f minus any line. [vietas-general]"
+          "task": "Use the sum of the roots: it is the same for f minus any line.",
+          "card": "vietas-general"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -459276,7 +459430,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "For large n the root lies between n + 42 and n + 43. How large can n be? [quadratic-perfect-square]"
+          "task": "For large n the root lies between n + 42 and n + 43. How large can n be?",
+          "card": "quadratic-perfect-square"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -460709,7 +460864,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Try it with the numbers 1 to 4, and 1 to 6. [basic-probability]"
+          "task": "Try it with the numbers 1 to 4, and 1 to 6.",
+          "card": "basic-probability"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -460739,7 +460895,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find a seating that fits, with Ada in seat 2. [casework-method]"
+          "task": "Find a seating that fits, with Ada in seat 2.",
+          "card": "casework-method"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -462836,7 +462993,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the harmonic points C, I, L and the outer center on the line. [shooting-lemma]"
+          "task": "Use the harmonic points C, I, L and the outer center on the line.",
+          "card": "shooting-lemma"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -463556,7 +463714,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Check N = 8 and N = 15 for k = 7. [modular-basics]"
+          "task": "Check N = 8 and N = 15 for k = 7.",
+          "card": "modular-basics"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -463590,7 +463749,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Split by the colors of sections 1, 3, 5: all equal, two equal, all different. [graph-coloring]"
+          "task": "Split by the colors of sections 1, 3, 5: all equal, two equal, all different.",
+          "card": "graph-coloring"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -464455,7 +464615,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Cut the tilted square into the middle 3 by 3 square and four triangles on its sides. [pythagorean-theorem]"
+          "task": "Cut the tilted square into the middle 3 by 3 square and four triangles on its sides.",
+          "card": "pythagorean-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -464873,7 +465034,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "The touching point moves 20 pi along the clock: which part of the clock, and how has the arrow turned? [circle-basics]"
+          "task": "The touching point moves 20 pi along the clock: which part of the clock, and how has the arrow turned?",
+          "card": "circle-basics"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -466745,7 +466907,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Compute both regions with the sector of 60 degrees. [circle-basics]"
+          "task": "Compute both regions with the sector of 60 degrees.",
+          "card": "circle-basics"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -466944,7 +467107,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Number the chairs and list the possibilities for person 1. [organized-listing]"
+          "task": "Number the chairs and list the possibilities for person 1.",
+          "card": "organized-listing"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -467191,7 +467355,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Multiply chances from Monday on, with the cases of Tuesday. [basic-probability]"
+          "task": "Multiply chances from Monday on, with the cases of Tuesday.",
+          "card": "basic-probability"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -471272,7 +471437,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use Pascal's rule to come from 2016 over k, which is 1 or -1. [pascals-identity]"
+          "task": "Use Pascal's rule to come from 2016 over k, which is 1 or -1.",
+          "card": "pascals-identity"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -471559,7 +471725,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Look for two squares: h^2 - 671 and h^2 - 1007. [difference-of-squares]"
+          "task": "Look for two squares: h^2 - 671 and h^2 - 1007.",
+          "card": "difference-of-squares"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -475054,7 +475221,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Start at the inside: 0.30, 0.52, 0.66 and follow how it grows. [log-rules]"
+          "task": "Start at the inside: 0.30, 0.52, 0.66 and follow how it grows.",
+          "card": "log-rules"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -475366,7 +475534,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Put a = b at once and solve for c. Why is that allowed? [symmetric-polynomial-strategies]"
+          "task": "Put a = b at once and solve for c. Why is that allowed?",
+          "card": "symmetric-polynomial-strategies"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -475826,7 +475995,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use coordinates: the fold is the middle line of A and the new point. [perpendicular-bisector-locus]"
+          "task": "Use coordinates: the fold is the middle line of A and the new point.",
+          "card": "perpendicular-bisector-locus"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -476298,7 +476468,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the diagonals of the trapezoid. [ptolemys-theorem]"
+          "task": "Use the diagonals of the trapezoid.",
+          "card": "ptolemys-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -476333,7 +476504,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count with k colors: k(k + 1)^6. Then use all three. [tiling-a-board]"
+          "task": "Count with k colors: k(k + 1)^6. Then use all three.",
+          "card": "tiling-a-board"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -476515,7 +476687,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Show that quotients of 3 or more give smaller remainders. [bounding-diophantine]"
+          "task": "Show that quotients of 3 or more give smaller remainders.",
+          "card": "bounding-diophantine"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -478412,7 +478585,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count all weeks without the birthday and take a quarter. [symmetry-probability]"
+          "task": "Count all weeks without the birthday and take a quarter.",
+          "card": "symmetry-probability"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -478903,7 +479077,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Write at each arrow in how many ways it is reached. [recursive-counting]"
+          "task": "Write at each arrow in how many ways it is reached.",
+          "card": "recursive-counting"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -479096,7 +479271,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use Ptolemy's theorem and the opposite angles. [ptolemys-theorem]"
+          "task": "Use Ptolemy's theorem and the opposite angles.",
+          "card": "ptolemys-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -479236,7 +479412,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Look at one face: which planes contain a side of its inner square, and which a middle line? [cube]"
+          "task": "Look at one face: which planes contain a side of its inner square, and which a middle line?",
+          "card": "cube"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -481589,7 +481766,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Pair the terms: each pair differs by 2. [arithmetic-series]"
+          "task": "Pair the terms: each pair differs by 2.",
+          "card": "arithmetic-series"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -481954,7 +482132,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Write each root as a difference or sum of two roots. [denesting-radicals]"
+          "task": "Write each root as a difference or sum of two roots.",
+          "card": "denesting-radicals"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -482749,7 +482928,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Work with arcs: equal arcs between parallel chords. [equal-chords-arcs]"
+          "task": "Work with arcs: equal arcs between parallel chords.",
+          "card": "equal-chords-arcs"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -483121,7 +483301,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the ratio of AMN to ABC by the heights. [parallel-line-similarity]"
+          "task": "Find the ratio of AMN to ABC by the heights.",
+          "card": "parallel-line-similarity"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -483968,7 +484149,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the crossing point and use the directions (12, 5)/13 and (-5, 12)/13. [coordinate-bash]"
+          "task": "Find the crossing point and use the directions (12, 5)/13 and (-5, 12)/13.",
+          "card": "coordinate-bash"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -484151,7 +484333,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the three altitudes and the value 1/h_a + 1/h_b for each pair. [triangle-area-standard]"
+          "task": "Find the three altitudes and the value 1/h_a + 1/h_b for each pair.",
+          "card": "triangle-area-standard"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -484408,7 +484591,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Write |c| = a + b with a, b positive: then c^2 - ab = 2011. [binary-quadratic-forms]"
+          "task": "Write |c| = a + b with a, b positive: then c^2 - ab = 2011.",
+          "card": "binary-quadratic-forms"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -485906,7 +486090,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Call h the hours at the lower age. [linear-elimination]"
+          "task": "Call h the hours at the lower age.",
+          "card": "linear-elimination"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -486736,7 +486921,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "The average is 24 miles an hour. How does it split 20 and 30? [average-speed]"
+          "task": "The average is 24 miles an hour. How does it split 20 and 30?",
+          "card": "average-speed"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -486789,7 +486975,7 @@ window.MATH_REVIEW_GUIDANCE = {
           "task": "How many can go from No to Yes, and back?"
         },
         "carelessness": {
-          "label": "Most",
+          "label": "Upper limit",
           "task": "Why not 100?"
         },
         "different": {
@@ -487413,7 +487599,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Take logs and solve for x. [change-of-base]"
+          "task": "Take logs and solve for x.",
+          "card": "change-of-base"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -488213,7 +488400,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "First only two fair coins each. [binomial-probability]"
+          "task": "First only two fair coins each.",
+          "card": "binomial-probability"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -491003,7 +491191,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "List the numbers that begin with 2. [multiset-permutations]"
+          "task": "List the numbers that begin with 2.",
+          "card": "multiset-permutations"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -491331,7 +491520,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "The sum is (3^2010 - 1)/2: use remainders by 16. [geometric-series]"
+          "task": "The sum is (3^2010 - 1)/2: use remainders by 16.",
+          "card": "geometric-series"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -492637,7 +492827,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do it for 1, 2, 4, 8 first. [geometric-series]"
+          "task": "Do it for 1, 2, 4, 8 first.",
+          "card": "geometric-series"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -493323,7 +493514,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do it with 9 in place of 2009. [bounding-diophantine]"
+          "task": "Do it with 9 in place of 2009.",
+          "card": "bounding-diophantine"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -493434,7 +493626,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Put C at a few places and compute d. [inscribed-angle-theorem]"
+          "task": "Put C at a few places and compute d.",
+          "card": "inscribed-angle-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -496062,7 +496255,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Do it with 1 + ... + x^3 and (1 + x + x^2)^2 for x^4. [stars-bars-upper-bound]"
+          "task": "Do it with 1 + ... + x^3 and (1 + x + x^2)^2 for x^4.",
+          "card": "stars-bars-upper-bound"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -496132,7 +496326,7 @@ window.MATH_REVIEW_GUIDANCE = {
           "task": "Halve the rest."
         },
         "carelessness": {
-          "label": "Ties",
+          "label": "Orders in a tie",
           "task": "How many orders has each tie?"
         },
         "different": {
@@ -497599,7 +497793,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the height 96 first and the sines. [pythagorean-theorem]"
+          "task": "Find the height 96 first and the sines.",
+          "card": "pythagorean-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -499035,7 +499230,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count the opposite: one odd, one even. [complementary-counting]"
+          "task": "Count the opposite: one odd, one even.",
+          "card": "complementary-counting"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -500828,7 +501024,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the turns: average the colorings left unchanged. [burnsides-lemma]"
+          "task": "Use the turns: average the colorings left unchanged.",
+          "card": "burnsides-lemma"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -501248,7 +501445,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Test n = 105 and n = 52.5 directly. [several-rates]"
+          "task": "Test n = 105 and n = 52.5 directly.",
+          "card": "several-rates"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -501317,7 +501515,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Split by whether the frog stops at 13 and at 26. [casework-method]"
+          "task": "Split by whether the frog stops at 13 and at 26.",
+          "card": "casework-method"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -502760,7 +502959,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Try CD = 23 and divide. [cryptarithms]"
+          "task": "Try CD = 23 and divide.",
+          "card": "cryptarithms"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -503140,7 +503340,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find both areas fully. [circle-basics]"
+          "task": "Find both areas fully.",
+          "card": "circle-basics"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -503609,7 +503810,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use squares: x^2 - y^2. [difference-of-squares]"
+          "task": "Use squares: x^2 - y^2.",
+          "card": "difference-of-squares"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -504256,7 +504458,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find the ratios on both lines with weights at the corners. [mass-points]"
+          "task": "Find the ratios on both lines with weights at the corners.",
+          "card": "mass-points"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -505796,7 +505999,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Find BE first with two equal lengths. [pythagorean-theorem]"
+          "task": "Find BE first with two equal lengths.",
+          "card": "pythagorean-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -505859,7 +506063,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the six symmetries. [burnsides-lemma]"
+          "task": "Use the six symmetries.",
+          "card": "burnsides-lemma"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -508042,7 +508247,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count the pairs below 20. [complementary-counting]"
+          "task": "Count the pairs below 20.",
+          "card": "complementary-counting"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -509794,7 +510000,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count: 6 · 6 · 6 good ways of 1680. [constructive-counting]"
+          "task": "Count: 6 · 6 · 6 good ways of 1680.",
+          "card": "constructive-counting"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -509927,7 +510134,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "In the example card 3 stays and 8 = 3 · 3 - 1. Does it fit in general? [modular-basics]"
+          "task": "In the example card 3 stays and 8 = 3 · 3 - 1. Does it fit in general?",
+          "card": "modular-basics"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -511838,7 +512046,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count those without a 7. [complementary-counting]"
+          "task": "Count those without a 7.",
+          "card": "complementary-counting"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -512437,7 +512646,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the formula with both radii. [euler-distance-theorem]"
+          "task": "Use the formula with both radii.",
+          "card": "euler-distance-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -513966,7 +514176,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Count by steps: each number of steps from the ten before. [recursive-counting]"
+          "task": "Count by steps: each number of steps from the ten before.",
+          "card": "recursive-counting"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -520013,7 +520224,7 @@ window.MATH_REVIEW_GUIDANCE = {
           "task": "How many numbers beat each?"
         },
         "carelessness": {
-          "label": "Larger",
+          "label": "Equal numbers",
           "task": "Does a tie count?"
         },
         "different": {
@@ -521432,7 +521643,7 @@ window.MATH_REVIEW_GUIDANCE = {
           "task": "Multiply all three."
         },
         "carelessness": {
-          "label": "Root",
+          "label": "Square",
           "task": "Is it 720 or its square?"
         },
         "different": {
@@ -526659,7 +526870,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Each step adds 4 more than before: 4, 8, 12. [coloring-arguments]"
+          "task": "Each step adds 4 more than before: 4, 8, 12.",
+          "card": "coloring-arguments"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -529623,7 +529835,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Add the cot of all three angles. [brocard-angle]"
+          "task": "Add the cot of all three angles.",
+          "card": "brocard-angle"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -529912,7 +530125,7 @@ window.MATH_REVIEW_GUIDANCE = {
           "task": "Take half of it."
         },
         "carelessness": {
-          "label": "Half",
+          "label": "Second cut",
           "task": "Half of 10 or half of 8?"
         },
         "different": {
@@ -530482,7 +530695,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the area 450 and the points on the edge. [picks-theorem]"
+          "task": "Use the area 450 and the points on the edge.",
+          "card": "picks-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -531521,7 +531735,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Look from each of six sides. [cube]"
+          "task": "Look from each of six sides.",
+          "card": "cube"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -531775,7 +531990,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use one over the radii. [descartes-circle-theorem]"
+          "task": "Use one over the radii.",
+          "card": "descartes-circle-theorem"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -532496,7 +532712,7 @@ window.MATH_REVIEW_GUIDANCE = {
           "card": "averages-to-totals"
         },
         "carelessness": {
-          "label": "Ten",
+          "label": "Number of tens",
           "task": "Is it 6.1 · 10 or · 11?"
         },
         "different": {
@@ -533974,7 +534190,7 @@ window.MATH_REVIEW_GUIDANCE = {
           "card": "symmetry-probability"
         },
         "carelessness": {
-          "label": "Half",
+          "label": "Ties counted",
           "task": "Why isn't it 1/2?"
         },
         "different": {
@@ -535521,7 +535737,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Compare f with 1 + 2 + up to n. [triangular-numbers]"
+          "task": "Compare f with 1 + 2 + up to n.",
+          "card": "triangular-numbers"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -537063,7 +537280,7 @@ window.MATH_REVIEW_GUIDANCE = {
           "card": "modular-basics"
         },
         "carelessness": {
-          "label": "Six",
+          "label": "Number of steps",
           "task": "Six steps or seven?"
         },
         "different": {
@@ -537138,7 +537355,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Draw a circle around the center: where does it cut the sides? [denesting-radicals]"
+          "task": "Draw a circle around the center: where does it cut the sides?",
+          "card": "denesting-radicals"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -538063,7 +538281,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the two sums: 7 and 9 parts in the next row. [pascals-identity]"
+          "task": "Use the two sums: 7 and 9 parts in the next row.",
+          "card": "pascals-identity"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -540863,7 +541082,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use C and D in a symmetric place and solve for P. [prism-pyramid-volumes]"
+          "task": "Use C and D in a symmetric place and solve for P.",
+          "card": "prism-pyramid-volumes"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -542126,7 +542346,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Look at the i part by 6. [base-conversion]"
+          "task": "Look at the i part by 6.",
+          "card": "base-conversion"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -544680,7 +544901,7 @@ window.MATH_REVIEW_GUIDANCE = {
           "card": "setting-up-proportions"
         },
         "carelessness": {
-          "label": "Per",
+          "label": "Order of the fraction",
           "task": "Is it inches per hour or hours per inch?"
         },
         "different": {
@@ -546796,7 +547017,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Show the sum of n terms is a_(n+2) less something. [linear-recurrence]"
+          "task": "Show the sum of n terms is a_(n+2) less something.",
+          "card": "linear-recurrence"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -546966,7 +547188,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Why is the touching point the shortest way? [conic-reflective-property]"
+          "task": "Why is the touching point the shortest way?",
+          "card": "conic-reflective-property"
         },
         "none": {
           "label": "None of these describes my difficulty."
@@ -548068,7 +548291,8 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "different": {
           "label": "I attempted a different approach.",
-          "task": "Use the angles at P. [law-of-cosines]"
+          "task": "Use the angles at P.",
+          "card": "law-of-cosines"
         },
         "none": {
           "label": "None of these describes my difficulty."
