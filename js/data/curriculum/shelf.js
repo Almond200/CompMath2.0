@@ -4413,6 +4413,29 @@ window.MATH_CURRICULUM_SHELF = {
        "title": "The Derivative at the Roots"
       }
      ]
+    },
+    {
+     "id": "K1.4",
+     "title": "Turning Points and Counting Solutions",
+     "status": "core",
+     "sections": [
+      {
+       "id": "K1.4.1",
+       "title": "Between Two Roots"
+      },
+      {
+       "id": "K1.4.2",
+       "title": "Rising and Falling"
+      },
+      {
+       "id": "K1.4.3",
+       "title": "Turning Points"
+      },
+      {
+       "id": "K1.4.4",
+       "title": "How Many Solutions?"
+      }
+     ]
     }
    ]
   }
@@ -4558,6 +4581,7 @@ window.MATH_CURRICULUM_SHELF = {
   "combinatorics-3/C3.11",
   "calculus/K1.1",
   "calculus/K1.2",
-  "calculus/K1.3"
+  "calculus/K1.3",
+  "calculus/K1.4"
  ]
 };

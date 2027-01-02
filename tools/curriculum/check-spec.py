@@ -113,7 +113,7 @@ for f in ("answer-keys.js", "answer-keys-more.js"):
 short = (P / "answer-keys-short.js").read_text(encoding="utf-8")
 short = short[short.index("\n  answers: {"):]
 for s, body in re.findall(r'^\s*"([a-z0-9-]+)": \{(.*)\},?$', short, re.M):
-    a = re.search(r'"answers": \[([^\]]*)\]', body)
+    a = re.search(r'"answers": \[((?:"(?:[^"\\]|\\.)*"|[^"\]])*)\]', body)
     if a: keys[s] = re.findall(r'"((?:[^"\\]|\\.)*)"', a.group(1))
 alias = json.loads((P / "problem-aliases.json").read_text(encoding="utf-8"))
 canon = lambda s: alias.get(s, s)

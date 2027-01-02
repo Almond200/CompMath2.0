@@ -829,5 +829,9 @@
   "K1.3.1": {"cards":["logarithmic-derivative","gauss-lucas"],"topics":["alg.poly.vieta.transform","alg.poly.higher"],"needs":["K1.1.2","A2.13.1","K1.2.1"],"needCards":["vietas-general","geometric-series"]},
   "K1.3.2": {"cards":["logarithmic-derivative"],"topics":["alg.poly.vieta.transform","alg.cx.unity.sums"],"needs":["K1.3.1","A2.14.2","A2.20.4"],"needCards":["partial-fractions","complex-basics","roots-of-unity"]},
   "K1.3.3": {"cards":["logarithmic-derivative"],"topics":["alg.poly.vieta.transform"],"needs":["K1.3.1","K1.1.3"],"needCards":["newtons-sums","cauchy-schwarz"]},
-  "K1.3.4": {"cards":["partial-fractions","resultant-discriminant"],"topics":["alg.poly.vieta.transform","alg.poly.construct.interp","alg.cx.unity.poly"],"needs":["K1.1.2","A2.14.2","A2.13.1","K1.3.1"],"needCards":["vietas-general","roots-of-unity"]}
+  "K1.3.4": {"cards":["partial-fractions","resultant-discriminant"],"topics":["alg.poly.vieta.transform","alg.poly.construct.interp","alg.cx.unity.poly"],"needs":["K1.1.2","A2.14.2","A2.13.1","K1.3.1"],"needCards":["vietas-general","roots-of-unity"]},
+  "K1.4.1": {"cards":["intermediate-value-theorem"],"topics":["alg.poly.higher","alg.fn.graph.intersect"],"needs":["K1.1.2","K1.2.1"],"needCards":["factor-remainder-theorem","descartes-rule-signs"]},
+  "K1.4.2": {"cards":["rise-and-fall-counting"],"topics":["alg.fn.graph.intersect","alg.poly.higher"],"needs":["K1.4.1","K1.1.3"],"needCards":["exponent-laws","odd-even-functions","descartes-rule-signs"]},
+  "K1.4.3": {"cards":["rise-and-fall-counting"],"topics":["alg.fn.graph","alg.poly.higher"],"needs":["K1.4.2","K1.1.6"],"needCards":["derivative-rules"]},
+  "K1.4.4": {"cards":["rise-and-fall-counting"],"topics":["alg.fn.graph.intersect","alg.poly.higher"],"needs":["K1.4.2","K1.4.3"],"needCards":["intermediate-value-theorem","vietas-general","piecewise-graph-counting"]}
 }

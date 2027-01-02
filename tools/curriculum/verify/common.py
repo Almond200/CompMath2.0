@@ -43,7 +43,7 @@ def live_keys():
         for slug, v in re.findall(r'^\s*"([a-z0-9-]+)": "([^"]*)"', text, re.M): keys[slug] = v
     short = (ROOT / "js/data/problems/answer-keys-short.js").read_text(); short = short[short.index("\n  answers: {"):]
     for slug, body in re.findall(r'^\s*"([a-z0-9-]+)": \{(.*)\},?$', short, re.M):
-        m = re.search(r'"answers": \[(.*?)\]', body)
+        m = re.search(r'"answers": \[((?:"(?:[^"\\]|\\.)*"|[^"\]])*)\]', body)
         if m: keys[slug] = re.findall(r'"((?:[^"\\]|\\.)*)"', m.group(1))
     return keys
 

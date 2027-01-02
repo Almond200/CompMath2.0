@@ -249,10 +249,11 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Calculus — Derivatives and Areas for Contest Problems
 
-[Volume file](books/calculus/README.md) · 3 chapters · 15 concept sections · One volume, begun on 2027-01-02 (CR-21). It is the only book that teaches calculus.
+[Volume file](books/calculus/README.md) · 4 chapters · 19 concept sections · One volume, begun on 2027-01-02 (CR-21). It is the only book that teaches calculus.
 
 | Chapter | Title | Basis | Sections | Stage | Notes |
 |---|---|---|---|---|---|
 | [K1.1](books/calculus/K1.01-the-derivative-of-a-polynomial.md) | The Derivative of a Polynomial | Proposed | 6 | S4 | [Packet](packets/K1.1.md) · Written and checked (2027-01); 16 archive problems, every key recomputed, none changed; 5 figures. |
 | [K1.2](books/calculus/K1.02-double-roots-and-tangency.md) | Double Roots and Tangency | Proposed | 5 | S4 | [Packet](packets/K1.2.md) · Written and checked (2027-01); 18 archive problems, every key recomputed, none changed; 6 figures. |
 | [K1.3](books/calculus/K1.03-sums-over-the-roots.md) | Sums over the Roots | Proposed | 4 | S4 | [Packet](packets/K1.3.md) · Written and checked (2027-01); 18 archive problems, every key recomputed, none changed; 1 figures. |
+| [K1.4](books/calculus/K1.04-turning-points-and-counting-solutions.md) | Turning Points and Counting Solutions | Proposed | 4 | S4 | [Packet](packets/K1.4.md) · Written and checked (2027-01); 14 archive problems, every key recomputed, none changed; 2 figures. |
