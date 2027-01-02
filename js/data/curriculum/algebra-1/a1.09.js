@@ -34,7 +34,7 @@ When we know the rule, a new question comes up. How many pieces do $100$ cuts gi
   },
   sections: {
     "A1.9.1": {
-      essential: ["p-16c", "p-22j", "p-04t", "p-10a", "p-65a", "p-70a", "p-64a"],
+      essential: ["p-16c", "p-22j", "p-04t", "p-65a", "p-70a", "p-64a", "p-10a"],
       body: String.raw`A __sequence__ is a list of numbers in a fixed order. We write $a_1$ for the first term, $a_2$ for the second, and $a_n$ for the term with the number $n$. This number is called the __index__. So a sequence is a function: the input is the index, and the output is the term.
 
 Take the sequence $7,12,17,22,\dots$, in which every step adds $5$. What is the $20$th term? From the first term to the $20$th there are $19$ steps, not $20$. So it is $7+19\cdot5=102$.
@@ -119,11 +119,11 @@ Under the sign we read the first value of $k$, and above it the last one. We may
 
 {{item:p-02c}}
 
+{{item:p-86i}}
+
 {{item:p-04t}}
 
 {{item:p-87a}}
-
-{{item:p-10a}}
 
 {{item:p-78a}}
 
@@ -145,8 +145,6 @@ Under the sign we read the first value of $k$, and above it the last one. We may
 
 {{item:p-90a}}
 
-{{item:p-86i}}
-
 {{item:p-64a}}
 
 {{item:p-23i}}
@@ -154,6 +152,8 @@ Under the sign we read the first value of $k$, and above it the last one. We may
 {{item:p-13i}}
 
 {{item:p-05i}}
+
+{{item:p-10a}}
 
 {{item:p-23j}}
 
@@ -412,7 +412,7 @@ The sum $1^3+\dots+n^3$ telescopes to $T_n^2-T_0^2=T_n^2$. $\square$
 {{item:t-17m}}`
     },
     "A1.9.4": {
-      essential: ["s-21g", "s-17u", "s-13a", "s-11a", "s-05b", "s-24a"],
+      essential: ["s-21g", "s-11a", "s-17u", "s-13a", "s-05b", "s-24a"],
       body: String.raw`A baker keeps a sourdough. During the night its mass doubles. In the morning $40$ grams are used. On the first evening there are $50$ grams. How much is there on the evening of day $n$?
 
 Before we write a formula, we need three pieces of information.
@@ -488,6 +488,8 @@ If there are only finitely many states, then one of them must come back at last,
 
 {{item:s-21g}}
 
+{{item:s-11a}}
+
 {{item:s-07c}}
 
 {{item:s-17u}}
@@ -510,8 +512,6 @@ If there are only finitely many states, then one of them must come back at last,
 
 {{item:s-58a}}
 
-{{item:s-11a}}
-
 {{item:s-06b}}
 
 {{item:s-25a}}
@@ -530,11 +530,11 @@ If there are only finitely many states, then one of them must come back at last,
 
 {{item:s-05c}}
 
-{{item:s-21a}}
-
 {{item:s-93a}}
 
-{{item:s-22f}}`
+{{item:s-22f}}
+
+{{item:s-21a}}`
     },
     "A1.9.5": {
       essential: ["i-14s", "i-62b", "i-53a", "i-25j", "i-59a", "i-62a"],
@@ -598,9 +598,13 @@ If all terms are positive, or if we only split a sum into finitely many sums tha
 
 ### Practice
 
+{{item:i-23h}}
+
 {{item:i-14s}}
 
-{{item:i-23h}}
+{{item:i-22h}}
+
+{{item:i-10c}}
 
 {{item:i-15u}}
 
@@ -610,8 +614,6 @@ If all terms are positive, or if we only split a sum into finitely many sums tha
 
 {{item:i-15l}}
 
-{{item:i-22h}}
-
 {{item:i-19m}}
 
 {{item:i-51a}}
@@ -619,8 +621,6 @@ If all terms are positive, or if we only split a sum into finitely many sums tha
 {{item:i-53a}}
 
 {{item:i-11u}}
-
-{{item:i-10c}}
 
 {{item:i-25j}}
 
@@ -642,11 +642,11 @@ If all terms are positive, or if we only split a sum into finitely many sums tha
 
 {{item:i-09d}}
 
-{{item:i-70a}}
-
 {{item:i-05i}}
 
 {{item:i-18a}}
+
+{{item:i-70a}}
 
 {{item:i-09a}}`
     }

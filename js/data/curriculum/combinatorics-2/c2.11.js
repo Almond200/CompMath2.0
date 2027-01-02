@@ -77,9 +77,9 @@ __Proof.__ With $n$ vertices, every degree is one of $0,1,\dots,n-1$. A vertex o
 
 {{item:p-bmt19}}
 
-{{item:p-amc26}}
-
 {{item:p-cmimc20}}
+
+{{item:p-amc26}}
 
 {{item:p-ahsme78h}}
 
@@ -546,8 +546,6 @@ In a knockout tournament every game eliminates exactly one player, and every pla
 
 {{item:p-amc03}}
 
-{{item:p-pumac16}}
-
 {{item:p-ahsme88}}
 
 {{item:p-amc12b}}
@@ -556,7 +554,9 @@ In a knockout tournament every game eliminates exactly one player, and every pla
 
 {{item:p-amc23}}
 
-{{item:p-cmimc17}}`
+{{item:p-cmimc17}}
+
+{{item:p-pumac16}}`
     }
   },
   close: {
@@ -1318,7 +1318,7 @@ __Count.__ The group sizes, in order, are odd and add up to $6$: all six $1$s gi
   },
   challenge: {
     title: "Challenge Problems",
-    items: ["ch-hmmt25", "ch-bmt21", "ch-cmimc19", "ch-cmimc20", "ch-aime17", "ch-hmmt14"]
+    items: ["ch-hmmt25", "ch-aime17", "ch-cmimc19", "ch-cmimc20", "ch-hmmt14", "ch-bmt21"]
   },
   marks: { hard: ["p-hmmt00", "p-hmmt07", "r-hmmt04", "r-hmmtnov17", "r-mantel", "ch-aime17"], veryHard: ["ch-bmt21", "ch-cmimc20", "ch-hmmt14"] }
 };

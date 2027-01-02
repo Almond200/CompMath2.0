@@ -27,7 +27,7 @@ It does, and this is the most important fact about whole numbers. A number like 
   },
   sections: {
     "N1.2.1": {
-      essential: ["a-03a", "a-12c", "a-22p", "a-13a", "a-24a", "a-83a", "a-15b"],
+      essential: ["a-03a", "a-12c", "a-13a", "a-24a", "a-83a", "a-22p", "a-15b"],
       body: String.raw`Every positive integer $n$ has the divisors $1$ and $n$. Some numbers have others, too.
 
 :::definition def-prime | Prime and composite
@@ -96,8 +96,6 @@ The opposite is false. The number $25=6\cdot4+1$ is next to a multiple of $6$, b
 
 {{item:a-24b}}
 
-{{item:a-22p}}
-
 {{item:a-09c}}
 
 {{item:a-17m}}
@@ -118,8 +116,6 @@ The opposite is false. The number $25=6\cdot4+1$ is next to a multiple of $6$, b
 
 {{item:a-24u}}
 
-{{item:a-12s}}
-
 {{item:a-20g}}
 
 {{item:a-25s}}
@@ -132,11 +128,15 @@ The opposite is false. The number $25=6\cdot4+1$ is next to a multiple of $6$, b
 
 {{item:a-20m}}
 
+{{item:a-22p}}
+
 {{item:a-73a}}
 
 {{item:a-02a}}
 
 {{item:a-15b}}
+
+{{item:a-12s}}
 
 {{item:a-07f}}
 
@@ -306,9 +306,9 @@ For a cube we need exponents that are multiples of $3$. From $2^3\cdot3^2\cdot5^
 
 {{item:d-98u}}
 
-{{item:d-18p}}
-
 {{item:d-07l}}
+
+{{item:d-18r}}
 
 {{item:d-02b}}
 
@@ -326,10 +326,10 @@ For a cube we need exponents that are multiples of $3$. From $2^3\cdot3^2\cdot5^
 
 {{item:pf-dup}}
 
-{{item:d-18r}}`
+{{item:d-18p}}`
     },
     "N1.2.4": {
-      essential: ["f-15c", "f-03c", "f-03a", "f-14s", "f-16a", "f-18h"],
+      essential: ["f-03c", "f-03a", "f-14s", "f-16a", "f-18h", "f-15c"],
       body: String.raw`Prime factors turn a question about all integers into a few cases. We use this in three ways.
 
 ### A prime has only one factor pair
@@ -364,9 +364,9 @@ The same idea gives long stretches without any prime.
 
 ### Practice
 
-{{item:f-18c}}
+{{item:f-17h}}
 
-{{item:f-15c}}
+{{item:f-18c}}
 
 {{item:f-03c}}
 
@@ -375,8 +375,6 @@ The same idea gives long stretches without any prime.
 {{item:f-10u}}
 
 {{item:f-02l}}
-
-{{item:f-17h}}
 
 {{item:f-03a}}
 
@@ -401,6 +399,8 @@ The same idea gives long stretches without any prime.
 {{item:f-07c}}
 
 {{item:f-15b}}
+
+{{item:f-15c}}
 
 {{item:pf-gap}}`
     },
@@ -1557,6 +1557,6 @@ Does $73$ divide $x-1=2^{21}-1$? Since $2^{18}-1$ is divisible by $2^9-1$, it is
     }
   },
   review: { title: "Review Problems", items: ["r-07a", "r-03c", "r-24m", "r-05c", "r-09u", "r-19b", "r-11a", "r-20l", "r-19u", "r-18u", "r-cube", "r-claim", "r-22b", "r-14b", "r-06l"] },
-  challenge: { title: "Challenge Problems", items: ["ch-99a", "ch-09b", "ch-02h", "ch-95a", "ch-18b", "ch-13a", "ch-89a", "ch-16h", "ch-22u"] },
+  challenge: { title: "Challenge Problems", items: ["ch-99a", "ch-02h", "ch-95a", "ch-89a", "ch-09b", "ch-18b", "ch-13a", "ch-16h", "ch-22u"] },
   marks: { hard: ["f-07c", "f-15b", "h-22c", "k-19s", "k-19l", "k-71a", "ch-02h", "ch-95a", "ch-89a", "ch-16h"], veryHard: ["ch-13a", "ch-22u"] }
 };

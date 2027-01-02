@@ -241,9 +241,9 @@ Subtract two proposed answers in the last example. The difference must have a do
 
 ### Practice
 
-{{item:p-smt20}}
-
 {{item:p-pumac08}}
+
+{{item:p-smt20}}
 
 {{item:p-amc22a}}
 
@@ -277,11 +277,11 @@ A useful way to see the freedom is to choose one value on each progression $t+\m
 
 ### Practice
 
+{{item:p-hmmt23}}
+
 {{item:p-ahsme87}}
 
-{{item:p-amc23}}
-
-{{item:p-hmmt23}}` },
+{{item:p-amc23}}` },
     "A3.3.6": { body: String.raw`This section collects the transformations that are not shifts or reciprocals: polynomials whose roots are radicals, polynomials equal to their own reversal, and transformations such as $r\mapsto\pm\sqrt r$ that are not one-to-one.
 
 ### Minimal polynomials of radicals
@@ -1042,6 +1042,6 @@ With just the two values, one solution is $3-(x-2)/3$. Adding any multiple $k(x-
   },
   challenge: {
     title: "Challenge Problems",
-    items: ["ch-pumac16", "ch-smt25", "ch-pumac23", "ch-hmmt24", "ch-hmmt10", "ch-hmmt11"],
+    items: ["ch-pumac16", "ch-smt25", "ch-hmmt24", "ch-hmmt10", "ch-hmmt11", "ch-pumac23"],
   },
 };

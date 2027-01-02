@@ -177,13 +177,13 @@ If a start has not produced a simpler equation after a few lines, change the rep
 
 {{item:p-aime10b}}
 
-{{item:p-amc05}}
-
 {{item:p-aime14}}
 
 {{item:p-aime23}}
 
 {{item:p-aime01}}
+
+{{item:p-amc05}}
 
 {{item:p-hmmt10}}` },
     "A3.10.5": { body: String.raw`### Factor first, then count

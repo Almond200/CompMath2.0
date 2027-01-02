@@ -103,9 +103,9 @@ Look at the point with weights $(1,1,-1)$ in {{ref:fig:parallel}}. It is $P=A+B-
 
 {{item:p-net}}
 
-{{item:p-smt}}
+{{item:p-cycle}}
 
-{{item:p-cycle}}`
+{{item:p-smt}}`
     },
     "G3.2.2": {
       body: String.raw`How far apart are the centers of the incircle and the circumcircle? Finding both centers in coordinates is possible, but we would have to invent a shape for a triangle that was only described by its lengths. Area coordinates avoid the shape.
@@ -1145,6 +1145,6 @@ so $AK=26/5$. The power of $K$ gives $AK\cdot KP=BK\cdot KC=324/25$, so $KP=162/
     }
   },
   review: { title: "Review Problems", items: ["r-sign", "r-right", "r-angle", "r-nest", "r-short", "r-four", "r-moving", "r-altfoot", "r-alt", "r-origin", "r-edge", "r-sum", "r-touch", "r-trap", "r-cancel", "r-median", "r-mef", "r-centers"] },
-  challenge: { title: "Challenge Problems", items: ["h-equal", "h-union", "h-bmt", "h-strip", "h-cut", "h-trisect", "h-two", "h-aime"] },
+  challenge: { title: "Challenge Problems", items: ["h-union", "h-aime", "h-bmt", "h-strip", "h-cut", "h-equal", "h-trisect", "h-two"] },
   marks: { hard: ["p-hmmt"] }
 };

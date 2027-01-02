@@ -162,6 +162,8 @@ The opposite order in {{ref:fig:rev}} is important. We take off our shoes before
 
 ### Practice
 
+{{item:p-10m}}
+
 {{item:p-11p}}
 
 {{item:p-21j}}
@@ -169,8 +171,6 @@ The opposite order in {{ref:fig:rev}} is important. We take off our shoes before
 {{item:p-07o}}
 
 {{item:p-02s}}
-
-{{item:p-10m}}
 
 {{item:p-17k}}
 
@@ -326,7 +326,7 @@ In the opening Checkpoint the question was about one pen and one pencil together
 {{item:pf-inf}}`
     },
     "A1.2.4": {
-      essential: ["p-77", "p-04p", "p-11b", "p-96", "p-18a"],
+      essential: ["p-11b", "p-77", "p-04p", "p-96", "p-18a"],
       body: String.raw`A class of $30$ pupils is divided into teams of $4$ and teams of $6$, and there are $6$ teams. If there are $x$ teams of $4$ and $y$ teams of $6$, then $x+y=6$ and $4x+6y=30$. The system has exactly one solution, $x=3$ and $y=3$. Good.
 
 Now take $29$ pupils. The system still has exactly one solution, $x=\frac72$ and $y=\frac52$. But there is no half team. The mathematics is right, and the answer to the question is "this is impossible".
@@ -358,6 +358,8 @@ The number with the digits $a$ and $b$ is $10a+b$. With the digits exchanged it 
 
 ### Practice
 
+{{item:p-11b}}
+
 {{item:p-77}}
 
 {{item:p-97}}
@@ -367,8 +369,6 @@ The number with the digits $a$ and $b$ is $10a+b$. With the digits exchanged it 
 {{item:p-04p}}
 
 {{item:p-18c}}
-
-{{item:p-11b}}
 
 {{item:p-20s}}
 
@@ -445,7 +445,7 @@ If we also know that $19$ tickets were sold, only $(8,11)$ is left. If we hear t
 {{item:p-23s}}`
     },
     "A1.2.6": {
-      essential: ["p-24s", "p-25b", "p-22d", "p-12m", "p-90w", "p-03i"],
+      essential: ["p-22d", "p-24s", "p-12m", "p-90w", "p-03i", "p-25b"],
       body: String.raw`Three friends step on a scale in pairs. The scale shows $90$, $100$ and $110$ kilograms. How heavy are the three together?
 
 We could name the weights $x,y,z$ and solve. But each friend stood on the scale exactly twice. So $90+100+110=300$ is twice the total, and together they weigh $150$ kilograms. Now each single weight is one step away: the friend who is missing in the pair with $90$ weighs $150-90=60$.
@@ -494,21 +494,19 @@ To build a target, look for the multipliers. From $2x+3y+z=10$ and $x+y+z=4$ we 
 
 ### Practice
 
+{{item:p-22d}}
+
+{{item:p-14g}}
+
 {{item:p-98c}}
 
 {{item:p-24s}}
-
-{{item:p-25b}}
 
 {{item:p-08w}}
 
 {{item:p-22r}}
 
-{{item:p-22d}}
-
 {{item:p-13a}}
-
-{{item:p-14g}}
 
 {{item:p-24p}}
 
@@ -518,13 +516,15 @@ To build a target, look for the multipliers. From $2x+3y+z=10$ and $x+y+z=4$ we 
 
 {{item:p-90w}}
 
-{{item:p-red}}
-
 {{item:p-64z}}
+
+{{item:p-red}}
 
 {{item:p-03i}}
 
 {{item:p-78}}
+
+{{item:p-25b}}
 
 {{item:p-73}}
 
@@ -1579,6 +1579,6 @@ and $S_6=508$.`
     }
   },
   review: { title: "Review Problems", items: ["r-56", "r-23", "r-75", "r-55", "r-98", "r-86", "r-par", "r-20", "r-68", "r-63", "r-09", "r-69", "r-11", "r-avg"] },
-  challenge: { title: "Challenge Problems", items: ["ch-22", "ch-09", "ch-86", "ch-12", "ch-67", "ch-76", "ch-08"] },
+  challenge: { title: "Challenge Problems", items: ["ch-22", "ch-86", "ch-12", "ch-09", "ch-67", "ch-08", "ch-76"] },
   marks: { hard: ["r-68", "ch-08", "ch-76"], veryHard: ["ch-12"] }
 };

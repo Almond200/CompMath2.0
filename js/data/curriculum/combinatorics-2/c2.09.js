@@ -126,9 +126,9 @@ Conditioning on a count works as in Section C2.9.1, with the counts of {{ref:thm
 
 {{item:p-amc15}}
 
-{{item:p-amc10}}
+{{item:p-aime15}}
 
-{{item:p-aime15}}`
+{{item:p-amc10}}`
     },
     "C2.9.3": {
       body: String.raw`When the outcomes of an experiment are equally likely, conditioning keeps them equally likely, and a conditional probability becomes a count.
@@ -304,9 +304,9 @@ When two players take turns until someone succeeds, {{ref:lem-first}} applied to
 
 {{item:p-amc17b}}
 
-{{item:p-bmt23}}
-
 {{item:p-hmmt07}}
+
+{{item:p-bmt23}}
 
 {{item:p-amc24}}
 
@@ -887,7 +887,7 @@ __The condition.__ $p(a)\ge\frac12$ means $2a^2-88a+1{,}808\ge1{,}225$, that is,
   },
   challenge: {
     title: "Challenge Problems",
-    items: ["ch-cmimc18", "ch-aime06", "ch-hmmt15", "ch-aime04", "ch-aime17", "ch-aime10"]
+    items: ["ch-cmimc18", "ch-aime06", "ch-aime04", "ch-aime17", "ch-aime10", "ch-hmmt15"]
   },
   marks: { hard: ["ch-cmimc18", "ch-hmmt15", "ch-aime17", "ch-aime10"] }
 };

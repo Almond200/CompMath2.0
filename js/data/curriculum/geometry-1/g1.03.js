@@ -152,11 +152,11 @@ The same is true for similar polygons, which can be cut into similar triangles, 
 
 ### Practice
 
+{{item:p-chmmc10}}
+
 {{item:p-cayley07}}
 
 {{item:p-cayley06}}
-
-{{item:p-chmmc10}}
 
 {{item:p-amc26}}
 

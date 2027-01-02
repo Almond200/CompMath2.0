@@ -392,11 +392,9 @@ $$\begin{aligned}&\text{outside perimeter}\\&\quad=\text{sum of the perimeters}\
 
 {{item:p-ajhsme90}}
 
-{{item:p-fermat06c}}
-
-{{item:p-cayley10}}
-
 {{item:p-ahsme88s}}
+
+{{item:p-bmt21}}
 
 {{item:p-amc25}}
 
@@ -406,13 +404,13 @@ $$\begin{aligned}&\text{outside perimeter}\\&\quad=\text{sum of the perimeters}\
 
 {{item:p-ahsme91}}
 
-{{item:p-bmt21}}
-
 {{item:p-bmt25}}
 
 {{item:p-amc02f}}
 
 {{item:p-amc04u}}
+
+{{item:p-fermat06c}}
 
 {{item:p-amc05c}}
 
@@ -420,17 +418,19 @@ $$\begin{aligned}&\text{outside perimeter}\\&\quad=\text{sum of the perimeters}\
 
 {{item:p-amc04s}}
 
-{{item:p-amc24m}}
-
 {{item:p-amc00f}}
 
 {{item:p-amc15}}
 
 {{item:p-amc09s}}
 
-{{item:p-amc22c}}
+{{item:p-amc11c}}
 
-{{item:p-amc11c}}`
+{{item:p-amc24m}}
+
+{{item:p-cayley10}}
+
+{{item:p-amc22c}}`
     }
   },
   close: {

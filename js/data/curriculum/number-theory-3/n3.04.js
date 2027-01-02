@@ -153,11 +153,11 @@ The same split works for the largest divisor that is not divisible by a given pr
 
 {{item:p-lehigh25}}
 
-{{item:p-smt20}}
-
 {{item:p-arml19}}
 
 {{item:p-aime87b}}
+
+{{item:p-smt20}}
 
 {{item:p-bmt17}}`
     },
@@ -200,9 +200,9 @@ With $h(d)=1$ this is $\sum_{d\mid n}\varphi(d)=n$ again. With $h(d)=d$ the sum 
 
 {{item:p-hmmt24}}
 
-{{item:p-bmt19}}
+{{item:p-pumacb21}}
 
-{{item:p-pumacb21}}`
+{{item:p-bmt19}}`
     },
     "N3.4.4": {
       body: String.raw`### The Möbius function
@@ -1033,6 +1033,6 @@ __Pairs on the plane.__ For each $B$ from $1$ to $99$ there are $\left\lfloor\fr
     }
   },
   review: { title: "Review Problems", items: ["r-cop", "r-lcm", "r-odd63", "r-armlloc", "r-aime25", "r-amc16", "r-aime19ii", "r-aime19i", "r-aime26", "r-aime16"] },
-  challenge: { title: "Challenge Problems", items: ["h-duke12", "h-cmimc19", "h-pumac25", "h-cmimc18", "h-aime06", "h-cmimc16", "h-hmmt23"] },
+  challenge: { title: "Challenge Problems", items: ["h-duke12", "h-cmimc19", "h-pumac25", "h-aime06", "h-cmimc18", "h-cmimc16", "h-hmmt23"] },
   marks: { hard: ["p-bmt17", "r-aime16", "h-pumac25", "h-aime06"], veryHard: ["h-hmmt23"] }
 };

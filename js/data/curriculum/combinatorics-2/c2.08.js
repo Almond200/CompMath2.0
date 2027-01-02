@@ -68,11 +68,11 @@ Splitting by residues modulo $3$ or more uses the cube roots of unity in place o
 
 ### Practice
 
-{{item:p-amc06}}
-
 {{item:p-gmy21}}
 
 {{item:p-duke15}}
+
+{{item:p-amc06}}
 
 {{item:p-smt11}}
 
@@ -124,11 +124,11 @@ The real gain comes when the factors are not all alike. Then the product can oft
 
 ### Practice
 
-{{item:p-bmt15}}
-
 {{item:p-duke14}}
 
-{{item:p-hmmt17}}`
+{{item:p-hmmt17}}
+
+{{item:p-bmt15}}`
     },
     "C2.8.3": {
       body: String.raw`A recurrence says how each term is built from earlier ones. Multiplying it by $x^n$ and adding over $n$ turns it into one equation for the generating function.
@@ -741,6 +741,6 @@ With $c_m=\lfloor m/2\rfloor+1$, the numerator $1-x^{256}-x^{512}+x^{768}$ gives
     }
   },
   review: { title: "Review Problems", items: ["r-dice3", "r-odd8", "r-p12", "r-hockey", "r-vdm", "r-fib", "r-change", "r-smt22", "r-pumacb08", "r-smt14", "r-binary", "r-glaisher"] },
-  challenge: { title: "Challenge Problems", items: ["ch-bmt24", "ch-amc12", "ch-aime16", "ch-pumac23", "ch-pumac20", "ch-lehigh17"] },
+  challenge: { title: "Challenge Problems", items: ["ch-bmt24", "ch-aime16", "ch-amc12", "ch-pumac23", "ch-lehigh17", "ch-pumac20"] },
   marks: { hard: ["r-binary", "ch-pumac23", "ch-lehigh17"], veryHard: ["ch-pumac20"] }
 };

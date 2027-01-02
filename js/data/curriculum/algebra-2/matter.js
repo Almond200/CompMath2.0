@@ -45,13 +45,13 @@ The levels below are ratings on the scale that this app uses for its problems an
 
 | Your rating | What to expect |
 |---|---|
-| Below 1000 | __Too early.__ Most Practice Problems would be out of reach. Read Algebra I first, above all its chapters on quadratic equations and inequalities. |
-| 1000 to 1300 | __A stretch.__ You solve quadratic equations, but Vieta's formulas and inequalities are recent. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
-| 1300 to 1800 | __The best fit.__ You solve about half of an AMC 10 or the first third of an AMC 12. Read everything, and work most of the problems. |
-| 1800 to 2200 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
-| Above 2200 | __Probably too easy.__ Logarithms, polynomials, trigonometric identities and complex numbers are all routine. Go to Algebra III. |
+| Below 1200 | __Too early.__ Most Practice Problems would be out of reach. Read Algebra I first, above all its chapters on quadratic equations and inequalities. |
+| 1200 to 1500 | __A stretch.__ You solve quadratic equations, but Vieta's formulas and inequalities are recent. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
+| 1500 to 1950 | __The best fit.__ You solve about half of an AMC 10 or the first third of an AMC 12. Read everything, and work most of the problems. |
+| 1950 to 2300 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
+| Above 2300 | __Probably too easy.__ Logarithms, polynomials, trigonometric identities and complex numbers are all routine. Go to Algebra III. |
 
-Half of the contest problems in this book are rated between 1500 and 2100; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
+Half of the contest problems in this book are rated between 1800 and 2200; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
 
 __Finding your rating.__ Arena's placement gives you one starting rating, the same for all four subjects, so it can be far off in your strongest or weakest one. As you answer rated problems in algebra, that subject gets a rating of its own, and it is reliable after about six correct answers. Until then, use the descriptions in the table and the self-check on the Prerequisites page. You can also open a section in the middle of the book: if you solve about half of its Practice Problems, the book fits.
 

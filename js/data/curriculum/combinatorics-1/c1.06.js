@@ -109,8 +109,6 @@ In a histogram the numbers are put together in intervals. If all intervals have 
 
 {{item:a-17b}}
 
-{{item:a-23p}}
-
 {{item:a-02h}}
 
 {{item:a-08}}
@@ -135,10 +133,12 @@ In a histogram the numbers are put together in intervals. If all intervals have 
 
 {{item:a-14}}
 
+{{item:a-23p}}
+
 {{item:pf-between}}`
     },
     "C1.6.2": {
-      essential: ["b-90", "b-71", "b-18u", "b-12", "b-23", "b-18m"],
+      essential: ["b-90", "b-71", "b-18u", "b-23", "b-18m", "b-12"],
       body: String.raw`The students of the reading club each read one more book. What happens to the four summaries? All bars of {{ref:fig:books}} move one step to the right. So the mean goes up to $3.1$, and the median and the mode go up to $3$. The range is still $5$.
 
 Now each student tells us how many books are missing to a goal of five. From $x$ books we get $5-x$. The student with the most books now has the smallest number. The order is reversed. The median is $5-2=3$ and the mean is $5-2.1=2.9$. The range is $5-0=5$, as before. It cannot be negative.
@@ -179,23 +179,21 @@ So a number far above the mean needs a counterweight below it.
 
 {{item:b-90}}
 
-{{item:b-58}}
-
 {{item:b-71}}
-
-{{item:b-own}}
 
 {{item:b-17}}
 
-{{item:b-18u}}
+{{item:b-own}}
 
 {{item:b-22}}
 
 {{item:b-18a}}
 
-{{item:b-12}}
+{{item:b-58}}
 
 {{item:b-10}}
+
+{{item:b-18u}}
 
 {{item:b-23}}
 
@@ -204,6 +202,8 @@ So a number far above the mean needs a counterweight below it.
 {{item:b-18m}}
 
 {{item:b-02}}
+
+{{item:b-12}}
 
 {{item:b-00}}
 

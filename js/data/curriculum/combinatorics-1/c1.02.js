@@ -177,10 +177,6 @@ A rectangle on a board, with sides along the grid lines, is fixed by its two ver
 
 {{item:b-17m}}
 
-{{item:b-16c}}
-
-{{item:b-24p}}
-
 {{item:b-04a}}
 
 {{item:b-05l}}
@@ -217,7 +213,13 @@ A rectangle on a board, with sides along the grid lines, is fixed by its two ver
 
 {{item:b-12u}}
 
+{{item:b-00h}}
+
 {{item:b-04cs}}
+
+{{item:b-24p}}
+
+{{item:b-16c}}
 
 {{item:b-06b}}
 
@@ -228,8 +230,6 @@ A rectangle on a board, with sides along the grid lines, is fixed by its two ver
 {{item:b-10l}}
 
 {{item:b-11a8}}
-
-{{item:b-00h}}
 
 {{item:b-20cs}}
 
@@ -350,6 +350,8 @@ With several conditions, choose the description that makes the cases simple. Som
 
 {{item:d-91a}}
 
+{{item:d-13ch}}
+
 {{item:d-12cs}}
 
 {{item:d-09p}}
@@ -366,17 +368,15 @@ With several conditions, choose the description that makes the cases simple. Som
 
 {{item:d-15u}}
 
-{{item:d-13ch}}
-
 {{item:d-24a8}}
-
-{{item:d-11a8}}
 
 {{item:d-02h}}
 
+{{item:d-07h}}
+
 {{item:d-13l}}
 
-{{item:d-07h}}
+{{item:d-11a8}}
 
 {{item:d-15cs}}
 
@@ -415,13 +415,13 @@ The surest repair is a description that every object has exactly once. Then ther
 
 ### Practice
 
-{{item:e-19p}}
-
 {{item:e-15pu}}
 
 {{item:e-16a8}}
 
 {{item:e-59a}}
+
+{{item:e-19p}}
 
 {{item:e-08cs}}
 

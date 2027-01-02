@@ -149,13 +149,13 @@ In these coordinates $(u,y)=(x\sec\theta,y)$ every planar test applies unchanged
 
 {{item:p-hexprism}}
 
-{{item:p-simplex}}
+{{item:p-revolve}}
 
 {{item:p-tilt}}
 
-{{item:p-pyramid}}
+{{item:p-simplex}}
 
-{{item:p-revolve}}`
+{{item:p-pyramid}}`
     },
     "G3.12.3": {
       body: String.raw`A stalled solution is one with an obstruction: an equation with one unknown too many, a case that will not close, a sign dropped along the way. More algebra rarely removes it. What removes it is a change of representation, such as angles in place of sides or a power in place of a length. The other half of recovering is bookkeeping: every case set aside is written down with its reason, so that none is lost.
@@ -192,6 +192,8 @@ A synthetic argument usually assumes a generic picture: four distinct points, a 
 
 The problems that follow carry no titles and no hints about the representation. In each, write down the first approach, the place it stalls if it does, and every case that the final argument sets aside.
 
+{{item:p-trap}}
+
 {{item:p-square}}
 
 {{item:p-pent}}
@@ -201,8 +203,6 @@ The problems that follow carry no titles and no hints about the representation. 
 {{item:p-incenter}}
 
 {{item:p-equi}}
-
-{{item:p-trap}}
 
 Before the timed set of Section 4, return to each problem of this section and recover every case that its solution set aside: the placement of $E$ and $F$ on one side of the center line and the second root in {{ref:p-square}}, the inscribed angles of $60^\circ$ and $120^\circ$ in {{ref:p-equi}}, and the acuteness of the triangle in {{ref:p-incenter}}. A case recovered now is a case that will not be lost under time.`
     },
@@ -1227,6 +1227,6 @@ __A box with this section.__ The box with half-edges $a=\sqrt{3{,}000}$, $b=\sqr
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme99", "r-aime26", "r-smt11", "r-bmt25", "r-hmmt05", "r-aime15", "r-cmimc18", "r-smt18", "r-aime22", "r-aime25", "r-aime03", "r-aime01", "r-aime13", "r-aime08"] },
-  challenge: { title: "Challenge Problems", items: ["h-bmt14", "h-hmmt17", "h-bmt24", "h-conic", "h-hmmt11", "h-hmmt23", "h-hmmt25"] },
+  challenge: { title: "Challenge Problems", items: ["h-bmt14", "h-hmmt17", "h-conic", "h-hmmt11", "h-hmmt23", "h-bmt24", "h-hmmt25"] },
   marks: { hard: ["p-chords", "p-pyramid", "p-square", "p-pent", "p-quad", "r-aime03", "h-bmt14", "h-bmt24", "h-hmmt23"], veryHard: ["h-hmmt25"] }
 };

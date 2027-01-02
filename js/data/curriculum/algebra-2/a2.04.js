@@ -181,9 +181,9 @@ An equation such as $x^{\log x}=c$ has the unknown in two places. Taking the log
 
 {{item:p-ahsme62}}
 
-{{item:p-ahsme65b}}
+{{item:p-aime95}}
 
-{{item:p-aime95}}`
+{{item:p-ahsme65b}}`
     },
     "A2.4.4": {
       body: String.raw`The number $999$ has three digits and $1000$ has four. Adding $1$ changed the length, but adding $1$ to $1000$ does not: the number of digits changes only at the powers of $10$.
@@ -220,11 +220,11 @@ The fractional part of $\log n$ decides the first digit of $n$. Write $n=10^k\cd
 
 {{item:p-ahsme93}}
 
-{{item:p-ahsme69b}}
-
 {{item:p-chmmc10}}
 
-{{item:p-aime96}}`
+{{item:p-aime96}}
+
+{{item:p-ahsme69b}}`
     }
   },
   close: {
@@ -745,6 +745,6 @@ So the values are $k=-500,\dots,-1$ and $k=8$: $500+1=501$.`
     }
   },
   review: { title: "Review Problems", items: ["r-amc21f", "r-arml13l", "r-amc22", "r-aime94", "r-amc07a", "r-amc17b", "r-amc17", "r-ahsme90", "r-amc11", "r-amc03", "r-proof", "r-aime26"] },
-  challenge: { title: "Challenge Problems", items: ["ch-arml13", "ch-amc13", "ch-amc13b", "ch-aime07", "ch-amc09", "ch-aime17"] },
+  challenge: { title: "Challenge Problems", items: ["ch-arml13", "ch-aime07", "ch-amc13", "ch-amc13b", "ch-aime17", "ch-amc09"] },
   marks: { hard: ["r-proof", "ch-amc09", "ch-aime17"] }
 };

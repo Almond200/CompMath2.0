@@ -251,9 +251,9 @@ The second was proved in Section G1.6.2 (three triangles from the incenter), the
 
 {{item:p-utah10}}
 
-{{item:p-amc25}}
+{{item:p-cmimc18}}
 
-{{item:p-cmimc18}}`
+{{item:p-amc25}}`
     },
     "G2.7.8": {
       body: String.raw`A cevian splits a triangle into two triangles that share a side and have supplementary angles where they meet. The law of cosines applied to both, with $\cos(180^\circ-\theta)=-\cos\theta$, cancels the unknown angle. That single move gives Stewart's theorem, the parallelogram law and the diagonals of a cyclic quadrilateral.
@@ -1246,6 +1246,6 @@ __The circumradius.__ For the $13$–$14$–$15$ triangle, $K=84$ and $R=\frac{1
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme72", "r-umd16", "r-smt13", "r-ahsme80", "r-amc21", "r-amc04", "r-ahsme68", "r-umd13", "r-amc09", "r-amc14", "r-hmmt13", "r-smt18", "r-amc19", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-chmmc12", "ch-amc10", "ch-aime05", "ch-hmmt17", "ch-hmmt14", "ch-aime03", "ch-aime21"] },
+  challenge: { title: "Challenge Problems", items: ["ch-chmmc12", "ch-aime05", "ch-hmmt17", "ch-hmmt14", "ch-aime03", "ch-aime21", "ch-amc10"] },
   marks: { hard: ["ch-amc10", "ch-hmmt17", "ch-hmmt14"], veryHard: ["ch-aime21"] }
 };

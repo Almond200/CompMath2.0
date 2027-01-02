@@ -166,8 +166,6 @@ Some questions ask whether a position can be reached at all. Listing everything 
 
 {{item:b-05p}}
 
-{{item:b-22p}}
-
 {{item:b-26bm}}
 
 {{item:b-24b}}
@@ -200,21 +198,23 @@ Some questions ask whether a position can be reached at all. Listing everything 
 
 {{item:b-06a}}
 
-{{item:b-09a}}
-
 {{item:b-13a}}
 
 {{item:b-13b}}
 
 {{item:b-16bm}}
 
+{{item:b-22p}}
+
+{{item:b-99u}}
+
 {{item:pf-lights}}
 
 {{fig:board8}}
 
-{{item:b-99u}}
+{{item:b-05a}}
 
-{{item:b-05a}}`
+{{item:b-09a}}`
     },
     "C1.1.3": {
       essential: ["d-17bm", "d-12c", "d-94a", "d-11a", "d-08pu", "d-13bm"],
@@ -257,6 +257,8 @@ The common mistake is to add the two groups and forget that the objects in both 
 
 ### Practice
 
+{{item:d-25f}}
+
 {{item:d-17bm}}
 
 {{item:d-24p}}
@@ -267,8 +269,6 @@ The common mistake is to add the two groups and forget that the objects in both 
 
 {{item:d-08cal}}
 
-{{item:d-25c}}
-
 {{item:d-14u}}
 
 {{item:d-94a}}
@@ -278,8 +278,6 @@ The common mistake is to add the two groups and forget that the objects in both 
 {{item:d-03u}}
 
 {{item:d-08pu}}
-
-{{item:d-25f}}
 
 {{item:d-91a}}
 
@@ -292,6 +290,8 @@ The common mistake is to add the two groups and forget that the objects in both 
 {{item:d-09c}}
 
 {{item:d-02a}}
+
+{{item:d-25c}}
 
 {{item:d-24pa}}`
     },
@@ -351,13 +351,11 @@ A choice of any collection of objects, even none of them, is a set of choices "i
 
 {{item:e-15f}}
 
-{{item:e-24c}}
-
 {{item:e-15m3}}
 
-{{fig:board3}}
-
 {{item:e-18m7}}
+
+{{fig:board3}}
 
 {{item:e-15u}}
 
@@ -367,9 +365,9 @@ A choice of any collection of objects, even none of them, is a set of choices "i
 
 {{item:e-03b10}}
 
-{{fig:box4}}
-
 {{item:e-22pu}}
+
+{{fig:box4}}
 
 {{item:e-20u}}
 
@@ -379,10 +377,12 @@ A choice of any collection of objects, even none of them, is a set of choices "i
 
 {{item:e-99a15}}
 
+{{item:e-24c}}
+
 {{item:e-06a18}}`
     },
     "C1.1.5": {
-      essential: ["f-25bm4", "f-25mm5", "f-99c", "f-94a21", "f-11b11", "f-11a13"],
+      essential: ["f-25bm4", "f-25mm5", "f-99c", "f-94a21", "f-11a13", "f-11b11"],
       body: String.raw`The multiplication principle needs the same number of ways at each step. What if it is not the same?
 
 How many three-digit even numbers have three different digits? Choose the units digit first: $5$ ways ($0,2,4,6,8$). The hundreds digit must be different from it and not $0$. If the units digit is $0$, there are $9$ ways for the hundreds digit. If it is $2$, $4$, $6$ or $8$, there are only $8$. The number of ways depends on the branch, so we cannot multiply $5$ by one number.
@@ -451,8 +451,6 @@ A question that asks how many objects "guarantee" something has two parts. First
 
 {{item:f-03l}}
 
-{{item:f-11b11}}
-
 {{item:f-21u7}}
 
 {{item:f-05col1}}
@@ -466,6 +464,8 @@ A question that asks how many objects "guarantee" something has two parts. First
 {{item:f-14bm15}}
 
 {{item:f-15col}}
+
+{{item:f-11b11}}
 
 {{item:pf-pig}}`
     }

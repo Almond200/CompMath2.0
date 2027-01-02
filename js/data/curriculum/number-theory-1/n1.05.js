@@ -29,7 +29,7 @@ Digits belong to the way of writing and not to the number. That is why questions
   },
   sections: {
     "N1.5.1": {
-      essential: ["a-25a", "a-21s", "a-02u", "a-07l", "a-22u", "a-15m", "a-10c", "a-13h"],
+      essential: ["a-25a", "a-21s", "a-02u", "a-07l", "a-22u", "a-13h", "a-15m", "a-10c"],
       body: String.raw`We write $5072$ for $5\cdot10^3+0\cdot10^2+7\cdot10+2$. Every digit has a place, and the place says by which power of ten we multiply it. With another number $b\ge2$ instead of ten it works in the same way.
 
 :::definition def-base | Base | ; base notation
@@ -80,6 +80,8 @@ When we multiply by a single digit, the carries can be larger. In base $7$ we ha
 
 {{item:a-13n}}
 
+{{item:a-15h}}
+
 {{item:a-21s}}
 
 {{item:a-99f}}
@@ -100,11 +102,11 @@ When we multiply by a single digit, the carries can be larger. In base $7$ we ha
 
 {{item:a-16l}}
 
-{{item:a-15h}}
-
 {{item:a-07l}}
 
 {{item:a-13m}}
+
+{{item:a-23c}}
 
 {{item:a-59a}}
 
@@ -122,6 +124,8 @@ When we multiply by a single digit, the carries can be larger. In base $7$ we ha
 
 {{item:a-00u}}
 
+{{item:a-13h}}
+
 {{item:a-15m}}
 
 {{item:a-61a}}
@@ -129,8 +133,6 @@ When we multiply by a single digit, the carries can be larger. In base $7$ we ha
 {{item:a-65a}}
 
 {{item:a-62a}}
-
-{{item:a-73a}}
 
 {{item:a-19s}}
 
@@ -142,17 +144,15 @@ When we multiply by a single digit, the carries can be larger. In base $7$ we ha
 
 {{item:a-19a}}
 
-{{item:a-23c}}
-
 {{item:a-15a}}
 
 {{item:a-03a}}
 
+{{item:a-73a}}
+
 {{item:a-71a}}
 
 {{item:a-87a}}
-
-{{item:a-13h}}
 
 {{item:a-18a}}
 
@@ -162,11 +162,11 @@ When we multiply by a single digit, the carries can be larger. In base $7$ we ha
 
 {{item:a-08d}}
 
-{{item:a-05a}}
-
 {{item:a-86a}}
 
-{{item:a-70a}}`
+{{item:a-70a}}
+
+{{item:a-05a}}`
     },
     "N1.5.2": {
       essential: ["b-17a", "b-22m", "b-22n", "b-25h", "b-99a", "b-08c", "b-05a", "b-14b"],
@@ -256,6 +256,8 @@ For large numbers we often see the digits best if we compare with a power of ten
 
 {{item:b-09c}}
 
+{{item:b-88a}}
+
 {{item:b-03a}}
 
 {{item:b-52a}}
@@ -283,8 +285,6 @@ For large numbers we often see the digits best if we compare with a power of ten
 {{item:b-02a}}
 
 {{item:b-09a}}
-
-{{item:b-88a}}
 
 {{item:b-04f}}
 
@@ -414,8 +414,6 @@ If letters stand for digits, we write one equation for each column. The carry is
 
 {{item:f-11p}}
 
-{{item:f-08p}}
-
 {{item:f-89a}}
 
 {{item:f-96a}}
@@ -438,6 +436,8 @@ If letters stand for digits, we write one equation for each column. The carry is
 
 {{item:f-16b}}
 
+{{item:f-08p}}
+
 {{item:f-09p}}
 
 {{item:f-06c}}
@@ -454,13 +454,9 @@ If letters stand for digits, we write one equation for each column. The carry is
 
 {{item:f-05c}}
 
-{{item:f-03m}}
-
 {{item:f-18l}}
 
 {{item:f-21f}}
-
-{{item:f-02a}}
 
 {{item:f-87b}}
 
@@ -468,7 +464,13 @@ If letters stand for digits, we write one equation for each column. The carry is
 
 {{item:f-17h}}
 
+{{item:f-19d}}
+
+{{item:f-03m}}
+
 {{item:f-16c}}
+
+{{item:f-02a}}
 
 {{item:f-24a}}
 
@@ -493,8 +495,6 @@ If letters stand for digits, we write one equation for each column. The carry is
 {{item:f-01c}}
 
 {{item:f-17f}}
-
-{{item:f-19d}}
 
 {{item:f-73a}}`
     },
@@ -554,7 +554,7 @@ A fraction $\frac pq$ in lowest terms terminates in base $b$ exactly when every 
 {{item:g-99a}}`
     },
     "N1.5.6": {
-      essential: ["h-19l", "h-16p", "h-17b", "h-19b", "h-12s", "h-16u"],
+      essential: ["h-19l", "h-16p", "h-12s", "h-17b", "h-19b", "h-16u"],
       body: String.raw`In Chapter N1.1 we saw that a number and its digit sum leave the same remainder on division by $9$. Why $9$? Because $10^k-1=99\dots9$ is a multiple of $9$. In base $b$ the number $b-1$ takes this role. By the factoring of $a^n-b^n$ (N1.2.6) we have
 $$b^k-1=(b-1)(b^{k-1}+\cdots+b+1).$$
 
@@ -594,6 +594,8 @@ In base $8$ we test with these rules for $7$ and for $9$. For $2531_8$ the digit
 
 {{item:h-24h}}
 
+{{item:h-12s}}
+
 {{item:h-17b}}
 
 {{item:h-18s}}
@@ -603,8 +605,6 @@ In base $8$ we test with these rules for $7$ and for $9$. For $2531_8$ the digit
 {{item:h-23m}}
 
 {{item:h-26m}}
-
-{{item:h-12s}}
 
 {{item:h-06u}}
 
@@ -1797,6 +1797,6 @@ The exponents are different, and the sum is $7+5+4+3+2+0=21$. By the argument wi
     }
   },
   review: { title: "Review Problems", items: ["r-50a", "r-23c", "r-24b", "r-23m", "r-13l", "r-51a", "r-01c", "r-18m", "r-10a", "r-11a", "r-base", "r-10m", "r-99l", "r-15p"] },
-  challenge: { title: "Challenge Problems", items: ["ch-86a", "ch-20h", "ch-07a", "ch-18f", "ch-91a", "ch-97a", "ch-08a", "ch-15f"] },
+  challenge: { title: "Challenge Problems", items: ["ch-86a", "ch-20h", "ch-08a", "ch-07a", "ch-18f", "ch-91a", "ch-97a", "ch-15f"] },
   marks: { hard: ["a-05a", "a-86a", "b-24h", "b-02b", "d-19m", "d-19c", "f-73a", "g-74a", "g-99a", "h-26m", "h-23b", "r-01c", "ch-07a", "ch-91a", "ch-97a"], veryHard: ["ch-18f", "ch-08a", "ch-15f"] }
 };

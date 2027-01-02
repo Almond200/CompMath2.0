@@ -6,7 +6,8 @@
   python3 tools/contest_levels.py --undo NAME      put its old ratings back
   python3 tools/contest_levels.py --check          fail if a moved rating is not its old one plus the move
 
-tools/data/contest-levels.json holds the moves. Each has a pattern for its papers and its points: pairs [old
+tools/data/contest-levels.json holds the moves. Each has a pattern for its papers (and for its years,
+when only some of them move that way) and its points: pairs [old
 rating, change], with straight lines between them and the end values beyond them. So a move always keeps the order
 of the problems inside a contest. "on" says whether the move is in force, and "before" keeps the rating each
 problem had without it (for a LIVE rating that is LIVE's own value, which tools/import-live-ratings.py moves too).
@@ -33,9 +34,14 @@ def load():
     return json.loads(DATA.read_text())
 
 
+def pattern(m):
+    """What the references of a move's papers look like. "years" narrows it to some years."""
+    return re.compile(f"(?:{m.get('years', '[0-9]{4}')}) (?:{m['papers']})")
+
+
 def move_of(data, ref, on_only=True):
     """The name of the move that covers this problem, if any."""
-    return next((k for k, m in data['moves'].items() if (m['on'] or not on_only) and re.match(r'\d{4} ' + m['papers'], ref)), None)
+    return next((k for k, m in data['moves'].items() if (m['on'] or not on_only) and pattern(m).match(ref)), None)
 
 
 def moved(points, old):
@@ -77,7 +83,7 @@ def main():
     now = {k: (int(float(e)), s) for k, e, s in re.findall(r'"([^"]+)": \{"elo":([\d.]+),"source":"(\w+)"\}', app)}
     published, pumac = json.loads(PUBLISHED.read_text()), json.loads(PUMAC.read_text())
     paper = lambda ref: ref.rsplit(', Problem ', 1)
-    papers = lambda m: {r for r in refs.values() if re.match(r'\d{4} ' + m['papers'], r)}
+    papers = lambda m: {r for r in refs.values() if pattern(m).match(r)}
     saved = lambda m: {f'{p}, Problem {n}': v for p, vs in m['before'].items() for n, v in vs.items()}
 
     if '--check' in sys.argv:
@@ -128,7 +134,7 @@ def main():
                     review['contestMove'] = v - old
                 else:
                     review.pop('contestMove', None)
-        mover = re.compile(r'\d{4} ' + m['papers'])
+        mover = pattern(m)
         if any(mover.match(r) for r in official):
             if len(flat) != 1:
                 sys.exit(f'{name} has ratings from official results, so its move must be the same for every rating')

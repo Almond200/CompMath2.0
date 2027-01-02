@@ -143,15 +143,15 @@ In the opening, $5^2-2^2=21$. This number becomes the subject of Section G2.2.5.
 
 ### Practice
 
-The first problem is a direct use of the theorem. The others ask you to recognize it: in a count of chords, with a second circle, and alongside the perpendicular from the center.
+The first problem is a direct use of the theorem. The others ask you to recognize it: with a second circle, alongside the perpendicular from the center, and in a count of chords.
 
 {{item:p-hmmt07}}
 
-{{item:p-ahsme91}}
-
 {{item:p-hmmt14c}}
 
-{{item:p-hmmt15n}}`
+{{item:p-hmmt15n}}
+
+{{item:p-ahsme91}}`
     },
     "G2.2.3": {
       body: String.raw`Now move $P$ outside the circle. A line through $P$ that meets the circle at two points is a __secant__; a line that meets it at exactly one point is a __tangent__. If a secant meets the circle at $A$ and $B$, with $A$ the nearer point, then both $PA$ and $PB$ are measured in the same direction from $P$. Is there still a constant product?
@@ -197,17 +197,17 @@ The same computation works when $P$ is inside the circle. There $P$ lies between
 
 {{item:p-amc20b10}}
 
-The first Practice Problem has the same structure in a different figure. Find the tangent and the secant yourself.
+The last Practice Problem has the same structure in a different figure. Find the tangent and the secant yourself.
 
 ### Practice
-
-{{item:p-smt24}}
 
 {{item:p-bmmt25}}
 
 {{item:p-ahsme59}}
 
-{{item:p-smt12}}`
+{{item:p-smt12}}
+
+{{item:p-smt24}}`
     },
     "G2.2.4": {
       body: String.raw`Two secants from the same outside point need no new work: each has product $PT^2$ by the {{ref:thm-tangent}}, so if one meets the circle at $A$ and $B$ and the other at $C$ and $D$,
@@ -300,9 +300,9 @@ The first Practice Problem runs the same configuration backwards: there the radi
 
 {{item:p-chmmc14}}
 
-{{item:p-ahsme95}}
+{{item:p-hmmt08}}
 
-{{item:p-hmmt08}}`
+{{item:p-ahsme95}}`
     },
     "G2.2.6": {
       body: String.raw`Knowing the theorem is the easy part. In a contest problem nobody labels the point whose power you should use, and the circle or the second intersection is often not drawn. This section is about finding them. Four habits do most of the work.
@@ -340,15 +340,15 @@ Power gives one equation per point. A problem can still have more unknowns than 
 
 ### Practice
 
+{{item:p-hmmt14t}}
+
+{{item:p-ahsme57}}
+
 {{item:p-mbmt19}}
 
 {{item:p-ahsme76}}
 
-{{item:p-ahsme57}}
-
-{{item:p-amc13}}
-
-{{item:p-hmmt14t}}`
+{{item:p-amc13}}`
     }
   },
   close: {

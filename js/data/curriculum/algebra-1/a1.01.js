@@ -345,17 +345,17 @@ $$\begin{aligned}x^4+4&=(x^2+2)^2-(2x)^2\\&=(x^2-2x+2)(x^2+2x+2).\end{aligned}$$
 
 {{item:p-02f}}
 
+{{item:p-16m}}
+
 {{item:p-14u}}
 
 {{item:p-13u}}
 
 {{item:p-20n}}
 
-{{item:p-00}}
-
 {{item:p-sim}}
 
-{{item:p-03c}}
+{{item:p-00}}
 
 {{item:p-15}}
 
@@ -365,9 +365,9 @@ $$\begin{aligned}x^4+4&=(x^2+2)^2-(2x)^2\\&=(x^2-2x+2)(x^2+2x+2).\end{aligned}$$
 
 {{item:p-54}}
 
-{{item:p-16m}}
-
 {{item:p-16a}}
+
+{{item:p-03c}}
 
 {{item:pf-six}}`
     },
@@ -416,8 +416,6 @@ A fraction can also be split. In $\dfrac{x-1}{x+1}$ the numerator is $(x+1)-2$, 
 
 {{item:p-06f}}
 
-{{item:p-18c}}
-
 {{item:p-02co}}
 
 {{item:p-5516}}
@@ -431,6 +429,8 @@ A fraction can also be split. In $\dfrac{x-1}{x+1}$ the numerator is $(x+1)-2$, 
 {{item:p-917}}
 
 {{item:p-cal18}}
+
+{{item:p-18c}}
 
 {{item:p-18co}}
 

@@ -28,7 +28,7 @@ This chapter is about the exact line between integers and all other numbers. Whi
   },
   sections: {
     "N1.6.1": {
-      essential: ["a-13a", "a-24b", "a-05f", "a-03a", "a-86a", "a-12p", "a-21l"],
+      essential: ["a-13a", "a-24b", "a-05f", "a-03a", "a-86a", "a-21l", "a-12p"],
       body: String.raw`The floor $\lfloor x\rfloor$ is the greatest integer that is at most $x$. This holds for negative numbers, too: $\lfloor-1.4\rfloor=-2$, because $-1$ is already greater than $-1.4$. On the number line the floor is the next integer to the left, or $x$ itself. In symbols
 $$\lfloor x\rfloor\le x<\lfloor x\rfloor+1.$$
 Sometimes we need the next integer to the right.
@@ -117,32 +117,32 @@ Each row of {{ref:fig:blocks}} is one block. In a sum or a count with $\lfloor\s
 
 {{item:a-15l}}
 
-{{item:a-12p}}
-
 {{item:a-15c}}
 
 {{item:a-18m}}
 
 {{item:a-21l}}
 
-{{item:a-10f}}
+{{item:a-15u}}
 
-{{item:a-16f}}
+{{item:a-12p}}
+
+{{item:a-10f}}
 
 {{item:pf-nest}}
 
-{{item:a-13k}}
+{{item:a-16f}}
 
-{{item:a-25m}}
+{{item:a-13k}}
 
 {{item:pf-half}}
 
-{{item:a-24m}}
+{{item:a-25m}}
 
-{{item:a-15u}}`
+{{item:a-24m}}`
     },
     "N1.6.2": {
-      essential: ["b-02k", "b-52a", "b-98f", "b-23h", "b-02a", "b-07k", "b-98h"],
+      essential: ["b-02k", "b-23h", "b-52a", "b-98f", "b-02a", "b-07k", "b-98h"],
       body: String.raw`A fraction of integers is an exact number. But is every number such a fraction?
 
 :::definition def-rat | Rational and irrational
@@ -203,6 +203,8 @@ __Proof.__ We get $(b-d)\sqrt N=c-a$. If $b\ne d$, then $\sqrt N=\frac{c-a}{b-d}
 
 {{item:b-own}}
 
+{{item:b-23h}}
+
 {{item:b-16p}}
 
 {{item:b-16a}}
@@ -227,8 +229,6 @@ __Proof.__ We get $(b-d)\sqrt N=c-a$. If $b\ne d$, then $\sqrt N=\frac{c-a}{b-d}
 
 {{item:b-13u}}
 
-{{item:b-23h}}
-
 {{item:b-04a}}
 
 {{item:b-56a}}
@@ -237,9 +237,9 @@ __Proof.__ We get $(b-d)\sqrt N=c-a$. If $b\ne d$, then $\sqrt N=\frac{c-a}{b-d}
 
 {{item:b-02a}}
 
-{{item:b-05k}}
-
 {{item:b-97u}}
+
+{{item:b-05k}}
 
 {{item:b-04l}}
 
@@ -274,7 +274,7 @@ __Proof.__ We get $(b-d)\sqrt N=c-a$. If $b\ne d$, then $\sqrt N=\frac{c-a}{b-d}
 {{item:b-16d}}`
     },
     "N1.6.3": {
-      essential: ["c-16c", "c-20t", "c-21c", "c-07l", "c-24m", "c-18h", "c-13d"],
+      essential: ["c-16c", "c-20t", "c-21c", "c-18h", "c-07l", "c-24m", "c-13d"],
       body: String.raw`In Section N1.5.1 we calculated in a given base. Now we turn the task around. We see a finished calculation, and something is missing: the base, a digit or a whole column. The columns tell us what fits.
 
 Multiplying by a single digit works from right to left. We multiply each digit, add the carry, write the remainder on division by $b$ and pass the quotient on. How large can a carry be?
@@ -317,15 +317,13 @@ If two numbers have the same number of digits, the first digit from the left in 
 
 {{item:c-o1}}
 
-{{item:c-04k}}
+{{item:c-19c}}
 
 {{item:c-o2}}
 
-{{item:c-02k}}
+{{item:c-04k}}
 
 {{item:c-13u}}
-
-{{item:c-19c}}
 
 {{item:c-09u}}
 
@@ -335,7 +333,13 @@ If two numbers have the same number of digits, the first digit from the left in 
 
 {{item:c-21c}}
 
+{{item:c-12s}}
+
+{{item:c-02k}}
+
 {{item:c-17l}}
+
+{{item:c-18h}}
 
 {{item:c-61a}}
 
@@ -359,8 +363,6 @@ If two numbers have the same number of digits, the first digit from the left in 
 
 {{item:c-24m}}
 
-{{item:c-18h}}
-
 {{item:c-11r}}
 
 {{item:c-21b}}
@@ -376,8 +378,6 @@ If two numbers have the same number of digits, the first digit from the left in 
 {{item:c-09l}}
 
 {{item:c-13r}}
-
-{{item:c-12s}}
 
 {{item:c-25y}}
 
@@ -1527,6 +1527,6 @@ Take all integers with the same remainder on division by $10{,}100$. From one to
     }
   },
   review: { title: "Review Problems", items: ["r-24f", "r-13", "r-19a", "r-20a", "r-o1", "r-12a", "r-10a", "r-18a", "r-19l", "r-pf", "r-02l", "r-12c", "r-16r", "r-15a"] },
-  challenge: { title: "Challenge Problems", items: ["h-26h", "h-12p", "h-17h", "h-13r", "h-20h", "h-20a", "h-12r", "h-02a", "h-13h"] },
+  challenge: { title: "Challenge Problems", items: ["h-26h", "h-17h", "h-13r", "h-20h", "h-12r", "h-02a", "h-20a", "h-13h", "h-12p"] },
   marks: { hard: ["a-10f", "a-15u", "pf-paper", "b-06a", "b-16d", "c-21b", "c-18m", "c-13b", "c-13d", "c-22b", "c-25y", "c-22d", "c-18s", "c-21d", "c-17n", "r-16r", "r-15a", "h-12p", "h-13r", "h-20a"], veryHard: ["h-20h", "h-12r", "h-02a", "h-13h"] }
 };

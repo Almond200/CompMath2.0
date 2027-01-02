@@ -264,10 +264,6 @@ __Proof.__ Look at the four lines through the center in {{ref:fig:center}}: the 
 
 {{item:f-00}}
 
-{{item:f-16}}
-
-{{item:f-07}}
-
 {{item:f-26h}}
 
 {{item:f-20}}
@@ -276,7 +272,17 @@ __Proof.__ Look at the four lines through the center in {{ref:fig:center}}: the 
 
 {{item:f-96}}
 
+{{item:f-07}}
+
+{{item:f-24f}}
+
+{{item:f-18}}
+
 {{item:f-08}}
+
+{{item:f-96a}}
+
+{{item:f-16}}
 
 {{item:f-26}}
 
@@ -291,12 +297,6 @@ __Proof.__ Look at the four lines through the center in {{ref:fig:center}}: the 
 {{item:f-03}}
 
 {{item:f-15}}
-
-{{item:f-96a}}
-
-{{item:f-18}}
-
-{{item:f-24f}}
 
 {{item:f-11b}}
 

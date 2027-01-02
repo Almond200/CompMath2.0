@@ -53,8 +53,6 @@ Often a problem needs two of them, one after the other. Then we must take care t
 
 {{item:a-23}}
 
-{{item:a-19}}
-
 {{item:a-22}}
 
 {{item:a-16}}
@@ -67,6 +65,8 @@ Often a problem needs two of them, one after the other. Then we must take care t
 
 {{item:a-04}}
 
+{{item:a-19}}
+
 {{item:a-15b}}
 
 {{item:a-17}}
@@ -74,7 +74,7 @@ Often a problem needs two of them, one after the other. Then we must take care t
 {{item:a-08}}`
     },
     "C1.9.2": {
-      essential: ["b-02", "b-18", "b-22", "b-12", "b-18b"],
+      essential: ["b-18", "b-02", "b-22", "b-12", "b-18b"],
       body: String.raw`A condition can be counted directly, or we can count what is forbidden and subtract. Which one is shorter? Look at the words of the problem. "At least one" and "not all" often have a simple opposite. "Exactly" and "in this order" usually go directly.
 
 Two things must be right if we subtract.
@@ -89,13 +89,13 @@ Two things must be right if we subtract.
 
 ### Practice
 
+{{item:b-18}}
+
 {{item:b-02}}
 
 {{item:b-11}}
 
 {{item:b-09}}
-
-{{item:b-18}}
 
 {{item:b-13}}
 
@@ -113,18 +113,18 @@ Two things must be right if we subtract.
 
 {{item:b-18b}}
 
-{{item:b-17}}
-
 {{item:b-06}}
 
 {{item:b-18l}}
 
 {{item:b-16l}}
 
-{{item:b-07}}`
+{{item:b-07}}
+
+{{item:b-17}}`
     },
     "C1.9.3": {
-      essential: ["d-23", "d-13", "d-20", "d-13u", "d-15", "d-24"],
+      essential: ["d-23", "d-13", "d-20", "d-15", "d-24", "d-13u"],
       body: String.raw`A probability can often be found in more than one way.
 
 - __Count__ equally likely outcomes. We must say what an outcome is.
@@ -150,27 +150,23 @@ It is worth doing it twice. If two different ways give the same number, an error
 
 {{item:d-17}}
 
-{{item:d-12}}
-
 {{item:d-23}}
-
-{{item:d-21}}
 
 {{item:d-13}}
 
+{{item:d-19}}
+
+{{item:d-12}}
+
 {{item:d-23a}}
 
-{{item:d-19}}
+{{item:d-21}}
 
 {{item:d-17p}}
 
 {{item:d-20}}
 
 {{item:d-25}}
-
-{{item:d-16}}
-
-{{item:d-13u}}
 
 {{item:d-13b}}
 
@@ -182,13 +178,17 @@ It is worth doing it twice. If two different ways give the same number, an error
 
 {{item:d-26}}
 
-{{item:d-23c}}
+{{item:d-17a}}
+
+{{item:d-13u}}
+
+{{item:d-00}}
+
+{{item:d-16}}
 
 {{item:d-08}}
 
-{{item:d-17a}}
-
-{{item:d-00}}`
+{{item:d-23c}}`
     },
     "C1.9.4": {
       body: String.raw`A wrong solution often looks good, and its answer may even be one of the choices. We look at three typical faults.
@@ -234,7 +234,7 @@ __False independence.__ "The first number is odd with $\frac12$, the second one,
 {{item:pf-circle}}`
     },
     "C1.9.5": {
-      essential: ["g-17", "g-26", "g-24", "g-16a", "g-12"],
+      essential: ["g-24", "g-17", "g-26", "g-16a", "g-12"],
       body: String.raw`Now we mix everything. No problem says which method it needs. Before you calculate, write down three things: What is one outcome? Are the outcomes equally likely? Is the condition easier, or its opposite?
 
 {{item:ex-tri}}
@@ -247,6 +247,8 @@ __False independence.__ "The first number is odd with $\frac12$, the second one,
 
 {{item:g-16}}
 
+{{item:g-24}}
+
 {{item:g-17}}
 
 {{item:g-25}}
@@ -255,13 +257,11 @@ __False independence.__ "The first number is odd with $\frac12$, the second one,
 
 {{item:g-86}}
 
-{{item:g-24}}
-
-{{item:g-99}}
-
 {{item:g-15}}
 
 {{item:g-16a}}
+
+{{item:g-99}}
 
 {{item:g-89}}
 
@@ -271,9 +271,9 @@ __False independence.__ "The first number is odd with $\frac12$, the second one,
 
 {{item:g-10}}
 
-{{item:g-70}}
+{{item:g-18}}
 
-{{item:g-18}}`
+{{item:g-70}}`
     }
   },
   close: {
@@ -1049,6 +1049,6 @@ For $1,1,11$ two of the numbers are multiples of $11$. The sum is $66$, so the t
     }
   },
   review: { title: "Review Problems", items: ["r-11", "r-05", "r-07", "r-04", "r-o1", "r-o2", "r-o3", "r-o4", "r-o5", "r-claim"] },
-  challenge: { title: "Challenge Problems", items: ["ch-24", "ch-09", "ch-24m", "ch-18", "ch-20", "ch-19", "ch-25h", "ch-22", "ch-24b", "ch-23", "ch-25p", "ch-20f", "ch-15", "ch-16", "ch-98", "ch-13"] },
+  challenge: { title: "Challenge Problems", items: ["ch-24", "ch-09", "ch-24m", "ch-18", "ch-20", "ch-19", "ch-25h", "ch-98", "ch-13", "ch-22", "ch-24b", "ch-23", "ch-20f", "ch-15", "ch-16", "ch-25p"] },
   marks: { hard: ["b-17", "b-18l", "d-08", "d-00", "pf-circle", "g-13", "g-10", "g-70", "g-18", "ch-18", "ch-20", "ch-19", "ch-22", "ch-24b", "ch-23", "ch-20f"], veryHard: ["b-07", "ch-25h", "ch-25p", "ch-15", "ch-16"] }
 };

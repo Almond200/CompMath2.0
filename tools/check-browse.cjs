@@ -32,7 +32,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   assert.deepEqual(await li.evaluate(el=>['.ptree-stem','.ptree-elbow'].map(q=>{const cs=getComputedStyle(el.querySelector(':scope > '+q));return cs.strokeWidth+' '+cs.stroke;})).then(x=>x[0]===x[1]),true,'one stroke for stem and elbow');
   assert.equal(await li.evaluate(el=>getComputedStyle(el,'::before').content),'none','no CSS-drawn stem');}
  assert(lis.length>=3);
- assert.equal(await page.locator('.elo-box .elo-num').innerText(),'2840');assert.match(await page.locator('.elo-note').innerText(),/of AIME problems/);assert.doesNotMatch(await page.locator('.prob-chain').innerText(),/LIVE/);
+ assert.equal(await page.locator('.elo-box .elo-num').innerText(),String(window.MATH_PROBLEM_RATINGS.ratings['2026-aime-i-9'].elo));assert.match(await page.locator('.elo-note').innerText(),/of AIME problems/);assert.doesNotMatch(await page.locator('.prob-chain').innerText(),/LIVE/);
  assert.equal(await page.locator('.elo-box .elo-bar.is-cur').count(),1);
  await page.locator('[data-elo-fam="all"]').click();assert.match(await page.locator('.elo-note').innerText(),/of the problems in this app$/);assert.equal(await page.locator('[data-elo-fam][aria-pressed="true"]').count(),1);
  // A column answers the pointer over its whole height: hovering above a short bar tints the

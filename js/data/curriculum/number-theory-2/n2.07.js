@@ -46,13 +46,13 @@ So the number of representations is a divisor count. For odd $n$ every factor pa
 
 ### Practice
 
+{{item:p-hmmt09}}
+
 {{item:p-amc07}}
 
 {{item:p-arml10}}
 
 {{item:p-lehigh04}}
-
-{{item:p-hmmt09}}
 
 {{item:p-amc24}}
 
@@ -565,6 +565,6 @@ In {{ref:fig:rect30}}, triangle $ABP$ is right with legs $30$ and $BP$, and $30^
     }
   },
   review: { title: "Review Problems", items: ["r-mbmt15", "r-pumac14", "r-amc11", "r-aime00", "r-arml12", "r-ahsme62", "r-lehigh09", "r-cmimc18", "r-1105", "r-lat"] },
-  challenge: { title: "Challenge Problems", items: ["ch-amc23", "ch-lehigh26", "ch-cmimc16", "ch-aime94", "ch-bmt19", "ch-bmt22", "ch-aime23"] },
+  challenge: { title: "Challenge Problems", items: ["ch-amc23", "ch-lehigh26", "ch-cmimc16", "ch-aime94", "ch-bmt19", "ch-aime23", "ch-bmt22"] },
   marks: { hard: ["ch-bmt19", "ch-bmt22"], veryHard: ["ch-aime23"] }
 };

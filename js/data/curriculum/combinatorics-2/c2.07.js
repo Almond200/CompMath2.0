@@ -53,13 +53,13 @@ When the total is close to the largest possible total $kc$, the substitution $x_
 
 ### Practice
 
-{{item:p-amc19}}
-
-{{item:p-amc18}}
-
 {{item:p-hmmt13}}
 
 {{item:p-mmaths14}}
+
+{{item:p-amc19}}
+
+{{item:p-amc18}}
 
 {{item:p-amc08}}
 

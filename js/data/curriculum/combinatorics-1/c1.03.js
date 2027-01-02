@@ -27,7 +27,7 @@ In this chapter the objects are arranged or distributed under rules. For each ru
   },
   sections: {
     "C1.3.1": {
-      essential: ["a-19s", "a-11", "a-17", "a-91", "a-19p", "a-01"],
+      essential: ["a-19s", "a-19p", "a-11", "a-17", "a-91", "a-01"],
       body: String.raw`### Objects that stay together
 
 Suppose some objects must stand next to each other. Then we tie them together into one __block__. First we arrange the blocks and the other objects in a row, and then we arrange the objects inside each block. From a finished row we can read both steps, so every allowed row is built exactly once.
@@ -80,6 +80,8 @@ A small check: for $n=4$ and $k=2$ the formula gives $\binom32=3$, and the sets 
 
 {{item:a-16}}
 
+{{item:a-19p}}
+
 {{item:a-11}}
 
 {{item:a-05}}
@@ -102,8 +104,6 @@ A small check: for $n=4$ and $k=2$ the formula gives $\binom32=3$, and the sets 
 
 {{item:a-20}}
 
-{{item:a-19p}}
-
 {{item:a-18v}}
 
 {{item:a-01}}
@@ -112,9 +112,9 @@ A small check: for $n=4$ and $k=2$ the formula gives $\binom32=3$, and the sets 
 
 {{item:a-25}}
 
-{{item:a-19d}}
-
 {{item:a-21}}
+
+{{item:a-19d}}
 
 {{item:pf-gap}}`
     },
@@ -168,11 +168,11 @@ We divided by $n$ because each seating gave $n$ different rows. With equal objec
 
 {{item:b-15}}
 
-{{item:b-22c}}
-
 {{item:b-11}}
 
 {{item:b-25}}
+
+{{item:b-22c}}
 
 {{item:b-14}}`
     },
@@ -240,6 +240,8 @@ With one bound both ways are fine. With two bounds a list can break both at the 
 
 {{item:c-14}}
 
+{{item:c-25}}
+
 {{item:c-05}}
 
 {{item:c-19}}
@@ -260,14 +262,12 @@ With one bound both ways are fine. With two bounds a list can break both at the 
 
 {{item:c-17}}
 
-{{item:c-25}}
-
 {{item:c-18}}
 
 {{item:c-23f}}`
     },
     "C1.3.4": {
-      essential: ["d-11a", "d-22", "d-04", "d-99", "d-11b", "d-17", "d-19"],
+      essential: ["d-04", "d-19", "d-99", "d-11b", "d-22", "d-17", "d-11a"],
       body: String.raw`"At least one" often means many cases. The opposite, "none", is a single case. So we count everything and take away what we do not want.
 
 {{item:ex-18}}
@@ -319,15 +319,11 @@ If different objects go to different groups and no group may stay empty, we take
 
 ### Practice
 
-{{item:d-11a}}
-
 {{item:d-24u}}
 
-{{item:d-23}}
+{{item:d-12}}
 
 {{item:d-11}}
-
-{{item:d-22}}
 
 {{item:d-01}}
 
@@ -343,6 +339,8 @@ If different objects go to different groups and no group may stay empty, we take
 
 {{item:d-98}}
 
+{{item:d-19}}
+
 {{item:d-15}}
 
 {{item:d-99}}
@@ -355,9 +353,11 @@ If different objects go to different groups and no group may stay empty, we take
 
 {{item:d-13}}
 
-{{item:d-07}}
+{{item:d-22}}
 
-{{item:d-12}}
+{{item:d-23}}
+
+{{item:d-07}}
 
 {{item:d-09}}
 
@@ -365,7 +365,7 @@ If different objects go to different groups and no group may stay empty, we take
 
 {{item:d-10}}
 
-{{item:d-19}}
+{{item:d-11a}}
 
 {{item:d-22c}}
 
@@ -373,11 +373,11 @@ If different objects go to different groups and no group may stay empty, we take
 
 {{item:d-06}}
 
-{{item:d-17p}}
-
 {{item:d-09f}}
 
 {{item:d-16}}
+
+{{item:d-17p}}
 
 {{item:pf-two}}`
     },
@@ -411,25 +411,25 @@ Stars and bars needs boxes that can be told apart. If the boxes are equal, only 
 
 {{item:e-09}}
 
-{{item:e-25}}
-
 {{item:e-21}}
 
 {{item:e-15}}
 
 {{item:e-26}}
 
+{{item:e-11}}
+
 {{item:e-chairs}}
 
 {{item:e-kids}}
-
-{{item:e-11}}
 
 {{item:e-22}}
 
 {{item:e-19}}
 
 {{item:e-21g}}
+
+{{item:e-25}}
 
 {{item:e-07}}`
     }

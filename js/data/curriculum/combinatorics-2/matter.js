@@ -47,13 +47,13 @@ The levels below are ratings on the scale that this app uses for its problems an
 
 | Your rating | What to expect |
 |---|---|
-| Below 1200 | __Too early.__ Most Practice Problems would be out of reach. Read Combinatorics & Probability I first. |
-| 1200 to 1500 | __A stretch.__ You are safe with combinations, but recursion and expected value are recent. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
-| 1500 to 2000 | __The best fit.__ You solve the middle counting problems of an AMC 10 or AMC 12, not the last ones. Read everything, and work most of the problems. |
-| 2000 to 2300 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
+| Below 1350 | __Too early.__ Most Practice Problems would be out of reach. Read Combinatorics & Probability I first. |
+| 1350 to 1650 | __A stretch.__ You are safe with combinations, but recursion and expected value are recent. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
+| 1650 to 2100 | __The best fit.__ You solve the middle counting problems of an AMC 10 or AMC 12, not the last ones. Read everything, and work most of the problems. |
+| 2100 to 2300 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
 | Above 2300 | __Probably too easy.__ Inclusion and exclusion, states, recursions and expected value are routine. Go to Combinatorics & Probability III. |
 
-Half of the contest problems in this book are rated between 1600 and 2200; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
+Half of the contest problems in this book are rated between 1800 and 2300; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
 
 __Finding your rating.__ Arena's placement gives you one starting rating, the same for all four subjects, so it can be far off in your strongest or weakest one. As you answer rated problems in counting and probability, that subject gets a rating of its own, and it is reliable after about six correct answers. Until then, use the descriptions in the table and the self-check on the Prerequisites page. You can also open a section in the middle of the book: if you solve about half of its Practice Problems, the book fits.
 

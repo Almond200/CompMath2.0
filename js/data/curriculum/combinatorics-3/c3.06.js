@@ -102,9 +102,9 @@ Partial fractions divide by differences of roots, and the coefficients $\frac c{
 
 {{item:p-lehigh22}}
 
-{{item:p-pumac19}}
+{{item:p-bmt18}}
 
-{{item:p-bmt18}}`
+{{item:p-pumac19}}`
     },
     "C3.6.3": {
       body: String.raw`### Partition products
@@ -206,19 +206,19 @@ The two markers of Section 1 and the filter work together: a derivative weights 
 
 ### Practice
 
-{{item:p-pumac23}}
+{{item:p-mmaths}}
 
 {{item:p-pumac18}}
-
-{{item:p-mmaths}}
 
 {{item:p-umd21}}
 
 {{item:p-bmt19}}
 
+{{item:p-aime07}}
+
 {{item:p-ahsme89}}
 
-{{item:p-aime07}}`
+{{item:p-pumac23}}`
     },
     "C3.6.5": {
       body: String.raw`### The Catalan series

@@ -900,5 +900,5 @@ The answer is $169$.`
     },
   },
   review: { title: "Review Problems", items: ["r-lehigh00", "r-umd16", "r-lehigh14", "r-umd17", "r-round", "r-pumac13", "r-amc20", "r-smt11", "r-mmaths16", "r-tiles", "r-runs", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac13", "ch-hmmt22", "ch-amc10", "ch-lehigh21", "ch-amc19", "ch-aime07"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt22", "ch-amc10", "ch-lehigh21", "ch-amc19", "ch-aime07", "ch-pumac13"] }
 };

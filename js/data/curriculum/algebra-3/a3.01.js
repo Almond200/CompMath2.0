@@ -169,9 +169,9 @@ Raise the second degree from $3$ to $4$. The difference $k=2$ is now even, and e
 
 ### Practice
 
-{{item:p-hmmt00}}
-
 {{item:p-aime25}}
+
+{{item:p-hmmt00}}
 
 {{item:p-folium}}`
     },

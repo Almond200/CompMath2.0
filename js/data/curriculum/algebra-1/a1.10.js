@@ -120,11 +120,11 @@ So for a polynomial of degree $3$ the first differences have degree $2$, the sec
 
 {{item:d-80a}}
 
+{{item:d-17h}}
+
 {{item:d-16m}}
 
 {{item:d-16c}}
-
-{{item:d-20f}}
 
 {{item:d-03c}}
 
@@ -138,15 +138,15 @@ So for a polynomial of degree $3$ the first differences have degree $2$, the sec
 
 {{item:d-17c}}
 
-{{item:d-15u}}
-
 {{item:d-15h}}
-
-{{item:d-17h}}
 
 {{item:d-20c}}
 
 {{item:d-15c}}
+
+{{item:d-15u}}
+
+{{item:d-20f}}
 
 {{item:d-12u}}
 
@@ -309,7 +309,7 @@ $$\begin{aligned}x^3-4x^2+x+6&=(x+1)(x^2-5x+6)\\&=(x+1)(x-2)(x-3).\end{aligned}$
 {{item:f-08u}}`
     },
     "A1.10.3": {
-      essential: ["y-10u", "y-13l", "y-16h", "y-06a", "y-26a", "y-20u"],
+      essential: ["y-10u", "y-16h", "y-13l", "y-06a", "y-26a", "y-20u"],
       body: String.raw`The equation $x^4-5x^2+4=0$ has the degree $4$. But it contains only $x^2$ and its square. With the name $t=x^2$ it is $t^2-5t+4=0$, so $t=1$ or $t=4$. Then we go back: $x=\pm1$ or $x=\pm2$.
 
 A substitution has two parts. First solve for the new letter. Then go back to $x$, and ask for each value of $t$ how many $x$ belong to it. From $t=-1$ no real $x$ would come.
@@ -363,6 +363,10 @@ If we know $f(x)$, then $f(x-3)$ has the same values, but at numbers that are gr
 
 {{item:y-10u}}
 
+{{item:y-10c}}
+
+{{item:y-16h}}
+
 {{item:y-21l}}
 
 {{item:y-16u}}
@@ -373,13 +377,9 @@ If we know $f(x)$, then $f(x-3)$ has the same values, but at numbers that are gr
 
 {{item:y-13l}}
 
-{{item:y-10c}}
-
 {{item:y-66a}}
 
 {{item:y-17l}}
-
-{{item:y-16h}}
 
 {{item:y-17u}}
 
@@ -403,9 +403,9 @@ If we know $f(x)$, then $f(x-3)$ has the same values, but at numbers that are gr
 
 {{item:y-09c}}
 
-{{item:y-00c}}
-
 {{item:y-13i}}
+
+{{item:y-00c}}
 
 {{item:y-77a}}
 
@@ -1556,6 +1556,6 @@ The sum of the squares is $\frac{11\cdot12\cdot23}6=506$. So $2v=36-506=-470$. T
     }
   },
   review: { title: "Review Problems", items: ["r-25f", "r-66a", "r-09c", "r-04c", "r-19c", "r-99f", "r-02u", "r-58a", "r-20l", "r-97u", "r-21c", "r-16c", "r-18c", "r-13s", "r-09u", "r-20h", "r-07u", "r-22u", "r-26m", "r-21a", "r-24a"] },
-  challenge: { title: "Challenge Problems", items: ["ch-13p", "ch-24b", "ch-26a", "ch-22g", "ch-20p", "ch-13l", "ch-16b", "ch-25f"] },
+  challenge: { title: "Challenge Problems", items: ["ch-20p", "ch-24b", "ch-26a", "ch-22g", "ch-13l", "ch-13p", "ch-16b", "ch-25f"] },
   marks: { hard: ["d-18f", "y-00c", "y-18c", "m-13d", "m-09f", "m-63a", "m-00a", "v-09h", "r-19c", "r-26m", "ch-22g", "ch-16b", "ch-25f"], veryHard: ["y-11d", "ch-20p", "ch-13l"] }
 };

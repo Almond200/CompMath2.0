@@ -157,9 +157,9 @@
     return Math.min(deadline, session.round.submitAt ?? session.updated + 3000);
   }
   function problemMinutes(elo) {
-    if (elo < 1000) return 3;
-    if (elo < 1600) return 4;
-    if (elo < 2200) return 6;
+    if (elo < 1250) return 3;
+    if (elo < 1850) return 4;
+    if (elo < 2250) return 6;
     if (elo < 2800) return 10;
     if (elo < 3400) return 15;
     return 20;

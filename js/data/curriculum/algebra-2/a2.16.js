@@ -376,11 +376,11 @@ Two cautions. Squaring loses signs, so a value found this way must be checked ag
 
 ### Practice
 
-{{item:p-pumac09}}
+{{item:p-chmmc18}}
 
 {{item:p-lehigh21}}
 
-{{item:p-chmmc18}}`
+{{item:p-pumac09}}`
     }
   },
   close: {

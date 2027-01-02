@@ -76,11 +76,11 @@ In $x^4-5x^2+4=0$ only $x^2$ and its square appear. Call it $t=x^2$. Then $t^2-5
 
 ### Practice
 
-{{item:p-14s}}
-
 {{item:p-16p}}
 
 {{item:p-17f}}
+
+{{item:p-14s}}
 
 {{item:p-05f}}
 
@@ -292,8 +292,6 @@ A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So th
 
 {{item:p-20p}}
 
-{{item:p-15f}}
-
 {{item:p-17b}}
 
 {{item:p-16k}}
@@ -341,6 +339,8 @@ A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So th
 {{item:p-11p}}
 
 {{item:p-15c}}
+
+{{item:p-15f}}
 
 {{item:p-51m}}`
     },
@@ -401,13 +401,13 @@ If the roots are integers, the product is a strong condition. Only a few pairs o
 
 {{item:p-63p}}
 
-{{item:p-14r}}
-
 {{item:p-55r}}
 
 {{item:p-66m}}
 
 {{item:p-08a}}
+
+{{item:p-14r}}
 
 {{item:p-74h}}
 
@@ -425,8 +425,6 @@ If the roots are integers, the product is a strong condition. Only a few pairs o
 
 {{item:p-19s}}
 
-{{item:p-14g}}
-
 {{item:p-22b}}
 
 {{item:p-68m}}
@@ -438,6 +436,8 @@ If the roots are integers, the product is a strong condition. Only a few pairs o
 {{item:p-52m}}
 
 {{item:p-07a}}
+
+{{item:p-14g}}
 
 {{item:p-65s}}
 
@@ -2015,6 +2015,6 @@ Together there are $2+1+1=4$ polynomials, choice (B).`
     }
   },
   review: { title: "Review Problems", items: ["r-12q", "r-25p", "r-24t", "r-50e", "r-15d", "r-18m", "r-17q", "r-23x", "r-25a", "r-02t", "r-65p", "r-14t", "r-21t", "r-77c"] },
-  challenge: { title: "Challenge Problems", items: ["ch-13", "ch-14", "ch-11", "ch-22", "ch-07", "ch-17", "ch-21", "ch-19"] },
+  challenge: { title: "Challenge Problems", items: ["ch-13", "ch-11", "ch-22", "ch-17", "ch-21", "ch-14", "ch-07", "ch-19"] },
   marks: { hard: ["p-99f", "p-19f", "p-17z", "p-78c", "r-18m", "r-14t", "r-21t", "r-77c", "ch-22", "ch-07", "ch-17"], veryHard: ["ch-21", "ch-19"] }
 };

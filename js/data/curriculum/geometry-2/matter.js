@@ -42,13 +42,13 @@ The levels below are ratings on the scale that this app uses for its problems an
 
 | Your rating | What to expect |
 |---|---|
-| Below 1100 | __Too early.__ Most Practice Problems would be out of reach. Read Geometry I first, above all similarity and circles. |
-| 1100 to 1400 | __A stretch.__ You are safe with similar triangles, but circles and trigonometry are recent. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
-| 1400 to 1900 | __The best fit.__ You solve the middle geometry problems of an AMC 10 or AMC 12, not the last ones. Read everything, and work most of the problems. |
-| 1900 to 2300 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
-| Above 2300 | __Probably too easy.__ Power of a point, cyclic quadrilaterals, the laws of sines and cosines and mass points are all routine. Go to Geometry III. |
+| Below 1300 | __Too early.__ Most Practice Problems would be out of reach. Read Geometry I first, above all similarity and circles. |
+| 1300 to 1600 | __A stretch.__ You are safe with similar triangles, but circles and trigonometry are recent. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
+| 1600 to 2100 | __The best fit.__ You solve the middle geometry problems of an AMC 10 or AMC 12, not the last ones. Read everything, and work most of the problems. |
+| 2100 to 2350 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
+| Above 2350 | __Probably too easy.__ Power of a point, cyclic quadrilaterals, the laws of sines and cosines and mass points are all routine. Go to Geometry III. |
 
-Half of the contest problems in this book are rated between 1600 and 2200; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
+Half of the contest problems in this book are rated between 1800 and 2300; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
 
 __Finding your rating.__ Arena's placement gives you one starting rating, the same for all four subjects, so it can be far off in your strongest or weakest one. As you answer rated problems in geometry, that subject gets a rating of its own, and it is reliable after about six correct answers. Until then, use the descriptions in the table and the self-check on the Prerequisites page. You can also open a section in the middle of the book: if you solve about half of its Practice Problems, the book fits.
 

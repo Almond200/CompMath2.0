@@ -20,29 +20,28 @@ A new problem has no old number: place it by step 2, close to trusted ratings at
 
 ## What each range is like
 
-A loose guide (owner, 2026-12-27), for when a direct comparison is vague. It describes where the app's ratings of **modern problems**, 2020 to 2026, sit now. It was written from the AMC, the AIME and HMMT, whose ratings come from LIVE or nearly all from official solve counts, after reading 161 of their problems spread over the ranges. It is a description, not a rule:
+A loose guide (owner, 2026-12-27), for when a direct comparison is vague. It describes where the app's ratings of **modern problems**, 2020 to 2026, sit now. It was written from the AMC, the AIME and HMMT, whose ratings come from LIVE or nearly all from official solve counts, after reading 161 of their problems spread over the ranges. When the AMC rose and the AIME fell on 2027-01-02, the ranges, places and examples were brought in line from the new medians; the problems were not read again. It is a description, not a rule:
 
 - **It is never a reason by itself to move a rating.** Solve the problem and compare it with others first (the rule above).
 - **The edges are soft.** A problem near one fits either side.
-- **A question number is only a hint.** Among recent papers of one contest, the ratings at the same number usually spread over 250 to 500 points. The last problem of the 2026 AMC 10A has 2030; the usual one has about 2450.
+- **A question number is only a hint.** Among recent papers of one contest, the ratings at the same number usually spread over 250 to 500 points. The last problem of the 2026 AMC 10A has 2280; the usual one has about 2700.
 
 | Elo | What solving it is like | Usual place in recent papers | A typical one |
 |---|---|---|---|
-| 100 to 350 | One operation with small numbers, such as half of 30. Rare: 13 problems, all rated from official results | the easiest question of a Pascal paper | 2023 Pascal #2 (290): count the shaded squares of a small grid; 99.5% did |
-| 350 to 500 | Do the arithmetic the statement asks for | AMC 8 #1 | 2023 AMC 8 #1 (370): the value of an expression |
-| 500 to 800 | Two or three familiar steps in a row: a ratio, a percent, an area | AMC 8 #2 to #5, AMC 10 #1 | 2026 AMC 8 #4 (770): savings fall by 20%, then grow by 50% |
-| 800 to 1100 | Turn a short story or a figure into one familiar rule, then calculate | AMC 8 #6 to #11, AMC 10 #2 to #4, AMC 12 #1 and #2 | 2021 Spring AMC 10A #5 (900): the mean of the remaining scores, from totals |
-| 1100 to 1400 | A standard technique, with one condition or case to watch | AMC 8 #12 to #14, AMC 10 #5 to #9, AMC 12 #3 to #6 | 2023 AMC 10B #8 (1250): a units digit from two cycles of powers |
-| 1400 to 1700 | Choose the right method or set-up. After that it is routine | AMC 8 #15 to #22, AMC 10 #10 to #16, AMC 12 #7 to #13 | 2021 Spring AMC 12A #11 (1600): unfold the path of a laser that bounces twice |
-| 1700 to 2000 | One step that isn't obvious, or a careful count with several cases | the last three of an AMC 8, AMC 10 #17 to #19, AMC 12 #14 to #18, AIME #1 | 2023 AMC 12A #17 (1910): every path of the frog has the same probability, so only the number of paths matters |
-| 2000 to 2300 | The statement doesn't suggest the method, or two standard tools must be joined | AMC 10 #20 to #23, AMC 12 #19 to #22, AIME #2 and #3 | 2022 AMC 10A #23 (2170): subtract squared distances so that the unknowns cancel |
-| 2300 to 2600 | **AIME #4 to #7.** One key idea has to be found, and several exact steps follow | also the last two of an AMC 10 and the last three of an AMC 12 | 2021 AIME II #6 (2440): the condition on two sets factors, so one contains the other |
-| 2600 to 2900 | A longer chain: a strong idea and careful work, or two ideas that need each other | AIME #8, and the hardest last problems of the AMC 12 | 2023 AIME II #6 (2740): when is the midpoint of two random points in an L-shape inside it |
-| 2900 to 3200 | Several linked ideas. The natural first approach gets stuck or becomes very long | AIME #9 to #13 | 2025 AIME I #9 (2920): two reflections replace the rotation of a parabola and avoid a quartic |
-| 3200 to 3500 | A hidden structure has to be found, and real work is left after it, with cases that are easy to miss | AIME #14 and #15, HMMT February #8 | 2022 AIME I #15 (3270): a trigonometric substitution turns three equations into sums of angles |
-| 3500 and up | The hardest short-answer problems. Few strong students solve one during the contest | the hardest AIME #15, HMMT February #9 and #10 | 2025 AIME I #14 (3500): an inequality used twice gives the least sum of five distances |
+| Below 600 | One operation with small numbers, such as half of 30. Rare: 16 problems, nearly all rated from official results | the easiest questions of a Pascal paper | 2023 Pascal #2 (540): count the shaded squares of a small grid; 99.5% did |
+| 600 to 750 | Do the arithmetic the statement asks for | AMC 8 #1 | 2023 AMC 8 #1 (620): the value of an expression |
+| 750 to 1050 | Two or three familiar steps in a row: a ratio, a percent, an area | AMC 8 #2 to #5, AMC 10 #1 | 2026 AMC 8 #4 (1020): savings fall by 20%, then grow by 50% |
+| 1050 to 1350 | Turn a short story or a figure into one familiar rule, then calculate | AMC 8 #6 to #11, AMC 10 #2 to #4, AMC 12 #1 and #2 | 2021 Spring AMC 10A #5 (1150): the mean of the remaining scores, from totals |
+| 1350 to 1650 | A standard technique, with one condition or case to watch | AMC 8 #12 to #14, AMC 10 #5 to #9, AMC 12 #3 to #6 | 2023 AMC 10B #8 (1500): a units digit from two cycles of powers |
+| 1650 to 1950 | Choose the right method or set-up. After that it is routine | AMC 8 #15 to #22, AMC 10 #10 to #16, AMC 12 #7 to #13, AIME #1 | 2021 Spring AMC 12A #11 (1850): unfold the path of a laser that bounces twice |
+| 1950 to 2200 | One step that isn't obvious, or a careful count with several cases | the last three of an AMC 8, AMC 10 #17 to #19, AMC 12 #14 to #17, AIME #2 to #5 | 2023 AMC 12A #17 (2160): every path of the frog has the same probability, so only the number of paths matters |
+| 2200 to 2450 | The statement doesn't suggest the method, or one key idea has to be found and several exact steps follow | AMC 10 #20 to #23, AMC 12 #18 to #21, AIME #6 to #8 | 2022 AMC 10A #23 (2420): subtract squared distances so that the unknowns cancel |
+| 2450 to 2700 | A longer chain: a strong idea and careful work, or two ideas that need each other | the last two of an AMC 10, AMC 12 #22 to #24, AIME #9 to #11 | 2025 AIME I #9 (2540): two reflections replace the rotation of a parabola and avoid a quartic |
+| 2700 to 3000 | A hidden structure has to be found, and real work is left after it, with cases that are easy to miss | AIME #12 to #15, the last of an AMC 12, HMMT February #6 | 2022 AIME I #15 (2780): a trigonometric substitution turns three equations into sums of angles |
+| 3000 to 3400 | Several linked ideas. The natural first approach gets stuck or becomes very long | the hardest AIME #14 and #15, HMMT February #7 and #8 | 2025 AIME I #14 (3000): an inequality used twice gives the least sum of five distances |
+| 3400 and up | The hardest short-answer problems. Few strong students solve one during the contest | HMMT February #9 and #10 | 2024 HMMT February Algebra and Number Theory #9 (4130) |
 
-**AIME #5 to #7** have a median of 2510 in recent papers, and most lie between 2390 and 2720.
+**AIME #5 to #7** have a median of 2250 in recent papers, and most lie between 2170 and 2400.
 
 **Rating and student.** In Arena's formula, a student has an even chance on a problem with the student's own rating. Against a problem 400 points higher the chance is 1 in 11.
 
@@ -54,20 +53,20 @@ Contests have become harder, the AIME most of all, so the same question number m
 
 | Median rating | 1983 to 1989 | 1990 to 1999 | 2000 to 2009 | 2010 to 2019 | 2020 to 2026 |
 |---|---:|---:|---:|---:|---:|
-| AIME #5 to #7 | 2110 | 2260 | 2410 | 2490 | 2510 |
-| AIME #13 to #15 | 2650 | 2650 | 3160 | 3270 | 3320 |
-| AMC 12 #21 to #25 | | | 2240 | 2390 | 2380 |
-| AMC 10 #21 to #25 | | | 1780 | 2110 | 2140 |
-| AMC 8 #21 to #25 | | | 1560 | 1540 | 1700 |
+| AIME #5 to #7 | 1980 | 2080 | 2180 | 2240 | 2250 |
+| AIME #13 to #15 | 2350 | 2350 | 2700 | 2780 | 2830 |
+| AMC 12 #21 to #25 | | | 2480 | 2630 | 2630 |
+| AMC 10 #21 to #25 | | | 2020 | 2330 | 2390 |
+| AMC 8 #21 to #25 | | | 1800 | 1790 | 1950 |
 
-The papers of 2020 to 2026 by fifths, medians again (all taken on 2026-12-27):
+The papers of 2020 to 2026 by fifths, medians again (the AMC and the AIME taken on 2027-01-02, after their move, HMMT on 2026-12-27):
 
 | Contest | First fifth of the paper | Second | Middle | Fourth | Last fifth |
 |---|---:|---:|---:|---:|---:|
-| AMC 8 | 720 | 970 | 1160 | 1420 | 1700 |
-| AMC 10 | 1000 | 1300 | 1540 | 1800 | 2140 |
-| AMC 12 | 1080 | 1480 | 1690 | 2010 | 2380 |
-| AIME | 2110 | 2390 | 2780 | 2990 | 3320 |
+| AMC 8 | 970 | 1220 | 1410 | 1670 | 1950 |
+| AMC 10 | 1250 | 1550 | 1800 | 2050 | 2390 |
+| AMC 12 | 1340 | 1730 | 1940 | 2260 | 2630 |
+| AIME | 1980 | 2170 | 2440 | 2590 | 2830 |
 | HMMT November | 1110 | 1400 | 1730 | 2030 | 2450 |
 | HMMT February | 1590 | 2060 | 2460 | 3210 | 3780 |
 
@@ -126,7 +125,7 @@ The ten 2019 HMMT February Geometry problems and fifty 2026 AMC 10A/12A problems
 
 **Girls in Math at Yale (2026-11-13).** Rated the same way as MMATHS, a little easier at the top: Problem 1 near an early AMC 10 problem (about 600 to 1100), Problem 12 near a late AMC 12 or early AIME problem (about 2100 to 2600).
 
-**Lehigh (2026-11-13).** Lehigh posts how many students solved each problem in most years, so these ratings come from the counts: 1500 + 300 ln((N - s + 1/2)/(s + 1/2)) for the whole field of N students with s solvers, with intercept 1700 when only the top students are counted; rounded to 10 and kept between 500 (600) and 2900. Years without counts get author estimates.
+**Lehigh (2026-11-13).** Lehigh posts how many students solved each problem in most years, so these ratings come from the counts: 1500 + 300 ln((N - s + 1/2)/(s + 1/2)) for the whole field of N students with s solvers, with intercept 1700 when only the top students are counted; rounded to 10 and kept between 500 (600) and 2900. Years without counts get author estimates. On 2027-01-02 every year moved up at the easy end ("Whole contests moved" below), so the ratings are no longer the formula's own numbers.
 
 **PUMaC and BMT (November 2026).** Their author estimates were lowered by about 550 on average on 2026-11-20 (PR #374, the owner's review). On 2026-11-26 and 27 the audits of all PUMaC and BMT papers (PRs #455 to #481) changed about 840 of them again, almost all downward, by 200 to 680 on average in a pull request; most have no entry in the register. The reviews after that (PRs #500 to #522 and #608) changed about 400 more in SMT, BMT and PUMaC. PUMaC publishes solve counts for some years, and the audit used those of 2016 to 2018 as a cross-check ([the audit](docs/history/audits/problems.md)). Judging of this kind runs too low ("How far off judgments are" above), so on 2026-12-27 the owner had 1,058 PUMaC, BMT and SMT ratings put back to their exact values from just before 2026-11-26: every one that had ended up lower, except 38. Those stay for a look one by one: 32 whose accepted answer changed since, four whose current rating fits the published solve count better, one voided, and one whose cut was confirmed by a second solution. The lowering of 2026-11-20 stays in the restored values, and the 75 ratings that ended up higher are untouched.
 
@@ -194,7 +193,7 @@ Some contests publish what percent of their students chose each answer, or how m
 The CEMC publishes the percent for each answer, and since 2022 the last five questions ask for a number, so nobody can guess them.
 
 - **One slope, 235.** The score table of 2022 shows that the students of each paper are spread like those of an AMC 10. One unit of ability is worth 180 points here, between the AMC 8 (170) and the AMC 10 and 12 (190), whose scale these contests share.
-- **The three levels: 1205, 1285 and 1356.** A level is the rating of a problem that half the students solve. Problems on two of the papers (55 pairs) show that Cayley's students are stronger than Pascal's by 80 points and Fermat's by 150, give or take 15. The old ratings had put them 160 and 290 apart. So the three together keep the average they had, while Pascal as a whole went up by about 90, Fermat down by about 50, and Cayley stayed.
+- **The three levels: 1205, 1285 and 1356** (each 250 higher since the three contests moved with the AMC, "Whole contests moved" below). A level is the rating of a problem that half the students solve. Problems on two of the papers (55 pairs) show that Cayley's students are stronger than Pascal's by 80 points and Fermat's by 150, give or take 15. The old ratings had put them 160 and 290 apart. So the three together keep the average they had, while Pascal as a whole went up by about 90, Fermat down by about 50, and Cayley stayed.
 - **The same level every year.** Against the old ratings, the years of one contest differ by 45 points, which is about what chance gives. 2021, when only half as many students sat the papers, is the least certain.
 - **Not used:** 2024 Cayley #10 (everybody got credit), 2021 Pascal #25 (withdrawn), 2022 Fermat #24 (the numbers contradict each other), and #25 of the three papers of 2023 and of 2022 Fermat (not printed, since the right answer was not among the five most chosen). They keep their estimates.
 
@@ -202,7 +201,7 @@ The CEMC publishes the percent for each answer, and since 2022 the last five que
 
 ### SMT 2012
 
-SMT published how many students solved each problem of 2012. Slope 295, as for HMMT and PUMaC. The three subject tests share one level, 1776. The General test is 295 lower: five problems that it shares with the others were all solved less often there, by nearly the same factor. The 50 problems keep the average they had. They moved by 228 points on average, 29 by 200 or more; the biggest is General #7 (1600 to 2220, 10 of 136). Their 120 to 220 students make a rating rougher than the AMC's, by up to 100 points for most and more for a problem that hardly anybody solved.
+SMT published how many students solved each problem of 2012. Slope 295, as for HMMT and PUMaC. The three subject tests share one level, 1776 (1906 since SMT 2012 moved up by 130, "Whole contests moved" below). The General test is 295 lower: five problems that it shares with the others were all solved less often there, by nearly the same factor. The 50 problems keep the average they had. They moved by 228 points on average, 29 by 200 or more; the biggest is General #7 (1600 to 2220, 10 of 136). Their 120 to 220 students make a rating rougher than the AMC's, by up to 100 points for most and more for a problem that hardly anybody solved.
 
 ### Is the AMC too low beside the AIME?
 
@@ -228,6 +227,7 @@ SMT published how many students solved each problem of 2012. Slope 295, as for H
 |---|---:|---|
 | AMC 8, 10 and 12, with their older names AJHSME and AHSME | 5,535 | +250, every problem |
 | AIME | 1,065 | 100 down for a rating up to 2000, more and more above it, 500 down from 3300 on |
+| The ten contests matched to the AMC on 2026-12-24: Pascal, Cayley, Fermat, UKMT, MATHCOUNTS, Columbus State, Utah State, MBMT, BmMT, Calgary Junior | 6,403 | +250, every problem |
 
 **The AMC and the AIME** (the owner approved this move). By the 2010 results the AIME's problems stood 370, 580 and 880 points too high above the AMC's, for the first, the middle and the last third of the paper. The move takes back about two thirds of that:
 
@@ -241,6 +241,45 @@ SMT published how many students solved each problem of 2012. Slope 295, as for H
 - **Why by the rating and not by the question number.** The last questions of the 1980s are about as hard as a modern #7, and have about the same rating. By number they would have dropped 500 and a modern #7 only 300. So the older papers moved less: #11 to #15 went down by 275 on average in the 1980s and by 460 since 2020.
 - **The AMC 8 and the AHSME moved with the AMC 10 and 12,** because LIVE rates them all on one scale, and a problem of the same level should have the same rating in every one of them.
 - **The ratings from official AMC results** moved too. Their level had been set to the average that each paper had before.
+
+**How the other contests were measured** (the owner allowed a move wherever it makes the ratings fit together better). Contests use the same questions again, often with other numbers. A search over all statements and solutions gave about 1,000 candidates. Each pair was judged from the two texts, without its ratings: is it the same question, about equally hard? About 250 were. The gap is the rating of the problem less the rating of its match in the AMC or AIME, after their move.
+
+**The ten contests matched to the AMC on 2026-12-24** had been put on the AMC's old scale, and when the AMC rose they were left 250 behind. So they rose by the same 250:
+
+| Contest | Matches | Average gap before | Average size of the error, before | Now |
+|---|---:|---:|---:|---:|
+| Utah State | 36 | -300 | 320 | 170 |
+| Columbus State | 35 | -280 | 300 | 150 |
+| Cayley | 12 | -330 | 340 | 180 |
+| MATHCOUNTS | 12 | -250 | 250 | 110 |
+| UKMT | 11 | -190 | 330 | 260 |
+| BmMT | 10 | -280 | 360 | 240 |
+| Fermat | 9 | -310 | 310 | 140 |
+| MBMT | 8 | -370 | 400 | 240 |
+| Pascal | 5 | -180 | 200 | 180 |
+| Calgary Junior | 1 | -230 | 230 | 20 |
+
+Pascal, Cayley and Fermat share one scale by their official results, so they move together. Calgary Junior has one match only; it moved because it had been put on the AMC's scale with the others, by the same method.
+
+**Seven more that were too low at the easy end.** These carry author estimates, or a formula whose level was an estimate. Their matches say that they stood far below the AMC, above all the easier problems. They rise by 250 up to a rating of 1700, then by less and less, and not at all from 2400 on. Their hard problems don't move, because few of the matches were that hard.
+
+| Contest | Problems | Matches | Closer now | Average gap before | Average size of the error, before | Now | Average change |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Lehigh | 1,020 | 28 | 21 | -340 | 500 | 350 | +197 |
+| UMD | 725 | 15 | 15 | -470 | 470 | 230 | +228 |
+| Duke Math Meet | 196 | 10 | 9 | -400 | 410 | 210 | +160 |
+| Math Prize for Girls | 340 | 10 | 8 | -370 | 440 | 290 | +146 |
+| ARML Local | 60 | 8 | 8 | -490 | 490 | 250 | +203 |
+| BMT | 400 | 8 | 6 | -330 | 460 | 300 | +122 |
+| SMT | 667 | 7 | 7 | -530 | 530 | 300 | +129 |
+
+The 2012 papers of SMT are rated from their own results, so they move by one number, 130, the average of the other years. After the move UMD, Duke, SMT and ARML Local probably still stand 200 or so too low at the easy end. Ten matches are too few for a bigger step.
+
+**Left alone.** HMMT February (5 matches) and PUMaC Division A (5) stand 50 and 80 below their matches, which is no more than chance. HMMT November, PUMaC Division B, CHMMC, MMATHS, Girls in Math at Yale, ARML and CMIMC have three matches or fewer, which shows nothing either way.
+
+**What the matches can't see.** Most are easy or middling problems, so they say little about ratings above 2400. One person's judgment (Claude's) decided which pairs count as equally hard.
+
+**What changed with the ratings.** The guide table and the medians above; the rating bands in the twelve textbooks; the order of 184 practice lists and 75 Challenge sets, by the rule in the Authoring Standard, §15.4; the ratings at which the app points a reader to Volume II and III (1800 and 2200, before 1600 and 2100); Arena's minutes for each problem; and the ratings from which a star is considered (Authoring Standard, §13). Arena's first problem is still near 1500, or near 800 for the easier start, which are now a little easier problems than before.
 
 ## PUMaC from the official results (2027-01-01 and 02)
 
@@ -257,7 +296,7 @@ for $s$ solvers among the $n$ students who solved at least one problem of the ro
 
 **The slope, 295, is HMMT's.** It depends on how far apart the students of a field are, which was measured from the marks without using a rating: 228 in eight rounds of Division A, 231 in 20 rounds of Division B and 221 in nine rounds of HMMT February.
 
-**Division A, 2200.** This is the level that the rounds of 2016 to 2018 had before (fitted the way HMMT's constant was). It is not HMMT's 2030. Three checks that don't rest on PUMaC's old ratings put it even higher: the blind judgments of 2027-01-01 (2300 to 2450), 12 problems with a close match that has a LIVE or HMMT rating (2280, give or take 130), and a simple model of a problem's text and solution, trained on the AMC and AIME or on HMMT and never on PUMaC (about 2400). By them the whole contest may still be 100 to 200 too low. Raising it would move a whole contest, which is the owner's decision (rule 5).
+**Division A, 2200.** This is the level that the rounds of 2016 to 2018 had before (fitted the way HMMT's constant was). It is not HMMT's 2030. Three checks that don't rest on PUMaC's old ratings put it even higher: the blind judgments of 2027-01-01 (2300 to 2450), 12 problems with a close match that has a LIVE or HMMT rating (2280, give or take 130), and a simple model of a problem's text and solution, trained on the AMC and AIME or on HMMT and never on PUMaC (about 2400). By them the whole contest may still be 100 to 200 too low. Raising it would move a whole contest, which is the owner's decision (rule 5). These checks were made before the AIME came down and the AMC rose on 2027-01-02. Since then PUMaC fits beside them: five matching problems stand 80 below on average.
 
 **One constant for all years.** It says that Division A is about equally strong every year. The text model supports that: it gives 2320 to 2560 for each year from 2016 to 2025, with no trend (give or take 45 each), and the gap between the divisions doesn't change either. The old estimates said otherwise. Read with these counts, they put 2016 to 2021 at 2120 to 2200, but 2023 at 1880, 2024 at 1780 and 2025 at 1650: the newer papers had simply been estimated too low. So most of 2022 to 2025 went up.
 
@@ -307,4 +346,4 @@ For a solver rating $R$ and an individual problem rating $D$, expected success i
 
 After placement, each problem updates each tagged subject using $K(s-p)$. On a typed-answer question a first-try solve has $s=1$, a second-try solve has $s=0.5$, and an incorrect or blank answer has $s=0$. A multiple-choice question allows for guessing (owner, 2026-12-11): a first-try solve changes the rating by $0.5K(1-p)$, half the usual gain; a second-try solve by $-0.4Kp$, a loss of 40% of a miss's $-Kp$; and a miss by $-Kp$ as usual. A pure guesser on five choices gains only on problems with $p$ below about $0.13$. Placement fits the same signed results. Placement estimates and subject Elo updates have a floor of 0. A subject uses $K=64$ for its first 18 rated problems and $K=40$ thereafter. After six correctly answered rated problems, that subject leaves provisional status, which the app calls an early estimate. Overall Elo is the rounded average of the three lowest subject ratings. It stays provisional until all four subjects leave provisional status.
 
-Easier subtracts 200 Elo and rounds down to a multiple of 50. At your level rounds to the next higher multiple of 50. Harder adds 150 to that. The Easier target bottoms out at 0. (In the code and in saved sets these are Warm-up, Matched and Stretch.) For example, at 350 Elo the targets are 150, 400 and 550. A subject set uses its subject rating. The draw favors problems within 100 Elo of the target and adjusts later selections to bring the average closer. Within the band, typed-answer questions come before multiple-choice ones, which are served only when no typed-answer question fits. When available within that band, one problem targets a topic with recent misses or second-try solves in Arena and Practice. It uses the nearest available problems when the band runs short. Only the placement mixes the subjects, and it also favors those with fewer attempts; a set after it is of one subject. The rated-set timer sums the minutes for each problem and keeps running when you leave the set. Below 1000 Elo a problem adds 3 minutes. From 1000, 1600, 2200, 2800 and 3400 Elo it adds 4, 6, 10, 15 and 20 minutes. Results are applied in set order. Arena submits when the timer reaches zero or three seconds after the last question is resolved, whichever comes first.
+Easier subtracts 200 Elo and rounds down to a multiple of 50. At your level rounds to the next higher multiple of 50. Harder adds 150 to that. The Easier target bottoms out at 0. (In the code and in saved sets these are Warm-up, Matched and Stretch.) For example, at 350 Elo the targets are 150, 400 and 550. A subject set uses its subject rating. The draw favors problems within 100 Elo of the target and adjusts later selections to bring the average closer. Within the band, typed-answer questions come before multiple-choice ones, which are served only when no typed-answer question fits. When available within that band, one problem targets a topic with recent misses or second-try solves in Arena and Practice. It uses the nearest available problems when the band runs short. Only the placement mixes the subjects, and it also favors those with fewer attempts; a set after it is of one subject. The rated-set timer sums the minutes for each problem and keeps running when you leave the set. Below 1250 Elo a problem adds 3 minutes. From 1250, 1850, 2250, 2800 and 3400 Elo it adds 4, 6, 10, 15 and 20 minutes. (The first three lines were 1000, 1600 and 2200 until 2027-01-02; they rose with the AMC, so that nine problems in ten keep the minutes they had.) Results are applied in set order. Arena submits when the timer reaches zero or three seconds after the last question is resolved, whichever comes first.

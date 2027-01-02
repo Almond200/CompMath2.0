@@ -48,11 +48,11 @@ The levels below are ratings on the scale that this app uses for its problems an
 |---|---|
 | Below 1900 | __Too early.__ Most Practice Problems would be out of reach. Read Combinatorics & Probability II first; this book uses all of it. |
 | 1900 to 2200 | __A stretch.__ You solve AMC 12 counting problems, but AIME ones often defeat you. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
-| 2200 to 2700 | __The best fit.__ You solve the first half of AIME combinatorics and want methods for the rest. Read everything, and work most of the problems. |
-| 2700 to 3000 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
-| Above 3000 | __Probably too easy.__ Generating functions, Burnside's lemma and extremal arguments are already routine. Work on olympiad combinatorics; use this book as a reference. |
+| 2200 to 2550 | __The best fit.__ You solve the first half of AIME combinatorics and want methods for the rest. Read everything, and work most of the problems. |
+| 2550 to 2850 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
+| Above 2850 | __Probably too easy.__ Generating functions, Burnside's lemma and extremal arguments are already routine. Work on olympiad combinatorics; use this book as a reference. |
 
-Half of the contest problems in this book are rated between 2200 and 2900; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
+Half of the contest problems in this book are rated between 2200 and 2700; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
 
 __Finding your rating.__ Arena's placement gives you one starting rating, the same for all four subjects, so it can be far off in your strongest or weakest one. As you answer rated problems in counting and probability, that subject gets a rating of its own, and it is reliable after about six correct answers. Until then, use the descriptions in the table and the self-check on the Prerequisites page. You can also open a section in the middle of the book: if you solve about half of its Practice Problems, the book fits.
 

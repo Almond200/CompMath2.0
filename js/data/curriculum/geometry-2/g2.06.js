@@ -308,9 +308,9 @@ Two circles tangent to each other and to a line touch the line at points $2\sqrt
 
 ### Practice
 
-{{item:p-ahsme71}}
-
 {{item:p-pumac20}}
+
+{{item:p-ahsme71}}
 
 {{item:p-ahsme76}}`
     }

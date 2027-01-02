@@ -118,9 +118,9 @@ The same method works for any figure whose symmetries are known: list them, find
 
 {{item:p-chmmc10}}
 
-{{item:p-pumac09}}
+{{item:p-aime06}}
 
-{{item:p-aime06}}`
+{{item:p-pumac09}}`
     },
     "C3.7.4": {
       body: String.raw`### Rotations of the cube

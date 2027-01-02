@@ -157,15 +157,15 @@ When the variables must be integers, equality may also be impossible. Then the p
 
 {{item:p-umd08}}
 
-{{item:p-amc16}}
-
 {{item:p-gmy26}}
 
 {{item:p-aime08}}
 
-{{item:p-ahsme58}}
+{{item:p-cmimc16}}
 
-{{item:p-cmimc16}}`
+{{item:p-amc16}}
+
+{{item:p-ahsme58}}`
     },
     "A2.11.4": {
       body: String.raw`AM–GM also proves inequalities that hold for every choice of the variables. The usual method is to write down several AM–GMs, each with its own equality case, and add or multiply them.

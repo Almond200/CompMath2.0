@@ -39,7 +39,13 @@ function changedChapters(ref) {
 function jobs() {
   const pages = list => list.length ? [{ name: 'textbook pages', file: 'tools/curriculum/check-pages.cjs', env: { PART: 'pages', CHAPTERS: list.join(',') } }] : [];
   if (args[0] === 'pages') return pages(args[1] ? share(chapters(), args[1]) : chapters());
-  if (args[0] === 'changed') return pages(changedChapters(args[1] || 'HEAD^1'));
+  // A change that touches most of the books is checked in parts of 20 chapters, each with a browser of its own:
+  // in one go, 123 parts of the books took too much for GitHub's machine, and one script's time limit too.
+  if (args[0] === 'changed') {
+    const list = changedChapters(args[1] || 'HEAD^1'), n = Math.ceil(list.length / 20);
+    return Array.from({ length: n }, (_, i) => pages(list.slice(20 * i, 20 * (i + 1)))[0])
+      .map((job, i) => n > 1 ? { ...job, name: `${job.name} ${i + 1}/${n}` } : job);
+  }
   const all = fs.readdirSync(__dirname).filter(f => /^check-.*\.cjs$/.test(f) && /require\([^)]*playwright/.test(fs.readFileSync(path.join(__dirname, f), 'utf8')))
     .map(f => ({ name: f.replace('.cjs', ''), file: 'tools/' + f, env: {} }));
   all.push({ name: 'textbook app checks', file: 'tools/curriculum/check-pages.cjs', env: { PART: 'app' } });

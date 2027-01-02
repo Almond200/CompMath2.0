@@ -638,8 +638,8 @@
   const ROMAN = ["I", "II", "III"];
   const volumeOf = b => +b.id.slice(-1);
   // The volume that suits a rating, a student's or a problem's. The books' contest problems have
-  // median ratings near 1400, 1840 and 2320, so the lines stand about halfway between them.
-  const volumeFor = elo => !Number.isFinite(elo) ? null : elo < 1600 ? 1 : elo < 2100 ? 2 : 3;
+  // median ratings near 1620, 2010 and 2400, so the lines stand about halfway between them.
+  const volumeFor = elo => !Number.isFinite(elo) ? null : elo < 1800 ? 1 : elo < 2200 ? 2 : 3;
   function coverHtml(b, size) {
     const subject = b.id.replace(/-\d$/, ""), vol = volumeOf(b), roman = ROMAN[vol - 1], name = b.title.replace(/\s+[IV]+$/, "");
     const motif = (COVER_MOTIFS[subject] || COVER_MOTIFS.geometry)[vol - 1] || "";
