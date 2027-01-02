@@ -4874,6 +4874,31 @@
      ],
      "basis": "Proposed",
      "status": "core"
+    },
+    {
+     "id": "K1.9",
+     "title": "Sums of Series",
+     "file": "curriculum/books/calculus/K1.09-sums-of-series.md",
+     "sections": [
+      {
+       "id": "K1.9.1",
+       "title": "Differentiating the Geometric Series"
+      },
+      {
+       "id": "K1.9.2",
+       "title": "Binomial Sums and Averages"
+      },
+      {
+       "id": "K1.9.3",
+       "title": "Factorials and the Number e"
+      },
+      {
+       "id": "K1.9.4",
+       "title": "A Few More Series"
+      }
+     ],
+     "basis": "Proposed",
+     "status": "core"
     }
    ]
   }

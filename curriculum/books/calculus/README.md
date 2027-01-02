@@ -2,7 +2,7 @@
 
 # Calculus — Derivatives and Areas for Contest Problems
 
-**TEXTBOOK K1 · 8 teaching chapters · one volume**
+**TEXTBOOK K1 · 9 teaching chapters · one volume**
 
 **Volume direction.** Teach a strong contest student who has never seen calculus the parts of it that solve ordinary contest problems: derivatives first, areas and series after them. The book is arranged by what calculus does in a problem (tangency, counting solutions, sums over roots, extreme values, estimates, averages, sums), not by the order of a school course.
 
@@ -28,3 +28,4 @@ Basis says where the chapter's plan came from; *Proposed* means that no supplied
 | [K1.6](../../books/calculus/K1.06-largest-and-smallest-values.md) | Largest and Smallest Values | Proposed |
 | [K1.7](../../books/calculus/K1.07-estimates-and-convexity.md) | Estimates and Convexity | Proposed |
 | [K1.8](../../books/calculus/K1.08-area-and-averages.md) | Area and Averages | Proposed |
+| [K1.9](../../books/calculus/K1.09-sums-of-series.md) | Sums of Series | Proposed |

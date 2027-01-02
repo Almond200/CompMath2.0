@@ -4552,6 +4552,29 @@ window.MATH_CURRICULUM_SHELF = {
        "title": "Areas and Volumes by Slices"
       }
      ]
+    },
+    {
+     "id": "K1.9",
+     "title": "Sums of Series",
+     "status": "core",
+     "sections": [
+      {
+       "id": "K1.9.1",
+       "title": "Differentiating the Geometric Series"
+      },
+      {
+       "id": "K1.9.2",
+       "title": "Binomial Sums and Averages"
+      },
+      {
+       "id": "K1.9.3",
+       "title": "Factorials and the Number e"
+      },
+      {
+       "id": "K1.9.4",
+       "title": "A Few More Series"
+      }
+     ]
     }
    ]
   }
@@ -4702,6 +4725,7 @@ window.MATH_CURRICULUM_SHELF = {
   "calculus/K1.5",
   "calculus/K1.6",
   "calculus/K1.7",
-  "calculus/K1.8"
+  "calculus/K1.8",
+  "calculus/K1.9"
  ]
 };
