@@ -30,6 +30,12 @@ The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WH
 
 **Two official MBMT solutions to read: 2024 Upper Geometry 5 and 7** (owner, 2027-01-01). They are what is left of the 14 problems that were to be compared with the official papers; the other 12 are done (CHANGELOG). MBMT's site, mbmt.mbhs.edu, answered only with an error on 2027-01-01. Our answers, 4π/3 + √3/2 and 500, are right for the questions in the app. Read the official solutions to make the notes beside them exact: the paper prints AB in Problem 7 where the app has PA.
 
+**Four jobs, one after the other** (owner, 2027-01-02; they go on after every usage limit, and the work stops when they are done):
+1. The odd ratings: done.
+2. The 2026 papers that were not posted on 2026-12-25 (PUMaC, SMT, Calgary Junior, MATHCOUNTS National): in progress.
+3. Mark your mistake and key ideas for the AMC and AIME, about 4,670 problems. Each problem is solved again.
+4. Key ideas written as questions, about 2,060: reword them so that they say the idea.
+
 ### The ratings
 
 **Done on 2027-01-02:** every problem whose contest published how many students solved it has its rating from those results, and the AMC (up 250) and the AIME (down 100 to 500) moved closer together. Seventeen other contests moved up after them, where nearly identical problems showed that they stood too low. The rating guide, the textbooks' rating bands, the order of their practice lists and Arena's minutes follow. Start no further work on ratings until the owner asks. The rule is at the top of [DIFFICULTY-RATINGS.md](DIFFICULTY-RATINGS.md), and which contests published results is in [docs/PUBLISHED-RESULTS.md](docs/PUBLISHED-RESULTS.md).
@@ -37,7 +43,7 @@ The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WH
 - *The best lead for more:* the AMC's statistics site (`amc-reg.maa.org`) lists item results for recent AMC and AIME papers, but its server was down. If it comes back, most modern AMC papers could be rated from results.
 - *PUMaC as a whole* looked 100 to 200 too low beside the AIME. Since the AIME came down it fits: five matching problems stand 80 below, which is no more than chance.
 - *What is left of the distance between contests:* AIME #11 to #15 may still be up to 180 too high beside the AMC, and the easy problems of UMD, Duke, SMT and ARML Local about 200 too low. The evidence is thin for both (DIFFICULTY-RATINGS.md, "Whole contests moved").
-- *Still open:* the 19 PUMaC ratings of 2008 to 2014 that look too high ([docs/ODD-RATINGS.md](docs/ODD-RATINGS.md)), for which there are no results; what is left of the 38 ratings left out when the 1,058 were put back; 2026 BMT, which looks low beside its other years.
+- *The odd ratings are settled* (2027-01-02): the 19 PUMaC ratings that looked too high, the rest of the 38 that were left out when the 1,058 were put back, and 2026 BMT (DIFFICULTY-RATINGS.md, "Odd ratings settled by their place"). [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md) is empty.
 - *Stars:* 26 textbook problems without a star, or with one, sit far from their rating (`tools/curriculum/check-stars.cjs`); stars are picked by hand and were not changed.
 
 ### Open, when the owner asks
