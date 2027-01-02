@@ -115283,6 +115283,11 @@
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
       "figure": "not needed: the statement prints one"
+    },
+    "ratingReview": {
+      "previous": 1470,
+      "elo": 1520,
+      "reason": "Official results: answered right by 18.86% on the 2009 AMC 8. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
     }
   },
   "2005-amc-8-24": {
@@ -119078,6 +119083,11 @@
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
       "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2390,
+      "elo": 2050,
+      "reason": "Official results: answered right by 8.15% on the 2010 AMC 10A and 8.53% on the 2010 AMC 12A. The rating comes from that share; the problem was not solved again for it."
     }
   },
   "2010-amc-10b-23": {
@@ -119091,6 +119101,11 @@
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
       "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2080,
+      "reason": "Official results: answered right by 5.28% on the 2010 AMC 10B and 7.47% on the 2010 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
     }
   },
   "2011-amc-10a-22": {
@@ -119104,6 +119119,11 @@
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
       "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 1830,
+      "elo": 1980,
+      "reason": "Official results: answered right by 7.49% on the 2011 AMC 10A and 8.11% on the 2011 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
     }
   },
   "2011-amc-10b-24": {
@@ -119117,6 +119137,11 @@
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
       "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2220,
+      "elo": 2220,
+      "reason": "Official results: answered right by 4.98% on the 2011 AMC 10B and 6.38% on the 2011 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
     }
   },
   "2014-amc-10b-18": {
@@ -124006,6 +124031,11 @@
       "rating": "not needed: from LIVE or official results",
       "followup": "done",
       "figure": "not needed: not geometry"
+    },
+    "ratingReview": {
+      "previous": 2460,
+      "elo": 2460,
+      "reason": "Official results: answered right by 4.19% on the 2010 AMC 12A. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher. The rating comes from that share; the problem was not solved again for it."
     }
   },
   "2012-amc-12a-25": {

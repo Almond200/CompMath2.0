@@ -115,6 +115,8 @@ index={'bands':[{'slug':'600-800','start':600,'count':1}],'totalRated':1}
 rows=[[{'contest':'amc10','year':'2026A','number':1,'elo':740}]]
 text,meta=m.build(index,rows,{'ratings':{ref:[650,'author estimate']}},[ref],'2026-11-08')
 assert meta['liveCount']==1 and meta['manualCount']==0 and '740' in text
+text,meta=m.build(index,rows,{'ratings':{ref:[650,'official results']}},[ref],'2026-11-08',{ref})   # official results win over LIVE
+assert meta['liveCount']==0 and meta['manualCount']==1 and '650' in text
 assert m.props('<script id="__NEXT_DATA__">{"props":{"pageProps":{"test":1}}}</script>')=={'test':1}
 try: m.build(index,rows,{'ratings':{'unknown':[650,'invalid reference']}},[ref],'2026-11-08')
 except ValueError: pass

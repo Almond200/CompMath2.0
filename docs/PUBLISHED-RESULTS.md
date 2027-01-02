@@ -10,8 +10,8 @@ Which organizers published how many students solved each single problem: solve c
 | Lehigh | most years | the contest's results pages | rated from them since 2026-11-13 |
 | PUMaC, Divisions A and B | 2015 to 2025 | `pumac.princeton.edu/results/<year>/IndividualsA.html` and `IndividualsB.html` | rated from them (`tools/pumac-results.py`) |
 | Pascal, Cayley, Fermat | 2015 to 2026 | `cemc.uwaterloo.ca/sites/default/files/documents/<year>/<year>CayleyResults.pdf`, one file for all three | read, not used yet |
-| AMC 10 and AMC 12 | 2010, 2011 | maa.org, nodes [125515](https://www.maa.org/node/125515) and [125880](https://www.maa.org/node/125880) | read, not used yet |
-| AMC 8 | 2009, 2010 | maa.org, node [124702](https://www.maa.org/node/124702) and the [2010 file](https://www.maa.org/sites/default/files/pdf/AMC/amc8/2010/stats/2010-AMC8-ProbDifficulty.pdf) | read, not used yet |
+| AMC 10 and AMC 12 | 2010, 2011 | maa.org, nodes [125515](https://www.maa.org/node/125515) and [125880](https://www.maa.org/node/125880) | rated from them (`tools/published-results.py`) |
+| AMC 8 | 2009, 2010 | maa.org, node [124702](https://www.maa.org/node/124702) and the [2010 file](https://www.maa.org/sites/default/files/pdf/AMC/amc8/2010/stats/2010-AMC8-ProbDifficulty.pdf) | rated from them (`tools/published-results.py`) |
 | SMT (five tests) | 2012 | [item analysis](https://web.stanford.edu/group/sumo/old/smt/2012/item-analysis.html) | read, not used yet |
 | AIME | 2010 | [solve counts](https://www.maa.org/sites/default/files/pdf/AMC/aime/2010/stats/10-AIME-CorrectAnswer.pdf) | no: AIME I and II are added together, so no single problem has a count |
 
