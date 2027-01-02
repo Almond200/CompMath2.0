@@ -3,7 +3,7 @@
 A searchable reference for AMC 10/12, AIME and olympiad training: 795 cards covering formulas,
 methods, and patterns (562 formulas, 183 methods, 50 patterns); twelve textbooks (138 chapters); and a database of past contest
 problems from 1950 to 2026, every one rated, most filed in a topic tree and linked to the cards their solutions
-use, and most with their statements shown in the app. **Special:Statistics in the app has the current counts.** How
+use, and most with their statements shown in the app. Every problem that isn't voided has a brief solution on its own page. **Special:Statistics in the app has the current counts;** where the app stands and what is open is in `PLAN.md`. How
 the textbooks are planned and written is in `curriculum/README.md`.
 
 Static, with no server or required deployment build. KaTeX 0.16.11 and its fonts are
@@ -38,7 +38,9 @@ with its own full-width **Show all / Show less** control.
 
 **Finish and review** opens a results overview. Each result links to the submitted answer and any grading or source note. A problem's own page shows the same grading note under **Solution and topics**. A question with distinct accepted answers earns full credit for any nonempty subset of those answers. A question that asks for all values requires the full set. Self-check questions explain the issue and let you mark your answer. Voided questions are omitted from new topic and card sets and from the untimed score denominator. For an audited problem, expand **Mark your mistake** on an incorrect result in Practice or Arena. Selecting a different follow-up replaces the suggested activity or card.
 
-Almost every question is graded automatically. On 2026-12-25, 39 of the 19,677 were voided and about 30 were left to self-check.
+In the review, **Next steps** opens with the problem's **Key idea** wherever one is written.
+
+Almost every question is graded automatically. On 2027-01-01, 41 of the 19,677 were voided and 36 were left to self-check.
 
 Sources, corrections and exceptions are recorded in the [short-answer audit](tools/answer-keys/short-answers.md) and [multiple-choice audit](tools/answer-keys/README.md).
 
@@ -137,13 +139,14 @@ Run the startup browser check with `COMPMATH_URL=http://localhost:8688 CHROME=/u
 
 ## Structure
 
-Start with `CLAUDE.md` and `PLAN.md` (`TOPIC-TREE.md` holds the topic tree and its rules). `PLAN.md` says where things stand and what is left; it is updated after every major change, so a new chat can pick up from it.
+Start with `CLAUDE.md` and `PLAN.md` (`TOPIC-TREE.md` holds the topic tree and its rules). `PLAN.md` is the one place that says where the app stands and what is open; it is updated after every major change, so a new chat can pick up from it.
 
 ```
 index.html                     HTML fallback, startup scripts, and versioned on-demand assets
 reference/index.html           quick formula sheet in plain HTML
 vercel.json                    Vercel publishes main only, no other branch
 css/styles.css                 theme, layout, card and diagram styling
+css/textbooks.css              what the textbooks' pages need beyond it
 js/app.js                      start-up, routing, sidebar, home and card pages, and the search engine
 js/card-face.js                a card's face: figure labels, badges, formulas fitted to the width
 js/asymptote.js                copying a figure as Asymptote code
@@ -214,7 +217,8 @@ js/geo-interactive.js          draggable geometry widgets
 js/search-semantic.js          semantic channel (loads js/data/search-vectors.*)
 js/data/built-in-lists.js      curated study lists: routes, configurations, curiosities
 js/data/connected.js           the Connected formulas rows on broad cards
-docs/history/                  records of finished work: old plans, changelog, audits and settled questions
+docs/history/                  records of finished work: old plans, changelogs, who did what, audits and settled questions
+docs/ODD-RATINGS.md            ratings that look way off, listed and not changed
 archive/old-textbooks/         the thirteen earlier textbooks, kept but not loaded by the app
 lab/                           the experimental Formula Web + its data loader
 tools/build-search-index.py    offline: rebuilds the embeddings and glossary
@@ -249,7 +253,7 @@ tools/check-pages.js           browser check of pages: KaTeX errors, broken link
 tools/add-cards.py             inserts a batch of new cards with write-ups, examples and registrations
 tools/add-to-list.py           adds cards to a section of a built-in list and keeps its blurb's count true
 tools/add-problems.py          adds a contest round, or finishes problems that are already in the app (--finish)
-tools/untagged.js              the next problems without a brief solution, newest paper first
+tools/untagged.js              problems without a brief solution, newest paper first (only voided ones are left)
 tools/curriculum/answer-rule.cjs  what a typed answer in a book must obey (check-chapters, check-matter)
 tools/check-twins.cjs          one question in two papers: unlinked copies, and copies filed differently
 tools/near-twins.js            AMC 12 problems whose statement nearly matches a written AMC 10 one

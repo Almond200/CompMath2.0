@@ -5,6 +5,7 @@ Records of finished work. Nothing here is a task or a current rule: counts, "now
 | File | What it holds |
 |---|---|
 | [PLAN-HISTORY.md](PLAN-HISTORY.md) | Finished plans, with the procedures they used |
+| [WHO-DID-WHAT.md](WHO-DID-WHAT.md) | Who did which piece of work, to December 2026, with the pull requests |
 | [changelog/](changelog/) | The changelog of earlier months |
 | [audits/](audits/) | Audits and reviews, by subject ([AUDITS.md](../../AUDITS.md) lists them) |
 | [QUESTIONS-SETTLED.md](QUESTIONS-SETTLED.md) | The owner's decisions on cards, topics and wording |
