@@ -77,11 +77,11 @@ Notes and drafts that are not in the repository are in the files of the owner's 
 - MMATHS: all 57 problems without one (2014 to 2025).
 - Girls in Math at Yale: all 46 problems without one (2019 to 2026).
 - ARML and ARML Local: all 68 problems without one (2009 to 2019).
-- BmMT: all 159 problems without one (2012 to 2025). Six corrected answers (2012 Problem 7; 2014 Problems 11, 13, 18; 2017 Problems 2, 19) should still be compared with the official papers.
-- MBMT: all 197 problems without one, 2016 to 2026 (254 with their copies in the other division). 2019 Upper Algebra 6 (answer), 2024 Upper Geometry 5 (answer) and 7 (statement) should still be compared with the official papers.
+- BmMT: all 159 problems without one (2012 to 2025).
+- MBMT: all 197 problems without one, 2016 to 2026 (254 with their copies in the other division). The official solutions of 2024 Upper Geometry 5 and 7 should still be read: the site was down on 2027-01-01 (the paper itself is compared).
 - Calgary Junior: all 126 problems without one (2004 to 2025), 2026-12-27.
-- Lehigh: all 503 problems (1999 to 2026), 2026-12-27. 2006 Problem 34 and 2018 Problem 20 (answers) and 2019 Problem 31 (statement) should still be compared with the official papers.
-- UMD Part I: all 284 problems (1998 to 2026), 2026-12-27. The statements of 2000 Problem 1 and 2001 Problem 6 should still be compared with the official papers.
+- Lehigh: all 503 problems (1999 to 2026), 2026-12-27.
+- UMD Part I: all 284 problems (1998 to 2026), 2026-12-27.
 - AHSME 1993 to 1999: 60 problems.
 - PUMaC: 366 of 366 problems (2008 to 2025), finished by the table.
 - MATHCOUNTS, our own solutions from the linked papers: done, 460 of 460 (Chapter and State 2026, National 2025, 2024, 2021, 2017, 2016, 2015, 2014 and 2012), 2026-12-31.

@@ -2,6 +2,14 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**14 problems compared with the official papers (Claude, 2027-01-01; asked for by the owner).** Ten corrected answers and four statements from BmMT, MBMT, Lehigh and UMD were waiting for this. No answer and no question changed: all 14 answers in the app are right for the questions it shows. What the papers say:
+- *The official answer is the same as ours* (the old value was a copying mistake here): BmMT 2017 Problems 2 and 19, Lehigh 2006 Problem 34 and 2018 Problem 20. The statements of Lehigh 2019 Problem 31 and UMD 2001 Problem 6 are as in the paper.
+- *The official answer is wrong, and ours stays:* BmMT 2012 Problem 7 and 2014 Problems 11, 13 and 18, MBMT 2019 Upper Algebra 6.
+- *The paper itself has a misprint, and the app keeps the repaired question:* UMD 2000 Problem 1 (missing parentheses) and MBMT 2024 Upper Geometry 7 (AB in place of PA).
+- *Half done:* MBMT's site was down, so the official solutions of 2024 Upper Geometry 5 and 7 were not read. The paper was, in a stored copy.
+
+The notes beside the solutions now say what the official paper has. UMD 2001 Problem 1 is the same question as 2000 Problem 1, so the two are linked as copies. No rating changed.
+
 **Key idea looks like the other headings (Claude, 2027-01-01; asked for by the owner).** In Next steps, "Key idea" was bold text inside its sentence, so it had the size of the sentence and looked bigger than "Cards to study" and the other headings. Now it is a heading of the same style, with the idea on the line below.
 
 **The last 15 solutions have their follow-ups (Claude, 2027-01-01; asked for by the owner).** Fifteen problems from 2015 to 2019 (HMMT, BMT and PUMaC) had a solution but no review record, and 12 of them no follow-up (the three from PUMaC had one in an older form). They were solved again, their solutions are shorter now, and two have a new figure. Every problem that isn't voided now has a solution. In the review register, 286 Math Prize for Girls and UKMT Senior entries said that a textbook solution was read; the problems were in fact solved from the linked papers, and the entries now say so. No answer and no rating changed.

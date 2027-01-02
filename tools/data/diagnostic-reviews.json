@@ -76596,7 +76596,7 @@
   },
   "2017-bmmt-individual-2": {
     "subject": "algebra",
-    "verification": "Checked by hand: 0.96 times 10 is 9.6.",
+    "verification": "Checked by hand: 0.96 times 10 is 9.6. Compared with the official paper and answers on 2027-01-01: the statement is the same, word for word, and the official answer is 9.6 too.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -76607,7 +76607,8 @@
       "figure": "not needed: not geometry"
     },
     "sources": [
-      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf"
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf",
+      "https://berkeley.mt/archives/bmmt-2017/IF2017S.pdf"
     ],
     "ratingReview": {
       "judged": false,
@@ -76722,7 +76723,7 @@
   },
   "2017-bmmt-individual-19": {
     "subject": "algebra",
-    "verification": "A computer added 60 terms: 0.57735027, the value of root 3 over 3.",
+    "verification": "A computer added 60 terms: 0.57735027, the value of root 3 over 3. Compared with the official paper and answers on 2027-01-01: the statement is the same, word for word, and the official answer is √3/3 too.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -76732,6 +76733,10 @@
       "followup": "done",
       "figure": "not needed: not geometry"
     },
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017.pdf",
+      "https://berkeley.mt/archives/bmmt-2017/IF2017S.pdf"
+    ],
     "ratingReview": {
       "judged": false,
       "previous": 1520,
@@ -77392,7 +77397,7 @@
   },
   "2014-bmmt-individual-11": {
     "subject": "combinatorics",
-    "verification": "A computer listed all 280 splits into three groups: 180 fit.",
+    "verification": "A computer listed all 280 splits into three groups: 180 fit. Compared with the official paper and answers on 2027-01-01: the statement is the same, word for word, and the official key (answers only) says 360, which is wrong.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -77403,7 +77408,8 @@
       "figure": "not needed: not geometry"
     },
     "sources": [
-      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf",
+      "https://berkeley.mt/archives/bmmt-2014/IF2014A.pdf"
     ],
     "ratingReview": {
       "judged": false,
@@ -77414,7 +77420,7 @@
   },
   "2014-bmmt-individual-13": {
     "subject": "combinatorics",
-    "verification": "A computer went through all 216 rolls: 42 fit.",
+    "verification": "A computer went through all 216 rolls: 42 fit. Compared with the official paper and answers on 2027-01-01: the statement is the same, word for word, and the official key (answers only) says 5/36, which is wrong.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -77425,7 +77431,8 @@
       "figure": "not needed: not geometry"
     },
     "sources": [
-      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf",
+      "https://berkeley.mt/archives/bmmt-2014/IF2014A.pdf"
     ],
     "ratingReview": {
       "judged": false,
@@ -77480,7 +77487,7 @@
   },
   "2014-bmmt-individual-18": {
     "subject": "geometry",
-    "verification": "Checked by hand: the products of the coordinate differences, 2 times 4 and -8 times 1, add up to 0.",
+    "verification": "Checked by hand: the products of the coordinate differences, 2 times 4 and -8 times 1, add up to 0. Compared with the official paper and answers on 2027-01-01: the statement is the same, word for word, and the official key (answers only) says 3/8, which does not fit the printed points.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -77491,7 +77498,8 @@
       "figure": "done"
     },
     "sources": [
-      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf"
+      "https://berkeley.mt/archives/bmmt-2014/IF2014.pdf",
+      "https://berkeley.mt/archives/bmmt-2014/IF2014A.pdf"
     ],
     "ratingReview": {
       "judged": false,
@@ -77823,7 +77831,7 @@
   },
   "2012-bmmt-individual-7": {
     "subject": "algebra",
-    "verification": "A computer counted finished forms minute by minute: both jobs reach 105 for the first time at 35 minutes.",
+    "verification": "A computer counted finished forms minute by minute: both jobs reach 105 for the first time at 35 minutes. Compared with the official paper and answers on 2027-01-01: the statement is the same, word for word, and the official solution writes 105/3 = 45, a slip.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -77834,7 +77842,8 @@
       "figure": "not needed: not geometry"
     },
     "sources": [
-      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf"
+      "https://berkeley.mt/archives/bmmt-2012/IF2012.pdf",
+      "https://berkeley.mt/archives/bmmt-2012/IF2012S.pdf"
     ],
     "ratingReview": {
       "judged": false,
@@ -79631,7 +79640,7 @@
   },
   "2024-mbmt-upper-geometry-5": {
     "subject": "geometry",
-    "verification": "A computer tested two million random points: the area is about 5.054.",
+    "verification": "A computer tested two million random points: the area is about 5.054. Compared with the official paper (read on 2027-01-01 in a stored copy, because the site was down): the statement is the same. The official solution has not been read.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -79642,7 +79651,8 @@
       "figure": "done"
     },
     "sources": [
-      "https://mbmt.mbhs.edu/archive/2024/godel/geometry/problems.pdf"
+      "https://mbmt.mbhs.edu/archive/2024/godel/geometry/problems.pdf",
+      "https://mbmt.mbhs.edu/static/archive/2024/godel/geo.pdf"
     ],
     "ratingReview": {
       "judged": false,
@@ -79653,7 +79663,7 @@
   },
   "2024-mbmt-upper-geometry-7": {
     "subject": "geometry",
-    "verification": "Checked by hand: B and C have the distance 50.5 from (10, 50.5): 100 + 49.5^2 = 50.5^2.",
+    "verification": "Checked by hand: B and C have the distance 50.5 from (10, 50.5): 100 + 49.5^2 = 50.5^2. Compared with the official paper (read on 2027-01-01 in a stored copy, because the site was down): it prints AB where the app has PA. With AB the largest area, found by computer, is about 514.46, with PA it is 500. The official solution has not been read.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -79664,7 +79674,8 @@
       "figure": "done"
     },
     "sources": [
-      "https://mbmt.mbhs.edu/archive/2024/godel/geometry/problems.pdf"
+      "https://mbmt.mbhs.edu/archive/2024/godel/geometry/problems.pdf",
+      "https://mbmt.mbhs.edu/static/archive/2024/godel/geo.pdf"
     ],
     "ratingReview": {
       "judged": false,
@@ -83748,7 +83759,7 @@
   },
   "2019-mbmt-upper-algebra-6": {
     "subject": "combinatorics",
-    "verification": "Compared as logarithms: both sides give 14438.411443.",
+    "verification": "Compared as logarithms: both sides give 14438.411443. Multiplied out exactly by computer too. Compared with the official paper and solutions (read on 2027-01-01 in a stored copy, because the site was down): the statement is the same, and the official solution ends with 3038!, a slip.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -83758,6 +83769,10 @@
       "followup": "done",
       "figure": "not needed: not geometry"
     },
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/leibniz/algebra/problems.pdf",
+      "https://mbmt.mbhs.edu/archive/2019/leibniz/algebra/solutions.pdf"
+    ],
     "ratingReview": {
       "judged": false,
       "previous": 2010,
@@ -91043,7 +91058,7 @@
   },
   "2019-lehigh-math-contest-31": {
     "subject": "algebra",
-    "verification": "Checked by hand: the angles add up to 360 degrees and 3-4-5 has the area 6.",
+    "verification": "Checked by hand: the angles add up to 360 degrees and 3-4-5 has the area 6. A computer solved the three equations: the value is 24.0000. Compared with the official paper and answers on 2027-01-01: the paper has x^2 + y^2 = 9, as here, and the official answer is 24 too.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -91296,7 +91311,7 @@
   },
   "2018-lehigh-math-contest-20": {
     "subject": "geometry",
-    "verification": "Checked by hand: 1 + 49 = 50 and 25 + 25 = 50.",
+    "verification": "By computer: of the two points that fit, (1, 5) and (5, -7), only (1, 5) lies inside the circle, and its distance squared is 26. Compared with the official paper and answers on 2027-01-01: the statement is the same, word for word, and the official answer is √26 too.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -99270,7 +99285,7 @@
   },
   "2006-lehigh-math-contest-34": {
     "subject": "geometry",
-    "verification": "A computer built three such figures: always BC^2 = 4 AB CD.",
+    "verification": "A computer built three such figures: always BC^2 = 4 AB CD. Compared with the official paper and answers on 2027-01-01: the statement is the same, word for word, and the official answer is 4√5 too.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -112392,25 +112407,6 @@
       "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
     }
   },
-  "2001-umd-hsmc-part-i-1": {
-    "subject": "algebra",
-    "verification": "A computer compared the numbers.",
-    "steps": {
-      "solved": "done",
-      "solution": "done",
-      "cards": "done",
-      "topic": "done",
-      "rating": "not done",
-      "followup": "done",
-      "figure": "not needed: not geometry"
-    },
-    "ratingReview": {
-      "judged": false,
-      "previous": 900,
-      "elo": 900,
-      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
-    }
-  },
   "2001-umd-hsmc-part-i-4": {
     "subject": "algebra",
     "verification": "Checked by hand.",
@@ -112451,7 +112447,7 @@
   },
   "2001-umd-hsmc-part-i-6": {
     "subject": "combinatorics",
-    "verification": "Checked by hand with squares, rectangles and red figures.",
+    "verification": "Checked by hand with squares, rectangles and red figures. A computer went through all 255 ways to fill the eight kinds of things: only Z always holds. Compared with the official paper and answers on 2027-01-01: the statement is the same, word for word, and the official answer is C too.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -112461,6 +112457,10 @@
       "followup": "done",
       "figure": "not needed: not geometry"
     },
+    "sources": [
+      "https://mathcomp.math.umd.edu/files/2021/12/PartI2001.pdf",
+      "https://mathcomp.math.umd.edu/files/2021/12/PartI2001Solns.pdf"
+    ],
     "ratingReview": {
       "judged": false,
       "previous": 1000,
@@ -112717,7 +112717,7 @@
   },
   "2000-umd-hsmc-part-i-1": {
     "subject": "algebra",
-    "verification": "A computer compared the numbers.",
+    "verification": "A computer compared the numbers. Compared with the official paper and answers on 2027-01-01: the paper prints choices C and D without parentheses, and then D would be the largest. The official solution lists 2^81, 2^18, 2^24, 2^64, 2^48, which are the numbers with the parentheses, and the 2001 paper prints them.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -112727,6 +112727,12 @@
       "followup": "done",
       "figure": "not needed: not geometry"
     },
+    "sources": [
+      "https://mathcomp.math.umd.edu/files/2021/12/PartI2000.pdf",
+      "https://mathcomp.math.umd.edu/files/2021/12/PartI2000Solns.pdf",
+      "https://mathcomp.math.umd.edu/files/2021/12/PartI2001.pdf",
+      "https://mathcomp.math.umd.edu/files/2021/12/PartI2001Solns.pdf"
+    ],
     "ratingReview": {
       "judged": false,
       "previous": 900,

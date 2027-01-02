@@ -191404,32 +191404,6 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
-  "2001-umd-hsmc-part-i-1": {
-    "practiceCard": "exponent-laws",
-    "insight": "Use the base 2 for all numbers.",
-    "check": "81 is larger than 64.",
-    "diagnostic": {
-      "question": "Which step in finding the largest number needs practice?",
-      "choices": {
-        "starting": {
-          "label": "Base 2",
-          "task": "Write each number as a power of 2.",
-          "card": "exponent-laws"
-        },
-        "carelessness": {
-          "label": "Compare",
-          "task": "Compare the exponents."
-        },
-        "different": {
-          "label": "I attempted a different approach.",
-          "task": "Which is larger, 2^(3^4) or 3^(2^5)?"
-        },
-        "none": {
-          "label": "None of these describes my difficulty."
-        }
-      }
-    }
-  },
   "2001-umd-hsmc-part-i-4": {
     "practiceCard": "exponent-laws",
     "insight": "A sum in the exponent is a product.",
