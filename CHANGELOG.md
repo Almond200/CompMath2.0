@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**2015 AIME I #12 has a second solution (Claude, 2027-01-02; asked for by the owner).** It writes the sum of the least elements as a triangle and adds the columns instead of the rows, with the triangle shown. So the problem now cites Swapping the Order of Summation and the Hockey Stick Identity. The first solution says more exactly what its bijection matches, and the problem got a key idea, a check and a Mark your mistake question. Answer, rating and topic are unchanged.
+
 **Mark your mistake and key ideas for the AMC and AIME (Claude, started 2027-01-02; asked for by the owner).** Each problem is solved again, its solution, cards and topic are checked, and it gets a key idea that says the idea, a check of the answer and a Mark your mistake question. 436 of 4,059 are done, newest years first; the last ones added are 2024 AMC 10 to 2023 AMC 10. No answer, rating or tag changed unless an entry here says so.
 
 **The odd ratings are settled (Claude, 2027-01-02; asked for by the owner).** 77 ratings changed, copies included.
