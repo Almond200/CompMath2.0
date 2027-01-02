@@ -196,7 +196,7 @@ The measure of $\angle PYV$ is
 If the coins labelled $C_3$ have a radius of 3 cm, and those labelled $C_2$ have radius 2 cm, then the radius of the coin labelled $X$ is closest to
 
 (A) $0.615\text{ cm}$  (B) $0.620\text{ cm}$  (C) $0.610\text{ cm}$  (D) $0.605\text{ cm}$  (E) $0.625\text{ cm}$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2016/2016FermatContest.html" },
-"2016-fermat-contest-24": { s: String.raw`For any real number $x$, $\lfloor x \rfloor$ denotes the largest integer less than or equal to $x$.For example, $\lfloor 4.2 \rfloor=4$ and $\lfloor 0.9 \rfloor=0$.
+"2016-fermat-contest-24": { s: String.raw`For any real number $x$, $\lfloor x \rfloor$ denotes the largest integer less than or equal to $x$. For example, $\lfloor 4.2 \rfloor=4$ and $\lfloor 0.9 \rfloor=0$.
 
 If $S$ is the sum of all integers $k$ with $1\leq k\leq 999\,999$ and for which $k$ is divisible by $\lfloor\sqrt{k}\rfloor$, then $S$ equals
 

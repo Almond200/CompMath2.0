@@ -2,8 +2,9 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
-**Key ideas that asked a question now say the idea (Claude, started 2027-01-02; asked for by the owner).** The key idea stands at the top of Next steps after an attempt, and 2,064 of them asked something ("Which small power of 2 leaves 1?"). 403 of them are reworded, each after reading the problem and working through its solution again. No rating, tag or Mark your mistake question changed.
+**Key ideas that asked a question now say the idea (Claude, started 2027-01-02; asked for by the owner).** The key idea stands at the top of Next steps after an attempt, and 2,064 of them asked something ("Which small power of 2 leaves 1?"). 1,022 of them are reworded, each after reading the problem and working through its solution again. No rating, tag or Mark your mistake question changed.
 - *Rule:* a key idea says the idea and doesn't ask for it (CONVENTIONS §16). `tools/add-problems.py` refuses one with a question mark.
+- *Found while working through them:* three brief solutions had lost the words that open a case, so they read as half sentences. They are back in 2024 HMMT November Theme 9, 2020 HMMT November Theme 7 and 2015 PUMaC A Combinatorics 1. Eight solutions and statements had no space between two sentences.
 
 **2015 AIME I #12 has a second solution (Claude, 2027-01-02; asked for by the owner).** It writes the sum of the least elements as a triangle and adds the columns instead of the rows, with the triangle shown. So the problem now cites Swapping the Order of Summation and the Hockey Stick Identity. The first solution says more exactly what its bijection matches, and the problem got a key idea, a check and a Mark your mistake question. Answer, rating and topic are unchanged.
 
