@@ -27,6 +27,7 @@ This month's work. Earlier work, and the earlier arrangements between Claude and
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | A second solution for 2015 AIME I #12, by swapping the order of summation | CHANGELOG | 2027-01-02 |
 | Claude | Whole contests moved on the rating scale: AMC and AIME, then 17 others with evidence; the guide, the books' bands and practice order, and Arena's minutes after them (PLAN.md, "The ratings") | [#1081](https://github.com/Almond200/CompMath2.0/pull/1081), [#1082](https://github.com/Almond200/CompMath2.0/pull/1082) | 2027-01-02 |
 | Claude | Ratings from published results, every contest that has them: PUMaC, AMC, Pascal, Cayley, Fermat, SMT 2012 (PLAN.md, "The ratings") | CHANGELOG | 2027-01-02 |
 | Claude | PUMaC Division A, 2016 to 2018, rated from the official solve counts (PLAN.md, "The ratings") | CHANGELOG | 2027-01-01 |

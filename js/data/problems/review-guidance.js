@@ -434198,5 +434198,40 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2015-aime-i-12": {
+    "practiceCard": "double-summation",
+    "insight": "Write i times a number as a row of i equal numbers; the rows form a triangle whose columns are easy to add.",
+    "check": "For the 3-element subsets of 1 to 5, the least elements add up to 15, which is C(6, 4).",
+    "diagnostic": {
+      "question": "Which step in adding up the least elements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "How often is i the least",
+          "task": "How many 3-element subsets of 1 to 5 have the least element 2?"
+        },
+        "recognition": {
+          "label": "Rows into columns",
+          "task": "Write 1a + 2b + 3c as a triangle with the rows a; b, b; c, c, c. What does each column add up to?",
+          "card": "double-summation"
+        },
+        "concept": {
+          "label": "Adding a column",
+          "task": "Write C(2, 2) + C(3, 2) + C(4, 2) + C(5, 2) as one binomial coefficient.",
+          "card": "hockey-stick"
+        },
+        "carelessness": {
+          "label": "The last quotient",
+          "task": "Simplify C(6, 4) / C(5, 3) without finding either number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Match each subset and a number up to its least element to one subset that is larger by one element. Try it for the 2-element subsets of 1 to 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
