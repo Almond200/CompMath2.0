@@ -34,7 +34,7 @@ The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WH
 1. The odd ratings: done.
 2. The 2026 papers that were not posted on 2026-12-25 (PUMaC, SMT, Calgary Junior, MATHCOUNTS National): looked for again on 2027-01-02, and none is posted. PUMaC and SMT show only results.
 3. Mark your mistake and key ideas for the AMC and AIME: 818 of 4,059 problems done (copies count once), newest years first. Each problem is solved again.
-4. Key ideas written as questions: 1,022 of 2,064 reworded so that they say the idea, in a chat of their own beside job 3, contest by contest. What is left has a question mark in its `insight` in `js/data/problems/review-guidance.js`.
+4. Key ideas written as questions: 1,314 of 2,064 reworded so that they say the idea, in a chat of their own beside job 3, contest by contest. What is left has a question mark in its `insight` in `js/data/problems/review-guidance.js`.
 
 ### The ratings
 
