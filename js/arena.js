@@ -508,7 +508,8 @@
         if (row.examples.length < 3) row.examples.push(e);
       }
     }
-    const score = row => row.recentMisses / (row.recentAttempts + 2);
+    // Rounded: results given seconds apart count alike, so the order of near ties doesn't change as the clock moves on.
+    const score = row => Math.round(1000 * row.recentMisses / (row.recentAttempts + 2));
     const ranked = [...rows.values()].filter(row => row.examples.length)
       .sort((a,b) => score(b) - score(a) || b.misses - a.misses);
     return {attempts, ranked};

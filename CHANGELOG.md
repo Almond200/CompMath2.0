@@ -8,6 +8,8 @@ This month's changes, newest first. Earlier: [December 2026](docs/history/change
 
 **2015 AIME I #12 has a second solution (Claude, 2027-01-02; asked for by the owner).** It writes the sum of the least elements as a triangle and adds the columns instead of the rows, with the triangle shown. So the problem now cites Swapping the Order of Summation and the Hockey Stick Identity. The first solution says more exactly what its bijection matches, and the problem got a key idea, a check and a Mark your mistake question. Answer, rating and topic are unchanged.
 
+**Arena's study suggestions keep their order (Claude, 2027-01-02).** When results came only seconds apart, as after a placement, two suggestions could nearly tie, and the passing time then swapped them on the next visit. Near ties now keep one order (`js/arena.js`, with a test in `tests/arena.cjs`). This was also why GitHub's Arena check failed now and then.
+
 **Mark your mistake and key ideas for the AMC and AIME (Claude, started 2027-01-02; asked for by the owner).** Finished on 2027-01-02: all 4,059 (about 4,670 with the copies in a second paper) have a key idea that says the idea, a check of the answer and a Mark your mistake question, so every problem in the app that is not voided now has them. Each one was solved again and compared with its solution, cards and topic; the numbers were checked by computer where that was possible, and the rest by hand. No wrong answer key turned up. Two brief solutions on shared problems (2011 AMC 12B #1 and 2013 AMC 10B #1) now match the other paper.
 
 **The odd ratings are settled (Claude, 2027-01-02; asked for by the owner).** 77 ratings changed, copies included.

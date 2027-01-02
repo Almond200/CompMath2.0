@@ -395,3 +395,21 @@ checkHistory().catch(error => { console.error(error); process.exitCode = 1; });
   A.start(usual, 'mixed', 'matched', 5);
   assert.equal('easy' in usual.session, false);
 }
+
+// Results given seconds apart nearly tie, and the order of the suggestions stays the same as the clock moves on.
+{
+  let seed = 7;
+  const random = n => (seed = (seed * 48271) % 2147483647) % n;
+  for (let trial = 0; trial < 200; trial++) {
+    const problems = {};
+    let at = 1767330000000;
+    const history = Array.from({length:15}, (_, i) => {
+      const item = 'near-tie-' + i;
+      problems[item] = {slug:item, tree:['t' + random(8)], cards:['c' + random(8)], mainCards:[], alternateCards:[]};
+      return {kind:'problem', source:'arena', session:'s', reviewNumber:i + 1, item, at:at += 500 + random(700),
+        outcome:random(5) ? 'incorrect' : 'correct'};
+    });
+    const order = now => A.studyRecommendations(history, slug => problems[slug], now).map(row => row.kind + row.id);
+    assert.deepEqual(order(at + 9000), order(at + 5000), 'the order of near ties does not depend on the moment');
+  }
+}
