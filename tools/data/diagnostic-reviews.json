@@ -2053,10 +2053,9 @@
       "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5bfb8cf74d7a9c8adb3cb33f/1543212279456/Geometry+B+Solutions.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 1850,
-      "elo": 2020,
-      "reason": "Put back on 2026-12-27 to the rating from before the audits that began on 2026-11-26, whose ratings ran too low. Not judged again."
+      "previous": 2020,
+      "elo": 2420,
+      "reason": "Official results: 53 of the 166 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-geometry-4": {
@@ -2070,10 +2069,9 @@
       "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5bfb8cf74d7a9c8adb3cb33f/1543212279456/Geometry+B+Solutions.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 2300,
-      "elo": 2520,
-      "reason": "Put back on 2026-12-27 to the rating from before the audits that began on 2026-11-26, whose ratings ran too low. Not judged again."
+      "previous": 2520,
+      "elo": 2280,
+      "reason": "Official results: 72 of the 166 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2021-smt-geometry-2": {
@@ -2535,10 +2533,9 @@
       "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5a1784ca0d92971bbc87eee5/1511490762996/PUMaC2017_Combo_A_Solutions.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 2550,
-      "elo": 3180,
-      "reason": "Put back on 2026-12-27 to the rating from before the audits that began on 2026-11-26, whose ratings ran too low. Not judged again."
+      "previous": 3180,
+      "elo": 3280,
+      "reason": "Official results: 3 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-combinatorics-8": {
@@ -2551,10 +2548,9 @@
       "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5a1784ca0d92971bbc87eee5/1511490762996/PUMaC2017_Combo_A_Solutions.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 2600,
-      "elo": 3450,
-      "reason": "Put back on 2026-12-27 to the rating from before the audits that began on 2026-11-26, whose ratings ran too low. Not judged again."
+      "previous": 3450,
+      "elo": 2660,
+      "reason": "Official results: 24 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2025-smt-algebra-5": {
@@ -2633,10 +2629,9 @@
       "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/58b0daa6ff7c508925cd3e69/1487985319054/PUMaC2016_AlgebraASol.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 2600,
-      "elo": 3550,
-      "reason": "Put back on 2026-12-27 to the rating from before the audits that began on 2026-11-26, whose ratings ran too low. Not judged again."
+      "previous": 3550,
+      "elo": 2790,
+      "reason": "Official results: 21 of the 178 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-algebra-7": {
@@ -2650,10 +2645,9 @@
       "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/58b0db5a725e252ebd61300b/1487985498735/PUMaC2016_AlgebraBSol.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 2450,
-      "elo": 3270,
-      "reason": "Put back on 2026-12-27 to the rating from before the audits that began on 2026-11-26, whose ratings ran too low. Not judged again."
+      "previous": 3270,
+      "elo": 2940,
+      "reason": "Official results: 13 of the 178 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2024-smt-geometry-6": {
@@ -2734,8 +2728,8 @@
     ],
     "ratingReview": {
       "previous": 2050,
-      "elo": 2050,
-      "reason": "Retained 2050. Detecting the short symbolic orbit and factoring the resulting equation is slightly beyond the single hidden reduction in 2018 AMC 10B #16 (2000). Both checks are short once the initial pair is kept symbolic."
+      "elo": 2110,
+      "reason": "Official results: 113 of the 196 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-algebra-5": {
@@ -2749,10 +2743,9 @@
       "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5bfb8cc54ae237e15d61ae5a/1543212229751/Algebra+B+Solutions.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 1850,
-      "elo": 2200,
-      "reason": "Put back on 2026-12-27 to the rating from before the audits that began on 2026-11-26, whose ratings ran too low. Not judged again."
+      "previous": 2200,
+      "elo": 2550,
+      "reason": "Official results: 45 of the 196 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2021-smt-algebra-2": {
@@ -3750,10 +3743,9 @@
       "https://pumac.princeton.edu/s/PUMaC2016_NumberTheoryBSol.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 2150,
-      "elo": 3360,
-      "reason": "Put back on 2026-12-27 to the rating from before the audits that began on 2026-11-26, whose ratings ran too low. Not judged again."
+      "previous": 3360,
+      "elo": 2840,
+      "reason": "Official results: 17 of the 168 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-number-theory-8": {
@@ -3766,10 +3758,9 @@
       "https://pumac.princeton.edu/s/PUMaC2016_NumberTheoryASol.pdf"
     ],
     "ratingReview": {
-      "judged": false,
-      "previous": 2450,
-      "elo": 3800,
-      "reason": "Put back on 2026-12-27 to the rating from before the audits that began on 2026-11-26, whose ratings ran too low. Not judged again."
+      "previous": 3800,
+      "elo": 3440,
+      "reason": "Official results: 2 of the 168 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2024-smt-discrete-2": {
@@ -10792,8 +10783,8 @@
     },
     "ratingReview": {
       "previous": 2850,
-      "elo": 2850,
-      "reason": "Keep 2850: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 3170,
+      "reason": "Official results: 6 of the 178 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-combinatorics-5": {
@@ -10815,8 +10806,8 @@
     ],
     "ratingReview": {
       "previous": 2750,
-      "elo": 2750,
-      "reason": "Keep 2750: For two fixed values the chance is a geometric series, and adding over all pairs gives the answer. In line with its round, next to Problem 4 (2150) and Problem 6 (2350)."
+      "elo": 2520,
+      "reason": "Official results: 34 of the 137 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-combinatorics-7": {
@@ -10837,8 +10828,8 @@
     ],
     "ratingReview": {
       "previous": 3270,
-      "elo": 3270,
-      "reason": "Keep 3270: An hour without a train changes the distribution of the arrival time, and two averages over it are needed. In line with its round, next to Problem 6 (2350) and Problem 8 (3600)."
+      "elo": 2730,
+      "reason": "Official results: 19 of the 137 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-number-theory-3": {
@@ -10860,8 +10851,8 @@
     },
     "ratingReview": {
       "previous": 2400,
-      "elo": 2400,
-      "reason": "Keep 2400: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2220,
+      "reason": "Official results: 81 of the 168 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-bmt-geometry-6": {
@@ -10920,8 +10911,8 @@
     },
     "ratingReview": {
       "previous": 2520,
-      "elo": 2520,
-      "reason": "Keep 2520: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2460,
+      "reason": "Official results: 52 of the 177 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-combinatorics-3": {
@@ -10943,8 +10934,8 @@
     ],
     "ratingReview": {
       "previous": 1460,
-      "elo": 1460,
-      "reason": "Keep 1460: Bayes' theorem with two sums of binomials, where the way the first ball was seen matters. In line with its round, next to Problem 2 (1850) and Problem 4 (2300)."
+      "elo": 2320,
+      "reason": "Official results: 56 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-geometry-8": {
@@ -10964,8 +10955,8 @@
     ],
     "ratingReview": {
       "previous": 3700,
-      "elo": 3700,
-      "reason": "Keep 3700: The third tangent, the given fact on the inverse point and a sum of vectors have to be combined. In line with its round, next to Problem 7 (3360)."
+      "elo": 3280,
+      "reason": "Official results: 3 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-number-theory-2": {
@@ -10987,8 +10978,8 @@
     ],
     "ratingReview": {
       "previous": 2050,
-      "elo": 2050,
-      "reason": "Keep 2050: The condition means that the second term needs two different primes, and the four smallest such numbers are listed. In line with its round, next to Problem 1 (1980) and Problem 3 (1950)."
+      "elo": 2210,
+      "reason": "Official results: 80 of the 164 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-number-theory-6": {
@@ -11010,8 +11001,8 @@
     ],
     "ratingReview": {
       "previous": 3650,
-      "elo": 3650,
-      "reason": "Keep 3650: Four small primes have to cover all other classes modulo 12, and the best assignment gives 556. A complete proof that nothing smaller works is out of reach by hand. It looks high for its round: Problems 7 and 8 have 1990 and 2630. The covering by 3, 5, 7 and 13 is found by hand, but the proof that nothing below 556 works is not. Noted for the owner's list."
+      "elo": 2940,
+      "reason": "Official results: 12 of the 164 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-number-theory-7": {
@@ -11123,8 +11114,8 @@
     ],
     "ratingReview": {
       "previous": 2200,
-      "elo": 2200,
-      "reason": "Keep 2200: A longest walk uses only two neighboring directions, and walks in one direction are counted twice. In line with its round, next to Problem 2 (1720) and Problem 4 (2400)."
+      "elo": 2120,
+      "reason": "Official results: 84 of the 147 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-b-geometry-5": {
@@ -34494,8 +34485,8 @@
     "verification": "n = 4035 gives n(4036 - n) = 4035, not below 2018; n = 4036 gives 0.",
     "ratingReview": {
       "previous": 1680,
-      "elo": 1680,
-      "reason": "Keep 1680: Multiplying by the square and subtracting neighboring equations gives the terms, and a quadratic inequality finishes. In line with its round, next to Problem 1 (1350) and Problem 3 (2050)."
+      "elo": 1710,
+      "reason": "Official results: 165 of the 196 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-algebra-7": {
@@ -34512,8 +34503,8 @@
     "verification": "Exponent 2018 + v_2(2018!) = 2018 + 2011 = 4029; the first terms 1, 3/2, 15/8 satisfy the recursion.",
     "ratingReview": {
       "previous": 3060,
-      "elo": 3060,
-      "reason": "Keep 3060: The convolution gives the square of a generating function, whose square root has a known series, and the power of 2 is found with Legendre's formula. In line with its round, next to Problem 6 (2680) and Problem 8 (3500)."
+      "elo": 3050,
+      "reason": "Official results: 10 of the 196 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-algebra-8": {
@@ -34530,8 +34521,8 @@
     "verification": "Numerical sum 0.010416666666667 = 1/96.",
     "ratingReview": {
       "previous": 3500,
-      "elo": 3500,
-      "reason": "Keep 3500: The fraction has to be recognized as a combination of two geometric cosine series, and then a double sum cancels by exchanging its two indices. In line with its round, next to Problem 7 (3060)."
+      "elo": 3380,
+      "reason": "Official results: 3 of the 196 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-combinatorics-4": {
@@ -34551,8 +34542,8 @@
     ],
     "ratingReview": {
       "previous": 2400,
-      "elo": 2400,
-      "reason": "Keep 2400: Each of the nine lower digits is a fair coin whatever the carry is, and the last digit is one direct count. In line with its round, next to Problem 3 (2200) and Problem 5 (2680)."
+      "elo": 2390,
+      "reason": "Official results: 51 of the 147 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-combinatorics-6": {
@@ -34572,8 +34563,8 @@
     ],
     "ratingReview": {
       "previous": 3360,
-      "elo": 3360,
-      "reason": "Keep 3360: Six disjoint paths force one block on each, the conditions between neighboring blocks have to be found, and they are counted by Catalan numbers. In line with its round, next to Problem 5 (2680) and Problem 7 (3080)."
+      "elo": 2960,
+      "reason": "Official results: 10 of the 147 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-combinatorics-7": {
@@ -34590,8 +34581,8 @@
     "verification": "The ranges and parities were counted again: 500 and 496; 250000 + 246016 = 496016.",
     "ratingReview": {
       "previous": 3080,
-      "elo": 3080,
-      "reason": "Keep 3080: The hops are split into layers for the powers of 3, each layer is a short cycle, and the size of N modulo 4 is followed over the whole list of exponents. In line with its round, next to Problem 6 (3360) and Problem 8 (3370)."
+      "elo": 3060,
+      "reason": "Official results: 7 of the 147 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-combinatorics-8": {
@@ -34608,8 +34599,8 @@
     "verification": "120 - 240 + 150 - 30 = 0, as Euler's formula asks for a solid in four dimensions.",
     "ratingReview": {
       "previous": 3370,
-      "elo": 3370,
-      "reason": "Keep 3370: The faces have to be described by linear functions and turned into ordered groups, in a figure of dimension four that cannot be drawn. In line with its round, next to Problem 7 (3080)."
+      "elo": 3550,
+      "reason": "Official results: 1 of the 147 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-geometry-1": {
@@ -34629,8 +34620,8 @@
     ],
     "ratingReview": {
       "previous": 1410,
-      "elo": 1410,
-      "reason": "Keep 1410: A quarter turn makes two strips cancel, or a direct sum of areas works. In line with its round, next to Problem 2 (1850)."
+      "elo": 1620,
+      "reason": "Official results: 146 of the 166 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-geometry-6": {
@@ -34650,8 +34641,8 @@
     ],
     "ratingReview": {
       "previous": 3080,
-      "elo": 3080,
-      "reason": "Keep 3080: A special line through the point of tangency, the incenter and an arc midpoint is needed, and then the distance from the arc midpoint to the incenter gives the radius. In line with its round, next to Problem 5 (2350) and Problem 7 (2820)."
+      "elo": 2830,
+      "reason": "Official results: 17 of the 166 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-geometry-8": {
@@ -34671,8 +34662,8 @@
     ],
     "ratingReview": {
       "previous": 3450,
-      "elo": 3450,
-      "reason": "Keep 3450: A new point on the bisector has to be constructed that gives two similar triangles and a circle through four points, and then two radii are compared. In line with its round, next to Problem 7 (2820)."
+      "elo": 3440,
+      "reason": "Official results: 2 of the 166 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-number-theory-3": {
@@ -34692,8 +34683,8 @@
     ],
     "ratingReview": {
       "previous": 2200,
-      "elo": 2200,
-      "reason": "Keep 2200: Comparing bases 4 and 2 digit by digit forces the digits 0 and 1, and the largest candidate has to be checked in every base. In line with its round, next to Problem 2 (1720) and Problem 4 (2680)."
+      "elo": 1930,
+      "reason": "Official results: 107 of the 149 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-number-theory-7": {
@@ -34710,8 +34701,8 @@
     "verification": "1/660 + 1/60 = 1/55, 1/660 + 1/165 = 1/132, 1/60 + 1/165 = 1/44; gcds 60, 165, 15 add up to 240 = 16 * 15.",
     "ratingReview": {
       "previous": 3270,
-      "elo": 3270,
-      "reason": "Keep 3270: The equal least common multiples give a form with three coprime numbers, the divisibility conditions separate, and parity and size give the minimum. In line with its round, next to Problem 6 (2820) and Problem 8 (3550)."
+      "elo": 2960,
+      "reason": "Official results: 10 of the 149 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-combinatorics-2": {
@@ -34731,8 +34722,8 @@
     ],
     "ratingReview": {
       "previous": 1850,
-      "elo": 1850,
-      "reason": "Keep 1850: The digits are added place by place, with the first place treated separately. In line with its round, next to Problem 1 (1880) and Problem 3 (1460)."
+      "elo": 2220,
+      "reason": "Official results: 68 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-combinatorics-4": {
@@ -34752,8 +34743,8 @@
     ],
     "ratingReview": {
       "previous": 2300,
-      "elo": 2300,
-      "reason": "Keep 2300: One equation for the probability of dying out, with the choice of the right root to justify. In line with its round, next to Problem 3 (1460) and Problem 5 (2450)."
+      "elo": 2240,
+      "reason": "Official results: 65 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-combinatorics-5": {
@@ -34773,8 +34764,8 @@
     ],
     "ratingReview": {
       "previous": 2450,
-      "elo": 2450,
-      "reason": "Keep 2450: The least number of swaps is the number of inversions, and inserting the letters gives a product. In line with its round, next to Problem 4 (2300) and Problem 6 (2900)."
+      "elo": 2630,
+      "reason": "Official results: 26 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-b-combinatorics-2": {
@@ -34815,8 +34806,8 @@
     ],
     "ratingReview": {
       "previous": 1410,
-      "elo": 1410,
-      "reason": "Keep 1410: A right angle over the diameter and the height of an isosceles triangle. In line with its round, next to Problem 2 (1920)."
+      "elo": 1120,
+      "reason": "Official results: 137 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-geometry-2": {
@@ -34836,8 +34827,8 @@
     ],
     "ratingReview": {
       "previous": 1920,
-      "elo": 1920,
-      "reason": "Keep 1920: The right angle turns the area into a product with a square factor, and four values are tested. In line with its round, next to Problem 1 (1410) and Problem 3 (2200)."
+      "elo": 1460,
+      "reason": "Official results: 130 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-geometry-4": {
@@ -34857,8 +34848,8 @@
     ],
     "ratingReview": {
       "previous": 2200,
-      "elo": 2200,
-      "reason": "Keep 2200: The angle of 120° shows that both circles have the same radius and are mirror images. In line with its round, next to Problem 3 (2200) and Problem 5 (2450)."
+      "elo": 1910,
+      "reason": "Official results: 102 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-geometry-6": {
@@ -34878,8 +34869,8 @@
     ],
     "ratingReview": {
       "previous": 2820,
-      "elo": 2820,
-      "reason": "Keep 2820: Angles in two circles show that ZK is a diameter perpendicular to CE. Coordinates also work. In line with its round, next to Problem 5 (2450) and Problem 7 (3360)."
+      "elo": 2430,
+      "reason": "Official results: 44 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-b-geometry-1": {
@@ -34941,8 +34932,8 @@
     ],
     "ratingReview": {
       "previous": 2630,
-      "elo": 2630,
-      "reason": "Keep 2630: The sum over totients gives a lower bound from floors, and one window has to reach all of them together. In line with its round, next to Problem 7 (1990)."
+      "elo": 2890,
+      "reason": "Official results: 14 of the 164 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-b-number-theory-2": {
@@ -34983,8 +34974,8 @@
     ],
     "ratingReview": {
       "previous": 1380,
-      "elo": 1380,
-      "reason": "Keep 1380: The cubes of three terms in a row have a known sum, so ten terms are grouped. In line with its round, next to Problem 2 (1430)."
+      "elo": 1810,
+      "reason": "Official results: 141 of the 178 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-algebra-2": {
@@ -35004,8 +34995,8 @@
     ],
     "ratingReview": {
       "previous": 1430,
-      "elo": 1430,
-      "reason": "Keep 1430: The fixed point of a linear function, or a direct solution of a linear equation. In line with its round, next to Problem 1 (1380) and Problem 3 (1780)."
+      "elo": 1630,
+      "reason": "Official results: 156 of the 178 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-algebra-3": {
@@ -35022,8 +35013,8 @@
     "verification": "1 + 3 - 4 = 0 and all three values satisfy L^3 - 13L + 12 = 0; 2 + 8 + 1/16 = 161/16.",
     "ratingReview": {
       "previous": 1780,
-      "elo": 1780,
-      "reason": "Keep 1780: A logarithm turns the equation into a cubic with small roots. In line with its round, next to Problem 2 (1430) and Problem 4 (2400)."
+      "elo": 1980,
+      "reason": "Official results: 121 of the 178 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-algebra-5": {
@@ -35043,8 +35034,8 @@
     ],
     "ratingReview": {
       "previous": 2300,
-      "elo": 2300,
-      "reason": "Keep 2300: A few terms show numbers one below a power of 2, and the length of each block of halvings is added. In line with its round, next to Problem 4 (2400) and Problem 6 (3550)."
+      "elo": 2220,
+      "reason": "Official results: 86 of the 178 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-combinatorics-1": {
@@ -35064,8 +35055,8 @@
     ],
     "ratingReview": {
       "previous": 1650,
-      "elo": 1650,
-      "reason": "Keep 1650: Each vertex sees one face of every opposite pair, so two pairs are fixed. In line with its round, next to Problem 2 (1880)."
+      "elo": 1730,
+      "reason": "Official results: 114 of the 137 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-combinatorics-3": {
@@ -35085,8 +35076,8 @@
     ],
     "ratingReview": {
       "previous": 2050,
-      "elo": 2050,
-      "reason": "Keep 2050: Different answers force everybody to look the same way, and four sums then fix the dice in two cases. In line with its round, next to Problem 2 (1880) and Problem 4 (2150)."
+      "elo": 1700,
+      "reason": "Official results: 116 of the 137 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-combinatorics-6": {
@@ -35106,8 +35097,8 @@
     ],
     "ratingReview": {
       "previous": 2350,
-      "elo": 2350,
-      "reason": "Keep 2350: A walk between two ends, with a known quadratic for the expected time. In line with its round, next to Problem 5 (2750) and Problem 7 (3270)."
+      "elo": 2340,
+      "reason": "Official results: 52 of the 137 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-combinatorics-8": {
@@ -35124,8 +35115,8 @@
     "verification": "All 14400 pairs of results were tested by computer: 4830.",
     "ratingReview": {
       "previous": 3600,
-      "elo": 3600,
-      "reason": "Keep 3600: The inequality for all weights has to be turned into three partial sums, and pairs of paths are counted by a determinant or careful cases. In line with its round, next to Problem 7 (3270)."
+      "elo": 3860,
+      "reason": "Official results: 0 of the 137 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-b-combinatorics-1": {
@@ -35166,8 +35157,8 @@
     ],
     "ratingReview": {
       "previous": 1720,
-      "elo": 1720,
-      "reason": "Keep 1720: Everything lies on one bisector, and the diameter of the small circle is compared with one distance. In line with its round, next to Problem 2 (1880)."
+      "elo": 1780,
+      "reason": "Official results: 122 of the 151 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-geometry-6": {
@@ -35187,8 +35178,8 @@
     ],
     "ratingReview": {
       "previous": 2900,
-      "elo": 2900,
-      "reason": "Keep 2900: Two angles of 90° and 135° at P give the third, and two uses of the law of cosines finish. In line with its round, next to Problem 5 (2520) and Problem 7 (3180)."
+      "elo": 2690,
+      "reason": "Official results: 24 of the 151 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-geometry-7": {
@@ -35208,8 +35199,8 @@
     ],
     "ratingReview": {
       "previous": 3180,
-      "elo": 3180,
-      "reason": "Keep 3180: Parallel chords give an equal side, and a similarity makes one length unnecessary. In line with its round, next to Problem 6 (2900) and Problem 8 (3600)."
+      "elo": 3170,
+      "reason": "Official results: 5 of the 151 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-geometry-8": {
@@ -35229,8 +35220,8 @@
     ],
     "ratingReview": {
       "previous": 3600,
-      "elo": 3600,
-      "reason": "Keep 3600: The point P lies on the line through the midpoint and the orthocenter, and two lines are followed to the base. In line with its round, next to Problem 7 (3180)."
+      "elo": 3560,
+      "reason": "Official results: 1 of the 151 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-b-geometry-1": {
@@ -35289,8 +35280,8 @@
     ],
     "ratingReview": {
       "previous": 1620,
-      "elo": 1620,
-      "reason": "Keep 1620: The second and third rows are found one after another by differences. In line with its round, next to Problem 1 (1100) and Problem 3 (2400)."
+      "elo": 1990,
+      "reason": "Official results: 113 of the 168 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "1957-ahsme-5": {
@@ -134319,8 +134310,8 @@
     },
     "ratingReview": {
       "previous": 1350,
-      "elo": 1350,
-      "reason": "Keep 1350: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 1720,
+      "reason": "Official results: 164 of the 196 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-algebra-4": {
@@ -134340,8 +134331,8 @@
     ],
     "ratingReview": {
       "previous": 1880,
-      "elo": 1880,
-      "reason": "Keep 1880: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2100,
+      "reason": "Official results: 115 of the 196 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-algebra-6": {
@@ -134361,8 +134352,8 @@
     ],
     "ratingReview": {
       "previous": 2680,
-      "elo": 2680,
-      "reason": "Keep 2680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2970,
+      "reason": "Official results: 13 of the 196 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-b-algebra-1": {
@@ -134424,8 +134415,8 @@
     ],
     "ratingReview": {
       "previous": 1520,
-      "elo": 1520,
-      "reason": "Keep 1520: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2060,
+      "reason": "Official results: 91 of the 147 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-combinatorics-2": {
@@ -134445,8 +134436,8 @@
     ],
     "ratingReview": {
       "previous": 1720,
-      "elo": 1720,
-      "reason": "Keep 1720: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 1860,
+      "reason": "Official results: 112 of the 147 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-combinatorics-5": {
@@ -134466,8 +134457,8 @@
     ],
     "ratingReview": {
       "previous": 2680,
-      "elo": 2680,
-      "reason": "Keep 2680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2960,
+      "reason": "Official results: 10 of the 147 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-b-combinatorics-1": {
@@ -134529,8 +134520,8 @@
     ],
     "ratingReview": {
       "previous": 1850,
-      "elo": 1850,
-      "reason": "Keep 1850: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 1680,
+      "reason": "Official results: 142 of the 166 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-geometry-5": {
@@ -134550,8 +134541,8 @@
     ],
     "ratingReview": {
       "previous": 2350,
-      "elo": 2350,
-      "reason": "Keep 2350: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2670,
+      "reason": "Official results: 28 of the 166 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-geometry-7": {
@@ -134571,8 +134562,8 @@
     ],
     "ratingReview": {
       "previous": 2820,
-      "elo": 2820,
-      "reason": "Keep 2820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2780,
+      "reason": "Official results: 20 of the 166 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-number-theory-2": {
@@ -134592,8 +134583,8 @@
     ],
     "ratingReview": {
       "previous": 1720,
-      "elo": 1720,
-      "reason": "Keep 1720: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 1950,
+      "reason": "Official results: 104 of the 149 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-number-theory-4": {
@@ -134613,8 +134604,8 @@
     ],
     "ratingReview": {
       "previous": 2680,
-      "elo": 2680,
-      "reason": "Keep 2680: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2550,
+      "reason": "Official results: 35 of the 149 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-number-theory-5": {
@@ -134631,8 +134622,8 @@
     },
     "ratingReview": {
       "previous": 2750,
-      "elo": 2750,
-      "reason": "Keep 2750: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2910,
+      "reason": "Official results: 12 of the 149 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-number-theory-6": {
@@ -134649,8 +134640,8 @@
     },
     "ratingReview": {
       "previous": 2820,
-      "elo": 2820,
-      "reason": "Keep 2820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 3230,
+      "reason": "Official results: 4 of the 149 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-a-number-theory-8": {
@@ -134670,8 +134661,8 @@
     ],
     "ratingReview": {
       "previous": 3550,
-      "elo": 3550,
-      "reason": "Keep 3550: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 3560,
+      "reason": "Official results: 1 of the 149 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2018-pumac-division-b-number-theory-1": {
@@ -134730,8 +134721,8 @@
     },
     "ratingReview": {
       "previous": 1350,
-      "elo": 1350,
-      "reason": "Keep 1350: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 1630,
+      "reason": "Official results: 155 of the 177 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-algebra-2": {
@@ -134751,8 +134742,8 @@
     ],
     "ratingReview": {
       "previous": 1650,
-      "elo": 1650,
-      "reason": "Keep 1650: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 1990,
+      "reason": "Official results: 119 of the 177 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-algebra-3": {
@@ -134769,8 +134760,8 @@
     },
     "ratingReview": {
       "previous": 1850,
-      "elo": 1850,
-      "reason": "Keep 1850: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2230,
+      "reason": "Official results: 84 of the 177 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-algebra-4": {
@@ -134790,8 +134781,8 @@
     ],
     "ratingReview": {
       "previous": 1980,
-      "elo": 1980,
-      "reason": "Keep 1980: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2160,
+      "reason": "Official results: 94 of the 177 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-algebra-5": {
@@ -134808,8 +134799,8 @@
     },
     "ratingReview": {
       "previous": 1980,
-      "elo": 1980,
-      "reason": "Keep 1980: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2290,
+      "reason": "Official results: 75 of the 177 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-algebra-7": {
@@ -134826,8 +134817,8 @@
     },
     "ratingReview": {
       "previous": 2600,
-      "elo": 2600,
-      "reason": "Keep 2600: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2490,
+      "reason": "Official results: 48 of the 177 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-algebra-8": {
@@ -134844,8 +134835,8 @@
     },
     "ratingReview": {
       "previous": 3650,
-      "elo": 3650,
-      "reason": "Keep 3650: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 3610,
+      "reason": "Official results: 1 of the 177 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-b-algebra-2": {
@@ -134886,8 +134877,8 @@
     ],
     "ratingReview": {
       "previous": 1880,
-      "elo": 1880,
-      "reason": "Keep 1880: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 1930,
+      "reason": "Official results: 100 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-combinatorics-6": {
@@ -134907,8 +134898,8 @@
     ],
     "ratingReview": {
       "previous": 2900,
-      "elo": 2900,
-      "reason": "Keep 2900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2910,
+      "reason": "Official results: 11 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-b-combinatorics-1": {
@@ -134949,8 +134940,8 @@
     ],
     "ratingReview": {
       "previous": 2200,
-      "elo": 2200,
-      "reason": "Keep 2200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2310,
+      "reason": "Official results: 57 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-geometry-5": {
@@ -134970,8 +134961,8 @@
     ],
     "ratingReview": {
       "previous": 2450,
-      "elo": 2450,
-      "reason": "Keep 2450: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2140,
+      "reason": "Official results: 77 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-geometry-7": {
@@ -134991,8 +134982,8 @@
     ],
     "ratingReview": {
       "previous": 3360,
-      "elo": 3360,
-      "reason": "Keep 3360: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 3540,
+      "reason": "Official results: 1 of the 140 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-number-theory-1": {
@@ -135012,8 +135003,8 @@
     ],
     "ratingReview": {
       "previous": 1980,
-      "elo": 1980,
-      "reason": "Keep 1980: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 1870,
+      "reason": "Official results: 124 of the 164 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-number-theory-3": {
@@ -135033,8 +135024,8 @@
     ],
     "ratingReview": {
       "previous": 1950,
-      "elo": 1950,
-      "reason": "Keep 1950: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2170,
+      "reason": "Official results: 86 of the 164 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-number-theory-4": {
@@ -135054,8 +135045,8 @@
     ],
     "ratingReview": {
       "previous": 2750,
-      "elo": 2750,
-      "reason": "Keep 2750: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2380,
+      "reason": "Official results: 58 of the 164 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-a-number-theory-5": {
@@ -135075,8 +135066,8 @@
     ],
     "ratingReview": {
       "previous": 2900,
-      "elo": 2900,
-      "reason": "Keep 2900: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2520,
+      "reason": "Official results: 41 of the 164 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2017-pumac-division-b-number-theory-1": {
@@ -135117,8 +135108,8 @@
     ],
     "ratingReview": {
       "previous": 2400,
-      "elo": 2400,
-      "reason": "Keep 2400: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2410,
+      "reason": "Official results: 58 of the 178 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-b-algebra-1": {
@@ -135180,8 +135171,8 @@
     ],
     "ratingReview": {
       "previous": 1880,
-      "elo": 1880,
-      "reason": "Keep 1880: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2260,
+      "reason": "Official results: 62 of the 137 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-combinatorics-4": {
@@ -135201,8 +135192,8 @@
     ],
     "ratingReview": {
       "previous": 2150,
-      "elo": 2150,
-      "reason": "Keep 2150: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2280,
+      "reason": "Official results: 59 of the 137 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-b-combinatorics-2": {
@@ -135243,8 +135234,8 @@
     ],
     "ratingReview": {
       "previous": 1880,
-      "elo": 1880,
-      "reason": "Keep 1880: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 1820,
+      "reason": "Official results: 119 of the 151 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-geometry-3": {
@@ -135264,8 +135255,8 @@
     ],
     "ratingReview": {
       "previous": 2200,
-      "elo": 2200,
-      "reason": "Keep 2200: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2350,
+      "reason": "Official results: 56 of the 151 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-geometry-4": {
@@ -135285,8 +135276,8 @@
     ],
     "ratingReview": {
       "previous": 2300,
-      "elo": 2300,
-      "reason": "Keep 2300: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2290,
+      "reason": "Official results: 64 of the 151 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-geometry-5": {
@@ -135306,8 +135297,8 @@
     ],
     "ratingReview": {
       "previous": 2520,
-      "elo": 2520,
-      "reason": "Keep 2520: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2300,
+      "reason": "Official results: 63 of the 151 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-number-theory-1": {
@@ -135327,8 +135318,8 @@
     ],
     "ratingReview": {
       "previous": 1100,
-      "elo": 1100,
-      "reason": "Keep 1100: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 1370,
+      "reason": "Official results: 159 of the 168 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-number-theory-4": {
@@ -135348,8 +135339,8 @@
     ],
     "ratingReview": {
       "previous": 2520,
-      "elo": 2520,
-      "reason": "Keep 2520: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2460,
+      "reason": "Official results: 49 of the 168 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-number-theory-5": {
@@ -135369,8 +135360,8 @@
     ],
     "ratingReview": {
       "previous": 2820,
-      "elo": 2820,
-      "reason": "Keep 2820: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2610,
+      "reason": "Official results: 33 of the 168 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-a-number-theory-6": {
@@ -135390,8 +135381,8 @@
     ],
     "ratingReview": {
       "previous": 3180,
-      "elo": 3180,
-      "reason": "Keep 3180: Read beside its neighbors on the paper; the rating fits well enough, and no rating is changed now.."
+      "elo": 2440,
+      "reason": "Official results: 52 of the 168 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   },
   "2016-pumac-division-b-number-theory-2": {
@@ -248781,10 +248772,9 @@
       "https://pumac.princeton.edu/s/Number-Theory-A-Test.pdf"
     ],
     "ratingReview": {
-      "judged": false,
       "previous": 1120,
-      "elo": 1120,
-      "reason": "Not judged yet: Not judged yet: the ratings wait until the solutions are finished.."
+      "elo": 1580,
+      "reason": "Official results: 133 of the 149 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
     }
   }
 }

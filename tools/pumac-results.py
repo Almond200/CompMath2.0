@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Rate PUMaC Division A, 2016 to 2018, from the official results (owner, 2027-01-01).
+
+  python3 tools/pumac-results.py            show what the rule gives, and the biggest changes
+  python3 tools/pumac-results.py --apply    write the ratings (the old ones stay in the data file)
+  python3 tools/pumac-results.py --check    fail if a rating disagrees with the saved counts
+  python3 tools/pumac-results.py --undo     put the old ratings and reasons back
+
+PUMaC's results pages list every student's eight marks and a score. The score weighs a solved problem
+by w = 1 - ln(share of the field that solved it), so the share is exp(1 - w). Worked back this way, every
+count of the twelve rounds is a whole number to within 0.08. tools/data/pumac-solve-counts.json keeps the
+counts, never a name, with each page's address.
+
+    rating = 2200 + 295 * ln((n - s + 1/2) / (s + 1/2)),  rounded to the nearest 10
+
+for s solvers among the n students who solved at least one problem of the round: the form of
+tools/hmmt-results.py with a constant of PUMaC's own. DIFFICULTY-RATINGS.md, "PUMaC Division A from the
+official results", says where both numbers come from. A copy of the problem in Division B gets the same rating.
+"""
+import json, math, re, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+COUNTS = ROOT / 'tools/data/pumac-solve-counts.json'
+MANUAL = ROOT / 'tools/data/manual-difficulty-ratings.json'
+APP = ROOT / 'js/data/problems/difficulty-ratings.js'
+ALIASES = ROOT / 'js/data/problems/problem-aliases.json'
+REGISTER = ROOT / 'tools/data/diagnostic-reviews.json'
+A, B = 2200, 295
+
+slug = lambda ref: re.sub(r'-problem-(?=\d+$)', '-', re.sub(r'[^a-z0-9]+', '-', ref.lower()).strip('-'))
+
+
+def rating(s, n):
+    return int(round((A + B * math.log((n - s + 0.5) / (s + 0.5))) / 10) * 10)
+
+
+def main():
+    data = json.loads(COUNTS.read_text())
+    raw = MANUAL.read_text()
+    manual = json.loads(raw)
+    app = APP.read_text()
+    canon = json.loads(ALIASES.read_text())
+    register = json.loads(REGISTER.read_text())
+    by_slug = {slug(r): r for r in manual['ratings']}
+    copies = {}
+    for copy, main_slug in canon.items():
+        copies.setdefault(main_slug, []).append(copy)
+
+    want = {}
+    for name, v in data['rounds'].items():
+        for i, s in enumerate(v['solved']):
+            ref = f'{name}, Problem {i + 1}'
+            if ref in data['kept']:
+                continue
+            if slug(ref) in canon:
+                sys.exit(f'{ref} is filed as a copy of another problem: look at it by hand')
+            value = rating(s, v['n'])
+            want[ref] = [value, f"Official results: {s} of the {v['n']} students who sat the round solved it."]
+            for c in copies.get(slug(ref), []):
+                other = by_slug.get(c)
+                if not other or 'PUMaC Division B' not in other:
+                    sys.exit(f'{c}, a copy of {ref}, is not a PUMaC Division B problem with an estimate: look at it by hand')
+                want[other] = [value, f"Official results of the same problem in Division A: {s} of the {v['n']} students who sat that round solved it."]
+
+    # The review register has one entry for a problem and its copies, under the Division A problem.
+    def review(ref, old):
+        return {'previous': old, 'elo': want[ref][0], 'reason': want[ref][1] + ' The rating comes from that count; the problem was not solved again for it.'}
+
+    def write(values, reviews):
+        nonlocal app
+        for r, v in reviews.items():
+            register[slug(r)]['ratingReview'] = v
+        REGISTER.write_text(json.dumps(register, indent=2, ensure_ascii=False) + '\n')
+        for r, v in values.items():
+            manual['ratings'][r] = v
+            app, hits = re.subn(r'("%s": \{"elo":)\d+(,"source":"manual"\})' % re.escape(slug(r)), lambda m: m[1] + str(v[0]) + m[2], app)
+            if hits != 1:
+                sys.exit('no manual rating in the app file for ' + r)
+        MANUAL.write_text(json.dumps(manual, indent=2, ensure_ascii=False) + raw[len(raw.rstrip()):])
+        APP.write_text(app)
+        print(len(values), 'ratings written')
+
+    if '--check' in sys.argv:
+        wrong = [r for r, v in want.items() if manual['ratings'].get(r) != v or f'"{slug(r)}": {{"elo":{v[0]},"source":"manual"}}' not in app
+                 or 'Division A' in r and register[slug(r)]['ratingReview'] != review(r, data['before'][r][0])]
+        if wrong:
+            sys.exit(f'PUMaC ratings disagree with the official results for {len(wrong)} problems, e.g. {wrong[0]}')
+        print(f'PUMaC ratings: {len(want)} problems match their official solve counts.')
+        return
+    if '--undo' in sys.argv:
+        write(data['before'], data['reviewsBefore'])
+        return
+    old = data['before'] or {r: manual['ratings'][r] for r in want}
+    moved = sorted((v[0] - old[r][0], r, old[r][0], v[0]) for r, v in want.items())
+    own = [m for m in moved if 'Division A' in m[1]]
+    print(f"{len(own)} problems and {len(moved) - len(own)} copies; average change {sum(m[0] for m in own) / len(own):+.0f}, "
+          f"average size {sum(abs(m[0]) for m in own) / len(own):.0f}, {sum(abs(m[0]) >= 200 for m in own)} by 200 or more")
+    for d, r, a, b in own[:12] + own[-12:]:
+        print(f'  {d:+5d}  {r}: {a} -> {b}')
+    if '--apply' in sys.argv:
+        if not data['before']:
+            reviews = {r: register[slug(r)]['ratingReview'] for r in want if 'Division A' in r}
+            head = json.dumps({k: v for k, v in data.items() if k not in ('before', 'reviewsBefore', 'rounds')}, indent=1, ensure_ascii=False)[:-2]
+            line = lambda d: ',\n'.join(f'  {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}' for k, v in d.items())
+            COUNTS.write_text(head + ',\n "rounds": {\n' + line(data['rounds']) + '\n },\n "before": {\n' + line(old) + '\n },\n "reviewsBefore": {\n' + line(reviews) + '\n }\n}\n')
+        write(want, {r: review(r, old[r][0]) for r in want if 'Division A' in r})
+
+
+if __name__ == '__main__':
+    main()

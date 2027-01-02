@@ -2,6 +2,11 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**PUMaC Division A, 2016 to 2018, rated from the official results (Claude, 2027-01-01; asked for by the owner).** PUMaC's results pages show how many students solved each problem. 95 problems and their 72 copies in Division B now have a rating from those counts, by HMMT's formula with a constant of PUMaC's own. 47 went up and 48 down, by 245 on average, and the average of the set stays where it was. The biggest changes: 2017 Combinatorics 3 (1460 to 2320), 2017 Combinatorics 8 (3450 to 2660), 2016 Algebra 6 (3550 to 2790) and 2016 Number Theory 6 (3180 to 2440). 2017 Number Theory 7 keeps its rating, because its official answer was wrong.
+- *Correction:* the test earlier that day took PUMaC's field to be as strong as HMMT February's. Three checks say it is not so, and that the hard problems were therefore about 90 too high on average, not 260. The test fails either way.
+- *Rule:* these ratings stay fixed, like HMMT's (DIFFICULTY-RATINGS.md, rule 4). `tools/pumac-results.py --check` watches them, and `--undo` puts the old ones back.
+- No answer, solution or tag changed.
+
 **The status files match the app again (Claude, 2027-01-01; asked for by the owner).** The Markdown files that say where the app stands were checked against the code, the data and the merged pull requests. No app code, problem, card or textbook text changed, and no rule.
 
 - *One place:* `PLAN.md` says where the app stands, what is open and what the owner does not want. It said that the brief solutions were in progress, and that about 12,500 problems had none; they are finished, and every problem that isn't voided has one. Its lists of finished contests are in PLAN-HISTORY.md.
