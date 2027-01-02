@@ -34,7 +34,7 @@ The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WH
 1. The odd ratings: done.
 2. The 2026 papers that were not posted on 2026-12-25 (PUMaC, SMT, Calgary Junior, MATHCOUNTS National): looked for again on 2027-01-02, and none is posted. PUMaC and SMT show only results.
 3. Mark your mistake and key ideas for the AMC and AIME: 544 of 4,059 problems done (copies count once), newest years first. Each problem is solved again.
-4. Key ideas written as questions, about 2,060: reword them so that they say the idea.
+4. Key ideas written as questions: 403 of 2,064 reworded so that they say the idea, in a chat of their own beside job 3, contest by contest. What is left has a question mark in its `insight` in `js/data/problems/review-guidance.js`.
 
 ### The ratings
 
@@ -48,11 +48,10 @@ The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WH
 
 ### Open, when the owner asks
 
-1. **Key ideas written as questions.** About 2,060 of the 13,900 key ideas ask something ("Which small power of 2 leaves 1?") instead of saying the idea. Whether to reword them is in [QUESTIONS.md](QUESTIONS.md).
-2. **Mark your mistake and key ideas for the AMC and AIME.** About 4,670 problems have neither: nearly all of the AMC 8 (with the AJHSME), AMC 10, AMC 12 and AIME. This is what is left of the problem reviews ("diagnostics"), which are paused ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
-3. **The 2026 papers that were not posted on 2026-12-25:** PUMaC, SMT, Calgary Junior and MATHCOUNTS National. The 2026 BMT, BmMT and MMATHS are in the app, but had no official solutions yet.
-4. **The card search index.** It was last rebuilt on 2026-12-26 and covers every card. The entry of the newest card was computed without the model, and a few cards were corrected a day later; the next rebuild takes care of both (CONVENTIONS §7 and §13).
-5. **Full written solutions** are deferred (owner, 2026-10-16).
+1. **Mark your mistake and key ideas for the AMC and AIME.** About 4,670 problems have neither: nearly all of the AMC 8 (with the AJHSME), AMC 10, AMC 12 and AIME. This is what is left of the problem reviews ("diagnostics"), which are paused ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
+2. **The 2026 papers that were not posted on 2026-12-25:** PUMaC, SMT, Calgary Junior and MATHCOUNTS National. The 2026 BMT, BmMT and MMATHS are in the app, but had no official solutions yet.
+3. **The card search index.** It was last rebuilt on 2026-12-26 and covers every card. The entry of the newest card was computed without the model, and a few cards were corrected a day later; the next rebuild takes care of both (CONVENTIONS §7 and §13).
+4. **Full written solutions** are deferred (owner, 2026-10-16).
 
 **Not tried:** the app on a real phone, and in Safari itself. GitHub's checks open it at phone sizes and in Safari's engine.
 

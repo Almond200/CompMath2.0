@@ -17,7 +17,8 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | Odd ratings (done), the missing 2026 papers, Mark your mistake and key ideas for the AMC and AIME, key ideas written as questions (PLAN.md, "Asked for") | `claude/project-thread-wepcwq` | 2027-01-02 | In progress |
+| Claude | Odd ratings (done), the missing 2026 papers, Mark your mistake and key ideas for the AMC and AIME (PLAN.md, "Asked for") | `claude/project-thread-wepcwq` | 2027-01-02 | In progress |
+| Claude | Key ideas written as questions, reworded (PLAN.md, "Asked for", job 4) | `claude/project-thread-j8kcor` | 2027-01-02 | In progress |
 
 What is open but not being worked on is in [PLAN.md](PLAN.md), "What is left".
 
