@@ -264,6 +264,22 @@
   ["a function that is its own inverse", "inverse-function-properties", "paraphrase", "2027-01"],
   ["count tilted squares in a grid of dots", "rectangles-in-grid", "paraphrase", "2027-01"],
   ["pick's theorem for a polygon with holes", "picks-theorem", "name", "2027-01"],
-  ["(a+b)(b+c)(c+a)", "useful-factorizations", "concept", "2027-01"]
+  ["(a+b)(b+c)(c+a)", "useful-factorizations", "concept", "2027-01"],
+  ["derivative of a function", "derivative-rules", "name", "2027-01b"],
+  ["tangent line to a curve", "derivative-rules", "concept", "2027-01b"],
+  ["slope of a curve at a point", "derivative-rules", "paraphrase", "2027-01b"],
+  ["product rule and chain rule", "derivative-rules", "jargon", "2027-01b"],
+  ["polynomial with a double root", ["repeated-root-derivative", "resultant-discriminant"], "concept", "2027-01b"],
+  ["divisible by (x-1)^2", "repeated-root-derivative", "concept", "2027-01b"],
+  ["sum of 1/(1-r) over the roots", "logarithmic-derivative", "concept", "2027-01b"],
+  ["add the reciprocals of the shifted roots of a polynomial", "logarithmic-derivative", "paraphrase", "2027-01b"],
+  ["how many real solutions does an increasing function have", "rise-and-fall-counting", "paraphrase", "2027-01b"],
+  ["number of real roots of a cubic", ["rise-and-fall-counting", "descartes-rule-signs"], "concept", "2027-01b"],
+  ["lagrange multipliers", "lagrange-multipliers", "name", "2027-01b"],
+  ["maximize an expression when the variables satisfy an equation", ["lagrange-multipliers", "derivative-extremum"], "paraphrase", "2027-01b"],
+  ["integral of x^n", "area-under-curve", "name", "2027-01b"],
+  ["area between two curves", "area-under-curve", "concept", "2027-01b"],
+  ["which is bigger e^pi or pi^e", "comparing-ab-ba", "jargon", "2027-01b"],
+  ["largest value of the nth root of n", "comparing-ab-ba", "concept", "2027-01b"]
  ]
 }

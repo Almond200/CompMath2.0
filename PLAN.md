@@ -15,6 +15,7 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 The app is complete in its main parts, and everything on `main` is live. What this section says about the cards, the books and the problems was counted from the app's data on 2027-01-01. Special:Statistics in the app shows the current counts.
 
 - **The cards** are all written. No card rewriting is planned.
+- **Calculus techniques** have seven cards since 2027-01-02 (CHANGELOG). There is no Calculus area, and the twelve textbooks use none.
 - **The twelve textbooks** are written, audited, approved by the owner (Volumes I and III "for now", 2026-12-23) and live in Learn: 138 chapters. The thirteen books they replaced are in [archive/old-textbooks/](archive/old-textbooks/README.md), not loaded or linked.
 - **The problems** are all rated, and all but the calculus and physics questions of mixed rounds are filed in the topic tree. Every problem that isn't voided has a brief solution on its own page, the linked contests included (MATHCOUNTS, UKMT, Math Prize for Girls). All but a few dozen are graded automatically; those are left to self-check.
 - **Mark your mistake and the key idea:** every problem that isn't voided has both (since 2027-01-02).

@@ -1,15 +1,15 @@
 {
- "when": "2027-01-02",
- "top1": 244,
- "top3": 257,
- "n": 264,
- "mrr": 0.9506,
+ "when": "2027-01-02T17:07:20.342Z",
+ "top1": 255,
+ "top3": 271,
+ "n": 280,
+ "mrr": 0.9427,
  "sets": {
   "original": {
    "n": 187,
    "top1": 167,
    "top3": 180,
-   "mrr": 0.9303
+   "mrr": 0.9305
   },
   "2026-12": {
    "n": 60,
@@ -22,9 +22,15 @@
    "top1": 17,
    "top3": 17,
    "mrr": 1
+  },
+  "2027-01b": {
+   "n": 16,
+   "top1": 11,
+   "top3": 14,
+   "mrr": 0.8094
   }
  },
- "cards": 795,
+ "cards": 802,
  "backend": "model2vec",
  "vectorsPerCard": 4,
  "rows": [
@@ -346,7 +352,7 @@
   {
    "q": "triangle whose vertices are the midpoints of another triangle",
    "want": "medial-triangle",
-   "rank": 6
+   "rank": 5
   },
   {
    "q": "circle through the midpoints and feet of altitudes",
@@ -1424,6 +1430,102 @@
    "want": "useful-factorizations",
    "rank": 1,
    "added": "2027-01"
+  },
+  {
+   "q": "derivative of a function",
+   "want": "derivative-rules",
+   "rank": 1,
+   "added": "2027-01b"
+  },
+  {
+   "q": "tangent line to a curve",
+   "want": "derivative-rules",
+   "rank": 1,
+   "added": "2027-01b"
+  },
+  {
+   "q": "slope of a curve at a point",
+   "want": "derivative-rules",
+   "rank": 1,
+   "added": "2027-01b"
+  },
+  {
+   "q": "product rule and chain rule",
+   "want": "derivative-rules",
+   "rank": 1,
+   "added": "2027-01b"
+  },
+  {
+   "q": "polynomial with a double root",
+   "want": "repeated-root-derivative | resultant-discriminant",
+   "rank": 1,
+   "added": "2027-01b"
+  },
+  {
+   "q": "divisible by (x-1)^2",
+   "want": "repeated-root-derivative",
+   "rank": 2,
+   "added": "2027-01b"
+  },
+  {
+   "q": "sum of 1/(1-r) over the roots",
+   "want": "logarithmic-derivative",
+   "rank": 4,
+   "added": "2027-01b"
+  },
+  {
+   "q": "add the reciprocals of the shifted roots of a polynomial",
+   "want": "logarithmic-derivative",
+   "rank": 2,
+   "added": "2027-01b"
+  },
+  {
+   "q": "how many real solutions does an increasing function have",
+   "want": "rise-and-fall-counting",
+   "rank": 1,
+   "added": "2027-01b"
+  },
+  {
+   "q": "number of real roots of a cubic",
+   "want": "rise-and-fall-counting | descartes-rule-signs",
+   "rank": 1,
+   "added": "2027-01b"
+  },
+  {
+   "q": "lagrange multipliers",
+   "want": "lagrange-multipliers",
+   "rank": 1,
+   "added": "2027-01b"
+  },
+  {
+   "q": "maximize an expression when the variables satisfy an equation",
+   "want": "lagrange-multipliers | derivative-extremum",
+   "rank": 2,
+   "added": "2027-01b"
+  },
+  {
+   "q": "integral of x^n",
+   "want": "area-under-curve",
+   "rank": 1,
+   "added": "2027-01b"
+  },
+  {
+   "q": "area between two curves",
+   "want": "area-under-curve",
+   "rank": 1,
+   "added": "2027-01b"
+  },
+  {
+   "q": "which is bigger e^pi or pi^e",
+   "want": "comparing-ab-ba",
+   "rank": 5,
+   "added": "2027-01b"
+  },
+  {
+   "q": "largest value of the nth root of n",
+   "want": "comparing-ab-ba",
+   "rank": 1,
+   "added": "2027-01b"
   }
  ]
 }

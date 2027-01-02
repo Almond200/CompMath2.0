@@ -3089,7 +3089,7 @@
         line(ch(4), 0.3, 4.5, FNT, 1.4, "5 4"), line(ch(2.6), 0, 4.7, FNT, 1.4, "5 4"), line(s, -0.3, 4.8, GLD, 2),
         dot(m.pt(4, f(4)), DIM, 4), dot(m.pt(2.6, f(2.6)), DIM, 4), dot(P, GLD, 4.8),
         seg(P, m.pt(a, 0), FNT, 1.2, "3 3"), txt(add(m.pt(a, 0), [0, 16]), "a", DIM, 13),
-        txt(add(m.pt(4, f(4)), [-9, -4]), "y = f(x)", ACC, 12.5, "end"), txt(add(m.pt(4.8, f(a) + s * 3.8), [-2, 40]), "tangent, slope f′(a)", GLD, 12.5, "end"),
+        txt(add(m.pt(4, f(4)), [-9, -4]), "y = f(x)", ACC, 12.5, "end"), txt(add(m.pt(4.8, f(a) + s * 3.8), [-2, 58]), "tangent, slope f′(a)", GLD, 12.5, "end"),
         cap(430, 290, "Chords from the gold point to points closer and closer to it (dashed) turn toward the tangent line. The slope of the tangent is the derivative f′(a)." + (ok ? "" : " MISMATCH"))
       ]);
     })()

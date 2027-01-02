@@ -47,7 +47,7 @@ window.MATH_SECTIONS.push({
           latex: String.raw`\sum_{i=1}^{n} \frac{1}{k - r_i} = \frac{P'(k)}{P(k)}`,
           latexPlain: String.raw`\frac{1}{k - r_1} + \frac{1}{k - r_2} + \cdots + \frac{1}{k - r_n} = \frac{P'(k)}{P(k)}`,
           description: String.raw`The logarithmic derivative of a polynomial is $\frac{P'(x)}{P(x)}$, and it equals the sum of $\frac{1}{x - r}$ over all the roots $r$ of $P$. So a sum of reciprocals over the roots is two evaluations, of $P$ and of its [[derivative-rules|derivative]] $P'$, instead of a new polynomial whose roots are those reciprocals. Here $r_1, \ldots, r_n$ are all the complex roots, each listed as often as its multiplicity, and $k$ is any number that is not a root. Differentiating once more gives the sum of the squares of the reciprocals, and a complex $k$ handles terms such as $\frac{1}{r^2 + 1}$.`,
-          keywords: ["logarithmic derivative", "P'(x)/P(x)", "sum of 1/(x - r) over the roots", "sum of 1/(1 - r)", "sum of reciprocals over roots", "sum of 1/(r^2 + 1)", "reciprocal sum of a polynomial's roots", "sum of 1/(1 - omega) over roots of unity"],
+          keywords: ["logarithmic derivative", "P'(x)/P(x)", "sum of 1/(x - r) over the roots", "sum of 1/(1-r) over the roots", "sum of reciprocals over roots", "sum of 1/(r^2 + 1)", "reciprocal sum of a polynomial's roots", "sum of 1/(1 - omega) over roots of unity"],
           importance: "medium",
           tier: "AIME Late",
           level: ["AMC12", "AIME"]
@@ -1003,7 +1003,7 @@ window.MATH_SECTIONS.push({
           name: "Comparing $a^b$ and $b^a$",
           latex: String.raw`e \le a \lt b \implies a^b \gt b^a, \qquad x^{1/x} \le e^{1/e}`,
           description: String.raw`When two numbers that are both at least $e \approx 2.718$ trade places as base and exponent, the one with the larger exponent is the larger power. This settles comparisons such as $99^{100}$ against $100^{99}$ without computing either. It comes from one graph: $x^{1/x}$ rises until $x = e$, where it reaches its largest value $e^{1/e}$ over positive $x$, and falls after that. So among whole numbers $\sqrt[3]3$ is the largest of $\sqrt2, \sqrt[3]3, \sqrt[4]4, \ldots$.`,
-          keywords: ["a^b vs b^a", "which is larger", "compare powers", "x^(1/x)", "nth root of n", "largest nth root of n", "ln x / x", "base and exponent swapped", "e^pi vs pi^e", "exponent"],
+          keywords: ["a^b vs b^a", "which is larger", "which is bigger", "compare powers", "x^(1/x)", "nth root of n", "largest nth root of n", "ln x / x", "base and exponent swapped", "e^pi vs pi^e", "exponent"],
           importance: "low",
           tier: "AMC",
           level: ["AMC12"]
