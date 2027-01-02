@@ -1191,7 +1191,7 @@ Exceptions that stand with their own subject: the covers' gradients ("The look")
   - The paper field starts empty and shows suggestions only once something is typed; no paper is chosen beforehand.
   - A generated mock is headed Mock set · Generated AIME (or its family), saved ones included. During the mock a question says only Problem N; the review adds its source beside the number.
   - MOCK-CONTESTS.md has the source window, the formats, the HMMT exception, the durations and the scoring.
-- **Answer this problem** (owner, 2027-01-02) is the main button on a problem's own page, beside the soft button to its source, and stands under the problem of the day. It opens a set of that one problem (`#/practice/retry/<slug>`), and an unfinished set of it is opened again instead of a second one. A problem that can't be graded or checked by the student has no such button.
+- **Answer this problem** (owner, 2027-01-02) is the soft button on a problem's own page, after the main button, which opens the problem at its source: most students come to read the problem there. It also stands under the problem of the day. It opens a set of that one problem (`#/practice/retry/<slug>`), and an unfinished set of it is opened again instead of a second one. A problem that can't be graded or checked by the student has no such button.
 - **Results and review:**
   - A finished set opens a results overview: score, counts of outcomes, and a link to the review of each problem. Results tint Correct green and Incorrect red. Score and time stand only there.
   - A problem's review has "← Back to Results overview" above it. No second button does the same.
