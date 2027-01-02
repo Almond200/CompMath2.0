@@ -26,6 +26,7 @@ This month's work. Earlier work, and the earlier arrangements between Claude and
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | 14 corrected problems from BmMT, MBMT, Lehigh and UMD compared with the official papers; two MBMT solutions still to read | CHANGELOG | 2027-01-01 |
 | Claude | The status files checked against the app: PLAN, README, this file, the changelog, the audits and the curriculum's page | CHANGELOG | 2027-01-01 |
 | Claude | One test of judging ratings blind; it failed, so no rating changed. The rule and the notes to go on from (PLAN.md, "The ratings") are updated | [#1073](https://github.com/Almond200/CompMath2.0/pull/1073) | 2027-01-01 |
 | Claude | Solutions, first part: HMMT, BMT, AHSME, Duke, CMIMC, CHMMC, MMATHS, Girls in Math at Yale, ARML, BmMT, MBMT, Calgary Junior, Lehigh, UMD, Math Prize for Girls and UKMT Senior | CHANGELOG | 2027-01-01 |

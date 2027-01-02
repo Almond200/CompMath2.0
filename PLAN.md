@@ -28,9 +28,7 @@ The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WH
 
 ### Asked for
 
-**14 problems to compare with the official papers** (owner, 2027-01-01). Their answers or statements were corrected while the solutions were written, without the official paper at hand.
-- *Answers:* 2012 BmMT 7; 2014 BmMT 11, 13 and 18; 2017 BmMT 2 and 19; 2019 MBMT Upper Algebra 6; 2024 MBMT Upper Geometry 5; 2006 Lehigh 34; 2018 Lehigh 20.
-- *Statements:* 2024 MBMT Upper Geometry 7; 2019 Lehigh 31; 2000 UMD 1; 2001 UMD 6.
+**Two official MBMT solutions to read: 2024 Upper Geometry 5 and 7** (owner, 2027-01-01). They are what is left of the 14 problems that were to be compared with the official papers; the other 12 are done (CHANGELOG). MBMT's site, mbmt.mbhs.edu, answered only with an error on 2027-01-01. Our answers, 4π/3 + √3/2 and 500, are right for the questions in the app. Read the official solutions to make the notes beside them exact: the paper prints AB in Problem 7 where the app has PA.
 
 ### The ratings
 
