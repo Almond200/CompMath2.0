@@ -6,15 +6,15 @@ Every problem has an Elo rating. Practice, the random problem, mocks, Arena, con
 
 This is the whole rule (owner, 2026-12-27; points 3 and 4 changed 2027-01-01). It replaces every other method described in this file or in the audits.
 
-1. **There is one scale, the app's current one.** It began with LIVE's ratings of AMC and AIME problems, and every estimate and formula was fitted to it. A single LIVE number can still be wrong. A rating stays unless it is way off beside others in its contest and beside modern problems of the same kind.
+1. **There is one scale, the app's current one.** It began with LIVE's ratings of AMC and AIME problems, and every estimate and formula was fitted to it. On 2027-01-02 the AMC moved up on it and the AIME down ("Whole contests moved" below), so LIVE's own numbers are no longer the app's. A single LIVE number can still be wrong. A rating stays unless it is way off beside others in its contest and beside modern problems of the same kind.
 2. **Solve the problem first.** Then compare it with problems whose routes ask for about as much: what must be known, the hardest step to find, and the work after it. A loose description of a range ("What each range is like" below) helps when a comparison is vague. It never decides alone.
 3. **A judgment alone never changes a rating, not even two that agree.** Claude's judgments come out too low, the more so the harder the problem, and the one correction tried so far failed its test ("How far off judgments are" below). A solved problem looks easier than it was to find, and real ratings also count the students who ran out of time. A rating is changed only on evidence:
    - published solve counts of that contest, or
    - a way of judging that first passed a test against real results, on problems it was not fitted to and at the same level. None has passed yet.
 
    Anything else that looks way off goes on the list in [docs/ODD-RATINGS.md](docs/ODD-RATINGS.md). Work on the ratings starts only when the owner asks. Once asked for, the agent decides by this rule and doesn't send a list first (owner, 2026-12-27). Record the old number, the new one and why, on every copy of the problem.
-4. **LIVE's ratings can be changed too, by the same rule** (owner, 2026-12-27; approved again 2027-01-01). The owner finds AMC problems rated too low and late AIME problems too high. The 2010 results agree ("Is the AMC too low beside the AIME?" below), but moving a whole contest is the owner's decision (point 5). Changed so far: the 203 problems of the AMC 10 and 12 of 2010 and 2011 and the AMC 8 of 2009 and 2010, from their official results ("Contests with published percents or counts" below). `tools/import-live-ratings.py` keeps such a rating over LIVE's. **Ratings from official results stay fixed** (HMMT from 2010 on, Lehigh's years with counts, PUMaC from 2015 on, and the papers in `tools/data/published-results.json`: AMC, Pascal, Cayley, Fermat and SMT). LIVE's values are refreshed only when the owner asks, and what would change is shown first.
-5. **Moving a whole contest is the owner's decision.**
+4. **LIVE's ratings can be changed too, by the same rule** (owner, 2026-12-27; approved again 2027-01-01). The owner found AMC problems rated too low and late AIME problems too high, and the 2010 results agree ("Is the AMC too low beside the AIME?" below), so both contests were moved as a whole. Changed one by one so far: the 203 problems of the AMC 10 and 12 of 2010 and 2011 and the AMC 8 of 2009 and 2010, from their official results ("Contests with published percents or counts" below). `tools/import-live-ratings.py` keeps such a rating over LIVE's, and moves LIVE's other values by the rule of their contest. **Ratings from official results stay fixed** (HMMT from 2010 on, Lehigh's years with counts, PUMaC from 2015 on, and the papers in `tools/data/published-results.json`: AMC, Pascal, Cayley, Fermat and SMT). LIVE's values are refreshed only when the owner asks, and what would change is shown first.
+5. **Moving a whole contest is the owner's decision.** The owner gave it on 2027-01-02 for one job: the AMC and the AIME, and any other contest where evidence shows that the move makes the ratings fit together better ("Whole contests moved" below). That job is finished when its pull requests are merged; a later move needs a new word from the owner.
 
 A new problem has no old number: place it by step 2, close to trusted ratings at a similar place in a similar contest, since a number guessed from the solution alone comes out too low. Give a one-line reason. A rating that nobody has judged is recorded as not judged (CONVENTIONS §11, "Finishing a problem").
 
@@ -206,7 +206,7 @@ SMT published how many students solved each problem of 2012. Slope 295, as for H
 
 ### Is the AMC too low beside the AIME?
 
-Yes, by the 2010 results. The MAA published how each group of AMC scores did on the 2010 AIME, so the same 6,528 students link the two contests, and no old rating is needed. Placed on one scale of ability, the AIME problems came out much closer to the AMC problems than LIVE's ratings put them.
+**It was, by the 2010 results, and both were moved on 2027-01-02** ("Whole contests moved" below). This section has the evidence, with the ratings from before the move. The MAA published how each group of AMC scores did on the 2010 AIME, so the same 6,528 students link the two contests, and no old rating is needed. Placed on one scale of ability, the AIME problems came out much closer to the AMC problems than LIVE's ratings put them.
 
 | 2010 AIME (I and II together) | LIVE's rating, average | On the AMC 10A's line | Gap |
 |---|---:|---:|---:|
@@ -218,7 +218,29 @@ Yes, by the 2010 results. The MAA published how each group of AMC scores did on 
 - **The check:** the same model foretells the average AIME score of each group of AMC scores to within half a point for five groups of six, and within a point for the sixth.
 - **Part of it is time.** An AMC question has 3 minutes and an AIME question 12. Some of the AMC's wrong answers are lack of time, so with equal time the gap would be smaller. By how much can't be seen from these numbers.
 - **Which of the two is off** can't be settled from them either. A text model trained on the AMC puts HMMT February's problems about 350 below their official ratings, and one trained on the AIME puts them about 400 above. That is weak evidence that both are off, in opposite directions.
-- **Nothing was moved for this.** It is one year of results, and moving a whole contest is the owner's decision. The individual AIME problems of 2010 can't be rated, because the MAA added AIME I and II together.
+- **It is one year of results.** The individual AIME problems of 2010 can't be rated from them, because the MAA added AIME I and II together.
+
+## Whole contests moved (2027-01-02)
+
+`tools/contest_levels.py` moves a whole contest by one rule, and [its data file](tools/data/contest-levels.json) keeps every old rating. `--undo AIME` takes back one move alone, and `--check` (in `check-problems.sh` and `gates.sh`) compares each rating with its old one. A rule is a list of points, old rating and change, with straight lines between them. It depends on the rating alone, not on the question number, so **no two problems of a contest change places**, and problems that were equally hard in two different years still are.
+
+| Contest | Problems | Change |
+|---|---:|---|
+| AMC 8, 10 and 12, with their older names AJHSME and AHSME | 5,535 | +250, every problem |
+| AIME | 1,065 | 100 down for a rating up to 2000, more and more above it, 500 down from 3300 on |
+
+**The AMC and the AIME** (the owner approved this move). By the 2010 results the AIME's problems stood 370, 580 and 880 points too high above the AMC's, for the first, the middle and the last third of the paper. The move takes back about two thirds of that:
+
+| 2010 AIME (I and II together) | Average before | Average now | On the AMC 10A's line now | Gap left |
+|---|---:|---:|---:|---:|
+| #1 to #5 | 2140 | 1990 | 2020 | -30 |
+| #6 to #10 | 2610 | 2320 | 2280 | 40 |
+| #11 to #15 | 3180 | 2730 | 2550 | 180 |
+
+- **Why a part is left at the end.** Some of the gap comes from the time a question gets (3 minutes on the AMC, 12 on the AIME), and it is one year of results. Measured from the four AMC papers of that year, the gap over the whole AIME was 500 to 780 and is now between -50 and 240.
+- **Why by the rating and not by the question number.** The last questions of the 1980s are about as hard as a modern #7, and have about the same rating. By number they would have dropped 500 and a modern #7 only 300. So the older papers moved less: #11 to #15 went down by 275 on average in the 1980s and by 460 since 2020.
+- **The AMC 8 and the AHSME moved with the AMC 10 and 12,** because LIVE rates them all on one scale, and a problem of the same level should have the same rating in every one of them.
+- **The ratings from official AMC results** moved too. Their level had been set to the average that each paper had before.
 
 ## PUMaC from the official results (2027-01-01 and 02)
 

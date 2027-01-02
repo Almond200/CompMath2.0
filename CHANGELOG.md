@@ -2,6 +2,14 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The AMC moved up and the AIME down on the rating scale (Claude, 2027-01-02; asked for by the owner).** By the results of 2010, when the same students sat both, the two contests were 500 to 780 points too far apart. Now every AMC problem (AMC 8, 10 and 12, AJHSME and AHSME; 5,535) is rated 250 higher, and every AIME problem (1,065) lower: by 100 for the easiest and by up to 500 for the hardest, 274 on average.
+- *What is left of the gap in 2010:* nothing for AIME #1 to #10, and about 180 for #11 to #15, part of which comes from the time a question gets.
+- *Order:* no two problems of a contest changed places.
+- *Undo:* `tools/contest_levels.py --undo AMC AIME` puts every old rating back. `tools/import-live-ratings.py` applies the same move to LIVE's values, so an import doesn't bring the old ones back.
+- *Arena:* a saved answer keeps the rating its problem had then, so a reader's rating and history don't change. New problems come with the new ratings.
+- *Still to follow:* other contests that were matched to the AMC, the rating guide, the textbooks' rating bands.
+- No answer, solution or tag changed.
+
 **Pascal, Cayley and Fermat 2015 to 2026, and SMT 2012, rated from the official results (Claude, 2027-01-02; asked for by the owner).** With this, every problem whose contest published results for single problems is rated from them, as far as they could be found and opened. 890 more problems and 58 copies.
 - *Pascal, Cayley, Fermat:* 840 problems moved by 172 points on average, 289 of them by 200 or more. The biggest: 2019 Cayley #21 (2050 to 1290) and 2015 Cayley #20 (1370 to 2110). The three contests are closer together than the estimates had them, so Pascal went up by about 90 as a whole and Fermat down by about 50.
 - *SMT 2012:* 50 problems moved by 228 on average, and keep their overall level.

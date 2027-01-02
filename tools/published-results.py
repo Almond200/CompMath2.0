@@ -24,6 +24,9 @@ never down. A share above 0.98 counts as 0.98, since the few others mostly slipp
 import json, math, re, sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import contest_levels
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'tools/data/published-results.json'
 MANUAL = ROOT / 'tools/data/manual-difficulty-ratings.json'
@@ -114,6 +117,7 @@ def main():
             app = re.sub(r'("%sCount": )\d+' % source, lambda m: m[1] + str(app.count(f'"source":"{source}"')), app)
         MANUAL.write_text(json.dumps(manual, indent=2, ensure_ascii=False) + raw[len(raw.rstrip()):])
         APP.write_text(app)
+        contest_levels.follow({refs[s]: v[0] for s, v in values.items()})
         print(len(values), 'ratings written')
 
     def save():

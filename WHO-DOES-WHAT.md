@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Claude | Whole contests moved on the rating scale: AMC and AIME, then others with evidence; the guide and the books' bands after them (PLAN.md, "The ratings") | claude/contest-levels | 2027-01-02 | In progress |
 
 What is open but not being worked on is in [PLAN.md](PLAN.md), "What is left".
 
