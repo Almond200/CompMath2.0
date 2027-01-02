@@ -3481,14 +3481,14 @@ An occasional AMC problem, and an early AIME one, that gives part of a magic squ
 $X$ and $Y$ are independent and uniform on $[0, 1]$, and the threshold $c$ is between $0$ and $1$; for $c \ge 1$ the probability is $1$. Whether the inequality is strict does not matter, since the curve $xy = c$ has no area. The logarithm is the natural one.
 
 ## Why it works
-Two independent uniform numbers are a uniform point of the unit square, so the probability is an area, as in [[geometric-probability|geometric probability]], and the boundary $xy = c$ is a hyperbola, whose area is a logarithm.
+Two independent uniform numbers are a uniform point of the unit square, so the probability is an area, as in [[geometric-probability|geometric probability]], and the boundary $xy = c$ is a hyperbola, and [[area-under-curve|the area under it]] is a logarithm.
 
 For $x \le c$ every $y$ in $[0, 1]$ works, since $xy \le x \le c$; that is a strip of area $c$. For $x \gt c$ the condition is $y \le \frac cx$, which is less than $1$, so that column contributes height $\frac cx$:
-$$P(XY \le c) = c + \int_c^1 \frac cx\,dx = c + c\left(\ln 1 - \ln c\right) = c - c\ln c.$$
+$$P(XY \le c) = c + \int_c^1 \frac cx\,\mathrm{d}x = c + c\left(\ln 1 - \ln c\right) = c - c\ln c.$$
 The complement is $1 - c + c\ln c$, and the derivative of $c - c\ln c$ is $-\ln c$, the density. For $X$ on $[0, a]$ and $Y$ on $[0, b]$, the rescaled $\frac Xa$ and $\frac Yb$ are uniform on $[0, 1]$, and $XY \le k$ means their product is at most $\frac k{ab}$.
 
 For three numbers, condition on $Z = z$: for $z \le c$ the event is certain, and for $z \gt c$ it has probability $\frac cz\left(1 - \ln\frac cz\right)$. Integrating,
-$$P(XYZ \le c) = c + \int_c^1\frac cz\left(1 - \ln c + \ln z\right)dz = c\left(1 - \ln c + \frac{(\ln c)^2}2\right).$$
+$$P(XYZ \le c) = c + \int_c^1\frac cz\left(1 - \ln c + \ln z\right)\mathrm{d}z = c\left(1 - \ln c + \frac{(\ln c)^2}2\right).$$
 
 ## Useful observations
 - Since $\ln c \lt 0$, the answer is more than $c$: a product is below $c$ more often than one factor alone, which has chance exactly $c$.

@@ -42,6 +42,17 @@ window.MATH_SECTIONS.push({
           level: ["AMC12", "AIME"]
         },
         {
+          id: "logarithmic-derivative",
+          name: "Logarithmic Derivative: Sums over the Roots",
+          latex: String.raw`\sum_{i=1}^{n} \frac{1}{k - r_i} = \frac{P'(k)}{P(k)}`,
+          latexPlain: String.raw`\frac{1}{k - r_1} + \frac{1}{k - r_2} + \cdots + \frac{1}{k - r_n} = \frac{P'(k)}{P(k)}`,
+          description: String.raw`The logarithmic derivative of a polynomial is $\frac{P'(x)}{P(x)}$, and it equals the sum of $\frac{1}{x - r}$ over all the roots $r$ of $P$. So a sum of reciprocals over the roots is two evaluations, of $P$ and of its [[derivative-rules|derivative]] $P'$, instead of a new polynomial whose roots are those reciprocals. Here $r_1, \ldots, r_n$ are all the complex roots, each listed as often as its multiplicity, and $k$ is any number that is not a root. Differentiating once more gives the sum of the squares of the reciprocals, and a complex $k$ handles terms such as $\frac{1}{r^2 + 1}$.`,
+          keywords: ["logarithmic derivative", "P'(x)/P(x)", "sum of 1/(x - r) over the roots", "sum of 1/(1-r) over the roots", "sum of reciprocals over roots", "sum of 1/(r^2 + 1)", "reciprocal sum of a polynomial's roots", "sum of 1/(1 - omega) over roots of unity"],
+          importance: "medium",
+          tier: "AIME Late",
+          level: ["AMC12", "AIME"]
+        },
+        {
           id: "newtons-sums",
           name: "Newton's Sums",
           latex: String.raw`p_k = e_1 p_{k-1} - e_2 p_{k-2} + \cdots + (-1)^{k-1} k\, e_k, \qquad p_1 = e_1, \qquad p_2 = e_1 p_1 - 2e_2`,
@@ -237,6 +248,16 @@ window.MATH_SECTIONS.push({
           level: ["AIME", "Olympiad"]
         },
         {
+          id: "repeated-root-derivative",
+          name: "Repeated Roots & the Derivative",
+          latex: String.raw`(x - a)^2 \text{ divides } P(x) \iff P(a) = P'(a) = 0`,
+          description: String.raw`A number is a repeated root of a polynomial exactly when it is a root of both the polynomial and its [[derivative-rules|derivative]]. So a double root, divisibility by $(x - a)^2$, or a graph that touches the $x$-axis becomes two short equations, with no unknown factor to multiply out. The same idea gives the remainder when $P(x)$ is divided by $(x - a)^2$, which is $P(a) + P'(a)(x - a)$, and each coefficient when $P(x)$ is rewritten in powers of $x - a$.`,
+          keywords: ["double root", "repeated root", "multiple root", "divisible by (x - a)^2", "P(r) = P'(r) = 0", "touches the x-axis", "remainder mod (x - a)^2", "multiplicity", "rewrite in powers of x - a", "Taylor expansion of a polynomial", "polynomial"],
+          importance: "medium",
+          tier: "AIME Early",
+          level: ["AMC12", "AIME"]
+        },
+        {
           id: "resultant-discriminant",
           name: "Resultant & Discriminant",
           latex: String.raw`\operatorname{Res}(f, g) = a_m^{\,n} b_n^{\,m} \prod_{i, j}(\alpha_i - \beta_j), \qquad \Delta_f = \frac{(-1)^{n(n-1)/2}}{a_n}\operatorname{Res}(f, f') = a_n^{2n-2}\!\!\prod_{i<j}(r_i - r_j)^2`,
@@ -263,6 +284,26 @@ window.MATH_SECTIONS.push({
       title: "Functions & Symmetry",
       blurb: "Parity, inverses, and the symmetries a function can have: the facts that let one value of a function stand in for another.",
       formulas: [
+        {
+          id: "derivative-rules",
+          name: "Derivative Rules & Tangent Lines",
+          latex: String.raw`y = f(a) + f'(a)(x - a), \qquad (x^n)' = nx^{n-1}`,
+          description: String.raw`The derivative $f'(a)$ of a function $f$ is the slope of its graph at $x = a$, that is, the slope of the tangent line there. It gives the line touching any curve $y = f(x)$ in one step, where the discriminant works only when the equation is quadratic. That tangent line is $y = f(a) + f'(a)(x - a)$. Where $f'$ is positive the function increases, where it is negative the function decreases, and where it is $0$ the graph is level for a moment. A few rules cover what contests use: powers, products, quotients, a function inside a function, and $\sin x$, $\cos x$, $e^x$, and $\ln x$.`,
+          keywords: ["derivative", "differentiate", "slope of a curve", "slope of a function at a point", "tangent line to a curve", "tangent to y = f(x)", "power rule", "product rule", "quotient rule", "chain rule", "normal line", "linear approximation", "calculus"],
+          importance: "medium",
+          tier: "AMC",
+          level: ["AMC12", "AIME"]
+        },
+        {
+          id: "area-under-curve",
+          name: "Area Under a Curve",
+          latex: String.raw`\int_a^b x^n\,\mathrm{d}x = \frac{b^{n+1} - a^{n+1}}{n + 1}, \qquad \int_a^b \frac{\mathrm{d}x}{x} = \ln\frac ba`,
+          description: String.raw`The area under a curve $y = f(x)$ between $x = a$ and $x = b$ is written $\int_a^b f(x)\,\mathrm{d}x$ and called an integral. It settles a probability whose region has a curved edge, a volume found by adding up slices, and an average over an interval. To compute it, find a function $F$ whose [[derivative-rules|derivative]] is $f$; the area is then $F(b) - F(a)$. Powers of $x$ with $n \ne -1$ and the curve $y = \frac1x$ with $0 \lt a \lt b$ cover almost every contest use.`,
+          keywords: ["integral", "integrate", "area between two curves", "area of a region with a curved boundary", "antiderivative", "average value of a function", "sum approximated by an integral", "volume by slices", "calculus", "probability as an area under a curve"],
+          importance: "medium",
+          tier: "AMC",
+          level: ["AMC12", "AIME"]
+        },
         {
           id: "odd-even-functions",
           name: "Odd and Even Functions",
@@ -956,6 +997,16 @@ window.MATH_SECTIONS.push({
           importance: "low",
           tier: "AIME Late",
           level: ["AMC12", "AIME"]
+        },
+        {
+          id: "comparing-ab-ba",
+          name: "Comparing $a^b$ and $b^a$",
+          latex: String.raw`e \le a \lt b \implies a^b \gt b^a, \qquad x^{1/x} \le e^{1/e}`,
+          description: String.raw`When two numbers that are both at least $e \approx 2.718$ trade places as base and exponent, the one with the larger exponent is the larger power. This settles comparisons such as $99^{100}$ against $100^{99}$ without computing either. It comes from one graph: $x^{1/x}$ rises until $x = e$, where it reaches its largest value $e^{1/e}$ over positive $x$, and falls after that. So among whole numbers $\sqrt[3]3$ is the largest of $\sqrt2, \sqrt[3]3, \sqrt[4]4, \ldots$.`,
+          keywords: ["a^b vs b^a", "which is larger", "which is bigger", "compare powers", "x^(1/x)", "nth root of n", "largest nth root of n", "ln x / x", "base and exponent swapped", "e^pi vs pi^e", "exponent"],
+          importance: "low",
+          tier: "AMC",
+          level: ["AMC12"]
         },
         {
           id: "exponent-laws",

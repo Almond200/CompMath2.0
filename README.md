@@ -1,6 +1,6 @@
 # Competition Math Reference
 
-A searchable reference for AMC 10/12, AIME and olympiad training: 795 cards covering formulas,
+A searchable reference for AMC 10/12, AIME and olympiad training: 802 cards covering formulas,
 methods, and patterns (562 formulas, 183 methods, 50 patterns); twelve textbooks (138 chapters); and a database of past contest
 problems from 1950 to 2026, every one rated, most filed in a topic tree and linked to the cards their solutions
 use, and most with their statements shown in the app. Every problem that isn't voided has a brief solution on its own page. **Special:Statistics in the app has the current counts;** where the app stands and what is open is in `PLAN.md`. How
@@ -226,6 +226,7 @@ docs/PUBLISHED-RESULTS.md      which contests published how many students solved
 archive/old-textbooks/         the thirteen earlier textbooks, kept but not loaded by the app
 lab/                           the experimental Formula Web + its data loader
 tools/build-search-index.py    offline: rebuilds the embeddings and glossary
+tools/patch-search-index.py    the same for new and edited cards only, when the model cannot be downloaded
 tools/search-eval.html         search relevance harness (?set=probe and ?set=probe2: two harder sets to explore with)
 tools/curriculum/check-stars.cjs  textbook problems whose rating and stars disagree, to look at by hand
 tools/validate-problem-db.js   checks every problem's card and topic ids resolve

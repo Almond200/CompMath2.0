@@ -941,6 +941,7 @@
   // card here when the practice pass finds a problem page with a wrong chip.
   const CARD_TOPIC_STOP = {
     "rationalizing": ["sequences-series", "complex-numbers"],
+    "logarithmic-derivative": ["exponents-logs"],   // a name; no logarithm is computed
     // "transformations" is about moving the plane (reflections, rotations, homotheties,
     // inversion). These cards matched it on a word used in another sense: an arithmetic
     // inversion, a count up to rotation, a reflected lattice path, a translated equation.

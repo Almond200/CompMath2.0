@@ -63,7 +63,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["reflect-across-the-line", "unfold-the-surface", "rotation-trick", "zonogon-minkowski", "cyclic-quadrilateral", "tangent-circle-packing", "point-in-equilateral", "right-triangle-altitude", "folded-paper", "circle-in-angle", "nested-similar", "equiangular-polygon", "painted-cubes", "isosceles-trapezoid", "rolling-without-slipping", "tethered-animal", "unfold-the-bounces", "tangency-condition", "tangency-equation", "equal-edge-tetrahedron"] }
     ] },
   { id: "route-amc-algebra", name: "AMC 10/12 Algebra", kind: "route", tier: "AMC", subject: "Algebra",
-    blurb: "Every card for AMC 10 and 12 algebra: a short start, then the rest by topic. 147 cards across 13 sections. In each section the cards that no AMC 10 or 12 problem since 2000 has used come last, so leave them for later.",
+    blurb: "Every card for AMC 10 and 12 algebra: a short start, then the rest by topic. 153 cards across 14 sections. In each section the cards that no AMC 10 or 12 problem since 2000 has used come last, so leave them for later.",
     sections: [
       { title: "Start Here",
         note: "Twelve of the cards that AMC 10 and 12 problems since 2000 use most, in an order to learn them. Know these before you go on by topic.",
@@ -89,6 +89,9 @@ window.MATH_BUILTIN_LISTS = [
       { title: "Functions & Symmetry",
         note: "What a function does under a reflection or an undoing: parity, and the inverse with its mirror-image graph.",
         ids: ["odd-even-functions", "inverse-function-properties", "intermediate-value-theorem"] },
+      { title: "Calculus as a Shortcut",
+        note: "No AMC problem needs calculus, but these six cards shorten a tangent line, a double root, a sum over roots, a count of solutions, or a curved region.",
+        ids: ["derivative-rules", "rise-and-fall-counting", "area-under-curve", "repeated-root-derivative", "logarithmic-derivative", "comparing-ab-ba"] },
       { title: "Substitutions That Simplify",
         note: "Changing variables so the problem becomes one you have already solved.",
         ids: ["log-substitution", "functional-substitution", "substitute-repeated-block", "cauchy-functional-equations"] },
@@ -220,7 +223,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["inversion-facts"] }
     ] },
   { id: "route-aime-algebra", name: "AIME Algebra", kind: "route", tier: "AIME", subject: "Algebra",
-    blurb: "Builds on the AMC 10/12 list for algebra: only the cards that are new at this level, so each list stays short. 41 cards across 10 sections, with a few older cards repeated because this level uses them in a broader way.",
+    blurb: "Builds on the AMC 10/12 list for algebra: only the cards that are new at this level, so each list stays short. 42 cards across 10 sections, with a few older cards repeated because this level uses them in a broader way.",
     sections: [
       { title: "Polynomials & Their Roots",
         note: "Everything that follows from knowing a polynomial's roots without finding them.",
@@ -233,7 +236,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["generalized-binomial-series", "abel-summation", "higher-power-sums"] },
       { title: "Inequalities",
         note: "The named inequalities, then the machinery for deciding which one the problem wants.",
-        ids: ["am-gm", "rearrangement", "nesbitt-inequality", "jensens-inequality", "minkowski-inequality", "weighted-am-gm", "tangent-line-trick", "derivative-extremum"] },
+        ids: ["am-gm", "rearrangement", "nesbitt-inequality", "jensens-inequality", "minkowski-inequality", "weighted-am-gm", "tangent-line-trick", "derivative-extremum", "lagrange-multipliers"] },
       { title: "Exponents, Logs, Radicals & Absolute Value",
         note: "The manipulation rules, including the ones with a trap in them.",
         ids: ["hermite-identity"] },
@@ -897,7 +900,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["triangle-inequality", "ptolemys-inequality", "weitzenbock-inequality", "erdos-mordell", "euler-distance-theorem", "ravi-substitution"] },
       { title: "Ways to Prove One",
         note: "Moves for an inequality none of the named results settles directly.",
-        ids: ["sos-method", "tangent-line-trick", "normalization", "smoothing-method", "uvw-method", "derivative-extremum"] },
+        ids: ["sos-method", "tangent-line-trick", "normalization", "smoothing-method", "uvw-method", "derivative-extremum", "lagrange-multipliers"] },
     ] },
   { id: "set-checking", name: "Checking Your Work", kind: "thinking", subject: "Methods",
     blurb: "The moves that make sure an answer is really an answer: keeping every solution while solving, choosing the right sign for the picture, and testing the result before it is marked.",

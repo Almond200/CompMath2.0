@@ -709,7 +709,7 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The constant coefficient of f(p+t)−f(p) vanishes and its linear coefficient is f′(p). The derivative divided by 60 factors as (p−2)(p+3)(p²−2p+6). The moduli sum to 5+2√6=√25+√24, so a+b=49 in both Princeton divisions.",
+    "verification": "The constant coefficient of f(p+t)−f(p) vanishes and its linear coefficient is f′(p). The derivative divided by 60 factors as (p−2)(p+3)(p²−2p+6). The moduli sum to 5+2√6=√25+√24, so a+b=49 in both Princeton divisions. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC_2021_AlgA_Solutions.pdf",
       "https://pumac.princeton.edu/s/PUMaC_2021_AlgB_Solutions.pdf"
@@ -718,6 +718,15 @@
       "previous": 2350,
       "elo": 2590,
       "reason": "Official results: 34 of the 163 students who sat the round solved it. The rating comes from that count; the problem was not solved again for it."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2022-smt-general-19": {
@@ -3368,7 +3377,7 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "Stanford gives −39/4. Numerically x³+x²+qx+9 has three real roots at q=−9.76 and one at q=−9.74, −5, 0 and 10. At q=−39/4 it factors as (x−3/2)²(x+4).",
+    "verification": "Stanford gives −39/4. Numerically x³+x²+qx+9 has three real roots at q=−9.76 and one at q=−9.74, −5, 0 and 10. At q=−39/4 it factors as (x−3/2)²(x+4). 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "sources": [
       "https://www.stanfordmathtournament.com/pdfs/smt2014/algebra-solutions.pdf"
     ],
@@ -3378,6 +3387,15 @@
       "elo": 2500,
       "reason": "Put back on 2026-12-27 to the rating from before the audits that began on 2026-11-26, whose ratings ran too low. Not judged again.",
       "contestMove": 0
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2014-smt-algebra-8": {
@@ -3962,7 +3980,7 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "Berkeley uses the same logarithmic derivative and gives 14. The nonzero denominator at one justifies evaluation.",
+    "verification": "Berkeley uses the same logarithmic derivative and gives 14. The nonzero denominator at one justifies evaluation. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": [
       "https://berkeley.mt/archives/bmt-2019/discrete-solutions.pdf"
     ],
@@ -3972,6 +3990,15 @@
       "elo": 2450,
       "reason": "Put back on 2026-12-27 to the rating from before the audits that began on 2026-11-26, whose ratings ran too low. Not judged again.",
       "contestMove": 0
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2019-pumac-division-a-geometry-5": {
@@ -5469,7 +5496,7 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "In P(1+t) the constant and linear coefficients are 673 and 2037171. Their ratio is 3027. The product over the shifted roots gives the same ratio.",
+    "verification": "In P(1+t) the constant and linear coefficients are 673 and 2037171. Their ratio is 3027. The product over the shifted roots gives the same ratio. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "sources": [
       "https://www.stanfordmathtournament.com/pdfs/smt2018/algebra-solutions.pdf"
     ],
@@ -5479,6 +5506,15 @@
       "elo": 2600,
       "reason": "Put back on 2026-12-27 to the rating from before the audits that began on 2026-11-26, whose ratings ran too low. Not judged again.",
       "contestMove": 0
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "not done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2018-smt-discrete-1": {
@@ -6201,11 +6237,20 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "Found while selecting problems for the Algebra III Review. With P(x) = x^20 - 7x^3 + 1, 1/(r^2+1) = (1/2i)(1/(r-i) - 1/(r+i)), and the sum of 1/(r-i) is -P'(i)/P(i). Here P(i) = 1 + 7i + 1 = 2 + 7i and P'(i) = 20 i^19 - 21 i^2 = 21 - 20i, so the sum is -(21-20i)(2-7i)/53 = (98+187i)/53; the sum over r+i is the conjugate, and the requested sum is the imaginary part, 187/53. The twenty roots computed numerically give 3.528301887 = 187/53. The official solution reaches the same quotient and prints 182 for 147 + 40, giving 182 + 53 = 235; the answer is 240.",
+    "verification": "Found while selecting problems for the Algebra III Review. With P(x) = x^20 - 7x^3 + 1, 1/(r^2+1) = (1/2i)(1/(r-i) - 1/(r+i)), and the sum of 1/(r-i) is -P'(i)/P(i). Here P(i) = 1 + 7i + 1 = 2 + 7i and P'(i) = 20 i^19 - 21 i^2 = 21 - 20i, so the sum is -(21-20i)(2-7i)/53 = (98+187i)/53; the sum over r+i is the conjugate, and the requested sum is the imaginary part, 187/53. The twenty roots computed numerically give 3.528301887 = 187/53. The official solution reaches the same quotient and prints 182 for 147 + 40, giving 182 + 53 = 235; the answer is 240. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "ratingReview": {
       "previous": 2700,
       "elo": 2700,
       "reason": "Unchanged. Partial fractions over the complex numbers followed by a shifted polynomial or a logarithmic derivative; the arithmetic slip is the source's, not a trap of the problem."
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2022-smt-algebra-10": {
@@ -11193,7 +11238,7 @@
       "followup": "done",
       "figure": "not needed: not geometry"
     },
-    "verification": "The integrals were computed exactly: 7/12 and 1/4.",
+    "verification": "The integrals were computed exactly: 7/12 and 1/4. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsASol.pdf",
       "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsA.pdf"
@@ -11270,7 +11315,7 @@
   },
   "2017-pumac-division-a-algebra-6": {
     "subject": "algebra",
-    "verification": "A computer solved t⁴⁹⁹(t − 1) = 1 by numbers: one solution, about 1.0094.",
+    "verification": "A computer solved t⁴⁹⁹(t − 1) = 1 by numbers: one solution, about 1.0094. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": [
       "https://pumac.princeton.edu/s/PUMaC2017_Algebra_A_Solutions.pdf",
       "https://pumac.princeton.edu/s/PUMaC2017_Algebra_B_Solutions.pdf",
@@ -13933,7 +13978,7 @@
   },
   "2017-utah-state-math-contest-senior-34": {
     "subject": "geometry",
-    "verification": "By a numerical integral: 1.904.",
+    "verification": "By a numerical integral: 1.904. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "ratingReview": {
       "previous": 1700,
       "elo": 2150,
@@ -17107,7 +17152,7 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "c = 0, d = 4: y = 4 and y = 4x touch both parabolas.",
+    "verification": "c = 0, d = 4: y = 4 and y = 4x touch both parabolas. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": [
       "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
     ],
@@ -17116,6 +17161,15 @@
       "elo": 2050,
       "reason": "2060 to 1800: one tangent is visible at once, and one discriminant finishes.",
       "contestMove": 250
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2026-bmmt-individual-20": {
@@ -18566,12 +18620,21 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "e^(x/e) >= x with equality only at x=e, so x^(1/x) <= e^(1/e). Numerically 2^(1/2)=1.4142, e^(1/e)=1.4447, 3^(1/3)=1.4422.",
+    "verification": "e^(x/e) >= x with equality only at x=e, so x^(1/x) <= e^(1/e). Numerically 2^(1/2)=1.4142, e^(1/e)=1.4447, 3^(1/3)=1.4422. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "ratingReview": {
       "previous": 1680,
       "elo": 1930,
       "reason": "Keep 1680: the inequality is given, and has to be turned into one on the root.",
       "contestMove": 250
+    },
+    "steps": {
+      "solved": "done",
+      "solution": "done",
+      "cards": "done",
+      "topic": "done",
+      "rating": "done",
+      "followup": "done",
+      "figure": "not needed: not geometry"
     }
   },
   "2003-columbus-state-tournament-13": {
@@ -22645,7 +22708,7 @@
       "followup": "done",
       "figure": "done"
     },
-    "verification": "Simulation with 300,000 trials for one point: 4.769 against 4.7726.",
+    "verification": "Simulation with 300,000 trials for one point: 4.769 against 4.7726. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": [
       "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/feb/geo/problems.pdf"
     ]
@@ -24025,7 +24088,7 @@
       "followup": "done",
       "figure": "not needed: given only in coordinates or by a formula"
     },
-    "verification": "Both factorings were checked by computer algebra.",
+    "verification": "Both factorings were checked by computer algebra. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": [
       "https://hmmt-archive.s3.amazonaws.com/tournaments/2009/feb/alg/problems.pdf"
     ],
@@ -43981,7 +44044,7 @@
   },
   "2022-smt-general-13": {
     "subject": "combinatorics",
-    "verification": "By hand for a = 1 and a = 2: the area is 4044 each time.",
+    "verification": "By hand for a = 1 and a = 2: the area is 4044 each time. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -45349,7 +45412,7 @@
   },
   "2019-cmimc-algebra-and-number-theory-6": {
     "subject": "algebra",
-    "verification": "The roots were computed numerically; the sum is 0.125.",
+    "verification": "The roots were computed numerically; the sum is 0.125. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -45532,7 +45595,7 @@
   },
   "2019-cmimc-geometry-9": {
     "subject": "geometry",
-    "verification": "A computer drew the region on a fine grid; its area is 0.1242, and the formula gives 0.12420.",
+    "verification": "A computer drew the region on a fine grid; its area is 0.1242, and the formula gives 0.12420. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -46631,7 +46694,7 @@
   },
   "2025-smt-discrete-10": {
     "subject": "combinatorics",
-    "verification": "Computed the integral exactly: 5/6. The limit was also simulated by computer.",
+    "verification": "Computed the integral exactly: 5/6. The limit was also simulated by computer. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -63667,7 +63730,7 @@
   },
   "2025-mmaths-individual-6": {
     "subject": "algebra",
-    "verification": "A computer found the roots (sizes 0.739, 0.823, 0.823) and the sum 2.000000.",
+    "verification": "A computer found the roots (sizes 0.739, 0.823, 0.823) and the sum 2.000000. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -92807,7 +92870,7 @@
   },
   "2015-utah-state-math-contest-senior-36": {
     "subject": "algebra",
-    "verification": "By computer: 666716.",
+    "verification": "By computer: 666716. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -93954,7 +94017,7 @@
   },
   "2018-lehigh-math-contest-39": {
     "subject": "algebra",
-    "verification": "Checked by hand with the equality case: 0.809.",
+    "verification": "Checked by hand with the equality case: 0.809. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -101211,7 +101274,7 @@
   },
   "2004-columbus-state-tournament-49": {
     "subject": "geometry",
-    "verification": "By hand: the line touches in one point.",
+    "verification": "By hand: the line touches in one point. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -107805,7 +107868,7 @@
   },
   "2009-columbus-state-tournament-48": {
     "subject": "algebra",
-    "verification": "By computer: x = 3 has y = 2.478 as well.",
+    "verification": "By computer: x = 3 has y = 2.478 as well. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -108204,7 +108267,7 @@
   },
   "2010-columbus-state-tournament-41": {
     "subject": "algebra",
-    "verification": "By hand with a = 2 and a = 3.",
+    "verification": "By hand with a = 2 and a = 3. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -108603,7 +108666,7 @@
   },
   "2011-columbus-state-tournament-43": {
     "subject": "algebra",
-    "verification": "By hand and by computer: the peak is at e.",
+    "verification": "By hand and by computer: the peak is at e. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -108622,7 +108685,7 @@
   },
   "2011-columbus-state-tournament-47": {
     "subject": "algebra",
-    "verification": "By computer: 0.3333.",
+    "verification": "By computer: 0.3333. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -109648,7 +109711,7 @@
   },
   "2013-columbus-state-tournament-43": {
     "subject": "algebra",
-    "verification": "By computer: the minimum is 1.43195 = 1/3 + ln 3.",
+    "verification": "By computer: the minimum is 1.43195 = 1/3 + ln 3. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -111371,7 +111434,7 @@
   },
   "2014-columbus-state-tournament-24": {
     "subject": "algebra",
-    "verification": "By hand: 56.",
+    "verification": "By hand: 56. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -111561,7 +111624,7 @@
   },
   "2014-columbus-state-tournament-48": {
     "subject": "combinatorics",
-    "verification": "By a simulation: 0.403.",
+    "verification": "By a simulation: 0.403. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -117636,7 +117699,7 @@
   },
   "2018-columbus-state-tournament-44": {
     "subject": "algebra",
-    "verification": "By computer with a numerical integral: 0.59399.",
+    "verification": "By computer with a numerical integral: 0.59399. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -117883,7 +117946,7 @@
   },
   "2019-columbus-state-tournament-33": {
     "subject": "algebra",
-    "verification": "By hand.",
+    "verification": "By hand. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -118168,7 +118231,7 @@
   },
   "2020-columbus-state-tournament-15": {
     "subject": "algebra",
-    "verification": "By hand with x = 3.",
+    "verification": "By hand with x = 3. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -123082,7 +123145,7 @@
   },
   "2009-hmmt-february-algebra-5": {
     "subject": "algebra",
-    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -123941,7 +124004,7 @@
   },
   "2007-hmmt-february-algebra-6": {
     "subject": "algebra",
-    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -124794,7 +124857,7 @@
   },
   "2005-hmmt-february-algebra-2": {
     "subject": "algebra",
-    "verification": "A computer found one solution, x = 964.5.",
+    "verification": "A computer found one solution, x = 964.5. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -132380,7 +132443,7 @@
   },
   "2022-bmt-algebra-7": {
     "subject": "algebra",
-    "verification": "A computer found the three roots and added the fractions: 1.000989, which is 2025/2023.",
+    "verification": "A computer found the three roots and added the fractions: 1.000989, which is 2025/2023. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -132676,7 +132739,7 @@
   },
   "2021-bmt-algebra-7": {
     "subject": "algebra",
-    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -144558,7 +144621,7 @@
   },
   "1980-ahsme-24": {
     "subject": "algebra",
-    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -146728,7 +146791,7 @@
   },
   "1972-ahsme-5": {
     "subject": "algebra",
-    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -151239,7 +151302,7 @@
   },
   "2010-pumac-division-a-algebra-5": {
     "subject": "algebra",
-    "verification": "A computer found the three roots and added the squares: 68.0.",
+    "verification": "A computer found the three roots and added the squares: 68.0. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -155854,7 +155917,7 @@
   },
   "2011-smt-algebra-8": {
     "subject": "algebra",
-    "verification": "A computer searched for the maximum from random starts: 0.80902 = (√5 + 1)/4.",
+    "verification": "A computer searched for the maximum from random starts: 0.80902 = (√5 + 1)/4. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -161496,7 +161559,7 @@
   },
   "2024-smt-algebra-8": {
     "subject": "algebra",
-    "verification": "A computer searched for the minimum: 4.38178 = 4√30/5.",
+    "verification": "A computer searched for the minimum: 4.38178 = 4√30/5. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -163308,7 +163371,7 @@
   },
   "2018-cmimc-algebra-7": {
     "subject": "algebra",
-    "verification": "A computer added all 2018 terms: 403.6, the same as the formula.",
+    "verification": "A computer added all 2018 terms: 403.6, the same as the formula. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -164272,7 +164335,7 @@
   },
   "2020-cmimc-algebra-and-number-theory-2": {
     "subject": "algebra",
-    "verification": "The solution in the textbook was read again step by step and compared with the answer key.",
+    "verification": "The solution in the textbook was read again step by step and compared with the answer key. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -166080,7 +166143,7 @@
   },
   "2018-chmmc-individual-12": {
     "subject": "algebra",
-    "verification": "A computer found the roots and added: -0.614679 = -67/109.",
+    "verification": "A computer found the roots and added: -0.614679 = -67/109. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -195069,7 +195132,7 @@
   },
   "2026-lehigh-math-contest-19": {
     "subject": "algebra",
-    "verification": "A computer tried a fine grid of x and y: the smallest value is 13.0853.",
+    "verification": "A computer tried a fine grid of x and y: the smallest value is 13.0853. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -201258,7 +201321,7 @@
   },
   "2017-utah-state-math-contest-senior-30": {
     "subject": "algebra",
-    "verification": "Checked by hand: y = x − 1/4 touches the second parabola at x = 3/2.",
+    "verification": "Checked by hand: y = x − 1/4 touches the second parabola at x = 3/2. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -201904,7 +201967,7 @@
   },
   "2018-utah-state-math-contest-senior-30": {
     "subject": "geometry",
-    "verification": "Checked by hand with s = 2.",
+    "verification": "Checked by hand with s = 2. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key. The cards were matched to the method again by reading the solution, which did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -203245,7 +203308,7 @@
   },
   "2017-lehigh-math-contest-38": {
     "subject": "algebra",
-    "verification": "A computer went along a fine grid of angles: the largest value is 2.23607.",
+    "verification": "A computer went along a fine grid of angles: the largest value is 2.23607. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -206448,7 +206511,7 @@
   },
   "2019-columbus-state-tournament-6": {
     "subject": "algebra",
-    "verification": "A computer did the division: x − 1.",
+    "verification": "A computer did the division: x − 1. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -208044,7 +208107,7 @@
   },
   "2016-columbus-state-tournament-34": {
     "subject": "algebra",
-    "verification": "Checked by hand: x − 1 and y − 1 are opposite numbers.",
+    "verification": "Checked by hand: x − 1 and y − 1 are opposite numbers. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -216281,7 +216344,7 @@
   },
   "2006-columbus-state-tournament-40": {
     "subject": "geometry",
-    "verification": "Checked by hand: 6/x = 4 − 2x/3 has only the solution 3.",
+    "verification": "Checked by hand: 6/x = 4 − 2x/3 has only the solution 3. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -218482,7 +218545,7 @@
   },
   "2004-columbus-state-tournament-29": {
     "subject": "algebra",
-    "verification": "A computer divided: the remainder is 2x + 3.",
+    "verification": "A computer divided: the remainder is 2x + 3. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -225381,7 +225444,7 @@
   },
   "2007-umd-hsmc-part-i-2": {
     "subject": "algebra",
-    "verification": "A computer worked out the numbers: 1.4142, 1.4142, 1.2968, 1.1892 and 1.1144.",
+    "verification": "A computer worked out the numbers: 1.4142, 1.4142, 1.2968, 1.1892 and 1.1144. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -225961,7 +226024,7 @@
   },
   "2005-umd-hsmc-part-i-3": {
     "subject": "algebra",
-    "verification": "A computer worked out the numbers: 1, 1.4142, 1.4422, 1.4142 and 1.3797.",
+    "verification": "A computer worked out the numbers: 1, 1.4142, 1.4422, 1.4142 and 1.3797. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -235761,7 +235824,7 @@
   },
   "2017-math-prize-for-girls-3": {
     "subject": "algebra",
-    "verification": "The case with the power 3 was multiplied out by hand: x³ - 3x - 2.",
+    "verification": "The case with the power 3 was multiplied out by hand: x³ - 3x - 2. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -242837,7 +242900,7 @@
   },
   "2024-math-prize-for-girls-5": {
     "subject": "algebra",
-    "verification": "Solved again from the linked paper, step by step; the result agrees with the answer key.",
+    "verification": "Solved again from the linked paper, step by step; the result agrees with the answer key. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "steps": {
       "solved": "done",
       "solution": "done",
@@ -258027,7 +258090,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": []
   },
   "2026-aime-ii-7": {
@@ -258055,7 +258118,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": []
   },
   "2026-aime-ii-9": {
@@ -258587,7 +258650,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "sources": []
   },
   "2025-amc-10a-10": {
@@ -259329,7 +259392,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": []
   },
   "2025-amc-12a-24": {
@@ -261051,7 +261114,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": []
   },
   "2024-amc-12a-21": {
@@ -261653,7 +261716,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": []
   },
   "2024-aime-ii-13": {
@@ -263487,7 +263550,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": []
   },
   "2023-aime-ii-15": {
@@ -279799,7 +279862,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "sources": []
   },
   "2014-amc-12b-20": {
@@ -285326,7 +285389,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. 2027-01-02: The cards were matched to the method again by reading the solution; the solution did not change.",
     "sources": [],
     "ratingReview": {
       "previous": 3090,
@@ -313152,7 +313215,7 @@
       "followup": "done",
       "figure": "not done"
     },
-    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step.",
+    "verification": "Solved again by hand from the statement. The answer agrees with the key, and the brief solution was checked step by step. 2027-01-02: a calculus method was added as a second solution; its numbers were checked by computer and agree with the key.",
     "sources": []
   },
   "1986-aime-12": {

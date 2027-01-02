@@ -1877,7 +1877,14 @@
     "landaus-theorem": "formula",
     "trig-menelaus": "formula",
     "consecutive-sums": "formula",
-    "prism-surface-area": "formula"
+    "prism-surface-area": "formula",
+    "derivative-rules": "formula",
+    "repeated-root-derivative": "formula",
+    "logarithmic-derivative": "formula",
+    "rise-and-fall-counting": "method",
+    "lagrange-multipliers": "method",
+    "area-under-curve": "formula",
+    "comparing-ab-ba": "formula"
   },
   "placeholders": {},
   "ledger": {
@@ -9194,6 +9201,48 @@
       ]
     ],
     "prism-surface-area": [
+      [
+        "(new card)",
+        "written directly in the formula template"
+      ]
+    ],
+    "derivative-rules": [
+      [
+        "(new card)",
+        "written directly in the formula template"
+      ]
+    ],
+    "repeated-root-derivative": [
+      [
+        "(new card)",
+        "written directly in the formula template"
+      ]
+    ],
+    "logarithmic-derivative": [
+      [
+        "(new card)",
+        "written directly in the formula template"
+      ]
+    ],
+    "rise-and-fall-counting": [
+      [
+        "(new card)",
+        "written directly in the method template"
+      ]
+    ],
+    "lagrange-multipliers": [
+      [
+        "(new card)",
+        "written directly in the method template"
+      ]
+    ],
+    "area-under-curve": [
+      [
+        "(new card)",
+        "written directly in the formula template"
+      ]
+    ],
+    "comparing-ab-ba": [
       [
         "(new card)",
         "written directly in the formula template"
