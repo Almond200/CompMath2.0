@@ -1,6 +1,6 @@
 // The interactive tools on the cards (js/math-tools.js, js/geo-interactive.js, js/recurrence-solver.js,
 // js/mass-balance.js): every one opens with a result, several give known answers, a bad entry says what is
-// needed, and a figure follows a drag.
+// needed, a figure follows a drag, and ten figures keep a true caption when dragged at random.
 //   COMPMATH_URL=http://localhost:8765 node tools/check-math-tools.cjs
 const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
@@ -58,6 +58,52 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
     await page.mouse.move(at.x + at.width / 2, at.y + at.height / 2); await page.mouse.down();
     await page.mouse.move(at.x + at.width / 2 - 30, at.y + at.height / 2 + 12, { steps: 4 }); await page.mouse.up();
     assert.notEqual(await equal(), before, 'the figure follows the drag');
+
+    // Figures dragged at random: whatever the position, the two sides of what the caption says agree
+    // (second technical audit, 2027-01-02: corners dragged past each other made several captions false).
+    const wrong = await page.evaluate(() => {
+      const near = (a, b) => Math.abs(a - b) <= Math.max(0.06, 0.012 * Math.abs(a)), out = [];
+      const TRUE = {
+        'ptolemys-theorem': n => near(n[0], n[1]), 'cyclic-opposite-angles': n => near(n[0], 180) && near(n[1], 180),
+        'brahmaguptas-formula': (n, t) => near(n[0], +t.match(/shoelace area ([\d.]+)/)[1]), 'picks-theorem': (n, t) => /not a simple/.test(t) || n[2] === n[3],
+        'tangent-chord-angle': n => near(n[0], n[1]), 'isogonal-conjugate': n => near(n[0], n[1]) && near(n[2], n[3]), 'butterfly-theorem': n => near(n[0], n[1]),
+        'cevas-theorem': n => near(n[0], 1), 'fermat-point': n => n[0] >= n[1] - 0.011,
+        // The angle at P, measured from where the four endpoints stand.
+        'angle-chord-secant': (n, t, q) => {
+          const d = (X, Y) => [Y[0] - X[0], Y[1] - X[1]], x = (u, v) => u[0] * v[1] - u[1] * v[0], ab = d(q.A, q.B), cd = d(q.C, q.D), s = x(d(q.A, q.C), cd) / x(ab, cd);
+          const P = [q.A[0] + s * ab[0], q.A[1] + s * ab[1]], u = d(P, q.A), v = d(P, q.C), angle = Math.acos((u[0] * v[0] + u[1] * v[1]) / Math.hypot(...u) / Math.hypot(...v)) * 180 / Math.PI;
+          return /parallel/.test(t) || Math.abs(n.at(-1) - angle) < 0.5;
+        }
+      };
+      let seed = 7; const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+      for (const [id, holds] of Object.entries(TRUE)) {
+        const host = document.createElement('div'); host.style.width = '600px'; document.querySelector('.detail').append(host); window.MATH_WIDGETS[id].mount(host);
+        const svg = host.querySelector('.geo-svg'), says = host.querySelector('.geo-cap'), box = svg.getBoundingClientRect();
+        const send = (type, el, x, y) => el.dispatchEvent(new PointerEvent(type, { clientX: x, clientY: y, pointerId: 1, bubbles: true }));
+        for (let i = 0; i < 80; i++) {
+          const dots = [...svg.querySelectorAll('.geo-handle')], dot = dots[Math.floor(random() * dots.length)];
+          send('pointerdown', dot, 0, 0); send('pointermove', svg, box.left + random() * box.width, box.top + random() * box.height); send('pointerup', svg, 0, 0);
+          const at = Object.fromEntries([...svg.querySelectorAll('.geo-handle')].map(h => [h.dataset.pt, [+h.getAttribute('cx'), +h.getAttribute('cy')]]));
+          if (!holds([...says.innerHTML.matchAll(/<b>(-?[\d.]+)/g)].map(m => +m[1]), says.innerHTML, at)) { out.push(id + ': ' + says.innerText); break; }
+        }
+        host.remove();
+      }
+      return out;
+    });
+    assert.deepEqual(wrong, [], 'captions stay true wherever the points are dragged');
+
+    // Paths that stay below a barrier, against a direct count; and expressions read as they are written.
+    const paths = await open('reflection-principle');
+    for (const [w, h, b, good] of [[6, 4, 1, 90], [10, 6, 6, 8007], [1, 5, 1, 0], [3, 3, 4, 20]]) {
+      await paths.locator('.rp-w').fill(String(w)); await paths.locator('.rp-h').fill(String(h)); await paths.locator('.rp-b').fill(String(b)); await paths.locator('.rp-go').click();
+      assert.equal(await paths.locator('.rp-cap b').innerText(), String(good), `paths to (${w}, ${h}) below y = x + ${b}`);
+    }
+    const bars = await open('abs-value-graphing');
+    for (const [typed, read] of [['-x^2', 'y = -x^{2}'], ['|2|x|-3|', 'y = \\left|2\\left|x\\right| - 3\\right|'], ['2||x-5|-5|', 'y = 2\\left|\\left|x - 5\\right| - 5\\right|']]) {
+      await bars.locator('.av-eq').fill(typed); await bars.locator('.av-go').click();
+      while (await bars.locator('.av-next').isEnabled()) await bars.locator('.av-next').click();
+      assert.equal(await bars.locator('.av-tex annotation').textContent(), read, typed);
+    }
 
     assert.deepEqual(errors, []);
     console.log(`${all.length} tools open with a result; known answers, bad entries and a drag passed`);

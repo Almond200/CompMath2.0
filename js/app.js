@@ -2725,6 +2725,23 @@
     glued.forEach(k => k.closest(".math-glue").classList.add("loose"));
     const still = new Set(glued.filter(over));
     wide.forEach(k => { if (!k.closest(".math-glue") || still.has(k)) k.classList.add("math-wide"); });
+    fitDisplayMath(container);
+  }
+  // A displayed formula in the text wider than the page, as on a phone, is first set smaller, down to about
+  // the size of the text around it; one that is still too wide scrolls on its own, with a soft edge until its
+  // end is in view. Without this its end was cut off and out of reach. A card's formula box has its own
+  // fitting (fitBatch), and a box that already scrolls its formulas is left alone.
+  function fitDisplayMath(container) {
+    const all = [...container.querySelectorAll(".katex-display")].filter(d => !d.closest(".formula-display, .detail-formula"));
+    all.forEach(d => { if (d.dataset.fitted) { delete d.dataset.fitted; d.classList.remove("math-scroll", "fd-end"); d.firstElementChild.style.fontSize = ""; } });
+    const over = d => d.clientWidth > 0 && d.scrollWidth > d.clientWidth + 1;
+    const wide = all.filter(d => over(d) && getComputedStyle(d).overflowX === "visible")
+      .map(d => [d, parseFloat(getComputedStyle(d.firstElementChild).fontSize) * Math.max(0.8, 0.99 * d.clientWidth / d.scrollWidth)]);
+    wide.forEach(([d, size]) => { d.dataset.fitted = "1"; d.firstElementChild.style.fontSize = size.toFixed(2) + "px"; });
+    wide.map(([d]) => d).filter(over).forEach(d => {
+      d.classList.add("math-scroll");
+      d.onscroll = () => d.classList.toggle("fd-end", d.scrollLeft + d.clientWidth >= d.scrollWidth - 2);
+    });
   }
   // Punctuation stays with the math it touches, as a word keeps its comma: ", so" after $D$
   // could otherwise wrap alone to the start of the next line, and an opening bracket could hang

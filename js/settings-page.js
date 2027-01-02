@@ -366,6 +366,11 @@ window.AppSettingsPage = function (app) {
     // Practice's contest choices and mock options travel with a backup too (audit item 141).
     "mq-practice-off", "mq-mock-sources-off", "mq-mock-same-format", "mq-mock-options", activity.KEY, window.Arena.KEY];
   const studyStore = window.StudyStorage;
+  // A moment's date where the reader is, as 2027-01-02: the saved time is in UTC, which is a day ahead on an American evening.
+  function localDay(time) {
+    const d = new Date(time), two = n => String(n).padStart(2, "0");
+    return time && !isNaN(d) ? `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}` : "";
+  }
   const studyKeys = new Set([activity.KEY, window.Arena.KEY]);
   // The Arena results and study history sit in a database of their own. When the browser can't open it,
   // the rest is exported without them and the answer is false.
@@ -387,7 +392,7 @@ window.AppSettingsPage = function (app) {
     const blob = new Blob([JSON.stringify(out, null, 2)], { type: "application/json" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = prefix + out.exported.slice(0, 10) + ".json";
+    a.download = prefix + localDay(out.exported) + ".json";
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
     if (complete) window.KeepProgress.exported();   // a file without Arena and study history does not put the reminder off
@@ -528,7 +533,7 @@ window.AppSettingsPage = function (app) {
         ? "The import failed. Your previous progress was kept. " + e.message
         : "The import stopped partway and your previous progress could not be fully put back. Export what you have now before trying again.");
     }
-    return { skipped, message: "Imported progress from " + (obj.exported ? String(obj.exported).slice(0, 10) : "the file") + ". Reloading\u2026" };
+    return { skipped, message: "Imported progress from " + (localDay(obj.exported) || "the file") + ". Reloading\u2026" };
   }
   function wireProgressPanel() {
     const ex = $content.querySelector(".progress-export"), im = $content.querySelector(".progress-import");

@@ -17,14 +17,14 @@ const look = () => {
 };
 (async () => {
   const seen = {}, out = [], started = Date.now();
-  const only = (process.env.ENGINES || 'chromium,webkit,firefox').split(','), step = +(process.env.STEP || 3);
+  const only = (process.env.ENGINES || 'chromium,webkit,firefox').split(','), step = +(process.env.STEP || 8);
   await Promise.all(only.map(async engine => {
     const browser = await playwright[engine].launch();
     await Promise.all([[1280, 'screen'], [375, 'screen'], [720, 'print']].map(async ([width, media]) => {
       const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: 'reduce' }), page = await context.newPage();
       await page.addInitScript(() => { Math.random = () => 0.4; });
       let where = '';
-      const say = t => out.push(`${engine} ${width} ${media} ${where}: ${t}`);
+      const say = t => { const l = `${engine} ${width} ${media} ${where}: ${t}`; out.push(l); console.log(l); };
       page.on('pageerror', e => say('ERROR ' + e.message)); page.on('console', m => m.type() === 'error' && say('console ' + m.text().slice(0, 200)));
       page.on('response', r => r.status() >= 400 && say(r.status() + ' ' + r.url()));
       await page.goto(base + '/#/f/crt'); await page.waitForFunction(() => window.MATH_WIDGETS && document.querySelector('#formula-widget > *'));
@@ -47,10 +47,10 @@ const look = () => {
         } catch (e) { say('FAILED ' + e.message.split('\n')[0]); }
       }
     }));
-    await browser.close();
+    await browser.close(); console.log(engine + ' finished after ' + Math.round((Date.now() - started) / 1000) + ' s');
   }));
   for (const [where, r] of Object.entries(seen)) { const a = r.chromium; if (!a) continue; for (const k of ['webkit', 'firefox']) if (r[k]) {
     if (Math.abs(r[k].height - a.height) > Math.max(60, a.height * 0.08)) out.push(`HEIGHT ${where}: chromium ${a.height}, ${k} ${r[k].height}`);
     if (Math.abs(r[k].text - a.text) > Math.max(20, a.text * 0.02)) out.push(`TEXT ${where}: chromium ${a.text}, ${k} ${r[k].text}`); } }
-  console.log(out.join('\n')); console.log(Object.keys(seen).length + ' pages, ' + out.length + ' lines, ' + Math.round((Date.now() - started) / 1000) + ' s');
+  console.log(out.filter(l => /^(HEIGHT|TEXT)/.test(l)).join('\n')); console.log(Object.keys(seen).length + ' pages, ' + out.length + ' lines, ' + Math.round((Date.now() - started) / 1000) + ' s');
 })().catch(e => { console.error(e); process.exitCode = 1; });

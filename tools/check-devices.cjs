@@ -4,7 +4,7 @@
 //   COMPMATH_URL=http://localhost:8765 node tools/check-devices.cjs      SHOTS=folder keeps a picture of every page
 const assert = require('node:assert/strict'), path = require('path'), playwright = require('playwright');
 const base = process.env.COMPMATH_URL || 'http://localhost:8765', shots = process.env.SHOTS;
-const PAGES = ['#/', '#/formulas/geometry/circles', '#/f/power-of-a-point', '#/practice', '#/problem/2024-aime-i-11', '#/problems/amc-10/2021',
+const PAGES = ['#/', '#/formulas/geometry/circles', '#/f/power-of-a-point', '#/f/euler-quadrilateral', '#/practice', '#/problem/2024-aime-i-11', '#/problems/amc-10/2021',
   '#/arena', '#/learn', '#/learn/geometry-1/g1.5/1', '#/settings', '#/browse/topics'];
 const { devices } = playwright, size = (width, height, touch) => ({ viewport: { width, height }, hasTouch: !!touch });
 const DEVICES = {
@@ -20,7 +20,7 @@ const fits = (engine, name) => engine === 'chromium' || !/iP|Pixel|phone|tablet/
 const look = () => {
   const wide = document.documentElement.clientWidth, cut = [];
   const inScroller = e => { for (let a = e.parentElement; a && a !== document.body; a = a.parentElement) if (/auto|scroll|hidden|clip/.test(getComputedStyle(a).overflowX)) return true; return false; };
-  for (const e of document.querySelectorAll('#content button, #content input, #content select, #content a, #content .pf-odd, .topbar button, .topbar input, .topbar a')) {
+  for (const e of document.querySelectorAll('#content button, #content input, #content select, #content a, #content .pf-odd, #content .katex-display .base, .topbar button, .topbar input, .topbar a')) {
     const r = e.getBoundingClientRect();
     if (r.width && r.height && getComputedStyle(e).visibility !== 'hidden' && (r.right > wide + 1 || r.left < -1) && !inScroller(e)) cut.push((e.id || e.className || e.textContent).toString().trim().slice(0, 40));
   }
