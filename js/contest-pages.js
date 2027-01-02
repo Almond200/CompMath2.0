@@ -100,6 +100,7 @@ window.AppContestPages = function (app) {
     const mockable = pastPapers().find(g => g.label === paperKey(ps[0]));
     const mock = mockable ? `<a class="hp-btn hp-btn-soft pp-mock" href="#/practice/mock/${escapeAttr(encodeURIComponent(mockable.label))}" data-goto="pr-mock">Take as a mock</a>` : "";
     const tiles = `${ps.some(p => Number.isFinite(p.elo)) ? '<p class="pp-words pp-rated">The number beside each problem is its Elo rating. Higher is harder.</p>' : ""}<div class="br-list pp-tiles">${ps.map(p => `<a class="br-row" href="#/problem/${p.slug}"><span class="br-ref">Problem ${p.num}</span>${Number.isFinite(p.elo) ? `<span class="br-elo">${p.elo}</span>` : ""}</a>`).join("")}</div>`;
+    if (window.ContestFacts.partial(paperKey(ps[0]))) return sec("Problems", `<p class="pp-words">The app has only the questions of this round that the textbook Calculus uses.</p>${tiles}`);
     if (!rated.length) return sec("Problems", tiles, mock);
     const round = roundOf(ps[0]), series = round ? `${fam} ${round}` : fam;
     const papers = famPapers(fam, round), bases = paperBases(fam, ps);
@@ -337,7 +338,7 @@ window.AppContestPages = function (app) {
   const statementFile = p => { const a = archiveStatement(p); return a ? `${a.dir}/${p.year}` : p.year; };
   // Bumped by tools/fetch-live-statements.py whenever the statement files change, so a browser that
   // cached an older file loads the new one.
-  const STATEMENTS_V = 161;
+  const STATEMENTS_V = 162;
   const statementLoads = {};
   function loadStatements(file) {
     if (!statementLoads[file]) {

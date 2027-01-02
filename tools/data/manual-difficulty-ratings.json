@@ -262,7 +262,15 @@
     "2026 Duke Math Meet Individual": "https://dukemathmeet.org/2026/indiv.pdf",
     "2023 Duke Math Meet Individual": "https://dukemathmeet.org/2023/indiv.pdf",
     "2024 Duke Math Meet Individual": "https://dukemathmeet.org/2024/indiv.pdf",
-    "2025 Duke Math Meet Individual": "https://dukemathmeet.org/2025/indiv.pdf"
+    "2025 Duke Math Meet Individual": "https://dukemathmeet.org/2025/indiv.pdf",
+    "1998 HMMT February Calculus": "https://hmmt-archive.s3.amazonaws.com/tournaments/1998/feb/calc/problems.pdf",
+    "2002 HMMT February Calculus": "https://hmmt-archive.s3.amazonaws.com/tournaments/2002/feb/calc/problems.pdf",
+    "2005 HMMT February Calculus": "https://hmmt-archive.s3.amazonaws.com/tournaments/2005/feb/calc/problems.pdf",
+    "2006 HMMT February Calculus": "https://hmmt-archive.s3.amazonaws.com/tournaments/2006/feb/calc/problems.pdf",
+    "2007 HMMT February Calculus": "https://hmmt-archive.s3.amazonaws.com/tournaments/2007/feb/calc/problems.pdf",
+    "2008 HMMT February Calculus": "https://hmmt-archive.s3.amazonaws.com/tournaments/2008/feb/calc/problems.pdf",
+    "2009 HMMT February Calculus": "https://hmmt-archive.s3.amazonaws.com/tournaments/2009/feb/calc/problems.pdf",
+    "2010 HMMT February Calculus": "https://hmmt-archive.s3.amazonaws.com/tournaments/2010/feb/calc/problems.pdf"
   },
   "ratings": {
     "2026 AMC 10A, Problem 1": [
@@ -53776,6 +53784,54 @@
     "2011 AMC 12B, Problem 25": [
       2900,
       "Official results: answered right by 3.83% on the 2011 AMC 12B. Hardly more than by guessing, so this is a lower limit: the old rating stays if it is higher."
+    ],
+    "1998 HMMT February Calculus, Problem 8": [
+      2250,
+      "Author estimate: between Problems 8 of the 1998 Algebra and Advanced Topics rounds (2100 and 2550): one clean idea, then a cubic with easy roots and a case to reject."
+    ],
+    "2002 HMMT February Calculus, Problem 3": [
+      1800,
+      "Author estimate: near Problem 2 of the 2010 Calculus round (1830 from official results) and a little easier than its Problem 3: one rule and one combination to see."
+    ],
+    "2005 HMMT February Calculus, Problem 1": [
+      1450,
+      "Author estimate: a little harder than Problem 1 of the 2010 Calculus round (1260 from official results) and near Problem 1 of other February rounds."
+    ],
+    "2006 HMMT February Calculus, Problem 1": [
+      1550,
+      "Author estimate: harder than the other first problems of these rounds (1260 to 1450), because the degree has to be found before the coefficient."
+    ],
+    "2007 HMMT February Calculus, Problem 2": [
+      1800,
+      "Author estimate: near Problem 2 of the 2010 Calculus round (1830 from official results): two equations for one letter and a check of the kind of turning point."
+    ],
+    "2007 HMMT February Calculus, Problem 6": [
+      2400,
+      "Author estimate: near Problem 5 and 6 of the 2010 Calculus round (2320 and 2540 from official results): one solution must be rejected and one is missed by the derivative."
+    ],
+    "2007 HMMT February Calculus, Problem 8": [
+      2450,
+      "Author estimate: between Problems 6 and 8 of the 2010 Calculus round (2540 and 2710 from official results) and the same idea with a small number in HMMT February Algebra rounds."
+    ],
+    "2008 HMMT February Calculus, Problem 1": [
+      1300,
+      "Author estimate: about as hard as Problem 1 of the 2010 Calculus round (1260 from official results)."
+    ],
+    "2008 HMMT February Calculus, Problem 2": [
+      1750,
+      "Author estimate: a little easier than Problem 2 of the 2010 Calculus round (1830 from official results): the standard tangent from a point off the curve, with friendly numbers."
+    ],
+    "2009 HMMT February Calculus, Problem 4": [
+      2200,
+      "Author estimate: near Problems 4 and 5 of the 2010 Calculus round (2290 and 2320 from official results): short once the derivative is divided by the polynomial, long otherwise."
+    ],
+    "2010 HMMT February Calculus, Problem 1": [
+      1260,
+      "Official results: 167 of the 179 students who sat the round solved it."
+    ],
+    "2010 HMMT February Calculus, Problem 3": [
+      1890,
+      "Official results: 110 of the 179 students who sat the round solved it."
     ]
   }
 }

@@ -40,9 +40,9 @@ A, B = 2030, 295
 A_NOV, B_NOV = 1330, 230
 YEARS = [y for y in range(2010, 2027) if y != 2011]
 YEARS_NOV = [y for y in range(2011, 2027) if y != 2020]
-NAMES = {'alg': ['Algebra and Number Theory', 'Algebra'], 'comb': ['Combinatorics'], 'geo': ['Geometry'],
+NAMES = {'alg': ['Algebra and Number Theory', 'Algebra'], 'comb': ['Combinatorics'], 'geo': ['Geometry'], 'calc': ['Calculus'],
          'nov-gen': ['General'], 'nov-thm': ['Theme']}
-MONTH = {'alg': 'February', 'comb': 'February', 'geo': 'February', 'nov-gen': 'November', 'nov-thm': 'November'}
+MONTH = {'alg': 'February', 'comb': 'February', 'geo': 'February', 'calc': 'February', 'nov-gen': 'November', 'nov-thm': 'November'}
 NUM = re.compile(r'^(-|\d+(\.\d+)?)$')
 
 
@@ -73,9 +73,10 @@ def section(line):
     if re.fullmatch(r'algebra( and number theory)?( (subject )?(test|round))?', l): return 'alg'
     if re.fullmatch(r'combinatorics( (subject )?(test|round))?', l): return 'comb'
     if re.fullmatch(r'geometry( (subject )?(test|round))?', l): return 'geo'
+    if re.fullmatch(r'calculus( (subject )?(test|round))?', l): return 'calc'   # 2010 was its last year
     if re.fullmatch(r'general( (test|round))?', l): return 'nov-gen'
     if re.fullmatch(r'theme( (test|round))?', l): return 'nov-thm'
-    # Any other heading (Calculus, Sweeps, Team A Test, Overall ...) ends the round's table.
+    # Any other heading (Sweeps, Team A Test, Overall ...) ends the round's table.
     if re.fullmatch(r'[a-z][a-z /&()-]{2,48}', l): return 'stop'
     return None
 

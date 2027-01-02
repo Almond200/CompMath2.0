@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Claude | The textbook Calculus, all nine chapters, with 12 HMMT Calculus questions (PLAN.md, "Asked for") | `claude/project-thread-vki6we` | 2027-01-02 | In progress |
 
 What is open but not being worked on is in [PLAN.md](PLAN.md), "What is left".
 

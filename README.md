@@ -40,7 +40,7 @@ with its own full-width **Show all / Show less** control.
 
 In the review, **Next steps** opens with the problem's **Key idea** wherever one is written.
 
-Almost every question is graded automatically. On 2027-01-01, 41 of the 19,677 were voided and 36 were left to self-check.
+Almost every question is graded automatically. On 2027-01-02, 41 of the 19,689 were voided and 36 were left to self-check.
 
 Sources, corrections and exceptions are recorded in the [short-answer audit](tools/answer-keys/short-answers.md) and [multiple-choice audit](tools/answer-keys/README.md).
 

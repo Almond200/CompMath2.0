@@ -22,6 +22,7 @@ hmmt_rounds = {
         "algebra-and-number-theory": "algnt", "algebra": "alg", "combinatorics": "comb", "geometry": "geo",
         "advanced-topics": "adv", "algebra-and-combinatorics": "algcomb",
         "algebra-and-geometry": "alggeo", "combinatorics-and-geometry": "combgeo",
+        "calculus": "calc",
     },
     "november": {"general": "gen", "theme": "thm"},
 }

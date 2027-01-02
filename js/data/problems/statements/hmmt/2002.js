@@ -51,4 +51,9 @@ What is the smallest number of committees a university can have?`, u: "https://h
 "2002-hmmt-february-geometry-8": { s: String.raw`Equilateral triangle $A B C$ of side length 2 is drawn. Three squares containing the triangle, $A B D E, B C F G$, and $C A H I$, are drawn. What is the area of the smallest triangle that contains these squares?`, u: "https://hmmt-archive.s3.amazonaws.com/tournaments/2002/feb/geo/problems.pdf" },
 "2002-hmmt-february-geometry-9": { s: String.raw`$A$ and $B$ are two points on a circle with center $O$, and $C$ lies outside the circle, on ray $A B$. Given that $A B=24, B C=28, O A=15$, find $O C$.`, u: "https://hmmt-archive.s3.amazonaws.com/tournaments/2002/feb/geo/problems.pdf" },
 "2002-hmmt-february-geometry-10": { s: String.raw`Let $\triangle A B C$ be equilateral, and let $D, E, F$ be points on sides $B C, C A, A B$ respectively, with $F A=9, A E=E C=6, C D=4$. Determine the measure (in degrees) of $\angle D E F$.`, u: "https://hmmt-archive.s3.amazonaws.com/tournaments/2002/feb/geo/problems.pdf" },
+"2002-hmmt-february-calculus-3": { s: String.raw`We are given the values of the differentiable real functions $f, g, h$, as well as the derivatives of their pairwise products, at $x=0$:
+
+$$\begin{gathered}f(0)=1;\quad g(0)=2;\quad h(0)=3;\\(gh)'(0)=4;\quad (hf)'(0)=5;\quad (fg)'(0)=6.\end{gathered}$$
+
+Find the value of $(fgh)'(0)$.`, u: "https://hmmt-archive.s3.amazonaws.com/tournaments/2002/feb/calc/problems.pdf" },
 });

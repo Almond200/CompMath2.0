@@ -548335,5 +548335,369 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "1998-hmmt-february-calculus-8": {
+    "practiceCard": "tangency-condition",
+    "insight": "A line through the origin touches the curve exactly where the equation for the meeting points has a double root.",
+    "check": "At x = 2 the curve has y^2 = 8 + 78 - 35 = 51, so y/x squared is 51/4, the same as the slope squared.",
+    "diagnostic": {
+      "question": "Which step in finding the slopes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Setting up the equation",
+          "task": "Write y = mx and get one cubic in x.",
+          "card": "tangency-condition"
+        },
+        "concept": {
+          "label": "Double root",
+          "task": "Say why both F and its derivative are 0 at the touching point.",
+          "card": "repeated-root-derivative"
+        },
+        "carelessness": {
+          "label": "Cubic and signs",
+          "task": "Find the three roots of x^3 - 39x + 70 and reject the one with no real slope.",
+          "card": "rational-root-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Differentiate the curve itself and compare the slope with y/x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-hmmt-february-calculus-3": {
+    "practiceCard": "derivative-rules",
+    "insight": "Multiplying each given derivative by the function that is missing from it and adding gives twice the derivative wanted.",
+    "check": "f(gh)' = fg'h + fgh', and the other two terms follow the same pattern, so each of the three products appears twice.",
+    "diagnostic": {
+      "question": "Which step in finding the derivative of the product needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Product of three",
+          "task": "Write the derivative of fgh as a sum of three terms.",
+          "card": "derivative-rules"
+        },
+        "starting": {
+          "label": "Combining the data",
+          "task": "Which function times (gh)' gives two of those terms?",
+          "card": "add-all-equations"
+        },
+        "carelessness": {
+          "label": "Arithmetic",
+          "task": "Add 1 times 4, 2 times 5 and 3 times 6, then halve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve for f'(0), g'(0) and h'(0) first and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-hmmt-february-calculus-1": {
+    "practiceCard": "derivative-rules",
+    "insight": "Parallel tangent lines mean equal derivatives, and that ties b to a.",
+    "check": "With a = 2 and b = -2, f(x) = x^3 + 2x - 2 has slope 14 at both 2 and -2, and f(1) = 1.",
+    "diagnostic": {
+      "question": "Which step in finding f(1) needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Slopes",
+          "task": "Write the slope of the graph at x = a and at x = b.",
+          "card": "derivative-rules"
+        },
+        "recognition": {
+          "label": "Using a and b different",
+          "task": "What does a^2 = b^2 say when a and b differ?",
+          "card": "difference-of-squares"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the symmetry of the graph about the point (0, b)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-hmmt-february-calculus-1": {
+    "practiceCard": "derivative-rules",
+    "insight": "Comparing degrees on the two sides gives the degree first, and then the leading terms give the coefficient.",
+    "check": "f(x) = x^3/18 has f' = x^2/6 and f'' = x/3, and their product is x^3/18.",
+    "diagnostic": {
+      "question": "Which step in finding the leading coefficient needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Degree",
+          "task": "What is the degree of f' times f'' when f has degree n?",
+          "card": "derivative-rules"
+        },
+        "concept": {
+          "label": "Leading terms",
+          "task": "Write the leading terms of f' and f'' for a cubic.",
+          "card": "derivative-rules"
+        },
+        "carelessness": {
+          "label": "Comparing",
+          "task": "Solve c = 18c^2 for a nonzero c.",
+          "card": "comparing-coefficients"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write f as a general cubic, multiply out and compare every coefficient."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-calculus-2": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "The value a is the place and the height of the minimum and also a coefficient, so f(a) = a already fixes it.",
+    "check": "f(x) = x^4 - x^3 - x^2 + x + 1 has f(1) = 1 and f'(1) = 0.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two conditions",
+          "task": "Write f(a) = a as an equation in a alone.",
+          "card": "factor-remainder-theorem"
+        },
+        "concept": {
+          "label": "Zero slope",
+          "task": "Find f'(x) and its value at x = a.",
+          "card": "derivative-rules"
+        },
+        "recognition": {
+          "label": "Minimum or not",
+          "task": "Decide whether f has a minimum or a maximum there.",
+          "card": "derivative-extremum"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Start from f'(a) = 0 and test its three solutions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-calculus-6": {
+    "practiceCard": "tangency-condition",
+    "insight": "The circle is tangent where the distance from its center along the curve is stationary, and the point where the curve turns back needs a look of its own.",
+    "check": "At (-1, 0) both the curve and the circle of radius 5 around (4, 0) have a vertical tangent.",
+    "diagnostic": {
+      "question": "Which step in finding all values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distance",
+          "task": "Write the squared distance from (4, 0) to a point of the curve using x alone.",
+          "card": "tangency-condition"
+        },
+        "concept": {
+          "label": "Stationary points",
+          "task": "Differentiate it and solve the quadratic.",
+          "card": "derivative-extremum"
+        },
+        "recognition": {
+          "label": "Real points and the end",
+          "task": "Which solution isn't on the curve, and what happens at x = -1?",
+          "card": "derivative-extremum"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare the slope of the curve with the slope of the radius."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-hmmt-february-calculus-8": {
+    "practiceCard": "roots-of-unity",
+    "insight": "A sum of 1/(2 - r) over all the roots of a polynomial is the derivative divided by the polynomial at 2.",
+    "check": "With 3 in place of 2007: the sum over the two other cube roots of 1 times 7 is 5, and (3 - 2) times 4 plus 1 is 5.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The polynomial",
+          "task": "Which polynomial has all the powers of the root as its roots?",
+          "card": "roots-of-unity"
+        },
+        "concept": {
+          "label": "Derivative over polynomial",
+          "task": "Write the sum over all its roots with P and its derivative at 2.",
+          "card": "logarithmic-derivative"
+        },
+        "carelessness": {
+          "label": "The root 1",
+          "task": "Take away the term for the root 1 and simplify."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Build the polynomial whose roots are 1/(2 - r) and use Vieta."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-calculus-1": {
+    "practiceCard": "derivative-rules",
+    "insight": "At x = 1 each power contributes its exponent to the derivative.",
+    "check": "For 1 + x + x^2 the same rule gives 1 + 2 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the value of the derivative needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Term by term",
+          "task": "Differentiate 1 + x + x^2 + x^3.",
+          "card": "derivative-rules"
+        },
+        "carelessness": {
+          "label": "The sum",
+          "task": "Add the whole numbers from 1 to 100.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the closed form of the geometric series and see why x = 1 makes trouble."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-hmmt-february-calculus-2": {
+    "practiceCard": "derivative-rules",
+    "insight": "The point of tangency is not given, so name it t and ask the tangent there to go through the origin.",
+    "check": "At x = 2 the curve has height 8 + 2 + 16 = 26, and 26/2 = 13.",
+    "diagnostic": {
+      "question": "Which step in finding the slope needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Naming the point",
+          "task": "Let the line touch at x = t and write its slope.",
+          "card": "derivative-rules"
+        },
+        "concept": {
+          "label": "Through the origin",
+          "task": "Write that the height at t is t times the slope.",
+          "card": "tangency-condition"
+        },
+        "carelessness": {
+          "label": "Solving",
+          "task": "Solve the equation for t and put it back."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write y = mx and ask when the cubic for the meeting points has a double root."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-hmmt-february-calculus-4": {
+    "practiceCard": "logarithmic-derivative",
+    "insight": "The derivative divided by the polynomial is the sum of 1/(x - r) over the roots, so the unknown root stands in one fraction alone.",
+    "check": "1/6 + 1/4 + 1/2 = 11/12, and 7 - 89/11 = -12/11.",
+    "diagnostic": {
+      "question": "Which step in finding the fourth root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Dividing",
+          "task": "Write the derivative over the polynomial at 7 as a sum over the four roots.",
+          "card": "logarithmic-derivative"
+        },
+        "recognition": {
+          "label": "Allowed or not",
+          "task": "Say why P(7) is not 0.",
+          "card": "factor-remainder-theorem"
+        },
+        "carelessness": {
+          "label": "Fractions",
+          "task": "Add 1/6, 1/4 and 1/2 and solve for r."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Multiply the factors out, differentiate, and solve for r."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-hmmt-february-calculus-1": {
+    "practiceCard": "derivative-rules",
+    "insight": "Taking the derivative lowers the degree, so p has the same leading term as the right side.",
+    "check": "p(x) = x^2 + 4x + 5 has derivative 2x + 4, and the difference is x^2 + 2x + 1.",
+    "diagnostic": {
+      "question": "Which step in finding p(5) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The degree",
+          "task": "What degree and leading coefficient must p have?",
+          "card": "derivative-rules"
+        },
+        "concept": {
+          "label": "Coefficients",
+          "task": "Write p with letters and compare both sides.",
+          "card": "comparing-coefficients"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add p' to both sides and put the left side into itself again and again."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-hmmt-february-calculus-3": {
+    "practiceCard": "repeated-root-derivative",
+    "insight": "Every root of the derivative is a repeated root here, and a cubic has no room for two of them.",
+    "check": "(x + 1)^3 has the value 1 at 0, and its derivative 3(x + 1)^2 has only the root -1.",
+    "diagnostic": {
+      "question": "Which step in finding the polynomial needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Common roots",
+          "task": "What does a common root of p and its derivative say about p?",
+          "card": "repeated-root-derivative"
+        },
+        "recognition": {
+          "label": "Room for roots",
+          "task": "How many double roots can a cubic have?",
+          "card": "factor-remainder-theorem"
+        },
+        "carelessness": {
+          "label": "The constant",
+          "task": "Use p(0) = 1 to find the root."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write p with letters and divide it by its derivative."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

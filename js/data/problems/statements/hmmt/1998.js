@@ -61,4 +61,5 @@ The distance between $B$ and $H$ is then close to $\pi$; calculate its exact val
 a. How many times will the ball bounce before hitting a pocket?
 b. Which pocket will the ball hit?
 c. How far will the ball travel before hitting the pocket?`, u: "https://hmmt-archive.s3.amazonaws.com/tournaments/1998/feb/geo/problems.pdf" },
+"1998-hmmt-february-calculus-8": { s: String.raw`Find the slopes of all lines passing through the origin and tangent to the curve $y^2=x^3+39x-35$.`, u: "https://hmmt-archive.s3.amazonaws.com/tournaments/1998/feb/calc/problems.pdf" },
 });

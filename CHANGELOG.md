@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [December 2026](docs/history/changelog/2026-12.md) · [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Twelve HMMT Calculus questions (Claude, 2027-01-02; asked for by the owner).** They come from the HMMT February Calculus rounds of 1998 to 2010 and are for the new textbook Calculus, which is being written. Each was solved by hand and by computer and agrees with the official solution. Each has its statement, answer, brief solution, cards, rating, key idea and Mark your mistake. The app still takes no calculus tests: a round's page shows only these questions, says so, and makes no comparisons and no mock. The two from 2010 are rated from the official results, which now also cover that year's Calculus round.
+
 **A list of calculus cards (Claude, 2027-01-02; asked for by the owner).** "Calculus Techniques", under Configurations on the study lists page, holds 24 cards that use calculus on ordinary contest problems: the seven new ones and 17 that were already there. Its five sections go by what the derivative or the area does.
 
 **Calculus techniques for contest problems (Claude, 2027-01-02; asked for by the owner).** An audit looked for the places where a derivative or an area solves an ordinary contest problem. There is still no Calculus area and no calculus test; the cards sit in the algebra topics they serve.

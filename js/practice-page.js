@@ -82,6 +82,7 @@ window.AppPracticePage = function (app) {
     for (const p of app.PROBLEM_DB) {
       if (!practiceEligible(p) && !isVoidedProblem(p)) continue;
       const label = app.paperKey(p);
+      if (window.ContestFacts.partial(label)) continue;
       if (!groups.has(label)) groups.set(label, {
         label, family: p.fam, year: p.year,
         ...window.MockContests.paperTiming({ family: p.fam, label, year: p.year }),

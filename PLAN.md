@@ -30,6 +30,8 @@ The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WH
 
 ### Asked for
 
+**The textbook Calculus** (owner, 2027-01-02): a thirteenth book, calculus explained from nothing for a reader who is strong in contest math, last on the shelf and treated in the code like the other twelve. Nine chapters: slopes and derivatives; repeated roots and tangency; the derivative over the polynomial; graphs and counting solutions; greatest and least values; inequalities; motion and estimates; area; series. The whole book is written, read through for teaching and finished with its front and back matter, and then the owner reviews it. Done so far: the 12 HMMT Calculus questions it uses are in the archive.
+
 **Two official MBMT solutions to read: 2024 Upper Geometry 5 and 7** (owner, 2027-01-01). They are what is left of the 14 problems that were to be compared with the official papers; the other 12 are done (CHANGELOG). MBMT's site, mbmt.mbhs.edu, answered only with an error on 2027-01-01. Our answers, 4π/3 + √3/2 and 500, are right for the questions in the app. Read the official solutions to make the notes beside them exact: the paper prints AB in Problem 7 where the app has PA.
 
 **Four jobs, all done** (owner, 2027-01-02):

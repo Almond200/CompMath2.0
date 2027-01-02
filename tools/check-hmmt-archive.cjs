@@ -2,6 +2,8 @@
 const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
 const base = process.env.COMPMATH_URL || 'http://localhost:8898';
+// The years with a few calculus questions, kept for the textbook Calculus (CONVENTIONS §15).
+const CALCULUS_YEARS = [1998, 2002, 2005, 2006, 2007, 2008, 2009, 2010];
 const roundLabels = {}; // the paper selector spells every round out (owner, 2026-11-21)
 // The 2011 mixed papers reuse 27 questions across 60 paper references.
 // Preserve those paper references while requiring shared questions to agree.
@@ -60,7 +62,7 @@ for (const refs of sharedPapers) {
         const count = year === 2011 ? 20 : 10;
         await page.goto(`${base}/#/problems/hmmt-february/${year}`);
         await page.locator('.ct-papers [role="tab"]').first().waitFor();
-        assert.deepEqual(await page.locator('.ct-papers [role="tab"]').allInnerTexts(), rounds.map(([round]) => roundLabels[round] || round));
+        assert.deepEqual((await page.locator('.ct-papers [role="tab"]').allInnerTexts()).sort(), [...rounds.map(([round]) => roundLabels[round] || round), ...(CALCULUS_YEARS.includes(year) ? ['Calculus'] : [])].sort());
         assert.equal(await page.locator('.db-group.is-shown .pp-tiles .br-row').count(), count);
         for (const [round, folder] of rounds) {
           let numbers = [1, count];
