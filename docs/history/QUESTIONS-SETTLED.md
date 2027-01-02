@@ -2,6 +2,12 @@
 
 Moved here from [QUESTIONS.md](../../QUESTIONS.md) on 2026-12-26, unchanged. A question that is settled later joins its table here, newest first.
 
+## Settled, January 2027
+
+### Key ideas written as questions (asked 2027-01-01)
+
+**Reword them, or leave them?** About 2,060 of the 13,900 key ideas asked something instead of saying the idea. **Decided (owner, 2027-01-02): reword them,** and solve each problem while doing it.
+
 ## Settled, November and December 2026
 
 ### The old Flashcards and Quiz in Settings (LQ11, 2026-12-26)
