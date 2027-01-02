@@ -2861,7 +2861,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2019-bmt-discrete-math-9": {
-    "practiceCard": "products-over-roots",
+    "practiceCard": "logarithmic-derivative",
     "insight": "Recognize the denominators as one minus each root of the same polynomial. Differentiate the polynomial in product form.",
     "check": "Reduce the fourteenth power of z modulo its order eight, then match the requested minus sign when reading off b.",
     "diagnostic": {
@@ -2875,7 +2875,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Matching the reciprocals",
           "task": "Differentiate the product over all roots and divide by the original product.",
-          "card": "products-over-roots"
+          "card": "logarithmic-derivative"
         },
         "recognition": {
           "label": "Choosing the evaluation point",
@@ -11238,7 +11238,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2021-pumac-division-a-algebra-6": {
-    "practiceCard": "factor-remainder-theorem",
+    "practiceCard": "repeated-root-derivative",
     "insight": "Subtracting f(p) takes care of one root automatically. The coefficient of the first power of x−p decides whether that root is repeated.",
     "check": "Evaluate the quartic at the two proposed integer roots, then count both complex conjugates separately when summing moduli.",
     "diagnostic": {
@@ -11247,7 +11247,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "concept": {
           "label": "Recognizing what the second factor of x−p requires",
           "task": "Write g(x) = (x−p)h(x). Differentiate once and evaluate at p. Which condition on h(p) gives a second factor?",
-          "card": "factor-remainder-theorem"
+          "card": "repeated-root-derivative"
         },
         "starting": {
           "label": "Shifting the polynomial to test divisibility",
@@ -24813,7 +24813,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "carelessness": {
           "label": "Counting real solutions",
           "task": "Count the sign changes of the final equation.",
-          "card": "descartes-rule-signs"
+          "card": "rise-and-fall-counting"
         },
         "recognition": {
           "label": "Keeping zero",
@@ -84574,7 +84574,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2022-smt-general-13": {
-    "practiceCard": "tangent-line-trick",
+    "practiceCard": "derivative-rules",
     "insight": "Compute the area for one tangent point first. It doesn't depend on the point.",
     "check": "At a = 1 the legs are 4044 and 2, with the area 4044.",
     "diagnostic": {
@@ -171076,7 +171076,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2004-columbus-state-tournament-49": {
-    "practiceCard": "conic-tangent-lines",
+    "practiceCard": "derivative-rules",
     "insight": "Find the slope at the point.",
     "check": "x^2 = 2x - 1 has only the solution 1.",
     "diagnostic": {
@@ -171085,7 +171085,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "The slope",
           "task": "2x at x = 1.",
-          "card": "conic-tangent-lines"
+          "card": "derivative-rules"
         },
         "concept": {
           "label": "The line",
@@ -180920,7 +180920,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2010-columbus-state-tournament-41": {
-    "practiceCard": "tangent-line-trick",
+    "practiceCard": "derivative-rules",
     "insight": "Compare the slopes at x = 0.",
     "check": "a = 2: 2^0.5 = 1.41 < 1.5.",
     "diagnostic": {
@@ -180929,7 +180929,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "A common point",
           "task": "(0, 1).",
-          "card": "tangent-line-trick"
+          "card": "derivative-rules"
         },
         "concept": {
           "label": "The slope",
@@ -183065,7 +183065,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2013-columbus-state-tournament-43": {
-    "practiceCard": "tangency-condition",
+    "practiceCard": "rise-and-fall-counting",
     "insight": "Find the lowest point.",
     "check": "27/9 = 3 = 1/(1/3).",
     "diagnostic": {
@@ -183074,7 +183074,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "One solution",
           "task": "The graphs touch.",
-          "card": "tangency-condition"
+          "card": "rise-and-fall-counting"
         },
         "concept": {
           "label": "The place",
@@ -277488,7 +277488,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "carelessness": {
           "label": "Sum",
           "task": "Use the derivative of t^n - 1 divided by t^n - 1.",
-          "card": "partial-fractions"
+          "card": "logarithmic-derivative"
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -333305,7 +333305,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2017-utah-state-math-contest-senior-30": {
-    "practiceCard": "tangent-lines-from-point",
+    "practiceCard": "derivative-rules",
     "insight": "The line y = 2tx − t² touches y = x² at x = t, so choose t so that it meets the other parabola only once.",
     "check": "x² − x + 1/4 = (x − 1/2)².",
     "diagnostic": {
@@ -333314,7 +333314,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Tangent",
           "task": "y = 2tx − t².",
-          "card": "tangent-lines-from-point"
+          "card": "derivative-rules"
         },
         "recognition": {
           "label": "Second parabola",
@@ -334297,7 +334297,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2018-utah-state-math-contest-senior-30": {
-    "practiceCard": "resultant-discriminant",
+    "practiceCard": "tangency-condition",
     "insight": "A line with slope s through (1, 1) meets the parabola again at x = s − 1, and this must be the same point.",
     "check": "y = 2x − 1: x² − 2x + 1 = (x − 1)².",
     "diagnostic": {
@@ -334310,12 +334310,12 @@ window.MATH_REVIEW_GUIDANCE = {
         "recognition": {
           "label": "Intersections",
           "task": "x = 1 and x = s − 1.",
-          "card": "resultant-discriminant"
+          "card": "difference-of-squares"
         },
         "carelessness": {
           "label": "One point",
           "task": "s − 1 = 1.",
-          "card": "tangent-lines-from-point"
+          "card": "tangency-condition"
         },
         "different": {
           "label": "I attempted a different approach.",
@@ -386235,7 +386235,7 @@ window.MATH_REVIEW_GUIDANCE = {
     }
   },
   "2017-math-prize-for-girls-3": {
-    "practiceCard": "factor-remainder-theorem",
+    "practiceCard": "repeated-root-derivative",
     "insight": "A double zero is also a zero of the derivative.",
     "check": "For the power 3 the same steps give x³ - 3x - 2 = (x + 1)²(x - 2).",
     "diagnostic": {
@@ -386244,12 +386244,12 @@ window.MATH_REVIEW_GUIDANCE = {
         "starting": {
           "label": "Zero",
           "task": "What is f(-1)?",
-          "card": "factor-remainder-theorem"
+          "card": "repeated-root-derivative"
         },
         "recognition": {
           "label": "Double",
           "task": "What does the square say about the derivative?",
-          "card": "derivative-extremum"
+          "card": "repeated-root-derivative"
         },
         "timing": {
           "label": "Solve",
@@ -397440,7 +397440,7 @@ window.MATH_REVIEW_GUIDANCE = {
         "recognition": {
           "label": "Slope",
           "task": "What must be true at x = 10?",
-          "card": "derivative-extremum"
+          "card": "derivative-rules"
         },
         "carelessness": {
           "label": "Value",
