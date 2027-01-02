@@ -24,7 +24,13 @@ The app is complete in its main parts, and everything on `main` is live. What th
 
 ## What is left
 
-Start none of this unless the owner asks for it. What is running now has a row in [WHO-DOES-WHAT.md](WHO-DOES-WHAT.md).
+The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WHO-DOES-WHAT.md) whether someone is on it. Start nothing else here until the owner asks.
+
+### Asked for
+
+**14 problems to compare with the official papers** (owner, 2027-01-01). Their answers or statements were corrected while the solutions were written, without the official paper at hand.
+- *Answers:* 2012 BmMT 7; 2014 BmMT 11, 13 and 18; 2017 BmMT 2 and 19; 2019 MBMT Upper Algebra 6; 2024 MBMT Upper Geometry 5; 2006 Lehigh 34; 2018 Lehigh 20.
+- *Statements:* 2024 MBMT Upper Geometry 7; 2019 Lehigh 31; 2000 UMD 1; 2001 UMD 6.
 
 ### The ratings
 
@@ -34,12 +40,6 @@ Stopped on 2027-01-01 after one small goal, as the owner asked; the owner goes o
 - *Then:* a second test of judging, on problems the first did not use. Below 2700 the uncorrected judgments look promising.
 - *Still open:* the 28 PUMaC ratings that look too high ([docs/ODD-RATINGS.md](docs/ODD-RATINGS.md)); the 38 ratings left out when the 1,058 were put back; 2024 PUMaC, 2025 PUMaC and 2026 BMT, which look low beside the other years; AMC (the owner finds it too low) and late AIME (too high), for which the MAA published the percent correct of the [2010](https://www.maa.org/node/125515) and [2011](https://www.maa.org/node/125880) AMC 10 and 12; then the other contests. Before the first LIVE rating changes, `tools/import-live-ratings.py` has to keep corrected ratings.
 - *Stars:* 21 more textbook problems without a star, or with one, sit far from their rating (`tools/curriculum/check-stars.cjs`); stars are picked by hand and were not changed.
-
-### Asked for
-
-**14 problems to compare with the official papers** (owner, 2027-01-01). Their answers or statements were corrected while the solutions were written, without the official paper at hand.
-- *Answers:* 2012 BmMT 7; 2014 BmMT 11, 13 and 18; 2017 BmMT 2 and 19; 2019 MBMT Upper Algebra 6; 2024 MBMT Upper Geometry 5; 2006 Lehigh 34; 2018 Lehigh 20.
-- *Statements:* 2024 MBMT Upper Geometry 7; 2019 Lehigh 31; 2000 UMD 1; 2001 UMD 6.
 
 ### Open, when the owner asks
 
