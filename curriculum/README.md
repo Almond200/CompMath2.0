@@ -12,7 +12,9 @@ For Geometry III, [the G2 to G3 authoring standard](AUTHORING-STANDARD.md#121-fr
 
 The aim is genuine teaching resources, not explanatory encyclopedias (spec/overview.md, spec/authoring-standards.md).
 
-## Current state (updated 2026-12-26)
+## Current state (updated 2027-01-01)
+
+Nothing is running on the books. What is open in the whole app is in [PLAN.md](../PLAN.md).
 
 - **The structure is final, and the owner approved every plan on 2026-12-17.** After the flow review (CR-14, three passes) and Codex's CR-15 and CR-16, a final structure review on 2026-12-17 checked every book: 139 chapters and 817 sections (821 since CR-20, 2026-12-24), every one of the 7,518 section citations resolves, every "Builds on" line in Volumes II and III cites only earlier sections, numbering is unbroken in every chapter, and each book's README, the tracker and `data/index.json` agree with the chapter files. [Report](history/FLOW-REVIEW.md#final-structure-review-2026-12-17). The approvals are recorded in [QUESTIONS-SETTLED.md](../docs/history/QUESTIONS-SETTLED.md#decisions-that-let-the-curriculum-move-forward-2026-12-17).
 - **Volume II is written and approved.** Geometry II (owner, 2026-12-05) is the model volume ([AUTHORING-STANDARD §15](AUTHORING-STANDARD.md)). Algebra II (21 core chapters; A2.22 deferred, D8), Combinatorics & Probability II (12 chapters, with CR-10's C2.6) and Number Theory II (11 chapters, finished in PR #582, [Batch 25](batches/B25-number-theory-ii-review.md)) were approved by the owner on 2026-12-17. All four volumes have front and back matter and a review set, and their chapters are at S5. Each volume's batch plans and review note are in [`batches/`](batches/).

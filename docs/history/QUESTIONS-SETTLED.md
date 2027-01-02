@@ -37,17 +37,17 @@ Combinatorics & Probability II was finished as a volume; the review note is [cur
 
 ### PUMaC radical domain
 
-**Decided (Claude, 2026-12-06, for the owner, who handed Codex's questions to Claude): yes. The owner left the choice to Claude and it stands (2026-12-06).** Practice shows the restriction $x,y,z\in[0,1]$ that both official solutions use and grades 29, as 2020 PUMaC Number Theory A #4 shows the official solutions' positive divisors; the note keeps the printed wording and the counterexample below. [Decision](../../AUDITS.md#grading-and-proof-decisions)
+**Decided (Claude, 2026-12-06, for the owner, who handed Codex's questions to Claude): yes. The owner left the choice to Claude and it stands (2026-12-06).** Practice shows the restriction $x,y,z\in[0,1]$ that both official solutions use and grades 29, as 2020 PUMaC Number Theory A #4 shows the official solutions' positive divisors; the note keeps the printed wording and the counterexample below. [Decision](audits/diagnostics.md#grading-and-proof-decisions)
 
 The question was: should 2022 PUMaC Algebra A #5 and B #7 also offer an adapted, graded prompt with $x,y,z\in[0,1]$? Both printed prompts say only that the variables are nonnegative. For any $t\ge2$, set $x=y=t$ and vary $z$ from 1 to 2. The left side becomes $\sqrt z-2\sqrt{t(t-1)(z-1)}$. It falls from 1 to a value below $-1/2$ by the endpoint, so continuity gives a solution with $\sqrt{xy}=t$. Both original appearances are void. With the extra restriction, substituting $x=\cos^2 A$, $y=\cos^2 B$, $z=\cos^2 C$ gives a maximum of $\cos^2(\pi/12)=(2+\sqrt3)/4$ and the published answer 29. [Princeton A](https://pumac.princeton.edu/s/Algebra_A_2022_Sol.pdf) · [Princeton B](https://pumac.princeton.edu/s/Algebra_B_2022_Sol.pdf)
 
 ### BMT tricycle wording
 
-**Decided (Claude, 2026-12-06): yes. The owner left the choice to Claude and it stands (2026-12-06).** The displayed problem adds "The back wheels are fixed to the axle, so they turn together", and Practice grades $114\sqrt{1601}$ degrees. [Decision](../../AUDITS.md#grading-and-proof-decisions)
+**Decided (Claude, 2026-12-06): yes. The owner left the choice to Claude and it stands (2026-12-06).** The displayed problem adds "The back wheels are fixed to the axle, so they turn together", and Practice grades $114\sqrt{1601}$ degrees. [Decision](audits/diagnostics.md#grading-and-proof-decisions)
 
 The question was: should 2022 BMT Geometry #5 also have an adapted, graded prompt explicitly requiring the two rear wheels to rotate together? The printed problem specifies a common axle and rolling without slipping. The difference in track radii is $\sqrt{40^2+1^2}$ cm. To obtain the official front-wheel rotation of $114\sqrt{1601}$ degrees, the solution also needs the rear track radii to have ratio $10:9$. Independently rotating rear wheels permit other radii. The printed problem remains void and outside the diagnostics count. [Berkeley solutions](https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf) · [Audit handoff](https://github.com/Almond200/CompMath2.0/pull/513)
 
-The shared Princeton summand, positive-divisor, ellipse and frog-walk cases are resolved. Their answers and the reason for each decision are recorded in the [diagnostics audit](../../AUDITS.md#grading-and-proof-decisions).
+The shared Princeton summand, positive-divisor, ellipse and frog-walk cases are resolved. Their answers and the reason for each decision are recorded in the [diagnostics audit](audits/diagnostics.md#grading-and-proof-decisions).
 
 ### Geometry II supporting material and review (2026-11-29; decided 2026-12-05)
 
@@ -73,7 +73,7 @@ The plan for finishing Geometry II is in [curriculum/batches/B6-geometry-ii-revi
 
 ### Database items found while writing the new books (found 2026-11-28 to 2026-12-06; resolved by Claude 2026-12-06)
 
-Addressed to Codex's database lane; Claude settled them after the owner's decision of 2026-12-06 (Codex has stopped). Each was re-solved and checked against the official source, and each now has a register entry and a Mark your mistake follow-up. [Decisions](../../AUDITS.md#grading-and-proof-decisions) · [Register](../../tools/data/diagnostic-reviews.json)
+Addressed to Codex's database lane; Claude settled them after the owner's decision of 2026-12-06 (Codex has stopped). Each was re-solved and checked against the official source, and each now has a register entry and a Mark your mistake follow-up. [Decisions](audits/diagnostics.md#grading-and-proof-decisions) · [Register](../../tools/data/diagnostic-reviews.json)
 
 - **2015 Utah Junior #16 = Senior #14.** Grades (b): the official (d) drops the factor $x^2-1$ of the radicand, and $x=0$ is in the domain. The two appearances are now one identity; rating 900 → 1100.
 - **2020 Utah Senior #4.** Credits (c), the official answer, and (e), which keeps the domain of $\sqrt y$.

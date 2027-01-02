@@ -1,0 +1,615 @@
+{
+ "description": "The test of 2027-01-01: two judges rated 78 problems without seeing contest, number, rating or each other. No rating was changed. DIFFICULTY-RATINGS.md, \"How far off judgments are\", has the result. \"set\": correction = HMMT February problems the correction was fitted on; test = PUMaC problems with official solve shares; suspicious = PUMaC problems whose rating looks too high. \"real\" is the rating the official solve count gives by the HMMT February rule.",
+ "correction": {
+  "judge 1": "real = -1218 + 1.69 * judged",
+  "judge 2": "real = -755 + 1.50 * judged"
+ },
+ "leftOut": "2017 PUMaC Division A Number Theory, Problem 7: its official answer was wrong, so its solve count does not show how hard it is.",
+ "problems": {
+  "2012 HMMT February Algebra, Problem 7": {
+   "set": "correction",
+   "rating": 2890,
+   "real": 2890,
+   "judged": [2260, 2170],
+   "corrected": [2608, 2504]
+  },
+  "2012 HMMT February Combinatorics, Problem 10": {
+   "set": "correction",
+   "rating": 4100,
+   "real": 4100,
+   "judged": [2790, 2680],
+   "corrected": [3505, 3270]
+  },
+  "2012 HMMT February Geometry, Problem 8": {
+   "set": "correction",
+   "rating": 3450,
+   "real": 3450,
+   "judged": [2710, 2790],
+   "corrected": [3370, 3435]
+  },
+  "2013 HMMT February Algebra, Problem 2": {
+   "set": "correction",
+   "rating": 2010,
+   "real": 2010,
+   "judged": [1960, 2010],
+   "corrected": [2100, 2263]
+  },
+  "2013 HMMT February Combinatorics, Problem 7": {
+   "set": "correction",
+   "rating": 3100,
+   "real": 3100,
+   "judged": [2900, 2900],
+   "corrected": [3692, 3600]
+  },
+  "2013 HMMT February Geometry, Problem 8": {
+   "set": "correction",
+   "rating": 3080,
+   "real": 3080,
+   "judged": [2520, 2440],
+   "corrected": [3048, 2909]
+  },
+  "2014 HMMT February Combinatorics, Problem 1": {
+   "set": "correction",
+   "rating": 2120,
+   "real": 2120,
+   "judged": [1740, 1740],
+   "corrected": [1728, 1858]
+  },
+  "2014 HMMT February Geometry, Problem 10": {
+   "set": "correction",
+   "rating": 3800,
+   "real": 3800,
+   "judged": [2750, 2840],
+   "corrected": [3438, 3510]
+  },
+  "2015 HMMT February Combinatorics, Problem 7": {
+   "set": "correction",
+   "rating": 2650,
+   "real": 2650,
+   "judged": [2290, 2090],
+   "corrected": [2659, 2384]
+  },
+  "2015 HMMT February Geometry, Problem 6": {
+   "set": "correction",
+   "rating": 2580,
+   "real": 2580,
+   "judged": [2120, 2200],
+   "corrected": [2371, 2549]
+  },
+  "2017 HMMT February Combinatorics, Problem 7": {
+   "set": "correction",
+   "rating": 2820,
+   "real": 2820,
+   "judged": [2500, 2590],
+   "corrected": [3014, 3135]
+  },
+  "2018 HMMT February Geometry, Problem 6": {
+   "set": "correction",
+   "rating": 2300,
+   "real": 2300,
+   "judged": [2300, 2380],
+   "corrected": [2676, 2819]
+  },
+  "2019 HMMT February Geometry, Problem 3": {
+   "set": "correction",
+   "rating": 2110,
+   "real": 2110,
+   "judged": [2200, 2220],
+   "corrected": [2506, 2579]
+  },
+  "2020 HMMT February Combinatorics, Problem 9": {
+   "set": "correction",
+   "rating": 3780,
+   "real": 3780,
+   "judged": [2790, 2720],
+   "corrected": [3505, 3330]
+  },
+  "2021 HMMT February Algebra and Number Theory, Problem 9": {
+   "set": "correction",
+   "rating": 3340,
+   "real": 3340,
+   "judged": [2370, 2340],
+   "corrected": [2794, 2759]
+  },
+  "2021 HMMT February Geometry, Problem 7": {
+   "set": "correction",
+   "rating": 2650,
+   "real": 2650,
+   "judged": [2400, 2380],
+   "corrected": [2845, 2819]
+  },
+  "2023 HMMT February Geometry, Problem 10": {
+   "set": "correction",
+   "rating": 4040,
+   "real": 4040,
+   "judged": [2750, 2760],
+   "corrected": [3438, 3390]
+  },
+  "2023 HMMT February Geometry, Problem 7": {
+   "set": "correction",
+   "rating": 3200,
+   "real": 3200,
+   "judged": [2560, 2650],
+   "corrected": [3116, 3225]
+  },
+  "2024 HMMT February Combinatorics, Problem 5": {
+   "set": "correction",
+   "rating": 2780,
+   "real": 2780,
+   "judged": [2450, 2460],
+   "corrected": [2930, 2939]
+  },
+  "2024 HMMT February Geometry, Problem 3": {
+   "set": "correction",
+   "rating": 2060,
+   "real": 2060,
+   "judged": [2290, 2290],
+   "corrected": [2659, 2684]
+  },
+  "2024 HMMT February Geometry, Problem 5": {
+   "set": "correction",
+   "rating": 2290,
+   "real": 2290,
+   "judged": [2220, 2220],
+   "corrected": [2540, 2579]
+  },
+  "2025 HMMT February Algebra and Number Theory, Problem 5": {
+   "set": "correction",
+   "rating": 2360,
+   "real": 2360,
+   "judged": [2030, 1880],
+   "corrected": [2219, 2068]
+  },
+  "2025 HMMT February Combinatorics, Problem 6": {
+   "set": "correction",
+   "rating": 2720,
+   "real": 2720,
+   "judged": [2250, 2360],
+   "corrected": [2591, 2789]
+  },
+  "2025 HMMT February Geometry, Problem 5": {
+   "set": "correction",
+   "rating": 2390,
+   "real": 2390,
+   "judged": [2650, 2650],
+   "corrected": [3268, 3225]
+  },
+  "2008 PUMaC Division A Geometry, Problem 10": {
+   "set": "suspicious",
+   "rating": 3500,
+   "real": null,
+   "judged": [2650, 2440],
+   "corrected": [3268, 2909]
+  },
+  "2008 PUMaC Division A Geometry, Problem 8": {
+   "set": "suspicious",
+   "rating": 3360,
+   "real": null,
+   "judged": [2680, 2680],
+   "corrected": [3319, 3270]
+  },
+  "2009 PUMaC Division A Algebra, Problem 4": {
+   "set": "suspicious",
+   "rating": 3180,
+   "real": null,
+   "judged": [1910, 1860],
+   "corrected": [2015, 2038]
+  },
+  "2009 PUMaC Division A Combinatorics, Problem 5": {
+   "set": "suspicious",
+   "rating": 3270,
+   "real": null,
+   "judged": [2120, 2270],
+   "corrected": [2371, 2654]
+  },
+  "2010 PUMaC Division A Number Theory, Problem 7": {
+   "set": "suspicious",
+   "rating": 3450,
+   "real": null,
+   "judged": [2220, 2270],
+   "corrected": [2540, 2654]
+  },
+  "2010 PUMaC Division B Number Theory, Problem 8": {
+   "set": "suspicious",
+   "rating": 3180,
+   "real": null,
+   "judged": [2500, 2500],
+   "corrected": [3014, 2999]
+  },
+  "2011 PUMaC Division A Algebra, Problem 7": {
+   "set": "suspicious",
+   "rating": 3450,
+   "real": null,
+   "judged": [2260, 2320],
+   "corrected": [2608, 2729]
+  },
+  "2011 PUMaC Division A Algebra, Problem 8": {
+   "set": "suspicious",
+   "rating": 4000,
+   "real": null,
+   "judged": [2710, 2620],
+   "corrected": [3370, 3180]
+  },
+  "2012 PUMaC Division A Combinatorics, Problem 7": {
+   "set": "suspicious",
+   "rating": 3450,
+   "real": null,
+   "judged": [2900, 2900],
+   "corrected": [3692, 3600]
+  },
+  "2012 PUMaC Division A Geometry, Problem 6": {
+   "set": "suspicious",
+   "rating": 3450,
+   "real": null,
+   "judged": [3060, 3070],
+   "corrected": [3962, 3855]
+  },
+  "2012 PUMaC Division A Number Theory, Problem 5": {
+   "set": "suspicious",
+   "rating": 3450,
+   "real": null,
+   "judged": [1970, 2100],
+   "corrected": [2117, 2399]
+  },
+  "2012 PUMaC Division A Number Theory, Problem 6": {
+   "set": "suspicious",
+   "rating": 3500,
+   "real": null,
+   "judged": [2290, 2220],
+   "corrected": [2659, 2579]
+  },
+  "2012 PUMaC Division B Geometry, Problem 7": {
+   "set": "suspicious",
+   "rating": 3650,
+   "real": null,
+   "judged": [2590, 2790],
+   "corrected": [3167, 3435]
+  },
+  "2013 PUMaC Division A Algebra, Problem 6": {
+   "set": "suspicious",
+   "rating": 3270,
+   "real": null,
+   "judged": [2470, 2370],
+   "corrected": [2964, 2804]
+  },
+  "2013 PUMaC Division A Algebra, Problem 8": {
+   "set": "suspicious",
+   "rating": 4000,
+   "real": null,
+   "judged": [2560, 2520],
+   "corrected": [3116, 3029]
+  },
+  "2013 PUMaC Division A Number Theory, Problem 7": {
+   "set": "suspicious",
+   "rating": 3500,
+   "real": null,
+   "judged": [2300, 2200],
+   "corrected": [2676, 2549]
+  },
+  "2013 PUMaC Division B Algebra, Problem 8": {
+   "set": "suspicious",
+   "rating": 3650,
+   "real": null,
+   "judged": [2470, 2620],
+   "corrected": [2964, 3180]
+  },
+  "2013 PUMaC Division B Geometry, Problem 7": {
+   "set": "suspicious",
+   "rating": 3500,
+   "real": null,
+   "judged": [2620, 2590],
+   "corrected": [3218, 3135]
+  },
+  "2014 PUMaC Division B Number Theory, Problem 7": {
+   "set": "suspicious",
+   "rating": 3080,
+   "real": null,
+   "judged": [2120, 2240],
+   "corrected": [2371, 2609]
+  },
+  "2015 PUMaC Division A Combinatorics, Problem 5": {
+   "set": "suspicious",
+   "rating": 3080,
+   "real": null,
+   "judged": [2620, 2620],
+   "corrected": [3218, 3180]
+  },
+  "2015 PUMaC Division A Geometry, Problem 6": {
+   "set": "suspicious",
+   "rating": 3500,
+   "real": null,
+   "judged": [2440, 2650],
+   "corrected": [2913, 3225]
+  },
+  "2015 PUMaC Division A Geometry, Problem 7": {
+   "set": "suspicious",
+   "rating": 3800,
+   "real": null,
+   "judged": [3060, 3340],
+   "corrected": [3962, 4261]
+  },
+  "2015 PUMaC Division B Combinatorics, Problem 8": {
+   "set": "suspicious",
+   "rating": 3360,
+   "real": null,
+   "judged": [2970, 2900],
+   "corrected": [3810, 3600]
+  },
+  "2016 PUMaC Division A Algebra, Problem 6": {
+   "set": "suspicious",
+   "rating": 3550,
+   "real": 2617,
+   "judged": [3060, 3120],
+   "corrected": [3962, 3930]
+  },
+  "2016 PUMaC Division A Number Theory, Problem 6": {
+   "set": "suspicious",
+   "rating": 3180,
+   "real": 2265,
+   "judged": [2250, 2210],
+   "corrected": [2591, 2564]
+  },
+  "2019 PUMaC Division A Geometry, Problem 6": {
+   "set": "suspicious",
+   "rating": 3500,
+   "real": null,
+   "judged": [3390, 3120],
+   "corrected": [4521, 3930]
+  },
+  "2019 PUMaC Division A Number Theory, Problem 5": {
+   "set": "suspicious",
+   "rating": 3450,
+   "real": null,
+   "judged": [2470, 2280],
+   "corrected": [2964, 2669]
+  },
+  "2020 PUMaC Division A Number Theory, Problem 5": {
+   "set": "suspicious",
+   "rating": 3270,
+   "real": null,
+   "judged": [2900, 2940],
+   "corrected": [3692, 3660]
+  },
+  "2016 PUMaC Division A Algebra, Problem 5": {
+   "set": "test",
+   "rating": 2300,
+   "real": 2050,
+   "judged": [2080, 2080],
+   "corrected": [2303, 2369]
+  },
+  "2016 PUMaC Division A Algebra, Problem 7": {
+   "set": "test",
+   "rating": 3270,
+   "real": 2769,
+   "judged": [2470, 2480],
+   "corrected": [2964, 2969]
+  },
+  "2016 PUMaC Division A Algebra, Problem 8": {
+   "set": "test",
+   "rating": 2850,
+   "real": 2997,
+   "judged": [2560, 2570],
+   "corrected": [3116, 3104]
+  },
+  "2016 PUMaC Division A Geometry, Problem 5": {
+   "set": "test",
+   "rating": 2520,
+   "real": 2128,
+   "judged": [2080, 2110],
+   "corrected": [2303, 2414]
+  },
+  "2016 PUMaC Division A Geometry, Problem 6": {
+   "set": "test",
+   "rating": 2900,
+   "real": 2516,
+   "judged": [2400, 2370],
+   "corrected": [2845, 2804]
+  },
+  "2016 PUMaC Division A Geometry, Problem 7": {
+   "set": "test",
+   "rating": 3180,
+   "real": 2998,
+   "judged": [2470, 2290],
+   "corrected": [2964, 2684]
+  },
+  "2016 PUMaC Division A Geometry, Problem 8": {
+   "set": "test",
+   "rating": 3600,
+   "real": 3389,
+   "judged": [2970, 2900],
+   "corrected": [3810, 3600]
+  },
+  "2016 PUMaC Division A Number Theory, Problem 5": {
+   "set": "test",
+   "rating": 2820,
+   "real": 2442,
+   "judged": [2260, 2090],
+   "corrected": [2608, 2384]
+  },
+  "2016 PUMaC Division A Number Theory, Problem 7": {
+   "set": "test",
+   "rating": 3360,
+   "real": 2667,
+   "judged": [2620, 2570],
+   "corrected": [3218, 3104]
+  },
+  "2016 PUMaC Division A Number Theory, Problem 8": {
+   "set": "test",
+   "rating": 3800,
+   "real": 3269,
+   "judged": [2970, 2970],
+   "corrected": [3810, 3705]
+  },
+  "2017 PUMaC Division A Algebra, Problem 5": {
+   "set": "test",
+   "rating": 1980,
+   "real": 2120,
+   "judged": [2030, 1800],
+   "corrected": [2219, 1948]
+  },
+  "2017 PUMaC Division A Algebra, Problem 6": {
+   "set": "test",
+   "rating": 2520,
+   "real": 2287,
+   "judged": [2450, 2420],
+   "corrected": [2930, 2879]
+  },
+  "2017 PUMaC Division A Algebra, Problem 7": {
+   "set": "test",
+   "rating": 2600,
+   "real": 2320,
+   "judged": [1990, 2010],
+   "corrected": [2151, 2263]
+  },
+  "2017 PUMaC Division A Algebra, Problem 8": {
+   "set": "test",
+   "rating": 3650,
+   "real": 3437,
+   "judged": [2790, 2760],
+   "corrected": [3505, 3390]
+  },
+  "2017 PUMaC Division A Number Theory, Problem 5": {
+   "set": "test",
+   "rating": 2900,
+   "real": 2352,
+   "judged": [2680, 2310],
+   "corrected": [3319, 2714]
+  },
+  "2017 PUMaC Division A Number Theory, Problem 6": {
+   "set": "test",
+   "rating": 3650,
+   "real": 2768,
+   "judged": [3720, 3070],
+   "corrected": [5080, 3855]
+  },
+  "2017 PUMaC Division A Number Theory, Problem 7": {
+   "set": "test",
+   "rating": 1990,
+   "real": 3084,
+   "judged": [2620, 2590],
+   "corrected": [3218, 3135]
+  },
+  "2017 PUMaC Division A Number Theory, Problem 8": {
+   "set": "test",
+   "rating": 2630,
+   "real": 2720,
+   "judged": [2750, 2570],
+   "corrected": [3438, 3104]
+  },
+  "2018 PUMaC Division A Combinatorics, Problem 5": {
+   "set": "test",
+   "rating": 2680,
+   "real": 2789,
+   "judged": [2440, 2500],
+   "corrected": [2913, 2999]
+  },
+  "2018 PUMaC Division A Combinatorics, Problem 6": {
+   "set": "test",
+   "rating": 3360,
+   "real": 2789,
+   "judged": [2970, 3010],
+   "corrected": [3810, 3765]
+  },
+  "2018 PUMaC Division A Combinatorics, Problem 7": {
+   "set": "test",
+   "rating": 3080,
+   "real": 2894,
+   "judged": [2970, 2840],
+   "corrected": [3810, 3510]
+  },
+  "2018 PUMaC Division A Combinatorics, Problem 8": {
+   "set": "test",
+   "rating": 3370,
+   "real": 3382,
+   "judged": [2560, 2440],
+   "corrected": [3116, 2909]
+  },
+  "2018 PUMaC Division A Geometry, Problem 5": {
+   "set": "test",
+   "rating": 2350,
+   "real": 2496,
+   "judged": [2380, 2380],
+   "corrected": [2811, 2819]
+  },
+  "2018 PUMaC Division A Geometry, Problem 6": {
+   "set": "test",
+   "rating": 3080,
+   "real": 2663,
+   "judged": [2560, 2520],
+   "corrected": [3116, 3029]
+  },
+  "2018 PUMaC Division A Geometry, Problem 7": {
+   "set": "test",
+   "rating": 2820,
+   "real": 2610,
+   "judged": [2370, 2280],
+   "corrected": [2794, 2669]
+  },
+  "2018 PUMaC Division A Geometry, Problem 8": {
+   "set": "test",
+   "rating": 3450,
+   "real": 3265,
+   "judged": [2900, 2760],
+   "corrected": [3692, 3390]
+  }
+ },
+ "pumacSource": "pumac.princeton.edu/results/<year>/IndividualsA.html. The page weighs a problem by 1 - ln(share of the field that solved it); the shares are worked back from the weights. \"n\" leaves out students who solved nothing.",
+ "pumacSolved": {
+  "2016 PUMaC Division A Algebra, Problem 1": [141, 178],
+  "2016 PUMaC Division A Algebra, Problem 2": [156, 178],
+  "2016 PUMaC Division A Algebra, Problem 3": [121, 178],
+  "2016 PUMaC Division A Algebra, Problem 4": [58, 178],
+  "2016 PUMaC Division A Algebra, Problem 5": [86, 178],
+  "2016 PUMaC Division A Algebra, Problem 6": [21, 178],
+  "2016 PUMaC Division A Algebra, Problem 7": [13, 178],
+  "2016 PUMaC Division A Algebra, Problem 8": [6, 178],
+  "2016 PUMaC Division A Number Theory, Problem 1": [159, 168],
+  "2016 PUMaC Division A Number Theory, Problem 2": [113, 168],
+  "2016 PUMaC Division A Number Theory, Problem 3": [81, 168],
+  "2016 PUMaC Division A Number Theory, Problem 4": [49, 168],
+  "2016 PUMaC Division A Number Theory, Problem 5": [33, 168],
+  "2016 PUMaC Division A Number Theory, Problem 6": [52, 168],
+  "2016 PUMaC Division A Number Theory, Problem 7": [17, 168],
+  "2016 PUMaC Division A Number Theory, Problem 8": [2, 168],
+  "2016 PUMaC Division A Geometry, Problem 1": [122, 151],
+  "2016 PUMaC Division A Geometry, Problem 2": [119, 151],
+  "2016 PUMaC Division A Geometry, Problem 3": [56, 151],
+  "2016 PUMaC Division A Geometry, Problem 4": [64, 151],
+  "2016 PUMaC Division A Geometry, Problem 5": [63, 151],
+  "2016 PUMaC Division A Geometry, Problem 6": [24, 151],
+  "2016 PUMaC Division A Geometry, Problem 7": [5, 151],
+  "2016 PUMaC Division A Geometry, Problem 8": [1, 151],
+  "2017 PUMaC Division A Number Theory, Problem 1": [124, 164],
+  "2017 PUMaC Division A Number Theory, Problem 2": [80, 164],
+  "2017 PUMaC Division A Number Theory, Problem 3": [86, 164],
+  "2017 PUMaC Division A Number Theory, Problem 4": [58, 164],
+  "2017 PUMaC Division A Number Theory, Problem 5": [41, 164],
+  "2017 PUMaC Division A Number Theory, Problem 6": [12, 164],
+  "2017 PUMaC Division A Number Theory, Problem 7": [4, 164],
+  "2017 PUMaC Division A Number Theory, Problem 8": [14, 164],
+  "2017 PUMaC Division A Algebra, Problem 1": [155, 177],
+  "2017 PUMaC Division A Algebra, Problem 2": [119, 177],
+  "2017 PUMaC Division A Algebra, Problem 3": [84, 177],
+  "2017 PUMaC Division A Algebra, Problem 4": [94, 177],
+  "2017 PUMaC Division A Algebra, Problem 5": [75, 177],
+  "2017 PUMaC Division A Algebra, Problem 6": [52, 177],
+  "2017 PUMaC Division A Algebra, Problem 7": [48, 177],
+  "2017 PUMaC Division A Algebra, Problem 8": [1, 177],
+  "2018 PUMaC Division A Geometry, Problem 1": [146, 166],
+  "2018 PUMaC Division A Geometry, Problem 2": [142, 166],
+  "2018 PUMaC Division A Geometry, Problem 3": [53, 166],
+  "2018 PUMaC Division A Geometry, Problem 4": [72, 166],
+  "2018 PUMaC Division A Geometry, Problem 5": [28, 166],
+  "2018 PUMaC Division A Geometry, Problem 6": [17, 166],
+  "2018 PUMaC Division A Geometry, Problem 7": [20, 166],
+  "2018 PUMaC Division A Geometry, Problem 8": [2, 166],
+  "2018 PUMaC Division A Combinatorics, Problem 1": [91, 147],
+  "2018 PUMaC Division A Combinatorics, Problem 2": [112, 147],
+  "2018 PUMaC Division A Combinatorics, Problem 3": [84, 147],
+  "2018 PUMaC Division A Combinatorics, Problem 4": [51, 147],
+  "2018 PUMaC Division A Combinatorics, Problem 5": [10, 147],
+  "2018 PUMaC Division A Combinatorics, Problem 6": [10, 147],
+  "2018 PUMaC Division A Combinatorics, Problem 7": [7, 147],
+  "2018 PUMaC Division A Combinatorics, Problem 8": [1, 147]
+ }
+}
