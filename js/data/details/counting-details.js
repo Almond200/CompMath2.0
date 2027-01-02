@@ -39,6 +39,7 @@ The fact behind most counts of "at least one of several conditions" that cannot 
 - $\dbinom nk = \frac{n!}{k!\,(n - k)!}$ — the number of unordered selections, subsets of size $k$
 - $P(n, k) = k!\dbinom nk$ — the two counts differ by the $k!$ orderings of a chosen set
 - $\dbinom nk = \dbinom n{n-k}$ — choosing what to take is choosing what to leave
+- $\frac{(2n)!}{2^n\,n!} = (2n - 1)(2n - 3)\cdots3 \cdot 1$ — the ways to split $2n$ people into $n$ pairs
 
 ## Conditions
 The $n$ objects are distinct and each is used at most once. With repeated objects the multiset formula replaces these.
@@ -51,6 +52,8 @@ To choose $k$ objects in order from $n$, fill the first slot in $n$ ways, the se
 Now group the ordered selections by which set of objects they use. Each set of $k$ objects can be put in order in $k!$ ways, so every set appears exactly $k!$ times among the ordered selections, and dividing out that overcount leaves $\binom nk = \frac{P(n, k)}{k!} = \frac{n!}{k!(n-k)!}$. From $10$ people, the $P(10, 3) = 10 \cdot 9 \cdot 8 = 720$ ranked top-three lists collapse to $\frac{720}{6} = 120$ committees.
 
 The symmetry $\binom nk = \binom n{n-k}$ has a one-line reason: choosing which $k$ objects to take is the same as choosing which $n - k$ to leave behind.
+
+To split $2n$ people into pairs, put them in a row in $(2n)!$ ways and pair them off from the left. The same pairs come from $2^n$ orders inside the pairs and $n!$ orders of the pairs, so each splitting is counted $2^n\,n!$ times. Or take the first person, who has $2n - 1$ possible partners, then the first one left, who has $2n - 3$, and so on, which gives the product of odd numbers.
 
 ## Useful observations
 - The decision is always whether order matters, and when in doubt, counting the ordered version and dividing by the overcount is safer than guessing, because the overcount is usually easy to name.
@@ -214,10 +217,11 @@ Spread from the AMC 8 to the AIME and rarely the whole solution; the usual partn
 - $\dbinom{m+1}{2}\dbinom{n+1}{2}$ — the rectangles in an $m \times n$ grid of unit squares, choosing two of the $m + 1$ vertical lines and two of the $n + 1$ horizontal lines
 - $\alt{\sum_{k=1}^{\min(m,n)}(m + 1 - k)(n + 1 - k)}{m \cdot n + (m - 1)(n - 1) + \cdots}$ — the squares of every side length in an $m \times n$ grid
 - $\alt{\sum_{k=1}^{n}k^2}{1^2 + 2^2 + \cdots + n^2} = \frac{n(n+1)(2n+1)}{6}$ — the squares in an $n \times n$ grid
+- $\frac{n^2(n^2 - 1)}{12}$ — all squares with corners in an $n \times n$ array of dots, the tilted ones included
 - $i(m - i + 1)\,j(n - j + 1)$ — the rectangles containing the unit cell in column $i$ and row $j$
 
 ## Conditions
-The rectangles have sides along the grid lines. Tilted rectangles on lattice points are a different count, parametrized by the vector $(a, b)$ along one side, and are not covered by these formulas.
+The rectangles have sides along the grid lines. Only the form for an array of dots counts tilted squares, and its $n$ counts the dots on a side, not the unit squares. Tilted rectangles that are not squares are a different count, parametrized by the vector $(a, b)$ along one side.
 
 ## Why it works
 A rectangle is determined by choosing $2$ of the $m + 1$ vertical grid lines and $2$ of the $n + 1$ horizontal ones, and the choices are independent.
@@ -225,6 +229,10 @@ A rectangle is determined by choosing $2$ of the $m + 1$ vertical grid lines and
 Squares are the constrained version, since the two spans must be equal. A $k \times k$ square has its left edge on one of the first $m + 1 - k$ vertical lines and its bottom edge on one of the first $n + 1 - k$ horizontal lines, so summing over $k$ gives $\sum_k (m + 1 - k)(n + 1 - k)$. On a square grid the terms are $(n + 1 - k)^2$, which run through the [[power-sums|sum of the squares]], $\sum_{j=1}^{n} j^2$.
 
 For the cell in column $i$ and row $j$, the left side of the rectangle is one of the $i$ vertical lines to its left and the right side one of the $m - i + 1$ to its right, and the same for rows.
+
+For the tilted squares, put an upright box around each square: a square with corners at dots fits exactly in one $k \times k$ box, and each such box holds $k$ squares, since the corner on its bottom edge can be at any of $k$ places. With $n$ dots on a side there are $(n - k)^2$ boxes, so the count is
+$$\alt{\sum_{k=1}^{n-1}k(n - k)^2}{1 \cdot (n - 1)^2 + 2(n - 2)^2 + \cdots + (n - 1) \cdot 1^2} = \frac{n^2(n^2 - 1)}{12},$$
+by the formulas for the sums of $k$, $k^2$, and $k^3$.
 
 ## Useful observations
 - The key move is to stop counting rectangles and start counting the lines that bound them: any two vertical lines and any two horizontal lines determine exactly one rectangle, so the count is a product of two binomial coefficients.
@@ -446,9 +454,11 @@ Split between the AIME and the AMC 12. Typical uses count how often each element
 - $\alt{\sum_{k=0}^{n}k\dbinom nk = n \cdot 2^{n-1}}{0 \cdot \dbinom n0 + 1 \cdot \dbinom n1 + \cdots + n\dbinom nn = n \cdot 2^{n-1}}$ — the weighted sum
 - $\alt{\sum_{k=0}^{n}k^2\dbinom nk = n(n+1)2^{n-2}}{0 + \dbinom n1 + 4\dbinom n2 + \cdots + n^2\dbinom nn = n(n+1)2^{n-2}}$ — the next weight, after writing $k^2 = k(k-1) + k$
 - $\frac n2$ — the expected size of a random subset of an $n$-element set, this identity divided by $2^n$
+- $\frac{1}{k + 1}\dbinom nk = \frac{1}{n + 1}\dbinom{n+1}{k+1}$ — absorption the other way, for a division by $k + 1$
+- $\alt{\sum_{k=0}^{n}\frac{1}{k + 1}\dbinom nk = \frac{2^{n+1} - 1}{n + 1}}{\dbinom n0 + \frac12\dbinom n1 + \cdots + \frac{1}{n + 1}\dbinom nn = \frac{2^{n+1} - 1}{n + 1}}$ — the sum with reciprocal weights
 
 ## Conditions
-$n \ge 1$ and $1 \le k \le n$ for the absorption rule. The sums are over all $k$ from $0$ to $n$, and the terms with $k = 0$ vanish.
+$n \ge 1$ and $1 \le k \le n$ for the absorption rule, and $0 \le k \le n$ for the one with $k + 1$. The sums are over all $k$ from $0$ to $n$, and the terms with $k = 0$ vanish from the sums with weights $k$ and $k^2$.
 
 ## Why it works
 Count the pairs (committee, chair) twice: pick the $k$-person committee and then its chair, in $k\binom nk$ ways, or pick the chair first and then the other $k - 1$ members, in $n\binom{n-1}{k-1}$ ways. The two counts are equal.
@@ -457,6 +467,8 @@ Summing over $k$ counts all pairs: the chair is chosen first, in $n$ ways, and e
 
 For the squares, a committee with a chair and a vice-chair counts $k(k - 1)\binom nk = n(n - 1)\binom{n-2}{k-2}$, so
 $$\sum k^2\binom nk = \sum k(k - 1)\binom nk + \sum k\binom nk = n(n - 1)2^{n-2} + n2^{n-1} = n(n + 1)2^{n-2}.$$
+
+For the division, the first rule with $n + 1$ and $k + 1$ in place of $n$ and $k$ reads $(k + 1)\binom{n+1}{k+1} = (n + 1)\binom nk$, and dividing by $(n + 1)(k + 1)$ gives the form with fractions. Summing it over $k$ adds every $\binom{n+1}{j}$ except the one with $j = 0$, which is $2^{n+1} - 1$.
 
 ## Useful observations
 - Operationally it is an absorption rule: it removes a factor of $k$ from a [[weighted-binomial-sums|weighted binomial sum]], converting $\sum k\binom nk$ into $n\sum\binom{n-1}{k-1} = n \cdot 2^{n-1}$.
@@ -1031,6 +1043,7 @@ When the outcomes are not equally likely, favorable over total does not apply. T
 - Choosing the sample space so that a single count answers the question is most of the work; the union rule handles "or" and the complement handles "at least one".
 - The complement is almost always shorter, because "none" factors into independent choices while "at least one" does not.
 - Probabilities multiply only for independent events. Draws without replacement are dependent, so either condition step by step or count the favorable and total selections directly with binomial coefficients.
+- Odds of $a$ to $b$ in favor of an event mean a probability of $\frac{a}{a + b}$, and odds of $a$ to $b$ against it mean $\frac{b}{a + b}$.
 
 ## Applications
 Any problem that is two counts divided: dice, cards, selections, random numbers from a range, and geometric probability once the "count" becomes a measure.
@@ -1741,7 +1754,7 @@ Direct AMC questions ask for the most pieces from a few straight cuts, such as $
 - $E[\text{gap}] = \frac{1}{n+1}$ — each of the $n + 1$ gaps
 - $P(\max \le x) = x^n$ and $P(\min \ge x) = (1 - x)^n$ — the distribution functions
 - $E[\max - \min] = \frac{n - 1}{n + 1}$ — the expected range
-- discrete, without replacement: $k$ distinct draws from $\{1, \ldots, n\}$ give $E[\max] = \frac{k(n + 1)}{k + 1}$
+- discrete, without replacement: $k$ distinct draws from $\{1, \ldots, n\}$ give $E[\max] = \frac{k(n + 1)}{k + 1}$ and $E[\min] = \frac{n + 1}{k + 1}$
 - discrete, with replacement: $k$ independent draws from $\{1, \ldots, n\}$ give $E[\max] = \alt{n - \displaystyle\sum_{j=1}^{n-1}\left(\frac jn\right)^k}{n - \left[\left(\frac1n\right)^k + \left(\frac2n\right)^k + \cdots + \left(\frac{n-1}{n}\right)^k\right]}$ — the other formula does not apply here
 
 ## Conditions
@@ -1754,6 +1767,8 @@ Step 2, the distribution functions. The maximum is at most $x$ exactly when ever
 
 Step 3, discrete draws. With replacement, $P(\max \le m) = \left(\frac mn\right)^k$, so the [[tail-sum-expectation|tail sum]] gives $E[\max] = \sum_{m=1}^{n}P(\max \ge m) = n - \sum_{j=1}^{n-1}\left(\frac jn\right)^k$. Without replacement, $P(\max = m) = \binom{m-1}{k-1}\big/\binom nk$, and with $m\binom{m-1}{k-1} = k\binom mk$ and the [[hockey-stick|hockey stick]],
 $$E[\max] = \frac{k}{\binom nk}\sum_{m=k}^{n}\binom mk = \frac{k\binom{n+1}{k+1}}{\binom nk} = \frac{k(n + 1)}{k + 1}.$$
+
+For the minimum without replacement, replace every draw $x$ by $n + 1 - x$. That turns the set of draws into another equally likely set and its smallest number into the largest, so $E[\min] = n + 1 - \frac{k(n + 1)}{k + 1} = \frac{n + 1}{k + 1}$.
 
 ## Useful observations
 - The distribution-function route ($P(\max \le x) = x^n$, $P(\min \ge x) = (1 - x)^n$) answers probability questions; the gap-symmetry route answers expectation questions instantly.
@@ -3663,7 +3678,7 @@ Every shape in such a figure is fixed by a few of the figure's lines or points: 
 ## Common traps
 - Missing the shapes made of several small pieces, especially the largest ones.
 - Counting a shape twice, once from each corner, when listing by a corner.
-- Counting a square of an oblique grid as a rectangle of the main grid, or missing tilted squares when they count.
+- Counting a square of an oblique grid as a rectangle of the main grid, or missing tilted squares when they count ([[rectangles-in-grid|Rectangles in a Grid]] has the formula with them).
 - Assuming every set of chosen lines bounds a shape; check the lines really meet in the figure.
 
 ## Contest profile

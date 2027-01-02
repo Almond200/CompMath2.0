@@ -1828,7 +1828,7 @@ Usually a single decisive line: the right modulus either ends a "show there are 
 - the fake primes made of larger primes — $221 = 13 \cdot 17$, $247 = 13 \cdot 19$, and $323 = 17 \cdot 19$
 - the repeated-digit family is built on $1001 = 7 \cdot 11 \cdot 13$, together with $111 = 3 \cdot 37$, $999 = 3^3 \cdot 37$, and $101 \cdot 9901 = 1000001$, and the taxicab number $1729 = 7 \cdot 13 \cdot 19$ belongs with them
 - among the powers and factorials worth knowing, $2^{10} = 1024$ is close to $10^3$, which converts between powers of two and powers of ten, while $7! = 5040$ and $10! = 3{,}628{,}800$ keep appearing in counting answers
-- constants for estimates — $\sqrt2 \approx 1.414$, $\sqrt3 \approx 1.732$, $\sqrt5 \approx 2.236$, $\pi \approx 3.1416$, $\log_{10}2 \approx 0.301$, $\log_{10}3 \approx 0.477$ — constants for estimates
+- constants for estimates — $\sqrt2 \approx 1.414$, $\sqrt3 \approx 1.732$, $\sqrt5 \approx 2.236$, $\pi \approx 3.1416$, $\log_{10}2 \approx 0.301$, $\log_{10}3 \approx 0.477$
 - $7^4 = 2401 \equiv 1 \pmod{100}$ — the last two digits of powers of $7$
 
 ## Conditions
@@ -3245,5 +3245,40 @@ The solutions of a linear equation in integers come in a family with one free pa
 
 ## Contest profile
 A common AMC 10 and 12 counting step after a short elimination or a value condition on a polynomial, and an AIME step inside digit, base, and coin problems.
+`
+});
+Object.assign(window.MATH_DETAILS, {
+"consecutive-sums": String.raw`
+## Key forms
+- $2n = k(2a + k - 1)$ — a run of $k$ consecutive integers that starts at $a$ and adds up to $n$; the two factors have opposite parity
+- the number of odd divisors of $n$ — the ways to write $n$ as a sum of one or more consecutive positive integers
+- twice the number of odd divisors of $n$ — the same count when the integers may also be $0$ or negative
+- odd $k$: $k \mid n$ and the middle number is $\frac nk$; even $k$: $\frac nk$ is halfway between the two middle numbers
+- $\frac{k(k + 1)}{2} \le n$ — the longest run of positive integers, since the smallest sum of $k$ of them is $1 + 2 + \cdots + k$
+
+## Conditions
+$n$ and $k$ are positive integers and the numbers in the run go up by $1$. The count includes the run of one term, $n$ itself, so the number of ways with two or more positive integers is one less.
+
+## Why it works
+A run of $k$ integers from $a$ to $a + k - 1$ is an [[arithmetic-series|arithmetic series]], so its sum is $n = \frac{k(2a + k - 1)}{2}$. Write $m = 2a + k - 1$, so that $2n = km$. Since $m - k = 2a - 1$ is odd, $k$ and $m$ have opposite parity. The other way round, if $2n = km$ with factors of opposite parity, then $a = \frac{m - k + 1}{2}$ is an integer, and the run of length $k$ from $a$ has the sum $n$.
+
+So the runs match the factorizations of $2n$ into two numbers of opposite parity. In each one, one factor is odd. It can be any odd divisor of $2n$, which is the same as any odd divisor of $n$, and the other factor is then fixed. Either factor can be $k$, which gives two runs for each odd divisor when all integers are allowed.
+
+A run has only positive integers when $a \ge 1$, which is $m \ge k + 1$: the length $k$ has to be the smaller factor. That leaves exactly one run for each odd divisor of $n$.
+
+For the last two forms, $\frac nk = a + \frac{k - 1}{2}$ is the average of the run. It is the middle number when $k$ is odd and lies halfway between two integers when $k$ is even. And $k$ positive integers in a row add up to at least $1 + 2 + \cdots + k = \frac{k(k+1)}{2}$.
+
+## Useful observations
+- The powers of $2$ have only one odd divisor, $1$, so they are the only positive integers that are not a sum of two or more consecutive positive integers.
+- An odd number greater than $1$ is always a sum of two consecutive integers, $2j + 1 = j + (j + 1)$.
+- A run that starts below zero hides a shorter positive one, because the negative numbers cancel their opposites: $-3, -2, \ldots, 4, 5$ and $4, 5$ both add up to $9$.
+- A number that is a run of several given lengths meets one condition for each length: a multiple of $k$ for odd $k$, and $\frac k2$ more than a multiple of $k$ for even $k$.
+- The odd divisors are counted from the factorization without its power of $2$, as for the [[number-of-divisors|number of divisors]].
+
+## Applications
+Counting the ways to write a number as a sum of consecutive integers, finding the longest or shortest such run, and finding numbers that are runs of several given lengths.
+
+## Contest profile
+On the AMC and the AIME the question is usually how many runs there are, or how long the longest one can be, and the work is to list the factor pairs of twice the number. The usual slips are to count the single number itself, or to keep a run that starts at zero or below.
 `
 });

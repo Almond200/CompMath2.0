@@ -537,6 +537,9 @@
   "consecutive-coprime": [
    "Consecutive Integers Are Coprime"
   ],
+  "consecutive-sums": [
+   "Sums of Consecutive Integers"
+  ],
   "constructive-counting": [
    "Constructive Counting"
   ],
@@ -1741,9 +1744,6 @@
   "pairing-to-bound": [
    "Pairing Elements to Bound a Set"
   ],
-  "pairwise-sum-product": [
-   "Product of Pairwise Sums"
-  ],
   "palindromes": [
    "Palindromes"
   ],
@@ -1889,13 +1889,6 @@
    "Picks",
    "Pick’s"
   ],
-  "picks-with-holes": [
-   "Pick",
-   "Pick's",
-   "Pick's Theorem with Holes",
-   "Picks",
-   "Pick’s"
-  ],
   "pie": [
    "Counting with Inclusion-Exclusion"
   ],
@@ -2012,6 +2005,10 @@
   ],
   "prism-pyramid-volumes": [
    "Prism, Pyramid, Cylinder, Cone Volumes"
+  ],
+  "prism-surface-area": [
+   "Surface Area of Prisms",
+   "Surface Area of Prisms and Cylinders"
   ],
   "probabilistic-method": [
    "The Probabilistic Method"
@@ -2896,6 +2893,9 @@
    "Newton-Gauss line",
    "Newton–Gauss collinearity"
   ],
+  "picks-theorem": [
+   "Pick's Theorem with Holes"
+  ],
   "pigeonhole": [
    "pigeonhole argument"
   ],
@@ -2904,6 +2904,9 @@
   ],
   "sos-method": [
    "SOS"
+  ],
+  "useful-factorizations": [
+   "Product of Pairwise Sums"
   ]
  },
  "ambiguous": {

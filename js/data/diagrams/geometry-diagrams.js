@@ -1235,6 +1235,42 @@
     ]);
   })()];
 
+  // A can: the side unrolls to a rectangle as wide as the base is around, drawn to the can's own scale.
+  DIAGRAMS["prism-surface-area"] = [(() => {
+    const r = 30, h = 92, ry = 9, c = [66, 158], top = [c[0], c[1] - h], W = 2 * Math.PI * r, x0 = 176, y0 = top[1];
+    const side = [[x0, y0], [x0 + W, y0], [x0 + W, y0 + h], [x0, y0 + h]], d1 = [x0 + W / 2, y0 - r], d2 = [x0 + W / 2, y0 + h + r];
+    const ok = Math.abs(W * h + 2 * Math.PI * r * r - 2 * Math.PI * r * (r + h)) < 1e-6 && Math.abs(dist(side[0], side[1]) - 2 * Math.PI * r) < 1e-6;
+    return wrap(430, 250, [
+      `<ellipse cx="${top[0]}" cy="${top[1]}" rx="${r}" ry="${ry}" fill="${GLDS}" stroke="${GLD}" stroke-width="2"/>`,
+      `<path d="M ${c[0] - r} ${c[1]} A ${r} ${ry} 0 0 0 ${c[0] + r} ${c[1]}" fill="none" stroke="${GLD}" stroke-width="2"/>`,
+      `<path d="M ${c[0] - r} ${c[1]} A ${r} ${ry} 0 0 1 ${c[0] + r} ${c[1]}" fill="none" stroke="${FNT}" stroke-width="1.5" stroke-dasharray="4 3"/>`,
+      seg([c[0] - r, c[1]], [c[0] - r, top[1]], ACC, 2), seg([c[0] + r, c[1]], [c[0] + r, top[1]], ACC, 2),
+      txt([c[0] + r + 14, c[1] - h / 2 + 4], "h", ACC), 
+      poly(side, ACC, 2, ACCS), circ(d1, r, GLD, 2, GLDS), circ(d2, r, GLD, 2, GLDS),
+      seg(d1, add(d1, [r, 0]), GLD, 1.6), txt(add(d1, [r / 2, -6]), "r", GLD), seg(d2, add(d2, [r, 0]), GLD, 1.6), txt(add(d2, [r / 2, -6]), "r", GLD),
+      txt([x0 - 13, y0 + h / 2 + 4], "h", ACC), txt([x0 + W / 2, y0 + h / 2 + 5], "2πr × h", ACC, 14),
+      cap(430, 250, "A can cut open: two disks of area πr², and the side unrolled to a rectangle whose width is the distance around the base, 2πr." + (ok ? "" : " MISMATCH"))
+    ]);
+  })()];
+  // The net of a box: the strip of four side faces is P wide, and the bases fold up from it.
+  BODY["prism-surface-area"] = { net: (() => {
+    const l = 92, w = 54, h = 70, x0 = 64, y0 = 84;
+    const R = (x, y, a, b, c, f) => poly([[x, y], [x + a, y], [x + a, y + b], [x, y + b]], c, 2, f);
+    const widths = [l, w, l, w], faces = [], xs = [];
+    let x = x0;
+    widths.forEach(a => { xs.push(x); faces.push([a, h]); x += a; });
+    faces.push([l, w], [l, w]);
+    const ok = Math.abs(faces.reduce((s, [a, b]) => s + a * b, 0) - 2 * (l * w + w * h + h * l)) < 1e-9 && x - x0 === 2 * (l + w);
+    return wrap(430, 250, [
+      ...widths.map((a, i) => R(xs[i], y0, a, h, ACC, ACCS)), R(x0, y0 - w, l, w, GLD, GLDS), R(x0, y0 + h, l, w, GLD, GLDS),
+      ...widths.map((a, i) => txt([xs[i] + a / 2, y0 + h / 2 + 5], i % 2 ? "wh" : "ℓh", ACC, 14)),
+      txt([x0 + l / 2, y0 - w / 2 + 5], "ℓw", GLD, 14), txt([x0 + l / 2, y0 + h + w / 2 + 5], "ℓw", GLD, 14),
+      txt([x0 - 14, y0 + h / 2 + 4], "h", DIM), txt([x0 - 14, y0 - w / 2 + 4], "w", DIM), txt([x0 + l / 2, y0 - w - 9], "ℓ", DIM),
+      txt([xs[1] + w / 2, y0 - 8], "w", DIM), txt([xs[2] + l / 2, y0 - 8], "ℓ", DIM), txt([xs[3] + w / 2, y0 - 8], "w", DIM),
+      cap(430, 250, "A box cut open: the four side faces make one strip, 2ℓ + 2w wide and h high, and the two bases have area ℓw each." + (ok ? "" : " MISMATCH"))
+    ]);
+  })() };
+
   DIAGRAMS["frustum-volume"] = [(() => {
     const b = [210, 248], brx = 108, bry = 21, t = [210, 118], trx = 58, try_ = 12;
     return wrap(430, 310, [
@@ -5352,6 +5388,27 @@ DIAGRAMS["trig-ceva"] = [(() => {
     return wrap(400, 330, parts);
   })()];
 
+  BODY["picks-theorem"] = { hole: (() => {
+    const st = 38, ox = 106, oy = 286;
+    const gp = (i, j) => [ox + i * st, oy - j * st];
+    const OUT = [[0, 0], [6, 0], [6, 6], [0, 6]], HOLE = [[2, 2], [4, 2], [4, 4], [2, 4]];
+    const parts = [];
+    for (let i = 0; i <= 6; i++) for (let j = 0; j <= 6; j++) parts.push(dot(gp(i, j), FNT, 1.6));
+    parts.push(poly(OUT.map(v => gp(v[0], v[1])), ACC, 2.2, ACCS));
+    parts.push(poly(HOLE.map(v => gp(v[0], v[1])), GLD, 2.2, "var(--bg)"));
+    let I = 0, Bo = 0, Bh = 0;
+    for (let i = 0; i <= 6; i++) for (let j = 0; j <= 6; j++) {
+      const p = [i, j];
+      if (_onBnd(p, OUT)) { Bo++; parts.push(dot(gp(i, j), GLD, 4)); }
+      else if (_onBnd(p, HOLE)) { Bh++; parts.push(dot(gp(i, j), GLD, 4)); }
+      else if (_inPoly(p, OUT) && !_inPoly(p, HOLE)) { I++; parts.push(dot(gp(i, j), GRN, 4)); }
+    }
+    const B = Bo + Bh;
+    parts.push(cap(400, 330, "B = " + Bo + " outer + " + Bh + " on the hole = " + B + ", I = " + I +
+      " (points on the hole's edge are boundary, not interior).  A = " + I + " + " + B + "/2 + 1 - 1 = " +
+      (I + B / 2) + " = 36 - 4"));
+    return wrap(400, 330, parts);
+  })() };
   BODY["picks-theorem-general"] = { triangular: (() => {
     // a non-convex hexagon counted the same way, in lattice coordinates
     // Sized so the hexagon fills the frame: at st = 30 the whole figure was a 104px band
@@ -5419,28 +5476,6 @@ DIAGRAMS["trig-ceva"] = [(() => {
     parts.push(cap(430, 330, "both triangles are equilateral of side √3 with B = 3 and the same area, " +
       "yet I differs, so no formula in I and B can give the area on a honeycomb"));
     return wrap(430, 330, parts);
-  })()];
-
-  DIAGRAMS["picks-with-holes"] = [(() => {
-    const st = 38, ox = 106, oy = 286;
-    const gp = (i, j) => [ox + i * st, oy - j * st];
-    const OUT = [[0, 0], [6, 0], [6, 6], [0, 6]], HOLE = [[2, 2], [4, 2], [4, 4], [2, 4]];
-    const parts = [];
-    for (let i = 0; i <= 6; i++) for (let j = 0; j <= 6; j++) parts.push(dot(gp(i, j), FNT, 1.6));
-    parts.push(poly(OUT.map(v => gp(v[0], v[1])), ACC, 2.2, ACCS));
-    parts.push(poly(HOLE.map(v => gp(v[0], v[1])), GLD, 2.2, "var(--bg)"));
-    let I = 0, Bo = 0, Bh = 0;
-    for (let i = 0; i <= 6; i++) for (let j = 0; j <= 6; j++) {
-      const p = [i, j];
-      if (_onBnd(p, OUT)) { Bo++; parts.push(dot(gp(i, j), GLD, 4)); }
-      else if (_onBnd(p, HOLE)) { Bh++; parts.push(dot(gp(i, j), GLD, 4)); }
-      else if (_inPoly(p, OUT) && !_inPoly(p, HOLE)) { I++; parts.push(dot(gp(i, j), GRN, 4)); }
-    }
-    const B = Bo + Bh;
-    parts.push(cap(400, 330, "B = " + Bo + " outer + " + Bh + " on the hole = " + B + ", I = " + I +
-      " (points on the hole's edge are boundary, not interior).  A = " + I + " + " + B + "/2 + 1 - 1 = " +
-      (I + B / 2) + " = 36 - 4"));
-    return wrap(400, 330, parts);
   })()];
 
   DIAGRAMS["equiangular-hexagon-area"] = [(() => {

@@ -1385,9 +1385,9 @@ window.MATH_SECTIONS.push({
           when: String.raw`An equation in two unknown integers has the shape $xy + ax + by = c$, a product of the unknowns plus multiples of each, possibly with a coefficient on $xy$.`,
           move: String.raw`Add the constant $ab$ to both sides so the left side factors as $(x + b)(y + a)$, multiplying through by the coefficient of $xy$ first if it is not $1$, then list the factor pairs of the constant.`,
           uses: ["number-of-divisors"],
-          latex: String.raw`\begin{gathered} xy + ax + by + ab = (x + b)(y + a) \\ kxy + ax + by = c \to (kx + b)(ky + a) = kc + ab \end{gathered}`,
+          latex: String.raw`\begin{gathered} xy + ax + by + ab = (x + b)(y + a) \\ kxy + ax + by = c \to (kx + b)(ky + a) = kc + ab \\ \tfrac{1}{x} + \tfrac{1}{y} = \tfrac{1}{n} \iff (x - n)(y - n) = n^2 \end{gathered}`,
           description: String.raw`Simon's Favorite Factoring Trick completes a product. The expression $xy + ax + by$ is the product $(x + b)(y + a)$ missing only its constant term, so adding that constant to both sides turns an equation in two unknowns into a factorization of a known number.`,
-          keywords: ["sfft", "simon's favorite factoring trick", "complete the rectangle", "integer solutions", "diophantine", "xy + ax + by", "coefficient on xy", "factor by grouping"],
+          keywords: ["sfft", "simon's favorite factoring trick", "complete the rectangle", "integer solutions", "diophantine", "xy + ax + by", "coefficient on xy", "factor by grouping", "1/x + 1/y = 1/n", "sum of two unit fractions"],
           importance: "high",
           tier: "AMC",
           level: ["AMC10", "AMC12", "AIME"]

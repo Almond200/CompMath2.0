@@ -144,6 +144,7 @@ Start with `CLAUDE.md` and `PLAN.md` (`TOPIC-TREE.md` holds the topic tree and i
 ```
 index.html                     HTML fallback, startup scripts, and versioned on-demand assets
 reference/index.html           quick formula sheet in plain HTML
+manifest.webmanifest, icons/    the name and icons of the app on a phone's Home Screen
 vercel.json                    Vercel publishes main only, no other branch
 css/styles.css                 theme, layout, card and diagram styling
 css/textbooks.css              what the textbooks' pages need beyond it

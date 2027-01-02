@@ -19,6 +19,7 @@ The app is complete in its main parts, and everything on `main` is live. What th
 - **The problems** are all rated, and all but the calculus and physics questions of mixed rounds are filed in the topic tree. Every problem that isn't voided has a brief solution on its own page, the linked contests included (MATHCOUNTS, UKMT, Math Prize for Girls). All but a few dozen are graded automatically; those are left to self-check.
 - **Mark your mistake and the key idea:** every problem that isn't voided has both (since 2027-01-02).
 - **Quizzes and Flashcards** on Learn are final (owner, 2026-12-26). Start nothing more on them, new sets included, unless asked.
+- **The polish audit of 2027-01-02** is built, all 14 suggestions (CHANGELOG). Two things in it were not tried on a real device: the app's Home Screen icon and the phone layout of the main formulas.
 - **Practice, Arena, the search and the rest of the app** work. Every audit of December 2026 is worked through, and so is the technical audit of 2027-01-02 ([the record](docs/history/audits/app.md)); nothing from them is open.
 - **GitHub's checks** were all green on `main` at pull request #1134 (2027-01-02).
 
@@ -49,7 +50,7 @@ The owner has asked for what is under "Asked for"; look in [WHO-DOES-WHAT.md](WH
 ### Open, when the owner asks
 
 1. **The 2026 papers that were not posted on 2026-12-25:** PUMaC, SMT, Calgary Junior and MATHCOUNTS National. None was posted on 2027-01-02 either. The 2026 BMT, BmMT and MMATHS are in the app, but had no official solutions yet.
-2. **The card search index.** It was last rebuilt on 2026-12-26 and covers every card. The entry of the newest card was computed without the model, and a few cards were corrected a day later; the next rebuild takes care of both (CONVENTIONS §7 and §13).
+2. **The card search index.** It was last rebuilt on 2026-12-26 and covers every card. The entries of the cards added or edited since were computed without the model, because its host was blocked; they agree with the model's almost exactly, and the next rebuild replaces them (CONVENTIONS §7 and §13).
 3. **Full written solutions** are deferred (owner, 2026-10-16).
 
 **Not tried:** the app on a real phone, and in Safari itself. GitHub's checks open it at phone sizes and in Safari's engine.

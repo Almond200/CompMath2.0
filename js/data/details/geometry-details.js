@@ -157,6 +157,7 @@ The default length step in AMC geometry, seldom the whole problem: it usually tu
 - $h^2 = pq$ — the altitude is the geometric mean of the two pieces of the hypotenuse
 - $a^2 = pc$ and $b^2 = qc$ — each leg is the geometric mean of the hypotenuse and the piece next to it
 - $h = \frac{ab}{c}$ — from the two ways of writing the area, $\frac12ab = \frac12ch$
+- $\frac{1}{h^2} = \frac{1}{a^2} + \frac{1}{b^2}$ — the altitude from the legs alone, with no hypotenuse
 - $a^2 + b^2 = c^2$ — adding the last two relations gives the Pythagorean Theorem
 
 ## Conditions
@@ -170,6 +171,8 @@ Laid side by side in the same orientation, with the shared angle at the left, th
 {{figure:similar}}
 
 Matching sides gives the relations. From the two small triangles, $\frac hp = \frac qh$, so $h^2 = pq$. From the small triangle next to $a$ and the whole, $\frac pa = \frac ac$, so $a^2 = pc$, and likewise $b^2 = qc$. Adding the last two gives $a^2 + b^2 = (p + q)c = c^2$, a proof of the Pythagorean Theorem.
+
+The reciprocal form is $h = \frac{ab}{c}$ squared and turned over: $\frac{1}{h^2} = \frac{c^2}{a^2b^2} = \frac{a^2 + b^2}{a^2b^2} = \frac{1}{a^2} + \frac{1}{b^2}$.
 
 ## Useful observations
 - Any two of $a$, $b$, $h$, $p$, $q$ determine the other three, with $c = p + q$.
@@ -323,6 +326,8 @@ Appears wherever midpoints do, usually as the parallel line and the half length 
 - $G = \frac{A + B + C}{3}$ — in coordinates, the average of the three vertices
 - $\vec{GA} + \vec{GB} + \vec{GC} = \vec 0$ — the vector form
 - the three medians cut the triangle into six pieces of equal area, so each of $[GBC]$, $[GCA]$, and $[GAB]$ is a third of the triangle
+- $a^2 + b^2 = 5c^2$ — holds exactly when the medians from $A$ and $B$ are perpendicular
+- $[ABC] = \frac23m_am_b$ — the area when those two medians, of lengths $m_a$ and $m_b$, are perpendicular
 
 ## Conditions
 $G$ is the intersection of the medians, and $M$ is the midpoint of the side opposite $A$. The six equal areas are the regions between the medians, not the regions cut by other cevians.
@@ -336,10 +341,14 @@ For the six pieces, the two touching the midpoint of a side have equal bases and
 
 {{figure:six}}
 
+For the medians from $A$ and $B$, look at triangle $AGB$, whose sides at $G$ are $\frac23m_a$ and $\frac23m_b$. By [[apollonius-theorem|Apollonius's Theorem]], $4m_a^2 = 2b^2 + 2c^2 - a^2$ and $4m_b^2 = 2a^2 + 2c^2 - b^2$, so
+$$GA^2 + GB^2 = \frac49\left(m_a^2 + m_b^2\right) = \frac{a^2 + b^2 + 4c^2}{9}.$$
+The angle at $G$ is right exactly when this equals $AB^2 = c^2$, which is $a^2 + b^2 = 5c^2$. In that case $[GAB] = \frac12 \cdot \frac23m_a \cdot \frac23m_b = \frac29m_am_b$, and the whole triangle is three times that.
+
 ## Useful observations
 - A median of length $m$ puts the centroid $\frac{2m}{3}$ from the vertex and $\frac m3$ from the midpoint.
 - Any region bounded by medians is a whole number of sixths of the triangle.
-- The lengths of the medians themselves come from [[apollonius-theorem|Apollonius's Theorem]], the median case of [[stewarts-theorem|Stewart's Theorem]].
+- The lengths of the medians themselves come from Apollonius's Theorem, the median case of [[stewarts-theorem|Stewart's Theorem]].
 - The vector form gives slicker solutions on the AIME than coordinates when several distances from the centroid are involved.
 
 ## Applications
@@ -450,6 +459,7 @@ Usually one step inside an AIME problem about a cyclic or perpendicular-diagonal
 ## Key forms
 - $A = \frac12 ap$ — half the apothem $a$ times the perimeter $p = ns$
 - $A = \frac12 nR^2 \sin\frac{360^\circ}{n}$ — in terms of the circumradius $R$
+- $A = \frac{ns^2}{4\tan\frac{180^\circ}{n}}$ — from the side $s$ alone
 - $R^2 = a^2 + \left(\frac s2\right)^2$ — the right triangle tying the three lengths together
 
 ## Conditions
@@ -463,6 +473,8 @@ Each triangle has base $s$ and height $a$, so its area is $\frac12sa$, and the $
 The three lengths are tied by one right triangle, from the center to the middle of a side and on to a vertex: $$R^2 = a^2 + \left(\tfrac s2\right)^2.$$ So the ring between the circumcircle and the incircle has area $\pi(R^2 - a^2) = \frac{\pi s^2}{4}$, whatever $n$ is.
 
 {{figure:radii}}
+
+For the form in $s$, halve one of the triangles: the angle at the center is $\frac{180^\circ}{n}$, and $\tan\frac{180^\circ}{n} = \frac{s/2}{a}$. So $a = \frac{s}{2\tan\frac{180^\circ}{n}}$, and $A = \frac12a \cdot ns$ gives the formula.
 
 ## Useful observations
 - An apothem or an inscribed circle calls for $\frac12ap$, and a circumradius calls for the sine form.
@@ -546,6 +558,7 @@ Almost never alone on the AIME: the height usually comes from the [[pythagorean-
 - $A = \frac12 ab\sin C$ — half the product of two sides times the sine of the angle between them
 - $\sin C = \sin(180^\circ - C)$ — an angle and its supplement give the same area
 - $A = \frac{abc}{4R}$ — the form after substituting $\sin C = \frac{c}{2R}$
+- $A = \frac{a^2\sin B\sin C}{2\sin A}$ — from one side and the angles
 
 ## Conditions
 $C$ is the angle between sides $a$ and $b$. The formula holds for acute, right, and obtuse $C$.
@@ -560,6 +573,8 @@ Take side $a = BC$ as the base and drop the altitude from $A$. The altitude, the
 If $C$ is obtuse, the altitude from $A$ lands on the extension of $BC$ beyond $C$, and the right triangle contains the angle $180^\circ - C$ instead. The height is then $b\sin(180^\circ - C)$, which is the same number, since $\sin(180^\circ - C) = \sin C$. That is why one formula covers acute and obtuse angles alike, and why an angle and its supplement always give equal areas.
 
 {{figure:obtuse}}
+
+For one side and the angles, the [[law-of-sines|Law of Sines]] gives $b = \frac{a\sin B}{\sin A}$, and putting that into $\frac12ab\sin C$ gives $\frac{a^2\sin B\sin C}{2\sin A}$. Using it as $\sin C = \frac{c}{2R}$ instead gives $\frac{abc}{4R}$.
 
 ## Useful observations
 - Special angles keep it clean: $30^\circ$, $90^\circ$, and $150^\circ$ give sines of $\frac12$, $1$, $\frac12$, while $60^\circ$ and $120^\circ$ both give $\frac{\sqrt3}{2}$.
@@ -1391,6 +1406,13 @@ The building blocks of shaded-region problems, rarely the whole problem: the wor
 `,
 
 "power-of-a-point": String.raw`
+## Key forms
+- $PA \cdot PB = PC \cdot PD$ — two chords that cross at $P$ inside the circle, cut into the pieces $PA$, $PB$ and $PC$, $PD$
+- $PA \cdot PB = PC \cdot PD$ — two secants from $P$ outside the circle, each measured from $P$ to both of its points on the circle
+- $PT^2 = PA \cdot PB$ — a tangent $PT$ and a secant from the same outside point
+- $PX \cdot PY = |OP^2 - r^2|$ — any line through $P$ that meets the circle at $X$ and $Y$, with $O$ the center and $r$ the radius
+- $PA \cdot PB = PC \cdot PD$ as directed products $\implies$ $A$, $B$, $C$, $D$ lie on one circle — the converse, for lines $AB$ and $CD$ that cross at $P$
+
 ## Conditions
 $P$ is any point in the plane of the circle, and the lines are any lines through $P$ that meet the circle; a tangent counts as meeting it twice at its point of contact $T$. With [[directed-lengths|directed lengths]] along each line, $PX \cdot PY = OP^2 - r^2$ including the sign; with ordinary lengths the product is $|OP^2 - r^2|$.
 
@@ -1403,11 +1425,15 @@ The proof of the invariance is one similar-triangle step. Two lines through $P$ 
 
 Taking the line through the center makes the common value visible: it meets the circle at distances $|OP - r|$ and $OP + r$ from $P$, whose product is $|OP^2 - r^2|$.
 
+A tangent is the limiting case $X = Y = T$, so $PT^2 = PA \cdot PB$. It also follows from the right triangle $OTP$, where $PT^2 = OP^2 - r^2$.
+
+For the converse, draw the circle through $A$, $B$, and $C$, and let line $CD$ meet it again at $D'$. Then $PC \cdot PD' = PA \cdot PB = PC \cdot PD$ as directed products, so $D' = D$.
+
 Signed, the power is $OP^2 - r^2$ with no absolute value: negative when $P$ is inside, zero exactly on the circle, positive outside. Inside, $P$ falls between $X$ and $Y$, so the two directed lengths oppose; outside, both point the same way.
 
 ## Useful observations
-- A tangent is the limiting case $X = Y = T$, so $PT^2 = PA \cdot PB$ for any secant $PAB$ from an outside point, and a tangent length and a secant from the same point determine each other.
-- The converse holds: if lines $AB$ and $CD$ meet at $P$ and $PA \cdot PB = PC \cdot PD$ as directed products, then $A$, $B$, $C$, and $D$ are concyclic.
+- A tangent length and a secant from the same point determine each other.
+- With secants, the usual slip is to multiply the outside piece by the chord. Both lengths start at $P$, so the second one is the whole secant.
 - The points with equal power with respect to two circles form a line, the [[radical-axis|radical axis]].
 
 ## Applications
@@ -1660,6 +1686,7 @@ The "two tangents from a point" figure runs from MATHCOUNTS through the AIME. Th
 - $t_{\text{int}} = \sqrt{d^2 - (r_1 + r_2)^2}$ — the internal common tangent, which passes between the circles
 - $t = 2\sqrt{r_1r_2}$ — the external tangent of two circles that touch each other
 - $d$ is the distance between the centers and $r_1$, $r_2$ are the radii
+- $P + 2\pi r$ — the length of a tight belt around equal circles of radius $r$, where $P$ is the perimeter of the polygon that a tight belt around their centers would form
 
 ## Conditions
 The external tangents exist when $d \ge \lvert r_1 - r_2 \rvert$, so neither circle is strictly inside the other, and the internal tangents need $d \ge r_1 + r_2$, so the circles do not overlap.
@@ -1671,9 +1698,11 @@ Slide the tangent segment so that one end sits on the smaller circle's center. I
 
 The figures at the top show both triangles, and the third shows the touching case.
 
+For a tight belt around equal circles, the belt is straight between two circles and bends around a circle at each corner. By the first form with $r_1 = r_2$, each straight piece is as long as the segment between the two centers and parallel to it, so the straight pieces add up to $P$. Going once around, the belt turns through $360^\circ$ in all, and it turns only on the arcs, so the arcs make one full circle of length $2\pi r$.
+
 ## Useful observations
 - For two touching circles, $d = r_1 + r_2$, and the external tangent is $\sqrt{(r_1 + r_2)^2 - (r_1 - r_2)^2} = 2\sqrt{r_1r_2}$. That is the step in every chain of circles resting on a line or squeezed between two lines, where consecutive radii often form a geometric sequence.
-- Belt-and-pulley problems start from the same right triangles, with the arcs on the pulleys added to the straight segments.
+- Belts around pulleys of different sizes start from the same right triangles, with the arcs on the pulleys added to the straight segments. With equal pulleys no angle is needed: a belt around three touching circles of radius $1$ has length $6 + 2\pi$.
 
 ## Applications
 Circles resting on a line or in a corner, chains of tangent circles, belts around pulleys, and the length of a segment between two points of contact.
@@ -1912,6 +1941,7 @@ AIME problems give four sides of a cyclic quadrilateral and ask for the area dir
 - $AB + CD = BC + AD$ — a convex quadrilateral has an inscribed circle if and only if the sums of opposite sides are equal
 - $[ABCD] = rs$ — the area of a tangential quadrilateral is the inradius times the semiperimeter
 - sides $x + y$, $y + z$, $z + w$, $w + x$ — the sides of a tangential quadrilateral, written with the four tangent lengths $x, y, z, w$ from the vertices
+- leg $\frac{a + b}{2}$ and height $\sqrt{ab}$ — an isosceles trapezoid with bases $a$ and $b$ that has an inscribed circle, whose radius is then $\frac{\sqrt{ab}}{2}$
 
 ## Conditions
 The quadrilateral is convex. The theorem is an equivalence for convex quadrilaterals: equal sums of opposite sides give an incircle, and an incircle gives equal sums.
@@ -1922,6 +1952,10 @@ Equal tangent lengths from each vertex: going around the quadrilateral, each sid
 For the converse, suppose $AB + CD = BC + AD$. The bisectors of the angles at $B$ and $C$ meet at the center of a circle tangent to $AB$, $BC$, and $CD$. Draw the other tangent from $A$ to that circle and let it meet line $CD$ at $D'$. Then $ABCD'$ has an incircle, so $AB + CD' = BC + AD'$. Subtracting, $CD - CD' = AD - AD'$, so $\pm DD' = AD - AD'$. In triangle $ADD'$ a side cannot equal the difference of the other two, so $D' = D$ and the circle touches $AD$ too.
 
 For the area, join the incenter to the four vertices. The four triangles have the sides as bases and the inradius $r$ as their common height, so $[ABCD] = \frac12r(AB + BC + CD + DA) = rs$.
+
+In an isosceles trapezoid with an incircle, the two equal legs add up to $a + b$, so each leg is $\frac{a + b}{2}$. Dropping the height from an end of the shorter base gives a right triangle whose hypotenuse is the leg and whose base is $\frac{|a - b|}{2}$, so
+$$h^2 = \left(\frac{a + b}{2}\right)^2 - \left(\frac{a - b}{2}\right)^2 = ab.$$
+The circle touches both bases, so its diameter is the height.
 
 ## Useful observations
 - Checking $AB + CD = BC + AD$ instantly certifies or refutes an inscribed circle.
@@ -2154,10 +2188,12 @@ Never alone: it is the last step once [[coordinate-bash|coordinates]] are set up
 - $A = I + \frac B2 - 1$ — the area of a lattice polygon with $I$ interior lattice points and $B$ boundary lattice points
 - $\gcd(\lvert\Delta x\rvert, \lvert\Delta y\rvert)$ — the number of boundary lattice points on a side, counting one endpoint, so the side contributes $\gcd - 1$ interior points
 - $I + B = A + \frac B2 + 1$ — the total number of lattice points in the polygon
-- $A = I + \frac B2 + h - 1$ for a polygon with $h$ holes
+- $A = I + \frac B2 + h - 1$ — a lattice region with $h$ holes, where $B$ counts the points of the outer boundary and of every hole's edge
+- $A = I + \frac B2 - \chi$ — the same with the Euler characteristic $\chi = 1 - h$
+- $2n^2 + 2n + 1$ — the number of lattice points with $|x| + |y| \le n$
 
 ## Conditions
-The polygon is simple, with no self-crossings, and every vertex is a lattice point. A hole is a separate boundary and changes the formula as above.
+The polygon is simple, with no self-crossings, and every vertex is a lattice point. With holes, each hole is a lattice polygon too, and the holes touch neither the outer boundary nor each other. A point on a hole's edge is a boundary point, so $I$ counts only the points strictly inside the region.
 
 ## Why it works
 Step 1, additivity. Glue two lattice polygons along a shared boundary path with $j$ lattice points, ends included. The $j - 2$ inner points of the path become interior, and the boundary loses $2j - 2$ counts, so $I = I_1 + I_2 + j - 2$ and $B = B_1 + B_2 - 2j + 2$. Then $I + \frac B2 - 1 = \left(I_1 + \frac{B_1}2 - 1\right) + \left(I_2 + \frac{B_2}2 - 1\right)$, exactly like area.
@@ -2166,14 +2202,24 @@ Step 2, rectangles and right triangles. An $a \times b$ rectangle with sides on 
 
 Step 3, all polygons. Any lattice triangle is its bounding rectangle minus at most three such right triangles and a rectangle, so by Step 1 the formula holds for it, and any simple lattice polygon is cut by diagonals into lattice triangles, so Step 1 again gives the formula.
 
-A side from $(x_1, y_1)$ to $(x_2, y_2)$ has the lattice points $(x_1, y_1) + \frac kg(\Delta x, \Delta y)$ for $k = 0, \ldots, g$, with $g = \gcd(\lvert\Delta x\rvert, \lvert\Delta y\rvert)$, which is the second Key form; the third is the first rearranged. The holes form is on [[picks-with-holes|its own card]].
+A side from $(x_1, y_1)$ to $(x_2, y_2)$ has the lattice points $(x_1, y_1) + \frac kg(\Delta x, \Delta y)$ for $k = 0, \ldots, g$, with $g = \gcd(\lvert\Delta x\rvert, \lvert\Delta y\rvert)$, which is the second Key form; the third is the first rearranged.
+
+For holes, let the outer polygon be $Q$ and the holes $H_1, \ldots, H_h$. The boundary points are those of $Q$ and of every hole, and the interior points are those inside $Q$ that are neither inside nor on a hole:
+$$B = B(Q) + \sum_j B(H_j), \qquad I = I(Q) - \sum_j\big(I(H_j) + B(H_j)\big).$$
+Subtracting Pick's formula for every hole from the one for $Q$ gives
+$$A = \Big(I(Q) + \tfrac{B(Q)}2 - 1\Big) - \sum_j\Big(I(H_j) + \tfrac{B(H_j)}2 - 1\Big) = I + \tfrac B2 - 1 + h.$$
+
+{{figure:hole}}
+
+The points with $|x| + |y| \le n$ fill a square standing on a corner, with diagonals $2n$, so its area is $2n^2$. Each of its four sides contributes $n$ boundary points, so $B = 4n$, and the third form gives $I + B = 2n^2 + 2n + 1$.
 
 ## Useful observations
 - The area, the interior count and the boundary count are tied by one equation, so any two give the third without drawing the polygon: a lattice polygon of area $10$ with $8$ boundary points has exactly $I = 10 - \frac82 + 1 = 7$ interior points.
 - The boundary points on a segment between lattice points $(x_1, y_1)$ and $(x_2, y_2)$ number $\gcd(\lvert\Delta x\rvert, \lvert\Delta y\rvert) + 1$ including endpoints, and that gcd count is half of most Pick's problems.
+- A check of the form with holes: a $3 \times 3$ square without its center unit square has $A = 8$, $B = 12 + 4 = 16$, and $I = 0$, since all four inner points lie on the hole, and $0 + 8 + 1 - 1 = 8$. Applying the plain formula to the outer polygon and to each hole and subtracting gives the same.
 
 ## Applications
-Areas of lattice polygons, counting interior lattice points, and recovering the area from lattice-point counts.
+Areas of lattice polygons, counting interior lattice points, recovering the area from lattice-point counts, and figures with something punched out, such as a frame.
 
 ## Contest profile
 AMC and AIME lattice-polygon problems: the shoelace formula for $A$, gcd sums for $B$, and Pick's Theorem for $I$.
@@ -2430,6 +2476,7 @@ Mostly an AIME topic. The classic setups are an ant walking around a cone, a con
 ## Key forms
 - $V = \frac h3\left(A_1 + A_2 + \sqrt{A_1A_2}\right)$ — the volume of a truncated pyramid or cone with parallel base areas $A_1$ and $A_2$ and height $h$ between them
 - $V = \frac{\pi h}{3}\left(R^2 + Rr + r^2\right)$ — the frustum of a cone with radii $R$ and $r$
+- $\pi(R + r)\ell$ — the area of the curved side of that frustum, with $\ell$ its slant height
 - the frustum is a large pyramid minus a similar small one, so heights scale like lengths and volumes like cubes
 
 ## Conditions
@@ -2442,6 +2489,9 @@ $$\frac{x}{x + h} = \frac{\sqrt{A_2}}{\sqrt{A_1}}, \qquad x = \frac{h\sqrt{A_2}}
 Subtracting the two pyramid volumes,
 $$V = \frac13\left(A_1(x + h) - A_2x\right) = \frac h3 \cdot \frac{\sqrt{A_1}^{\,3} - \sqrt{A_2}^{\,3}}{\sqrt{A_1} - \sqrt{A_2}} = \frac h3\left(A_1 + \sqrt{A_1A_2} + A_2\right),$$
 by the difference of cubes. When $A_1 = A_2$ there is no apex, but the formula gives $hA_1$, the prism. For a cone, $A_1 = \pi R^2$ and $A_2 = \pi r^2$ give $\frac{\pi h}3(R^2 + Rr + r^2)$.
+
+The curved side is the side of the whole cone minus that of the small one. If their slant heights are $L$ and $L'$, similarity gives $\frac{L}{R} = \frac{L'}{r} = \frac{L - L'}{R - r} = \frac{\ell}{R - r}$, so by the [[cone-formulas|side area of a cone]]
+$$\pi RL - \pi rL' = \frac{\pi(R^2 - r^2)\ell}{R - r} = \pi(R + r)\ell.$$
 
 ## Useful observations
 - It is often cleaner to restore the apex: the frustum is extended to the full cone or pyramid, the two similar solids are worked with ($k$ and $k^3$ scaling), and the small one is subtracted.
@@ -3507,6 +3557,7 @@ The clean way through AIME problems that give one cevian angle and ask for a len
 - $A$, $I$, $M$, $I_A$ lie on the bisector of $\angle A$, and $M$ is the midpoint of $II_A$
 - $MB = 2R\sin\frac A2 = \frac{a}{2\cos\frac A2}$ — the radius of that circle
 - $AI = \frac{r}{\sin\frac A2}$ and $AI \cdot IM = 2Rr$
+- $AI \cdot AI_A = bc$ — the distances from $A$ to the incenter and to the excenter
 
 ## Conditions
 $M$ is the arc midpoint on the circumcircle, on the side of $BC$ away from $A$, and $I_A$ is the excenter opposite $A$. The lemma holds for every triangle, acute, right, or obtuse.
@@ -3518,10 +3569,11 @@ Angle chase: $\angle IBM = \angle IBC + \angle CBM = \frac{B}{2} + \frac{A}{2}$,
 
 For the excenter, the internal and external bisectors at $B$ are perpendicular, so $\angle IBI_A = 90^\circ$, and likewise at $C$. Then $B$ and $C$ lie on the circle with diameter $II_A$, whose center is the midpoint of $II_A$ and lies on the perpendicular bisector of $BC$. That bisector meets the bisector of $\angle A$ at $M$, so $M$ is that midpoint and $MI_A = MI$.
 
+For the product $AI \cdot AI_A$, triangles $ABI$ and $AI_AC$ are similar: both have the angle $\frac A2$ at $A$, and $\angle AIB = 90^\circ + \frac C2 = \angle ACI_A$, the second because $CI_A$ bisects the exterior angle at $C$. So $\frac{AB}{AI_A} = \frac{AI}{AC}$, which is $AI \cdot AI_A = AB \cdot AC = bc$.
+
 ## Useful observations
 - A circle through $B$, $C$, $I$, and $I_A$ with a known center and radius $MB = 2R\sin\frac A2$ turns many "find $AI$ or $IM$" problems into one law-of-cosines application inside it.
 - The power of $I$ with respect to the circumcircle is $AI \cdot IM$, and equating it to $R^2 - OI^2 = 2Rr$ from [[euler-distance-theorem|Euler's Distance Formula]] gives $AI \cdot IM = 2Rr$.
-- $AI \cdot AI_A = bc$, since $AI = \frac{r}{\sin(A/2)}$, $AI_A = \frac{r_a}{\sin(A/2)}$, and $r\,r_a = (s-b)(s-c)$.
 
 ## Applications
 Problems with an incenter and a circumcircle in the same figure, lengths such as $AI$, $IM$, and $II_A$, and any statement that a point is equidistant from $B$, $C$, and $I$.
@@ -3938,6 +3990,7 @@ A MATHCOUNTS and AMC 10 workhorse for parallel lines cutting the sides of a tria
 - $\sqrt{ab}$ — the segment cutting the trapezoid into two similar trapezoids: the geometric mean
 - $\sqrt{\frac{a^2 + b^2}{2}}$ — the segment halving the area: the quadratic mean
 - harmonic $\le$ geometric $\le$ arithmetic $\le$ quadratic — the order in which the segments lie, from the short base toward the long one
+- $\frac{ab}{a + b}$ — half of the harmonic mean: two poles of heights $a$ and $b$, with a string from the top of each to the foot of the other, have the strings crossing at this height, however far apart the poles stand
 
 ## Conditions
 The segments are parallel to the bases and have their ends on the legs; $a$ and $b$ are the lengths of the parallel sides.
@@ -3952,6 +4005,8 @@ The diagonals cut each other in the ratio $a : b$, since the triangles on the tw
 If a segment $x$ cuts the trapezoid into two similar trapezoids, corresponding sides are in one ratio, $\frac ax = \frac xb$, so $x = \sqrt{ab}$.
 
 For the area, extend the legs to meet. The triangles with bases $a$, $x$, and $b$ have areas proportional to $a^2$, $x^2$, and $b^2$, so halving the trapezoid means $x^2 - a^2 = b^2 - x^2$, and $x^2 = \frac{a^2 + b^2}{2}$. The midsegment averages the bases, as for any [[trapezoid-parallelogram-areas|trapezoid]].
+
+The crossing strings are the same picture on its side. The two poles are the parallel sides $a$ and $b$ of a trapezoid and the ground is one of its legs, so the strings are its diagonals, and the height of their crossing is the piece $XP = \frac{ab}{a + b}$ found above. Two ladders that lean across an alley cross at that height too, with $a$ and $b$ the heights they reach on the walls.
 
 ## Useful observations
 - The order harmonic $\le$ geometric $\le$ arithmetic $\le$ quadratic is a quick check on any answer.
@@ -4152,6 +4207,13 @@ A universal but rarely fastest method for tetrahedra. It matters when a tetrahed
 `,
 
 "isosceles-tetrahedron": String.raw`
+## Key forms
+- $a^2 = p^2 + q^2$, $b^2 = q^2 + r^2$, $c^2 = p^2 + r^2$ — the edges $a$, $b$, $c$ as face diagonals of a $p \times q \times r$ box
+- $p^2 = \frac{a^2 + c^2 - b^2}{2}$, and similarly for $q^2$ and $r^2$ — the box from the edges
+- $V = \frac{pqr}{3}$ — the volume, a third of the box
+- $V = \sqrt{\frac{(a^2 + b^2 - c^2)(b^2 + c^2 - a^2)(c^2 + a^2 - b^2)}{72}}$ — the volume from the edges alone
+- $R = \frac12\sqrt{p^2 + q^2 + r^2}$ — the circumradius, half of the box's space diagonal
+
 ## Conditions
 The three pairs of opposite edges are equal. The box then exists exactly when every face is acute, which an isosceles tetrahedron always satisfies; three edge lengths that make an obtuse face give no tetrahedron of this kind.
 
@@ -4164,10 +4226,11 @@ The rest of the box is four corner pyramids, each with three mutually perpendicu
 
 {{figure:corners}}
 
+For the volume from the edges, multiply the three formulas for $p^2$, $q^2$, and $r^2$: the product $p^2q^2r^2$ is an eighth of the product of the three differences, and $V^2 = \frac{p^2q^2r^2}{9}$. The four vertices are corners of the box, so the sphere around the box passes through them, and its diameter is the space diagonal.
+
 ## Useful observations
 - Adding the three box equations gives $p^2 + q^2 + r^2 = \frac{a^2 + b^2 + c^2}{2}$, and subtracting each equation from it gives one of $p^2$, $q^2$, $r^2$.
 - The four faces are congruent, so the surface area is four times one face, found with [[herons-formula|Heron's Formula]], and the inradius follows from [[insphere-radius|the insphere formula]].
-- The circumradius is half the box's space diagonal, $R = \frac12\sqrt{p^2 + q^2 + r^2}$.
 - Such tetrahedra are also called disphenoids.
 
 ## Applications
@@ -4177,7 +4240,13 @@ Volume, inradius, and circumradius of a tetrahedron given by three matched pairs
 Mostly AIME. The recurring shape gives three pairs of equal opposite edges that are square roots, which fit a box with whole-number sides, and asks for the volume or the insphere radius; a tetrahedron given by three matched pairs of edges is always signaling the box.
 `,
 
-"tetrahedron-centroid": String.raw`## Conditions
+"tetrahedron-centroid": String.raw`
+## Key forms
+- $G = \frac{A + B + C + D}{4}$ — in coordinates, the average of the four vertices
+- $AG : GM_A = 3 : 1$ — on the median from $A$ to the centroid $M_A$ of the opposite face, the longer part is next to the vertex
+- $G$ is the midpoint of each bimedian, a segment joining the midpoints of two opposite edges
+
+## Conditions
 Any tetrahedron, and the centroid of equal masses at its vertices. The centroid of a solid tetrahedron of uniform density is the same point.
 
 ## Why it works
@@ -6974,34 +7043,6 @@ Areas on hexagonal grids and the check that a lattice-point area formula is vali
 Never asked as a statement. It matters because the instinct to apply Pick's Theorem to a hexagonal picture is strong and gives a wrong answer.
 `,
 
-"picks-with-holes": String.raw`
-## Key forms
-- $A = I + \frac B2 + h - 1$ — a lattice region with $h$ holes, where $B$ counts the boundary points over every boundary curve, the outer one and each hole
-- $A = I + \frac B2 - \chi$ with $\chi = 1 - h$ the Euler characteristic — the form that keeps working as the region gets stranger
-- $I$ counts only points strictly inside the region: a point on a hole's edge is a boundary point, not an interior one
-
-## Conditions
-The region is a lattice polygon with polygonal holes whose vertices are lattice points. The holes do not touch the outer boundary or each other.
-
-## Why it works
-Let the outer polygon be $Q$ and the holes $H_1, \ldots, H_h$, all lattice polygons, with the holes disjoint from each other and from the outer boundary. The area of the region is $[Q] - \sum_j[H_j]$. Its boundary points are those of $Q$ and of every hole, and its interior points are those interior to $Q$ that are neither inside nor on a hole:
-$$B = B(Q) + \sum_j B(H_j), \qquad I = I(Q) - \sum_j\big(I(H_j) + B(H_j)\big).$$
-
-Apply Pick's Theorem to $Q$ and to each hole and subtract:
-$$A = \Big(I(Q) + \tfrac{B(Q)}2 - 1\Big) - \sum_j\Big(I(H_j) + \tfrac{B(H_j)}2 - 1\Big) = I + \tfrac B2 - 1 + h.$$
-The clean statement is $A = I + \frac B2 - \chi$, where $\chi$ is $1$ for a disc and $1 - h$ with $h$ holes, so it is not a patch on Pick but the same theorem with the constant showing what it always was.
-
-## Useful observations
-- Two counting rules matter more than the formula: $B$ is counted over every boundary curve, and $I$ only at points strictly inside the region.
-- A sanity check on a $3 \times 3$ square with its center unit square removed: $A = 8$, $B = 12 + 4 = 16$, and all four would-be interior points now lie on the hole, so $I = 0$. Then $0 + 8 + 1 - 1 = 8$.
-- Often the faster move is still to apply plain Pick to the outer polygon and to each hole separately and subtract, which is worth doing as a check; the hole form is the one for when the boundaries share lattice points and the subtraction gets delicate.
-
-## Applications
-Lattice figures with something punched out of them, such as a frame, an annulus, or a polygon with a polygonal bite.
-
-## Contest profile
-It shows up whenever a lattice figure has a hole.
-`,
 
 "equiangular-hexagon-area": String.raw`
 ## Key forms
@@ -10065,5 +10106,41 @@ Proving that three points on the side lines of a triangle are collinear when the
 
 ## Contest profile
 An olympiad tool for collinearity of points on the three side lines when only angles are known: tangents at the vertices, exterior bisectors, and lines reflected in the bisectors. Early rounds rarely need it, since a line that cuts the sides at known lengths is a case for the ordinary form.
+`
+});
+Object.assign(window.MATH_DETAILS, {
+"prism-surface-area": String.raw`
+## Key forms
+- $SA = 2B + Ph$ — a right prism with base area $B$, base perimeter $P$, and height $h$
+- $SA = 2(\ell w + wh + h\ell)$ — a box with edges $\ell$, $w$, and $h$
+- $SA = 2\pi r^2 + 2\pi rh$ — a cylinder: two disks, and a side that unrolls to a $2\pi r \times h$ rectangle
+- $SA = (\ell + w + h)^2 - d^2$ — a box from the sum $\ell + w + h$ and its [[space-diagonal|space diagonal]] $d$
+- $\frac{SA}{V} = 2\left(\frac1\ell + \frac1w + \frac1h\right)$ for a box and $\frac{SA}{V} = 2\left(\frac1r + \frac1h\right)$ for a cylinder — the surface divided by the volume
+
+## Conditions
+The solid is a right one, with its sides perpendicular to the bases, and it is closed. Without a lid, one $B$ is left out. In a slanted prism the side faces are parallelograms, and $Ph$ is no longer their area.
+
+## Why it works
+Cut the side of a right prism along one of its upright edges and lay it flat. The side faces are rectangles that all have height $h$, and their widths are the sides of the base, so together they make one rectangle of width $P$ and height $h$. The two bases add $2B$.
+
+A box is the prism with $B = \ell w$ and $P = 2\ell + 2w$, so $2B + Ph = 2\ell w + 2\ell h + 2wh$.
+
+{{figure:net}}
+
+A cylinder works in the same way. Its side has no faces, but it unrolls without stretching, and the width of the rectangle is the distance around the base, $2\pi r$. The figure at the top shows the three pieces.
+
+For the form with the diagonal, expand $(\ell + w + h)^2 = \ell^2 + w^2 + h^2 + 2(\ell w + wh + h\ell)$. The three squares add up to $d^2$, by the formula for the space diagonal, and the rest is the surface area. For the last form, divide $2(\ell w + wh + h\ell)$ by $\ell wh$, and $2\pi r^2 + 2\pi rh$ by $\pi r^2h$.
+
+## Useful observations
+- Cutting a solid with a plane adds two copies of the cut to the total surface. Slicing a cylinder into $n$ thinner ones takes $n - 1$ cuts and adds $2(n - 1)\pi r^2$, whatever its height.
+- In a stack of blocks that gets narrower toward the top, the parts that face up have the same total area as the bottom, because seen from above they cover it exactly.
+- Doubling the height of a cylinder doubles only its side, while doubling the radius makes the side $2$ times and the bases $4$ times as large.
+- The volume of the same solids is on [[prism-pyramid-volumes|Prism, Pyramid, Cylinder, Cone Volumes]], and a cone's side is on [[cone-formulas|Cone Surface Area]].
+
+## Applications
+Painted and wrapped solids, labels around cans, solids cut into pieces or stacked, and boxes described by their edges, diagonal, surface, and volume together.
+
+## Contest profile
+Common in MATHCOUNTS and the early AMC problems, mostly next to a volume: two equations in the radius and the height, or in the edges of a box, where the surface area is one of them.
 `
 });
