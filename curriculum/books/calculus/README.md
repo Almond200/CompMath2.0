@@ -2,7 +2,7 @@
 
 # Calculus — Derivatives and Areas for Contest Problems
 
-**TEXTBOOK K1 · 1 teaching chapters · one volume**
+**TEXTBOOK K1 · 2 teaching chapters · one volume**
 
 **Volume direction.** Teach a strong contest student who has never seen calculus the parts of it that solve ordinary contest problems: derivatives first, areas and series after them. The book is arranged by what calculus does in a problem (tangency, counting solutions, sums over roots, extreme values, estimates, averages, sums), not by the order of a school course.
 
@@ -21,3 +21,4 @@ Basis says where the chapter's plan came from; *Proposed* means that no supplied
 | **Chapter** | **Focus** | **Basis** |
 |---|---|---|
 | [K1.1](../../books/calculus/K1.01-the-derivative-of-a-polynomial.md) | The Derivative of a Polynomial | Proposed |
+| [K1.2](../../books/calculus/K1.02-double-roots-and-tangency.md) | Double Roots and Tangency | Proposed |

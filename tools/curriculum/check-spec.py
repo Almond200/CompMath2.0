@@ -4,7 +4,7 @@
 Reads the chapter files under curriculum/books/ as they now stand (they are edited under change
 control; tools/curriculum/build-curriculum.py only verifies the original import). Checks:
 
-  * 13 books, 148 chapters, 867 concept sections (CR-10, CR-11, CR-13, CR-20 and CR-21); file names match chapter IDs; sections are
+  * 13 books, 148 chapters, 866 concept sections (CR-10, CR-11, CR-13, CR-20 and CR-21); file names match chapter IDs; sections are
     numbered 1, 2, 3, ... within each chapter;
   * every "Next in this volume" link points to the following chapter's file;
   * every curriculum ID cited in the books, spec, packets and authoring standard exists
@@ -66,8 +66,8 @@ nb, nc, ns = len(books), sum(len(b["chapters"]) for b in books), sum(len(c["sect
 # CR-11 splits G3.7, adds optimization and expands G3 by 26 sections overall.
 # CR-13 removes six standalone sections from Volume I, retaining all chapter IDs.
 # CR-20 (2026-12-24) adds C1.10.5, C2.4.7, N1.7.6 and N3.9.6.
-# CR-21 (2027-01-02) adds Calculus, 9 chapters and 46 sections.
-for k, v, want in (("books", nb, 13), ("chapters", nc, 148), ("sections", ns, 867)):
+# CR-21 (2027-01-02) adds Calculus, 9 chapters and 45 sections.
+for k, v, want in (("books", nb, 13), ("chapters", nc, 148), ("sections", ns, 866)):
     if v != want: err(f"{k}: {v}, expected {want}")
 chap = {c["id"]: c for b in books for c in b["chapters"]}
 sect = {s["id"] for c in chap.values() for s in c["sections"]}

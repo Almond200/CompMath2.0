@@ -820,5 +820,10 @@
   "K1.1.3": {"cards":["derivative-rules"],"topics":["alg.fn.graph.rational"],"needs":["K1.1.2"],"needCards":["difference-of-squares"]},
   "K1.1.4": {"cards":["derivative-rules"],"topics":["geo.coord.line.slope","alg.poly.quad.disc"],"needs":["K1.1.2","A1.5.3"],"needCards":["vietas-quadratic"]},
   "K1.1.5": {"cards":["polynomial-crt"],"topics":["alg.poly.remainder.thm","alg.poly.remainder"],"needs":["K1.1.2","A1.10.2"],"needCards":["factor-remainder-theorem","polynomial-division"]},
-  "K1.1.6": {"cards":["derivative-rules"],"topics":["alg.poly.construct.coeff"],"needs":["K1.1.2","K1.1.5"],"needCards":["binomial-theorem","hockey-stick"]}
+  "K1.1.6": {"cards":["derivative-rules"],"topics":["alg.poly.construct.coeff"],"needs":["K1.1.2","K1.1.5"],"needCards":["binomial-theorem","hockey-stick"]},
+  "K1.2.1": {"cards":["repeated-root-derivative"],"topics":["alg.poly.remainder.factor","alg.poly.higher"],"needs":["K1.1.2","A2.13.1"],"needCards":["factor-remainder-theorem","vietas-general"]},
+  "K1.2.2": {"cards":["repeated-root-derivative"],"topics":["alg.poly.quad.disc","alg.fn.graph.intersect"],"needs":["K1.1.4","K1.2.1"],"needCards":["vietas-general","tangency-condition","tangency-equation"]},
+  "K1.2.3": {"cards":["repeated-root-derivative"],"related":["tangency-condition","conic-tangent-lines"],"topics":["geo.coord.conic.parabola","alg.fn.graph.intersect","geo.coord.conic.circle"],"needs":["K1.1.3","K1.2.2"],"needCards":["vertex-form","derivative-rules"]},
+  "K1.2.4": {"cards":["repeated-root-derivative"],"related":["tangent-lines-from-point"],"topics":["geo.coord.area.region","geo.coord.conic.parabola"],"needs":["K1.2.3","G2.10.6"],"needCards":["quadratic-formula"]},
+  "K1.2.5": {"cards":["repeated-root-derivative"],"topics":["alg.poly.remainder.factor"],"needs":["K1.2.1","N1.3.2"],"needCards":["factor-remainder-theorem","roots-of-unity","euclidean-algorithm"]}
 }

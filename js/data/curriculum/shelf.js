@@ -4363,6 +4363,33 @@ window.MATH_CURRICULUM_SHELF = {
        "title": "The Second Derivative and Powers of x − a"
       }
      ]
+    },
+    {
+     "id": "K1.2",
+     "title": "Double Roots and Tangency",
+     "status": "core",
+     "sections": [
+      {
+       "id": "K1.2.1",
+       "title": "When a Polynomial Has a Repeated Root"
+      },
+      {
+       "id": "K1.2.2",
+       "title": "A Line That Touches a Curve"
+      },
+      {
+       "id": "K1.2.3",
+       "title": "Two Curves That Touch"
+      },
+      {
+       "id": "K1.2.4",
+       "title": "Families of Curves and Their Edge"
+      },
+      {
+       "id": "K1.2.5",
+       "title": "Finding Repeated Factors"
+      }
+     ]
     }
    ]
   }
@@ -4506,6 +4533,7 @@ window.MATH_CURRICULUM_SHELF = {
   "combinatorics-3/C3.9",
   "combinatorics-3/C3.10",
   "combinatorics-3/C3.11",
-  "calculus/K1.1"
+  "calculus/K1.1",
+  "calculus/K1.2"
  ]
 };

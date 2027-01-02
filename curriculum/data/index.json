@@ -4671,6 +4671,35 @@
      ],
      "basis": "Proposed",
      "status": "core"
+    },
+    {
+     "id": "K1.2",
+     "title": "Double Roots and Tangency",
+     "file": "curriculum/books/calculus/K1.02-double-roots-and-tangency.md",
+     "sections": [
+      {
+       "id": "K1.2.1",
+       "title": "When a Polynomial Has a Repeated Root"
+      },
+      {
+       "id": "K1.2.2",
+       "title": "A Line That Touches a Curve"
+      },
+      {
+       "id": "K1.2.3",
+       "title": "Two Curves That Touch"
+      },
+      {
+       "id": "K1.2.4",
+       "title": "Families of Curves and Their Edge"
+      },
+      {
+       "id": "K1.2.5",
+       "title": "Finding Repeated Factors"
+      }
+     ],
+     "basis": "Proposed",
+     "status": "core"
     }
    ]
   }
